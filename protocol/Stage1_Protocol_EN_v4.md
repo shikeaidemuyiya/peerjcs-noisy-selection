@@ -181,7 +181,7 @@ N = 20 confirmatory datasets (10 binary, 10 multiclass); pre-declared maximum N 
 
 ### 3.10 Reproducibility and open science
 
-- Repository `D:\trae-workspace\projects\peerjcs-noisy-selection\` (mirrored on GitHub; archived on Zenodo with a DOI); data cache `D:\trae-workspace\data\openml\` with SHA256 records.
+- Repository: GitHub https://github.com/shikeaidemuyiya/peerjcs-noisy-selection (frozen release tag `v1.0.0-stage1`, commit `9432ecf5f73c936309fcc427fbe7f2c81c039b66`); archived at Zenodo, version DOI 10.5281/zenodo.25481372 (concept DOI 10.5281/zenodo.25481371); data cache `D:\trae-workspace\data\openml\` with SHA256 records.
 - Atomic per-(dataset|scenario|seed) JSON checkpoints, resumable; all seeds derive from CRC32 hashes and are fixed in code (`code/noise.py`).
 - All 2,400 realisation outputs, selector scores, T-hat matrices, fleet metrics, and analysis scripts will be public; figure scripts and result CSVs archived alongside.
 - Deviation log: budget decision and monitoring records, S9 fallbacks, cleanlab fallback, LMM failures, dataset substitutions, search-coverage limitations.
@@ -190,7 +190,7 @@ N = 20 confirmatory datasets (10 binary, 10 multiclass); pre-declared maximum N 
 
 ## 4. Ethics, Data Availability and Limitations
 
-Only public, de-identified OpenML benchmark datasets are used; no human subjects and no ethics approval are required. Data, derived indices and results will be released publicly (Zenodo DOI; code under a permissive licence). No competing interests. The article processing charge (USD 2,370) is covered by the authors.
+Only public, de-identified OpenML benchmark datasets are used; no human subjects and no ethics approval are required. Data, derived indices and results will be released publicly (GitHub repository and Zenodo archive, DOI 10.5281/zenodo.25481372; code under the MIT licence). No competing interests. The article processing charge (USD 2,370) is covered by the authors.
 
 **Limitations declared in advance.** (i) Search coverage: Scopus and Web of Science were inaccessible (no institutional subscription); DBLP and Semantic Scholar could not be queried programmatically (anti-bot challenge; anonymous rate limit); the novelty assessment rests on OpenAlex (topical and exact title/abstract queries), Crossref, arXiv, and Europe PMC. (ii) Pilot SDs for power are based on four datasets at eta = 0.2. (iii) epsilon* scales with pool density (it is a near-best gap at roughly the 15th percentile of the pool) and is interpreted only under the pre-registered pool C*. (iv) The 20 confirmatory datasets are moderate-sized public tabular sets; conclusions are scoped to this regime (n <= 10,000, d <= 60, K <= 10).
 
@@ -295,7 +295,7 @@ Transition-matrix estimation (pilot means over four datasets; all converged, no 
 
 | Planner item | Answer |
 |---|---|
-| Registration and archive record | This peer-reviewed Stage 1 protocol is the registration record. A timestamped archive is provided by the public GitHub repository (release tag with frozen commit) and its Zenodo DOI (protocol text, code, configuration, frozen dataset hashes, pilot calibration outputs). OSF is not used; if the submission system requires a registry link, the Zenodo DOI is supplied. |
+| Registration and archive record | This peer-reviewed Stage 1 protocol is the registration record. A timestamped archive is provided by the public GitHub repository https://github.com/shikeaidemuyiya/peerjcs-noisy-selection (release tag `v1.0.0-stage1`, commit `9432ecf5f73c936309fcc427fbe7f2c81c039b66`) and its Zenodo record, version DOI 10.5281/zenodo.25481372 (concept DOI 10.5281/zenodo.25481371), containing the protocol text, code, configuration, frozen dataset hashes and pilot calibration outputs. OSF is not used; if the submission system requires a registry link, the Zenodo DOI is supplied. |
 | Study type | Secondary analysis of public benchmark data; computational audit (no human participants) |
 | Blinding | Not applicable; fully automated pipeline with frozen seeds; analysis code frozen at a recorded commit before confirmatory outputs are inspected |
 | Randomisation | Deterministic CRC32-derived seeds for splits, noise masks and model random states; 10 seeds per (dataset, scenario) |
@@ -306,5 +306,5 @@ Transition-matrix estimation (pilot means over four datasets; all converged, no 
 | Sample size rationale | Pilot-calibrated power simulation; SMEs 0.010 (P1) and 10 pp (P2); power shortfall declared (Section 3.8); N = 20, maximum 28 |
 | Stopping rule | Fixed 2,400 realisations; in-run budget monitoring at 240 and 600 realisations (pause and report to the user if extrapolated CPU-hours exceed 750) |
 | Data availability | Public OpenML datasets with frozen versions and SHA256 (Appendix A); cached copies archived |
-| Code availability | `code/` scripts frozen at a commit; GitHub mirror; Zenodo DOI on acceptance |
+| Code availability | `code/` scripts frozen at commit `9432ecf5f73c936309fcc427fbe7f2c81c039b66`; GitHub https://github.com/shikeaidemuyiya/peerjcs-noisy-selection; Zenodo DOI 10.5281/zenodo.25481372 |
 | Deviations | Logged in a public deviation log (budget decision, fallbacks, dataset substitutions, LMM failures, search-coverage limitations) |

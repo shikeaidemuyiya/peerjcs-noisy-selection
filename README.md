@@ -36,7 +36,9 @@ Every realization = 7*|C| + 32 fits (L0: 305). Seeds derive from `zlib.crc32` (`
 
 ## Status
 
-Stage 1 protocol frozen; no confirmatory model fitting or noise injection has been performed. Confirmatory run (2,400 realisations, L0, B_max = 750 CPU-hours) starts only after In-Principle Acceptance. Zenodo DOI: to be assigned at the Stage 1 release (`v1.0.0-stage1`).
+Stage 1 protocol frozen; no confirmatory model fitting or noise injection has been performed. Confirmatory run (2,400 realisations, L0, B_max = 750 CPU-hours) starts only after In-Principle Acceptance.
+
+Archive: release `v1.0.0-stage1` (commit `9432ecf5f73c936309fcc427fbe7f2c81c039b66`) is archived at Zenodo, version DOI [10.5281/zenodo.25481372](https://doi.org/10.5281/zenodo.25481372) (concept DOI 10.5281/zenodo.25481371).
 
 ## License
 
