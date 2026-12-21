@@ -1,0 +1,525 @@
+{
+ "query": "abs:\"noisy labels\" AND abs:\"cross-validation\"",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22noisy+labels%22+AND+abs%3A%22cross-validation%22&start=0&max_results=60&sortBy=relevance",
+  "count": 14,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1905.05040v1",
+    "doi": null,
+    "title": "Understanding and Utilizing Deep Neural Networks Trained with Noisy Labels",
+    "year": "2019",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Noisy labels are ubiquitous in real-world datasets, which poses a challenge for robustly training deep neural networks (DNNs) as DNNs usually have the high capacity to memorize the noisy labels. In this paper, we find that the test accuracy can be quantitatively characterized in terms of the noise ratio in datasets. In particular, the test accuracy is a quadratic function of the noise ratio in the case of symmetric noise, which explains the experimental findings previously published. Based on our analysis, we apply cross-validation to randomly split noisy datasets, which identifies most samples that have correct labels. Then we adopt the Co-teaching strategy which takes full advantage of the identified samples to train DNNs robustly against noisy labels. Compared with extensive state-of-the-art methods, our strategy consistently improves the generalization performance of DNNs under both synthetic and real-world training noise.",
+    "authors": [
+     "Pengfei Chen",
+     "Benben Liao",
+     "Guangyong Chen",
+     "Shengyu Zhang"
+    ],
+    "url": "http://arxiv.org/abs/1905.05040v1",
+    "arxiv": "1905.05040v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2509.11265v1",
+    "doi": null,
+    "title": "SelectMix: Enhancing Label Noise Robustness through Targeted Sample Mixing",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Deep neural networks tend to memorize noisy labels, severely degrading their generalization performance. Although Mixup has demonstrated effectiveness in improving generalization and robustness, existing Mixup-based methods typically perform indiscriminate mixing without principled guidance on sample selection and mixing strategy, inadvertently propagating noisy supervision. To overcome these limitations, we propose SelectMix, a confidence-guided mixing framework explicitly tailored for noisy labels. SelectMix first identifies potentially noisy or ambiguous samples through confidence based mismatch analysis using K-fold cross-validation, then selectively blends identified uncertain samples with confidently predicted peers from their potential classes. Furthermore, SelectMix employs soft labels derived from all classes involved in the mixing process, ensuring the labels accurately represent the composition of the mixed samples, thus aligning supervision signals closely with the actual mixed inputs. Through extensive theoretical analysis and empirical evaluations on multiple synthetic (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100) and real-world benchmark datasets (CIFAR-N, MNIST and Clothing1M), we demonstrate that SelectMix consistently outperforms strong baseline methods, validating its effectiveness and robustness in learning with noisy labels.",
+    "authors": [
+     "Qiuhao Liu",
+     "Ling Li",
+     "Yao Lu",
+     "Qi Xuan",
+     "Zhaowei Zhu",
+     "Jiaheng Wei"
+    ],
+    "url": "http://arxiv.org/abs/2509.11265v1",
+    "arxiv": "2509.11265v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2605.10165v2",
+    "doi": null,
+    "title": "Task-Agnostic Noisy Label Detection via Standardized Loss Aggregation",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Noisy labels are common in large-scale medical imaging datasets due to inter-observer variability and ambiguous cases. We propose a statistically grounded and task-agnostic framework, Standardized Loss Aggregation (SLA), for detecting noisy labels at the sample level. SLA quantifies label reliability by aggregating standardized fold-level validation losses across repeated cross-validation runs. This formulation generalizes discrete hard-counting schemes into a continuous estimator that captures both the frequency and magnitude of performance deviations, yielding interpretable and statistically stable noisiness scores. Experiments on a public fundus dataset demonstrate that SLA consistently outperforms the hard-counting baseline across all noise levels and converges substantially faster, especially under low noise ratios where subtle loss variations are informative. Samples with high SLA scores indicate potentially ambiguous or mislabeled cases, guiding efficient re-annotation and improving dataset reliability for any classification task.",
+    "authors": [
+     "Inhyuk Park",
+     "Doohyun Park"
+    ],
+    "url": "http://arxiv.org/abs/2605.10165v2",
+    "arxiv": "2605.10165v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1405.3292v1",
+    "doi": "10.1002/sam.11206",
+    "title": "Learning with many experts: model selection and sparsity",
+    "year": "2014",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Experts classifying data are often imprecise. Recently, several models have been proposed to train classifiers using the noisy labels generated by these experts. How to choose between these models? In such situations, the true labels are unavailable. Thus, one cannot perform model selection using the standard versions of methods such as empirical risk minimization and cross validation. In order to allow model selection, we present a surrogate loss and provide theoretical guarantees that assure its consistency. Next, we discuss how this loss can be used to tune a penalization which introduces sparsity in the parameters of a traditional class of models. Sparsity provides more parsimonious models and can avoid overfitting. Nevertheless, it has seldom been discussed in the context of noisy labels due to the difficulty in model selection and, therefore, in choosing tuning parameters. We apply these techniques to several sets of simulated and real data.",
+    "authors": [
+     "Rafael Izbicki",
+     "Rafael Bassi Stern"
+    ],
+    "url": "http://arxiv.org/abs/1405.3292v1",
+    "arxiv": "1405.3292v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2106.04188v2",
+    "doi": null,
+    "title": "Stability and Generalization of Bilevel Programming in Hyperparameter Optimization",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The (gradient-based) bilevel programming framework is widely used in hyperparameter optimization and has achieved excellent performance empirically. Previous theoretical work mainly focuses on its optimization properties, while leaving the analysis on generalization largely open. This paper attempts to address the issue by presenting an expectation bound w.r.t. the validation set based on uniform stability. Our results can explain some mysterious behaviours of the bilevel programming in practice, for instance, overfitting to the validation set. We also present an expectation bound for the classical cross-validation algorithm. Our results suggest that gradient-based algorithms can be better than cross-validation under certain conditions in a theoretical perspective. Furthermore, we prove that regularization terms in both the outer and inner levels can relieve the overfitting problem in gradient-based algorithms. In experiments on feature learning and data reweighting for noisy labels, we corroborate our theoretical findings.",
+    "authors": [
+     "Fan Bao",
+     "Guoqiang Wu",
+     "Chongxuan Li",
+     "Jun Zhu",
+     "Bo Zhang"
+    ],
+    "url": "http://arxiv.org/abs/2106.04188v2",
+    "arxiv": "2106.04188v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2306.13990v2",
+    "doi": null,
+    "title": "Cross-Validation Is All You Need: A Statistical Approach To Label Noise Estimation",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Machine learning models experience deteriorated performance when trained in the presence of noisy labels. This is particularly problematic for medical tasks, such as survival prediction, which typically face high label noise complexity with few clear-cut solutions. Inspired by the large fluctuations across folds in the cross-validation performance of survival analyses, we design Monte-Carlo experiments to show that such fluctuation could be caused by label noise. We propose two novel and straightforward label noise detection algorithms that effectively identify noisy examples by pinpointing the samples that more frequently contribute to inferior cross-validation results. We first introduce Repeated Cross-Validation (ReCoV), a parameter-free label noise detection algorithm that is robust to model choice. We further develop fastReCoV, a less robust but more tractable and efficient variant of ReCoV suitable for deep learning applications. Through extensive experiments, we show that ReCoV and fastReCoV achieve state-of-the-art label noise detection performance in a wide range of modalities, models and tasks, including survival analysis, which has yet to be addressed in the literature. Our code and data are publicly available at https://github.com/GJiananChen/ReCoV.",
+    "authors": [
+     "Jianan Chen",
+     "Vishwesh Ramanathan",
+     "Tony Xu",
+     "Anne L. Martel"
+    ],
+    "url": "http://arxiv.org/abs/2306.13990v2",
+    "arxiv": "2306.13990v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2109.12063v1",
+    "doi": null,
+    "title": "Reduced-Lead ECG Classifier Model Trained with DivideMix and Model Ensemble",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Automatic diagnosis of multiple cardiac abnormalities from reduced-lead electrocardiogram (ECG) data is challenging. One of the reasons for this is the difficulty of defining labels from standard 12-lead data. Reduced-lead ECG data usually do not have identical characteristics of cardiac abnormalities because of the noisy label problem. Thus, there is an inconsistency in the annotated labels between the reduced-lead and 12-lead ECG data. To solve this, we propose deep neural network (DNN)-based ECG classifier models that incorporate DivideMix and stochastic weight averaging (SWA). DivideMix was used to refine the noisy label by using two separate models. Besides DivideMix, we used a model ensemble technique, SWA, which also focuses on the noisy label problem, to enhance the effect of the models generated by DivideMix. Our classifiers (ami_kagoshima) received scores of 0.49, 0.47, 0.48, 0.47, and 0.47 (ranked 9th, 10th, 10th, 11th, and 10th, respectively, out of 39 teams) for the 12-lead, 6-lead, 4-lead, 3-lead, and 2-lead versions, respectively, of the hidden test set with the challenge evaluation metric. We obtained the scores of 0.701, 0.686, 0.693, 0.693, and 0.685 on the 10-fold cross validation, and 0.623, 0.593, 0.606, 0.612, and 0.601 on the hidden validation set for each lead combination.",
+    "authors": [
+     "Hiroshi Seki",
+     "Takashi Nakano",
+     "Koshiro Ikeda",
+     "Shinji Hirooka",
+     "Takaaki Kawasaki",
+     "Mitsutomo Yamada",
+     "Shumpei Saito",
+     "Toshitaka Yamakawa"
+    ],
+    "url": "http://arxiv.org/abs/2109.12063v1",
+    "arxiv": "2109.12063v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2103.11352v2",
+    "doi": null,
+    "title": "Detecting Label Noise via Leave-One-Out Cross-Validation",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "We present a simple algorithm for identifying and correcting real-valued noisy labels from a mixture of clean and corrupted sample points using Gaussian process regression. A heteroscedastic noise model is employed, in which additive Gaussian noise terms with independent variances are associated with each and all of the observed labels. Optimizing the noise model using maximum likelihood estimation leads to the containment of the GPR model's predictive error by the posterior standard deviation in leave-one-out cross-validation. A multiplicative update scheme is proposed for solving the maximum likelihood estimation problem under non-negative constraints. While we provide proof of convergence for certain special cases, the multiplicative scheme has empirically demonstrated monotonic convergence behavior in virtually all our numerical experiments. We show that the presented method can pinpoint corrupted sample points and lead to better regression models when trained on synthetic and real-world scientific data sets.",
+    "authors": [
+     "Yu-Hang Tang",
+     "Yuanran Zhu",
+     "Wibe A. de Jong"
+    ],
+    "url": "http://arxiv.org/abs/2103.11352v2",
+    "arxiv": "2103.11352v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2202.06509v3",
+    "doi": null,
+    "title": "PR-PL: A Novel Transfer Learning Framework with Prototypical Representation based Pairwise Learning for EEG-Based Emotion Recognition",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Affective brain-computer interfaces based on electroencephalography (EEG) is an important branch in the field of affective computing. However, individual differences and noisy labels seriously limit the effectiveness and generalizability of EEG-based emotion recognition models. In this paper, we propose a novel transfer learning framework with Prototypical Representation based Pairwise Learning (PR-PL) to learn discriminative and generalized prototypical representations for emotion revealing across individuals and formulate emotion recognition as pairwise learning for alleviating the reliance on precise label information. Extensive experiments are conducted on two benchmark databases under four cross-validation evaluation protocols (cross-subject cross-session, cross-subject within-session, within-subject cross-session, and within-subject within-session). The experimental results demonstrate the superiority of the proposed PR-PL against the state-of-the-arts under all four evaluation protocols, which shows the effectiveness and generalizability of PR-PL in dealing with the ambiguity of EEG responses in affective studies. The source code is available at https://github.com/KAZABANA/PR-PL.",
+    "authors": [
+     "Rushuang Zhou",
+     "Zhiguo Zhang",
+     "Hong Fu",
+     "Li Zhang",
+     "Linling Li",
+     "Gan Huang",
+     "Yining Dong",
+     "Fali Li"
+    ],
+    "url": "http://arxiv.org/abs/2202.06509v3",
+    "arxiv": "2202.06509v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2412.03027v2",
+    "doi": null,
+    "title": "Timestamp calibration for time-series single cell RNA-seq expression data",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Timestamp automatic annotation (TAA) is a crucial procedure for analyzing time-series ScRNA-seq data, as they unveil dynamic biological developments and cell regeneration process. However, current TAA methods heavily rely on manual timestamps, often overlooking their reliability. This oversight can significantly degrade the performance of timestamp automatic annotation due to noisy timestamps. Nevertheless, the current approach for addressing this issue tends to select less critical cleaned samples for timestamp calibration. To tackle this challenge, we have developed a novel timestamp calibration model called ScPace for handling noisy labeled time-series ScRNA-seq data. This approach incorporates a latent variable indicator within a base classifier instead of probability sampling to detect noisy samples effectively. To validate our proposed method, we conducted experiments on both simulated and real time-series ScRNA-seq datasets. Cross-validation experiments with different artificial mislabeling rates demonstrate that ScPace outperforms previous approaches. Furthermore, after calibrating the timestamps of the original time-series ScRNA-seq data using our method, we performed supervised pseudotime analysis, revealing that ScPace enhances its performance significantly. These findings suggest that ScPace is an effective tool for timestamp calibration by enabling reclassification and deletion of detected noisy labeled samples while maintaining robustness across diverse ranges of time-series ScRNA-seq datasets. The source code is available at https://github.com/OPUS-Lightphenexx/ScPace.",
+    "authors": [
+     "Xiran Chen",
+     "Sha Lin",
+     "Xiaofeng Chen",
+     "Weikai Li",
+     "Yifei Li"
+    ],
+    "url": "http://arxiv.org/abs/2412.03027v2",
+    "arxiv": "2412.03027v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2002.06482v1",
+    "doi": null,
+    "title": "Learning Adaptive Loss for Robust Learning with Noisy Labels",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Robust loss minimization is an important strategy for handling robust learning issue on noisy labels. Current robust loss functions, however, inevitably involve hyperparameter(s) to be tuned, manually or heuristically through cross validation, which makes them fairly hard to be generally applied in practice. Besides, the non-convexity brought by the loss as well as the complicated network architecture makes it easily trapped into an unexpected solution with poor generalization capability. To address above issues, we propose a meta-learning method capable of adaptively learning hyperparameter in robust loss functions. Specifically, through mutual amelioration between robust loss hyperparameter and network parameters in our method, both of them can be simultaneously finely learned and coordinated to attain solutions with good generalization capability. Four kinds of SOTA robust loss functions are attempted to be integrated into our algorithm, and comprehensive experiments substantiate the general availability and effectiveness of the proposed method in both its accuracy and generalization performance, as compared with conventional hyperparameter tuning strategy, even with carefully tuned hyperparameters.",
+    "authors": [
+     "Jun Shu",
+     "Qian Zhao",
+     "Keyu Chen",
+     "Zongben Xu",
+     "Deyu Meng"
+    ],
+    "url": "http://arxiv.org/abs/2002.06482v1",
+    "arxiv": "2002.06482v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2107.02347v1",
+    "doi": null,
+    "title": "An Ensemble Noise-Robust K-fold Cross-Validation Selection Method for Noisy Labels",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "We consider the problem of training robust and accurate deep neural networks (DNNs) when subject to various proportions of noisy labels. Large-scale datasets tend to contain mislabeled samples that can be memorized by DNNs, impeding the performance. With appropriate handling, this degradation can be alleviated. There are two problems to consider: how to distinguish clean samples and how to deal with noisy samples. In this paper, we present Ensemble Noise-robust K-fold Cross-Validation Selection (E-NKCVS) to effectively select clean samples from noisy data, solving the first problem. For the second problem, we create a new pseudo label for any sample determined to have an uncertain or likely corrupt label. E-NKCVS obtains multiple predicted labels for each sample and the entropy of these labels is used to tune the weight given to the pseudo label and the given label. Theoretical analysis and extensive verification of the algorithms in the noisy label setting are provided. We evaluate our approach on various image and text classification tasks where the labels have been manually corrupted with different noise ratios. Additionally, two large real-world noisy datasets are also used, Clothing-1M and WebVision. E-NKCVS is empirically shown to be highly tolerant to considerable proportions of label noise and has a consistent improvement over state-of-the-art methods. Especially on more difficult datasets with higher noise ratios, we can achieve a significant improvement over the second-best model. Moreover, our proposed approach can easily be integrated into existing DNN methods to improve their robustness against label noise.",
+    "authors": [
+     "Yong Wen",
+     "Marcus Kalander",
+     "Chanfei Su",
+     "Lujia Pan"
+    ],
+    "url": "http://arxiv.org/abs/2107.02347v1",
+    "arxiv": "2107.02347v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2602.14029v1",
+    "doi": null,
+    "title": "Why Self-Training Helps and Hurts: Denoising vs. Signal Forgetting",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Iterative self-training (self-distillation) repeatedly refits a model on pseudo-labels generated by its own predictions. We study this procedure in overparameterized linear regression: an initial estimator is trained on noisy labels, and each subsequent iterate is trained on fresh covariates with noiseless pseudo-labels from the previous model. In the high-dimensional regime, we derive deterministic-equivalent recursions for the prediction risk and effective noise across iterations, and prove that the empirical quantities concentrate sharply around these limits. The recursion separates two competing forces: a systematic component that grows with iteration due to progressive signal forgetting, and a stochastic component that decays due to denoising via repeated data-dependent projections. Their interaction yields a $U$-shaped test-risk curve and an optimal early-stopping time. In spiked covariance models, iteration further acts as an iteration-dependent spectral filter that preserves strong eigendirections while suppressing weaker ones, inducing an implicit form of soft feature selection distinct from ridge regression. Finally, we propose an iterated generalized cross-validation criterion and prove its uniform consistency for estimating the risk along the self-training trajectory, enabling fully data-driven selection of the stopping time and regularization. Experiments on synthetic covariances validate the theory and illustrate the predicted denoising-forgetting trade-off.",
+    "authors": [
+     "Mingqi Wu",
+     "Archer Y. Yang",
+     "Qiang Sun"
+    ],
+    "url": "http://arxiv.org/abs/2602.14029v1",
+    "arxiv": "2602.14029v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2010.09577v1",
+    "doi": null,
+    "title": "GANs for learning from very high class conditional noisy labels",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "We use Generative Adversarial Networks (GANs) to design a class conditional label noise (CCN) robust scheme for binary classification. It first generates a set of correctly labelled data points from noisy labelled data and 0.1% or 1% clean labels such that the generated and true (clean) labelled data distributions are close; generated labelled data is used to learn a good classifier. The mode collapse problem while generating correct feature-label pairs and the problem of skewed feature-label dimension ratio ($\\sim$ 784:1) are avoided by using Wasserstein GAN and a simple data representation change. Another WGAN with information-theoretic flavour on top of the new representation is also proposed. The major advantage of both schemes is their significant improvement over the existing ones in presence of very high CCN rates, without either estimating or cross-validating over the noise rates. We proved that KL divergence between clean and noisy distribution increases w.r.t. noise rates in symmetric label noise model; can be extended to high CCN rates. This implies that our schemes perform well due to the adversarial nature of GANs. Further, use of generative approach (learning clean joint distribution) while handling noise enables our schemes to perform better than discriminative approaches like GLC, LDMI and GCE; even when the classes are highly imbalanced. Using Friedman F test and Nemenyi posthoc test, we showed that on high dimensional binary class synthetic, MNIST and Fashion MNIST datasets, our schemes outperform the existing methods and demonstrate consistent performance across noise rates.",
+    "authors": [
+     "Sandhya Tripathi",
+     "N Hemachandra"
+    ],
+    "url": "http://arxiv.org/abs/2010.09577v1",
+    "arxiv": "2010.09577v1"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1905.05040v1",
+   "doi": null,
+   "title": "Understanding and Utilizing Deep Neural Networks Trained with Noisy Labels",
+   "year": "2019",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Noisy labels are ubiquitous in real-world datasets, which poses a challenge for robustly training deep neural networks (DNNs) as DNNs usually have the high capacity to memorize the noisy labels. In this paper, we find that the test accuracy can be quantitatively characterized in terms of the noise ratio in datasets. In particular, the test accuracy is a quadratic function of the noise ratio in the case of symmetric noise, which explains the experimental findings previously published. Based on our analysis, we apply cross-validation to randomly split noisy datasets, which identifies most samples that have correct labels. Then we adopt the Co-teaching strategy which takes full advantage of the identified samples to train DNNs robustly against noisy labels. Compared with extensive state-of-the-art methods, our strategy consistently improves the generalization performance of DNNs under both synthetic and real-world training noise.",
+   "authors": [
+    "Pengfei Chen",
+    "Benben Liao",
+    "Guangyong Chen",
+    "Shengyu Zhang"
+   ],
+   "url": "http://arxiv.org/abs/1905.05040v1",
+   "arxiv": "1905.05040v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2509.11265v1",
+   "doi": null,
+   "title": "SelectMix: Enhancing Label Noise Robustness through Targeted Sample Mixing",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Deep neural networks tend to memorize noisy labels, severely degrading their generalization performance. Although Mixup has demonstrated effectiveness in improving generalization and robustness, existing Mixup-based methods typically perform indiscriminate mixing without principled guidance on sample selection and mixing strategy, inadvertently propagating noisy supervision. To overcome these limitations, we propose SelectMix, a confidence-guided mixing framework explicitly tailored for noisy labels. SelectMix first identifies potentially noisy or ambiguous samples through confidence based mismatch analysis using K-fold cross-validation, then selectively blends identified uncertain samples with confidently predicted peers from their potential classes. Furthermore, SelectMix employs soft labels derived from all classes involved in the mixing process, ensuring the labels accurately represent the composition of the mixed samples, thus aligning supervision signals closely with the actual mixed inputs. Through extensive theoretical analysis and empirical evaluations on multiple synthetic (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100) and real-world benchmark datasets (CIFAR-N, MNIST and Clothing1M), we demonstrate that SelectMix consistently outperforms strong baseline methods, validating its effectiveness and robustness in learning with noisy labels.",
+   "authors": [
+    "Qiuhao Liu",
+    "Ling Li",
+    "Yao Lu",
+    "Qi Xuan",
+    "Zhaowei Zhu",
+    "Jiaheng Wei"
+   ],
+   "url": "http://arxiv.org/abs/2509.11265v1",
+   "arxiv": "2509.11265v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2605.10165v2",
+   "doi": null,
+   "title": "Task-Agnostic Noisy Label Detection via Standardized Loss Aggregation",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Noisy labels are common in large-scale medical imaging datasets due to inter-observer variability and ambiguous cases. We propose a statistically grounded and task-agnostic framework, Standardized Loss Aggregation (SLA), for detecting noisy labels at the sample level. SLA quantifies label reliability by aggregating standardized fold-level validation losses across repeated cross-validation runs. This formulation generalizes discrete hard-counting schemes into a continuous estimator that captures both the frequency and magnitude of performance deviations, yielding interpretable and statistically stable noisiness scores. Experiments on a public fundus dataset demonstrate that SLA consistently outperforms the hard-counting baseline across all noise levels and converges substantially faster, especially under low noise ratios where subtle loss variations are informative. Samples with high SLA scores indicate potentially ambiguous or mislabeled cases, guiding efficient re-annotation and improving dataset reliability for any classification task.",
+   "authors": [
+    "Inhyuk Park",
+    "Doohyun Park"
+   ],
+   "url": "http://arxiv.org/abs/2605.10165v2",
+   "arxiv": "2605.10165v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1405.3292v1",
+   "doi": "10.1002/sam.11206",
+   "title": "Learning with many experts: model selection and sparsity",
+   "year": "2014",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Experts classifying data are often imprecise. Recently, several models have been proposed to train classifiers using the noisy labels generated by these experts. How to choose between these models? In such situations, the true labels are unavailable. Thus, one cannot perform model selection using the standard versions of methods such as empirical risk minimization and cross validation. In order to allow model selection, we present a surrogate loss and provide theoretical guarantees that assure its consistency. Next, we discuss how this loss can be used to tune a penalization which introduces sparsity in the parameters of a traditional class of models. Sparsity provides more parsimonious models and can avoid overfitting. Nevertheless, it has seldom been discussed in the context of noisy labels due to the difficulty in model selection and, therefore, in choosing tuning parameters. We apply these techniques to several sets of simulated and real data.",
+   "authors": [
+    "Rafael Izbicki",
+    "Rafael Bassi Stern"
+   ],
+   "url": "http://arxiv.org/abs/1405.3292v1",
+   "arxiv": "1405.3292v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2106.04188v2",
+   "doi": null,
+   "title": "Stability and Generalization of Bilevel Programming in Hyperparameter Optimization",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The (gradient-based) bilevel programming framework is widely used in hyperparameter optimization and has achieved excellent performance empirically. Previous theoretical work mainly focuses on its optimization properties, while leaving the analysis on generalization largely open. This paper attempts to address the issue by presenting an expectation bound w.r.t. the validation set based on uniform stability. Our results can explain some mysterious behaviours of the bilevel programming in practice, for instance, overfitting to the validation set. We also present an expectation bound for the classical cross-validation algorithm. Our results suggest that gradient-based algorithms can be better than cross-validation under certain conditions in a theoretical perspective. Furthermore, we prove that regularization terms in both the outer and inner levels can relieve the overfitting problem in gradient-based algorithms. In experiments on feature learning and data reweighting for noisy labels, we corroborate our theoretical findings.",
+   "authors": [
+    "Fan Bao",
+    "Guoqiang Wu",
+    "Chongxuan Li",
+    "Jun Zhu",
+    "Bo Zhang"
+   ],
+   "url": "http://arxiv.org/abs/2106.04188v2",
+   "arxiv": "2106.04188v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2306.13990v2",
+   "doi": null,
+   "title": "Cross-Validation Is All You Need: A Statistical Approach To Label Noise Estimation",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Machine learning models experience deteriorated performance when trained in the presence of noisy labels. This is particularly problematic for medical tasks, such as survival prediction, which typically face high label noise complexity with few clear-cut solutions. Inspired by the large fluctuations across folds in the cross-validation performance of survival analyses, we design Monte-Carlo experiments to show that such fluctuation could be caused by label noise. We propose two novel and straightforward label noise detection algorithms that effectively identify noisy examples by pinpointing the samples that more frequently contribute to inferior cross-validation results. We first introduce Repeated Cross-Validation (ReCoV), a parameter-free label noise detection algorithm that is robust to model choice. We further develop fastReCoV, a less robust but more tractable and efficient variant of ReCoV suitable for deep learning applications. Through extensive experiments, we show that ReCoV and fastReCoV achieve state-of-the-art label noise detection performance in a wide range of modalities, models and tasks, including survival analysis, which has yet to be addressed in the literature. Our code and data are publicly available at https://github.com/GJiananChen/ReCoV.",
+   "authors": [
+    "Jianan Chen",
+    "Vishwesh Ramanathan",
+    "Tony Xu",
+    "Anne L. Martel"
+   ],
+   "url": "http://arxiv.org/abs/2306.13990v2",
+   "arxiv": "2306.13990v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2109.12063v1",
+   "doi": null,
+   "title": "Reduced-Lead ECG Classifier Model Trained with DivideMix and Model Ensemble",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Automatic diagnosis of multiple cardiac abnormalities from reduced-lead electrocardiogram (ECG) data is challenging. One of the reasons for this is the difficulty of defining labels from standard 12-lead data. Reduced-lead ECG data usually do not have identical characteristics of cardiac abnormalities because of the noisy label problem. Thus, there is an inconsistency in the annotated labels between the reduced-lead and 12-lead ECG data. To solve this, we propose deep neural network (DNN)-based ECG classifier models that incorporate DivideMix and stochastic weight averaging (SWA). DivideMix was used to refine the noisy label by using two separate models. Besides DivideMix, we used a model ensemble technique, SWA, which also focuses on the noisy label problem, to enhance the effect of the models generated by DivideMix. Our classifiers (ami_kagoshima) received scores of 0.49, 0.47, 0.48, 0.47, and 0.47 (ranked 9th, 10th, 10th, 11th, and 10th, respectively, out of 39 teams) for the 12-lead, 6-lead, 4-lead, 3-lead, and 2-lead versions, respectively, of the hidden test set with the challenge evaluation metric. We obtained the scores of 0.701, 0.686, 0.693, 0.693, and 0.685 on the 10-fold cross validation, and 0.623, 0.593, 0.606, 0.612, and 0.601 on the hidden validation set for each lead combination.",
+   "authors": [
+    "Hiroshi Seki",
+    "Takashi Nakano",
+    "Koshiro Ikeda",
+    "Shinji Hirooka",
+    "Takaaki Kawasaki",
+    "Mitsutomo Yamada",
+    "Shumpei Saito",
+    "Toshitaka Yamakawa"
+   ],
+   "url": "http://arxiv.org/abs/2109.12063v1",
+   "arxiv": "2109.12063v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2103.11352v2",
+   "doi": null,
+   "title": "Detecting Label Noise via Leave-One-Out Cross-Validation",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "We present a simple algorithm for identifying and correcting real-valued noisy labels from a mixture of clean and corrupted sample points using Gaussian process regression. A heteroscedastic noise model is employed, in which additive Gaussian noise terms with independent variances are associated with each and all of the observed labels. Optimizing the noise model using maximum likelihood estimation leads to the containment of the GPR model's predictive error by the posterior standard deviation in leave-one-out cross-validation. A multiplicative update scheme is proposed for solving the maximum likelihood estimation problem under non-negative constraints. While we provide proof of convergence for certain special cases, the multiplicative scheme has empirically demonstrated monotonic convergence behavior in virtually all our numerical experiments. We show that the presented method can pinpoint corrupted sample points and lead to better regression models when trained on synthetic and real-world scientific data sets.",
+   "authors": [
+    "Yu-Hang Tang",
+    "Yuanran Zhu",
+    "Wibe A. de Jong"
+   ],
+   "url": "http://arxiv.org/abs/2103.11352v2",
+   "arxiv": "2103.11352v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2202.06509v3",
+   "doi": null,
+   "title": "PR-PL: A Novel Transfer Learning Framework with Prototypical Representation based Pairwise Learning for EEG-Based Emotion Recognition",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Affective brain-computer interfaces based on electroencephalography (EEG) is an important branch in the field of affective computing. However, individual differences and noisy labels seriously limit the effectiveness and generalizability of EEG-based emotion recognition models. In this paper, we propose a novel transfer learning framework with Prototypical Representation based Pairwise Learning (PR-PL) to learn discriminative and generalized prototypical representations for emotion revealing across individuals and formulate emotion recognition as pairwise learning for alleviating the reliance on precise label information. Extensive experiments are conducted on two benchmark databases under four cross-validation evaluation protocols (cross-subject cross-session, cross-subject within-session, within-subject cross-session, and within-subject within-session). The experimental results demonstrate the superiority of the proposed PR-PL against the state-of-the-arts under all four evaluation protocols, which shows the effectiveness and generalizability of PR-PL in dealing with the ambiguity of EEG responses in affective studies. The source code is available at https://github.com/KAZABANA/PR-PL.",
+   "authors": [
+    "Rushuang Zhou",
+    "Zhiguo Zhang",
+    "Hong Fu",
+    "Li Zhang",
+    "Linling Li",
+    "Gan Huang",
+    "Yining Dong",
+    "Fali Li"
+   ],
+   "url": "http://arxiv.org/abs/2202.06509v3",
+   "arxiv": "2202.06509v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2412.03027v2",
+   "doi": null,
+   "title": "Timestamp calibration for time-series single cell RNA-seq expression data",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Timestamp automatic annotation (TAA) is a crucial procedure for analyzing time-series ScRNA-seq data, as they unveil dynamic biological developments and cell regeneration process. However, current TAA methods heavily rely on manual timestamps, often overlooking their reliability. This oversight can significantly degrade the performance of timestamp automatic annotation due to noisy timestamps. Nevertheless, the current approach for addressing this issue tends to select less critical cleaned samples for timestamp calibration. To tackle this challenge, we have developed a novel timestamp calibration model called ScPace for handling noisy labeled time-series ScRNA-seq data. This approach incorporates a latent variable indicator within a base classifier instead of probability sampling to detect noisy samples effectively. To validate our proposed method, we conducted experiments on both simulated and real time-series ScRNA-seq datasets. Cross-validation experiments with different artificial mislabeling rates demonstrate that ScPace outperforms previous approaches. Furthermore, after calibrating the timestamps of the original time-series ScRNA-seq data using our method, we performed supervised pseudotime analysis, revealing that ScPace enhances its performance significantly. These findings suggest that ScPace is an effective tool for timestamp calibration by enabling reclassification and deletion of detected noisy labeled samples while maintaining robustness across diverse ranges of time-series ScRNA-seq datasets. The source code is available at https://github.com/OPUS-Lightphenexx/ScPace.",
+   "authors": [
+    "Xiran Chen",
+    "Sha Lin",
+    "Xiaofeng Chen",
+    "Weikai Li",
+    "Yifei Li"
+   ],
+   "url": "http://arxiv.org/abs/2412.03027v2",
+   "arxiv": "2412.03027v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2002.06482v1",
+   "doi": null,
+   "title": "Learning Adaptive Loss for Robust Learning with Noisy Labels",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Robust loss minimization is an important strategy for handling robust learning issue on noisy labels. Current robust loss functions, however, inevitably involve hyperparameter(s) to be tuned, manually or heuristically through cross validation, which makes them fairly hard to be generally applied in practice. Besides, the non-convexity brought by the loss as well as the complicated network architecture makes it easily trapped into an unexpected solution with poor generalization capability. To address above issues, we propose a meta-learning method capable of adaptively learning hyperparameter in robust loss functions. Specifically, through mutual amelioration between robust loss hyperparameter and network parameters in our method, both of them can be simultaneously finely learned and coordinated to attain solutions with good generalization capability. Four kinds of SOTA robust loss functions are attempted to be integrated into our algorithm, and comprehensive experiments substantiate the general availability and effectiveness of the proposed method in both its accuracy and generalization performance, as compared with conventional hyperparameter tuning strategy, even with carefully tuned hyperparameters.",
+   "authors": [
+    "Jun Shu",
+    "Qian Zhao",
+    "Keyu Chen",
+    "Zongben Xu",
+    "Deyu Meng"
+   ],
+   "url": "http://arxiv.org/abs/2002.06482v1",
+   "arxiv": "2002.06482v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2107.02347v1",
+   "doi": null,
+   "title": "An Ensemble Noise-Robust K-fold Cross-Validation Selection Method for Noisy Labels",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "We consider the problem of training robust and accurate deep neural networks (DNNs) when subject to various proportions of noisy labels. Large-scale datasets tend to contain mislabeled samples that can be memorized by DNNs, impeding the performance. With appropriate handling, this degradation can be alleviated. There are two problems to consider: how to distinguish clean samples and how to deal with noisy samples. In this paper, we present Ensemble Noise-robust K-fold Cross-Validation Selection (E-NKCVS) to effectively select clean samples from noisy data, solving the first problem. For the second problem, we create a new pseudo label for any sample determined to have an uncertain or likely corrupt label. E-NKCVS obtains multiple predicted labels for each sample and the entropy of these labels is used to tune the weight given to the pseudo label and the given label. Theoretical analysis and extensive verification of the algorithms in the noisy label setting are provided. We evaluate our approach on various image and text classification tasks where the labels have been manually corrupted with different noise ratios. Additionally, two large real-world noisy datasets are also used, Clothing-1M and WebVision. E-NKCVS is empirically shown to be highly tolerant to considerable proportions of label noise and has a consistent improvement over state-of-the-art methods. Especially on more difficult datasets with higher noise ratios, we can achieve a significant improvement over the second-best model. Moreover, our proposed approach can easily be integrated into existing DNN methods to improve their robustness against label noise.",
+   "authors": [
+    "Yong Wen",
+    "Marcus Kalander",
+    "Chanfei Su",
+    "Lujia Pan"
+   ],
+   "url": "http://arxiv.org/abs/2107.02347v1",
+   "arxiv": "2107.02347v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2602.14029v1",
+   "doi": null,
+   "title": "Why Self-Training Helps and Hurts: Denoising vs. Signal Forgetting",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Iterative self-training (self-distillation) repeatedly refits a model on pseudo-labels generated by its own predictions. We study this procedure in overparameterized linear regression: an initial estimator is trained on noisy labels, and each subsequent iterate is trained on fresh covariates with noiseless pseudo-labels from the previous model. In the high-dimensional regime, we derive deterministic-equivalent recursions for the prediction risk and effective noise across iterations, and prove that the empirical quantities concentrate sharply around these limits. The recursion separates two competing forces: a systematic component that grows with iteration due to progressive signal forgetting, and a stochastic component that decays due to denoising via repeated data-dependent projections. Their interaction yields a $U$-shaped test-risk curve and an optimal early-stopping time. In spiked covariance models, iteration further acts as an iteration-dependent spectral filter that preserves strong eigendirections while suppressing weaker ones, inducing an implicit form of soft feature selection distinct from ridge regression. Finally, we propose an iterated generalized cross-validation criterion and prove its uniform consistency for estimating the risk along the self-training trajectory, enabling fully data-driven selection of the stopping time and regularization. Experiments on synthetic covariances validate the theory and illustrate the predicted denoising-forgetting trade-off.",
+   "authors": [
+    "Mingqi Wu",
+    "Archer Y. Yang",
+    "Qiang Sun"
+   ],
+   "url": "http://arxiv.org/abs/2602.14029v1",
+   "arxiv": "2602.14029v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2010.09577v1",
+   "doi": null,
+   "title": "GANs for learning from very high class conditional noisy labels",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "We use Generative Adversarial Networks (GANs) to design a class conditional label noise (CCN) robust scheme for binary classification. It first generates a set of correctly labelled data points from noisy labelled data and 0.1% or 1% clean labels such that the generated and true (clean) labelled data distributions are close; generated labelled data is used to learn a good classifier. The mode collapse problem while generating correct feature-label pairs and the problem of skewed feature-label dimension ratio ($\\sim$ 784:1) are avoided by using Wasserstein GAN and a simple data representation change. Another WGAN with information-theoretic flavour on top of the new representation is also proposed. The major advantage of both schemes is their significant improvement over the existing ones in presence of very high CCN rates, without either estimating or cross-validating over the noise rates. We proved that KL divergence between clean and noisy distribution increases w.r.t. noise rates in symmetric label noise model; can be extended to high CCN rates. This implies that our schemes perform well due to the adversarial nature of GANs. Further, use of generative approach (learning clean joint distribution) while handling noise enables our schemes to perform better than discriminative approaches like GLC, LDMI and GCE; even when the classes are highly imbalanced. Using Friedman F test and Nemenyi posthoc test, we showed that on high dimensional binary class synthetic, MNIST and Fashion MNIST datasets, our schemes outperform the existing methods and demonstrate consistent performance across noise rates.",
+   "authors": [
+    "Sandhya Tripathi",
+    "N Hemachandra"
+   ],
+   "url": "http://arxiv.org/abs/2010.09577v1",
+   "arxiv": "2010.09577v1"
+  }
+ ]
+}

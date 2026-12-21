@@ -1,0 +1,373 @@
+{
+ "query": "noise transition matrix model selection",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=all%3Anoise+AND+all%3Atransition+AND+all%3Amatrix+AND+all%3Amodel+AND+all%3Aselection+AND+%28cat%3Acs.LG+OR+cat%3Astat.ML+OR+cat%3Acs.AI%29&start=0&max_results=50&sortBy=relevance",
+  "count": 10,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2309.12706v1",
+    "doi": null,
+    "title": "Multi-Label Noise Transition Matrix Estimation with Label Correlations: Theory and Algorithm",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Noisy multi-label learning has garnered increasing attention due to the challenges posed by collecting large-scale accurate labels, making noisy labels a more practical alternative. Motivated by noisy multi-class learning, the introduction of transition matrices can help model multi-label noise and enable the development of statistically consistent algorithms for noisy multi-label learning. However, estimating multi-label noise transition matrices remains a challenging task, as most existing estimators in noisy multi-class learning rely on anchor points and accurate fitting of noisy class posteriors, which is hard to satisfy in noisy multi-label learning. In this paper, we address this problem by first investigating the identifiability of class-dependent transition matrices in noisy multi-label learning. Building upon the identifiability results, we propose a novel estimator that leverages label correlations without the need for anchor points or precise fitting of noisy class posteriors. Specifically, we first estimate the occurrence probability of two noisy labels to capture noisy label correlations. Subsequently, we employ sample selection techniques to extract information implying clean label correlations, which are then used to estimate the occurrence probability of one noisy label when a certain clean label appears. By exploiting the mismatches in label correlations implied by these occurrence probabilities, we demonstrate that the transition matrix becomes identifiable and can be acquired by solving a bilinear decomposition problem. Theoretically, we establish an estimation error bound for our multi-label transition matrix estimator and derive a generalization error bound for our statistically consistent algorithm. Empirically, we validate the effectiveness of our estimator in estimating multi-label noise transition matrices, leading to excellent classification performance.",
+    "authors": [
+     "Shikun Li",
+     "Xiaobo Xia",
+     "Hansong Zhang",
+     "Shiming Ge",
+     "Tongliang Liu"
+    ],
+    "url": "http://arxiv.org/abs/2309.12706v1",
+    "arxiv": "2309.12706v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2505.13342v1",
+    "doi": "10.24132/CSRN.2025-19",
+    "title": "Detect and Correct: A Selective Noise Correction Method for Learning with Noisy Labels",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Falsely annotated samples, also known as noisy labels, can significantly harm the performance of deep learning models. Two main approaches for learning with noisy labels are global noise estimation and data filtering. Global noise estimation approximates the noise across the entire dataset using a noise transition matrix, but it can unnecessarily adjust correct labels, leaving room for local improvements. Data filtering, on the other hand, discards potentially noisy samples but risks losing valuable data. Our method identifies potentially noisy samples based on their loss distribution. We then apply a selection process to separate noisy and clean samples and learn a noise transition matrix to correct the loss for noisy samples while leaving the clean data unaffected, thereby improving the training process. Our approach ensures robust learning and enhanced model performance by preserving valuable information from noisy samples and refining the correction process. We applied our method to standard image datasets (MNIST, CIFAR-10, and CIFAR-100) and a biological scRNA-seq cell-type annotation dataset. We observed a significant improvement in model accuracy and robustness compared to traditional methods.",
+    "authors": [
+     "Yuval Grinberg",
+     "Nimrod Harel",
+     "Jacob Goldberger",
+     "Ofir Lindenbaum"
+    ],
+    "url": "http://arxiv.org/abs/2505.13342v1",
+    "arxiv": "2505.13342v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2404.04800v1",
+    "doi": null,
+    "title": "Coordinated Sparse Recovery of Label Noise",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Label noise is a common issue in real-world datasets that inevitably impacts the generalization of models. This study focuses on robust classification tasks where the label noise is instance-dependent. Estimating the transition matrix accurately in this task is challenging, and methods based on sample selection often exhibit confirmation bias to varying degrees. Sparse over-parameterized training (SOP) has been theoretically effective in estimating and recovering label noise, offering a novel solution for noise-label learning. However, this study empirically observes and verifies a technical flaw of SOP: the lack of coordination between model predictions and noise recovery leads to increased generalization error. To address this, we propose a method called Coordinated Sparse Recovery (CSR). CSR introduces a collaboration matrix and confidence weights to coordinate model predictions and noise recovery, reducing error leakage. Based on CSR, this study designs a joint sample selection strategy and constructs a comprehensive and powerful learning framework called CSR+. CSR+ significantly reduces confirmation bias, especially for datasets with more classes and a high proportion of instance-specific noise. Experimental results on simulated and real-world noisy datasets demonstrate that both CSR and CSR+ achieve outstanding performance compared to methods at the same level.",
+    "authors": [
+     "Yukun Yang",
+     "Naihao Wang",
+     "Haixin Yang",
+     "Ruirui Li"
+    ],
+    "url": "http://arxiv.org/abs/2404.04800v1",
+    "arxiv": "2404.04800v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1805.11259v2",
+    "doi": "10.1088/1742-5468/aae02c",
+    "title": "Statistical mechanical analysis of sparse linear regression as a variable selection problem",
+    "year": "2018",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "An algorithmic limit of compressed sensing or related variable-selection problems is analytically evaluated when a design matrix is given by an overcomplete random matrix. The replica method from statistical mechanics is employed to derive the result. The analysis is conducted through evaluation of the entropy, an exponential rate of the number of combinations of variables giving a specific value of fit error to given data which is assumed to be generated from a linear process using the design matrix. This yields the typical achievable limit of the fit error when solving a representative $\\ell_0$ problem and includes the presence of unfavourable phase transitions preventing local search algorithms from reaching the minimum-error configuration. The associated phase diagrams are presented. A noteworthy outcome of the phase diagrams is that there exists a wide parameter region where any phase transition is absent from the high temperature to the lowest temperature at which the minimum-error configuration or the ground state is reached. This implies that certain local search algorithms can find the ground state with moderate computational costs in that region. Another noteworthy result is the presence of the random first-order transition in the strong noise case. The theoretical evaluation of the entropy is confirmed by extensive numerical methods using the exchange Monte Carlo and the multi-histogram methods. Another numerical test based on a metaheuristic optimisation algorithm called simulated annealing is conducted, which well supports the theoretical predictions on the local search algorithms. In the successful region with no phase transition, the computational cost of the simulated annealing to reach the ground state is estimated as the third order polynomial of the model dimensionality.",
+    "authors": [
+     "Tomoyuki Obuchi",
+     "Yoshinori Nakanishi-Ohno",
+     "Masato Okada",
+     "Yoshiyuki Kabashima"
+    ],
+    "url": "http://arxiv.org/abs/1805.11259v2",
+    "arxiv": "1805.11259v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2609.05859v1",
+    "doi": null,
+    "title": "Selective Posterior Margin Regularization for Forward-Corrected Classification",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Learning with class-conditional label noise often relies on a transition model from latent clean classes to observed annotations. Forward correction embeds this transition in the likelihood, yet finite-sample networks may still memorize corrupted labels. The corrected likelihood also induces a reverse posterior over the clean classes that could explain each annotation. When its leading class differs from the annotation, the model and transition matrix provide evidence against that annotation, but the leading alternatives can remain nearly tied. We introduce Selective Posterior Margin Regularization (SPMR), which preserves the Forward objective and converts this disagreement into a graded update on the clean classifier. SPMR selects the leading reverse-posterior class, scales a detached pairwise margin by the separation between the two leading posterior classes, and assigns correspondingly little influence to diffuse conflicts. The gap factorizes into transition- adjusted pairwise separation and the posterior mass carried by the leading pair. The active margin follows the locally minimum-norm logit direction that enlarges the selected pairwise margin. Across five known-transition benchmarks, SPMR improves full-length Forward by 2.5-7.0 percentage points and remains 0.7-2.5 percentage points above Forward with Mixup and early stopping. Matched interventions support distinct gains from the posterior-space coefficient, transition-adjusted target, and pairwise action. The same design transfers to estimated transitions, human annotations, architectural changes, and stronger Forward recipes. The formulation uses latent-class evidence already available inside Forward correction without promoting every posterior conflict to a corrected label.",
+    "authors": [
+     "Zexing Zhang",
+     "Jichao Li",
+     "Tianyang Lei",
+     "XiongYi Lu",
+     "Yang Kewei"
+    ],
+    "url": "http://arxiv.org/abs/2609.05859v1",
+    "arxiv": "2609.05859v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2604.23952v3",
+    "doi": null,
+    "title": "Score-Based Modeling of Effective Langevin Dynamics with State-Dependent Mobility",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In a previous work [L. T. Giorgini, Phys. Rev. E 114, L012102 (2026)], we introduced stochastic reduced-order models that reproduce by construction the stationary density and short-time correlations of the observed variables, using a constant mobility matrix and the score, the gradient of the logarithm of this density. Here we generalize the framework to state-dependent mobilities, calibrated so that the model also reproduces the finite-lag correlation functions of chosen target observables. The calibration uses exact finite-lag forms of the generalized fluctuation-dissipation theorem, which express time derivatives of lagged correlations as averages over observed pairs of states and are linear in the mobility. When the mobility is expanded on a basis of known fields, its coefficients follow from a least-squares problem involving only the stationary score, and the observables and basis are selected by data-driven diagnostics. Otherwise, a neural-network mobility is calibrated through the conditional score of the finite-time transition density. We validate the approach analytically on a Cox-Ingersoll-Ross process and numerically on a two-dimensional nonequilibrium diffusion with multiplicative noise and a 36-dimensional soft-spin Landau-Lifshitz chain. Both methods reproduce the stationary statistics and the target correlations accurately. Because the identities can be integrated between consecutive lags, so that no time derivatives need to be estimated, the recovered drift and diffusion are much less sensitive to coarse sampling than Kramers-Moyal estimates, which require short sampling intervals. Calibration requires no simulation of the model and applies to high-dimensional systems.",
+    "authors": [
+     "Ludovico T. Giorgini"
+    ],
+    "url": "http://arxiv.org/abs/2604.23952v3",
+    "arxiv": "2604.23952v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.12142v1",
+    "doi": null,
+    "title": "Manifold-Based Alignment and Integration of Multi-Batch High-Dimensional Noisy Data: A Diffusion Perspective",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "We study the problem of aligning and integrating multiple independently sampled high-dimensional datasets that share a common latent manifold structure but are affected by batch-specific geometric distortions, sampling variation, and noise. We propose a diffusion-based multibatch alignment algorithm, {coined {\\em Manifold-based Alignment and Multi-batch Biological data Analysis} (MAMBA)}, that constructs affinities only across different batches, sets all within-batch affinity blocks to zero, applies batch-size weighting, and normalizes the resulting matrix into a Markov transition matrix. The spectral embedding of this cross-batch transition matrix provides a unified low-dimensional representation for integration and batch-specific embeddings for alignment. We also introduce an adaptive bandwidth-selection procedure that combines pair-specific cross-batch distance quantiles with a global spectral-stability criterion. Theoretically, we formulate a shared latent manifold model for independent multi-batch point clouds, define batch effects {explicitly and rigorously} through batch-specific geometry and sampling distributions, derive the population limiting operator, establish finite-sample control in the clean setting, and prove robustness guarantees under high-dimensional sub-Gaussian noise. Numerical simulations show that the proposed method removes scale and rotation batch effects, recovers cross-batch correspondence, and improves downstream spectral clustering by borrowing structure across batches. Real-data applications to single-cell RNA-sequencing datasets further demonstrate competitive performance on a two-batch PBMC example and strong cell-type recovery on a challenging nine-batch pancreas benchmark.",
+    "authors": [
+     "Xiucai Ding",
+     "Chao Shen",
+     "Hau-Tieng Wu"
+    ],
+    "url": "http://arxiv.org/abs/2612.12142v1",
+    "arxiv": "2612.12142v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2602.17088v1",
+    "doi": null,
+    "title": "MeGU: Machine-Guided Unlearning with Target Feature Disentanglement",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The growing concern over training data privacy has elevated the \"Right to be Forgotten\" into a critical requirement, thereby raising the demand for effective Machine Unlearning. However, existing unlearning approaches commonly suffer from a fundamental trade-off: aggressively erasing the influence of target data often degrades model utility on retained data, while conservative strategies leave residual target information intact. In this work, the intrinsic representation properties learned during model pretraining are analyzed. It is demonstrated that semantic class concepts are entangled at the feature-pattern level, sharing associated features while preserving concept-specific discriminative components. This entanglement fundamentally limits the effectiveness of existing unlearning paradigms. Motivated by this insight, we propose Machine-Guided Unlearning (MeGU), a novel framework that guides unlearning through concept-aware re-alignment. Specifically, Multi-modal Large Language Models (MLLMs) are leveraged to explicitly determine re-alignment directions for target samples by assigning semantically meaningful perturbing labels. To improve efficiency, inter-class conceptual similarities estimated by the MLLM are encoded into a lightweight transition matrix. Furthermore, MeGU introduces a positive-negative feature noise pair to explicitly disentangle target concept influence. During finetuning, the negative noise suppresses target-specific feature patterns, while the positive noise reinforces remaining associated features and aligns them with perturbing concepts. This coordinated design enables selective disruption of target-specific representations while preserving shared semantic structures. As a result, MeGU enables controlled and selective forgetting, effectively mitigating both under-unlearning and over-unlearning.",
+    "authors": [
+     "Haoyu Wang",
+     "Zhuo Huang",
+     "Xiaolong Wang",
+     "Bo Han",
+     "Zhiwei Lin",
+     "Tongliang Liu"
+    ],
+    "url": "http://arxiv.org/abs/2602.17088v1",
+    "arxiv": "2602.17088v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2404.00481v1",
+    "doi": null,
+    "title": "Convolutional Bayesian Filtering",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Bayesian filtering serves as the mainstream framework of state estimation in dynamic systems. Its standard version utilizes total probability rule and Bayes' law alternatively, where how to define and compute conditional probability is critical to state distribution inference. Previously, the conditional probability is assumed to be exactly known, which represents a measure of the occurrence probability of one event, given the second event. In this paper, we find that by adding an additional event that stipulates an inequality condition, we can transform the conditional probability into a special integration that is analogous to convolution. Based on this transformation, we show that both transition probability and output probability can be generalized to convolutional forms, resulting in a more general filtering framework that we call convolutional Bayesian filtering. This new framework encompasses standard Bayesian filtering as a special case when the distance metric of the inequality condition is selected as Dirac delta function. It also allows for a more nuanced consideration of model mismatch by choosing different types of inequality conditions. For instance, when the distance metric is defined in a distributional sense, the transition probability and output probability can be approximated by simply rescaling them into fractional powers. Under this framework, a robust version of Kalman filter can be constructed by only altering the noise covariance matrix, while maintaining the conjugate nature of Gaussian distributions. Finally, we exemplify the effectiveness of our approach by reshaping classic filtering algorithms into convolutional versions, including Kalman filter, extended Kalman filter, unscented Kalman filter and particle filter.",
+    "authors": [
+     "Wenhan Cao",
+     "Shiqi Liu",
+     "Chang Liu",
+     "Zeyu He",
+     "Stephen S. -T. Yau",
+     "Shengbo Eben Li"
+    ],
+    "url": "http://arxiv.org/abs/2404.00481v1",
+    "arxiv": "2404.00481v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2405.12969v3",
+    "doi": "10.1007/s11704-026-51604-z",
+    "title": "EchoAlign: Bridging Generative and Discriminative Learning under Noisy Labels",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Noisy labels severely hinder the accuracy and generalization of machine learning models, especially when ambiguous instance features make reliable annotation difficult. Existing approaches, including transition-matrix-based label correction, struggle to capture complex relationships between instances and noisy labels, limiting their effectiveness in such settings. We present EchoAlign, a framework that bridges generative and discriminative learning under noisy labels. Instead of correcting labels, EchoAlign treats noisy labels as supervision targets and modifies the corresponding instances to align with them. The framework has two components: EchoMod uses controllable generative models to adjust instance features while preserving key instance-level structural cues, such as shape and edges, and avoiding excessive distortion; EchoSelect mitigates distribution shifts by retaining a reliable subset of original instances, guided by feature similarity between original and modified samples. This generative-discriminative interplay enables robust learning in highly noisy settings. Experiments on three benchmark datasets show that EchoAlign outperforms state-of-the-art methods in most evaluated settings. Under 30% instance-dependent noise, EchoSelect retains nearly twice as many correctly labeled samples as competing approaches while maintaining 99% selection accuracy, demonstrating the robustness and effectiveness of EchoAlign.",
+    "authors": [
+     "Yuxiang Zheng",
+     "Zhongyi Han",
+     "Yilong Yin"
+    ],
+    "url": "http://arxiv.org/abs/2405.12969v3",
+    "arxiv": "2405.12969v3"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2309.12706v1",
+   "doi": null,
+   "title": "Multi-Label Noise Transition Matrix Estimation with Label Correlations: Theory and Algorithm",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Noisy multi-label learning has garnered increasing attention due to the challenges posed by collecting large-scale accurate labels, making noisy labels a more practical alternative. Motivated by noisy multi-class learning, the introduction of transition matrices can help model multi-label noise and enable the development of statistically consistent algorithms for noisy multi-label learning. However, estimating multi-label noise transition matrices remains a challenging task, as most existing estimators in noisy multi-class learning rely on anchor points and accurate fitting of noisy class posteriors, which is hard to satisfy in noisy multi-label learning. In this paper, we address this problem by first investigating the identifiability of class-dependent transition matrices in noisy multi-label learning. Building upon the identifiability results, we propose a novel estimator that leverages label correlations without the need for anchor points or precise fitting of noisy class posteriors. Specifically, we first estimate the occurrence probability of two noisy labels to capture noisy label correlations. Subsequently, we employ sample selection techniques to extract information implying clean label correlations, which are then used to estimate the occurrence probability of one noisy label when a certain clean label appears. By exploiting the mismatches in label correlations implied by these occurrence probabilities, we demonstrate that the transition matrix becomes identifiable and can be acquired by solving a bilinear decomposition problem. Theoretically, we establish an estimation error bound for our multi-label transition matrix estimator and derive a generalization error bound for our statistically consistent algorithm. Empirically, we validate the effectiveness of our estimator in estimating multi-label noise transition matrices, leading to excellent classification performance.",
+   "authors": [
+    "Shikun Li",
+    "Xiaobo Xia",
+    "Hansong Zhang",
+    "Shiming Ge",
+    "Tongliang Liu"
+   ],
+   "url": "http://arxiv.org/abs/2309.12706v1",
+   "arxiv": "2309.12706v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2505.13342v1",
+   "doi": "10.24132/CSRN.2025-19",
+   "title": "Detect and Correct: A Selective Noise Correction Method for Learning with Noisy Labels",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Falsely annotated samples, also known as noisy labels, can significantly harm the performance of deep learning models. Two main approaches for learning with noisy labels are global noise estimation and data filtering. Global noise estimation approximates the noise across the entire dataset using a noise transition matrix, but it can unnecessarily adjust correct labels, leaving room for local improvements. Data filtering, on the other hand, discards potentially noisy samples but risks losing valuable data. Our method identifies potentially noisy samples based on their loss distribution. We then apply a selection process to separate noisy and clean samples and learn a noise transition matrix to correct the loss for noisy samples while leaving the clean data unaffected, thereby improving the training process. Our approach ensures robust learning and enhanced model performance by preserving valuable information from noisy samples and refining the correction process. We applied our method to standard image datasets (MNIST, CIFAR-10, and CIFAR-100) and a biological scRNA-seq cell-type annotation dataset. We observed a significant improvement in model accuracy and robustness compared to traditional methods.",
+   "authors": [
+    "Yuval Grinberg",
+    "Nimrod Harel",
+    "Jacob Goldberger",
+    "Ofir Lindenbaum"
+   ],
+   "url": "http://arxiv.org/abs/2505.13342v1",
+   "arxiv": "2505.13342v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2404.04800v1",
+   "doi": null,
+   "title": "Coordinated Sparse Recovery of Label Noise",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Label noise is a common issue in real-world datasets that inevitably impacts the generalization of models. This study focuses on robust classification tasks where the label noise is instance-dependent. Estimating the transition matrix accurately in this task is challenging, and methods based on sample selection often exhibit confirmation bias to varying degrees. Sparse over-parameterized training (SOP) has been theoretically effective in estimating and recovering label noise, offering a novel solution for noise-label learning. However, this study empirically observes and verifies a technical flaw of SOP: the lack of coordination between model predictions and noise recovery leads to increased generalization error. To address this, we propose a method called Coordinated Sparse Recovery (CSR). CSR introduces a collaboration matrix and confidence weights to coordinate model predictions and noise recovery, reducing error leakage. Based on CSR, this study designs a joint sample selection strategy and constructs a comprehensive and powerful learning framework called CSR+. CSR+ significantly reduces confirmation bias, especially for datasets with more classes and a high proportion of instance-specific noise. Experimental results on simulated and real-world noisy datasets demonstrate that both CSR and CSR+ achieve outstanding performance compared to methods at the same level.",
+   "authors": [
+    "Yukun Yang",
+    "Naihao Wang",
+    "Haixin Yang",
+    "Ruirui Li"
+   ],
+   "url": "http://arxiv.org/abs/2404.04800v1",
+   "arxiv": "2404.04800v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1805.11259v2",
+   "doi": "10.1088/1742-5468/aae02c",
+   "title": "Statistical mechanical analysis of sparse linear regression as a variable selection problem",
+   "year": "2018",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "An algorithmic limit of compressed sensing or related variable-selection problems is analytically evaluated when a design matrix is given by an overcomplete random matrix. The replica method from statistical mechanics is employed to derive the result. The analysis is conducted through evaluation of the entropy, an exponential rate of the number of combinations of variables giving a specific value of fit error to given data which is assumed to be generated from a linear process using the design matrix. This yields the typical achievable limit of the fit error when solving a representative $\\ell_0$ problem and includes the presence of unfavourable phase transitions preventing local search algorithms from reaching the minimum-error configuration. The associated phase diagrams are presented. A noteworthy outcome of the phase diagrams is that there exists a wide parameter region where any phase transition is absent from the high temperature to the lowest temperature at which the minimum-error configuration or the ground state is reached. This implies that certain local search algorithms can find the ground state with moderate computational costs in that region. Another noteworthy result is the presence of the random first-order transition in the strong noise case. The theoretical evaluation of the entropy is confirmed by extensive numerical methods using the exchange Monte Carlo and the multi-histogram methods. Another numerical test based on a metaheuristic optimisation algorithm called simulated annealing is conducted, which well supports the theoretical predictions on the local search algorithms. In the successful region with no phase transition, the computational cost of the simulated annealing to reach the ground state is estimated as the third order polynomial of the model dimensionality.",
+   "authors": [
+    "Tomoyuki Obuchi",
+    "Yoshinori Nakanishi-Ohno",
+    "Masato Okada",
+    "Yoshiyuki Kabashima"
+   ],
+   "url": "http://arxiv.org/abs/1805.11259v2",
+   "arxiv": "1805.11259v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2609.05859v1",
+   "doi": null,
+   "title": "Selective Posterior Margin Regularization for Forward-Corrected Classification",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Learning with class-conditional label noise often relies on a transition model from latent clean classes to observed annotations. Forward correction embeds this transition in the likelihood, yet finite-sample networks may still memorize corrupted labels. The corrected likelihood also induces a reverse posterior over the clean classes that could explain each annotation. When its leading class differs from the annotation, the model and transition matrix provide evidence against that annotation, but the leading alternatives can remain nearly tied. We introduce Selective Posterior Margin Regularization (SPMR), which preserves the Forward objective and converts this disagreement into a graded update on the clean classifier. SPMR selects the leading reverse-posterior class, scales a detached pairwise margin by the separation between the two leading posterior classes, and assigns correspondingly little influence to diffuse conflicts. The gap factorizes into transition- adjusted pairwise separation and the posterior mass carried by the leading pair. The active margin follows the locally minimum-norm logit direction that enlarges the selected pairwise margin. Across five known-transition benchmarks, SPMR improves full-length Forward by 2.5-7.0 percentage points and remains 0.7-2.5 percentage points above Forward with Mixup and early stopping. Matched interventions support distinct gains from the posterior-space coefficient, transition-adjusted target, and pairwise action. The same design transfers to estimated transitions, human annotations, architectural changes, and stronger Forward recipes. The formulation uses latent-class evidence already available inside Forward correction without promoting every posterior conflict to a corrected label.",
+   "authors": [
+    "Zexing Zhang",
+    "Jichao Li",
+    "Tianyang Lei",
+    "XiongYi Lu",
+    "Yang Kewei"
+   ],
+   "url": "http://arxiv.org/abs/2609.05859v1",
+   "arxiv": "2609.05859v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2604.23952v3",
+   "doi": null,
+   "title": "Score-Based Modeling of Effective Langevin Dynamics with State-Dependent Mobility",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In a previous work [L. T. Giorgini, Phys. Rev. E 114, L012102 (2026)], we introduced stochastic reduced-order models that reproduce by construction the stationary density and short-time correlations of the observed variables, using a constant mobility matrix and the score, the gradient of the logarithm of this density. Here we generalize the framework to state-dependent mobilities, calibrated so that the model also reproduces the finite-lag correlation functions of chosen target observables. The calibration uses exact finite-lag forms of the generalized fluctuation-dissipation theorem, which express time derivatives of lagged correlations as averages over observed pairs of states and are linear in the mobility. When the mobility is expanded on a basis of known fields, its coefficients follow from a least-squares problem involving only the stationary score, and the observables and basis are selected by data-driven diagnostics. Otherwise, a neural-network mobility is calibrated through the conditional score of the finite-time transition density. We validate the approach analytically on a Cox-Ingersoll-Ross process and numerically on a two-dimensional nonequilibrium diffusion with multiplicative noise and a 36-dimensional soft-spin Landau-Lifshitz chain. Both methods reproduce the stationary statistics and the target correlations accurately. Because the identities can be integrated between consecutive lags, so that no time derivatives need to be estimated, the recovered drift and diffusion are much less sensitive to coarse sampling than Kramers-Moyal estimates, which require short sampling intervals. Calibration requires no simulation of the model and applies to high-dimensional systems.",
+   "authors": [
+    "Ludovico T. Giorgini"
+   ],
+   "url": "http://arxiv.org/abs/2604.23952v3",
+   "arxiv": "2604.23952v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2612.12142v1",
+   "doi": null,
+   "title": "Manifold-Based Alignment and Integration of Multi-Batch High-Dimensional Noisy Data: A Diffusion Perspective",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "We study the problem of aligning and integrating multiple independently sampled high-dimensional datasets that share a common latent manifold structure but are affected by batch-specific geometric distortions, sampling variation, and noise. We propose a diffusion-based multibatch alignment algorithm, {coined {\\em Manifold-based Alignment and Multi-batch Biological data Analysis} (MAMBA)}, that constructs affinities only across different batches, sets all within-batch affinity blocks to zero, applies batch-size weighting, and normalizes the resulting matrix into a Markov transition matrix. The spectral embedding of this cross-batch transition matrix provides a unified low-dimensional representation for integration and batch-specific embeddings for alignment. We also introduce an adaptive bandwidth-selection procedure that combines pair-specific cross-batch distance quantiles with a global spectral-stability criterion. Theoretically, we formulate a shared latent manifold model for independent multi-batch point clouds, define batch effects {explicitly and rigorously} through batch-specific geometry and sampling distributions, derive the population limiting operator, establish finite-sample control in the clean setting, and prove robustness guarantees under high-dimensional sub-Gaussian noise. Numerical simulations show that the proposed method removes scale and rotation batch effects, recovers cross-batch correspondence, and improves downstream spectral clustering by borrowing structure across batches. Real-data applications to single-cell RNA-sequencing datasets further demonstrate competitive performance on a two-batch PBMC example and strong cell-type recovery on a challenging nine-batch pancreas benchmark.",
+   "authors": [
+    "Xiucai Ding",
+    "Chao Shen",
+    "Hau-Tieng Wu"
+   ],
+   "url": "http://arxiv.org/abs/2612.12142v1",
+   "arxiv": "2612.12142v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2602.17088v1",
+   "doi": null,
+   "title": "MeGU: Machine-Guided Unlearning with Target Feature Disentanglement",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The growing concern over training data privacy has elevated the \"Right to be Forgotten\" into a critical requirement, thereby raising the demand for effective Machine Unlearning. However, existing unlearning approaches commonly suffer from a fundamental trade-off: aggressively erasing the influence of target data often degrades model utility on retained data, while conservative strategies leave residual target information intact. In this work, the intrinsic representation properties learned during model pretraining are analyzed. It is demonstrated that semantic class concepts are entangled at the feature-pattern level, sharing associated features while preserving concept-specific discriminative components. This entanglement fundamentally limits the effectiveness of existing unlearning paradigms. Motivated by this insight, we propose Machine-Guided Unlearning (MeGU), a novel framework that guides unlearning through concept-aware re-alignment. Specifically, Multi-modal Large Language Models (MLLMs) are leveraged to explicitly determine re-alignment directions for target samples by assigning semantically meaningful perturbing labels. To improve efficiency, inter-class conceptual similarities estimated by the MLLM are encoded into a lightweight transition matrix. Furthermore, MeGU introduces a positive-negative feature noise pair to explicitly disentangle target concept influence. During finetuning, the negative noise suppresses target-specific feature patterns, while the positive noise reinforces remaining associated features and aligns them with perturbing concepts. This coordinated design enables selective disruption of target-specific representations while preserving shared semantic structures. As a result, MeGU enables controlled and selective forgetting, effectively mitigating both under-unlearning and over-unlearning.",
+   "authors": [
+    "Haoyu Wang",
+    "Zhuo Huang",
+    "Xiaolong Wang",
+    "Bo Han",
+    "Zhiwei Lin",
+    "Tongliang Liu"
+   ],
+   "url": "http://arxiv.org/abs/2602.17088v1",
+   "arxiv": "2602.17088v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2404.00481v1",
+   "doi": null,
+   "title": "Convolutional Bayesian Filtering",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Bayesian filtering serves as the mainstream framework of state estimation in dynamic systems. Its standard version utilizes total probability rule and Bayes' law alternatively, where how to define and compute conditional probability is critical to state distribution inference. Previously, the conditional probability is assumed to be exactly known, which represents a measure of the occurrence probability of one event, given the second event. In this paper, we find that by adding an additional event that stipulates an inequality condition, we can transform the conditional probability into a special integration that is analogous to convolution. Based on this transformation, we show that both transition probability and output probability can be generalized to convolutional forms, resulting in a more general filtering framework that we call convolutional Bayesian filtering. This new framework encompasses standard Bayesian filtering as a special case when the distance metric of the inequality condition is selected as Dirac delta function. It also allows for a more nuanced consideration of model mismatch by choosing different types of inequality conditions. For instance, when the distance metric is defined in a distributional sense, the transition probability and output probability can be approximated by simply rescaling them into fractional powers. Under this framework, a robust version of Kalman filter can be constructed by only altering the noise covariance matrix, while maintaining the conjugate nature of Gaussian distributions. Finally, we exemplify the effectiveness of our approach by reshaping classic filtering algorithms into convolutional versions, including Kalman filter, extended Kalman filter, unscented Kalman filter and particle filter.",
+   "authors": [
+    "Wenhan Cao",
+    "Shiqi Liu",
+    "Chang Liu",
+    "Zeyu He",
+    "Stephen S. -T. Yau",
+    "Shengbo Eben Li"
+   ],
+   "url": "http://arxiv.org/abs/2404.00481v1",
+   "arxiv": "2404.00481v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2405.12969v3",
+   "doi": "10.1007/s11704-026-51604-z",
+   "title": "EchoAlign: Bridging Generative and Discriminative Learning under Noisy Labels",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Noisy labels severely hinder the accuracy and generalization of machine learning models, especially when ambiguous instance features make reliable annotation difficult. Existing approaches, including transition-matrix-based label correction, struggle to capture complex relationships between instances and noisy labels, limiting their effectiveness in such settings. We present EchoAlign, a framework that bridges generative and discriminative learning under noisy labels. Instead of correcting labels, EchoAlign treats noisy labels as supervision targets and modifies the corresponding instances to align with them. The framework has two components: EchoMod uses controllable generative models to adjust instance features while preserving key instance-level structural cues, such as shape and edges, and avoiding excessive distortion; EchoSelect mitigates distribution shifts by retaining a reliable subset of original instances, guided by feature similarity between original and modified samples. This generative-discriminative interplay enables robust learning in highly noisy settings. Experiments on three benchmark datasets show that EchoAlign outperforms state-of-the-art methods in most evaluated settings. Under 30% instance-dependent noise, EchoSelect retains nearly twice as many correctly labeled samples as competing approaches while maintaining 99% selection accuracy, demonstrating the robustness and effectiveness of EchoAlign.",
+   "authors": [
+    "Yuxiang Zheng",
+    "Zhongyi Han",
+    "Yilong Yin"
+   ],
+   "url": "http://arxiv.org/abs/2405.12969v3",
+   "arxiv": "2405.12969v3"
+  }
+ ]
+}

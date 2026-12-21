@@ -1,0 +1,1707 @@
+{
+ "query": "corrupted validation labels model selection",
+ "meta": {
+  "url": "https://api.openalex.org/works?search=corrupted+validation+labels+model+selection&per-page=50&mailto=peerjcs.audit%40example.org",
+  "count": 79789,
+  "items": [
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2913520548",
+    "doi": "https://doi.org/10.48550/arxiv.1901.09314",
+    "title": "On Symmetric Losses for Learning from Corrupted Labels",
+    "year": 2019,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 131,
+    "abstract": "This paper aims to provide a better understanding of a symmetric loss. First, we emphasize that using a symmetric loss is advantageous in the balanced error rate (BER) minimization and area under the receiver operating characteristic curve (AUC) maximization from corrupted labels. Second, we prove general theoretical properties of symmetric losses, including a classification-calibration condition, excess risk bound, conditional risk minimizer, and AUC-consistency condition. Third, since all nonnegative symmetric losses are non-convex, we propose a convex barrier hinge loss that benefits significantly from the symmetric condition, although it is not symmetric everywhere. Finally, we conduct experiments to validate the relevance of the symmetric condition.",
+    "authors": [
+     "Nontawat Charoenphakdee",
+     "Jongyeong Lee",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1901.09314"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4405833985",
+    "doi": "https://doi.org/10.1007/s11263-024-02324-z",
+    "title": "Combating Label Noise with a General Surrogate Model for Sample Selection",
+    "year": 2024,
+    "venue": "International Journal of Computer Vision",
+    "cited_by": 13,
+    "abstract": "",
+    "authors": [
+     "Chao Liang",
+     "Linchao Zhu",
+     "Humphrey Shi",
+     "Yi Yang"
+    ],
+    "url": "https://doi.org/10.1007/s11263-024-02324-z"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3179042185",
+    "doi": "https://doi.org/10.48550/arxiv.2107.02347",
+    "title": "An Ensemble Noise-Robust K-fold Cross-Validation Selection Method for Noisy Labels",
+    "year": 2021,
+    "venue": "arXiv",
+    "cited_by": 7,
+    "abstract": "We consider the problem of training robust and accurate deep neural networks (DNNs) when subject to various proportions of noisy labels. Large-scale datasets tend to contain mislabeled samples that can be memorized by DNNs, impeding the performance. With appropriate handling, this degradation can be alleviated. There are two problems to consider: how to distinguish clean samples and how to deal with noisy samples. In this paper, we present Ensemble Noise-robust K-fold Cross-Validation Selection (E-NKCVS) to effectively select clean samples from noisy data, solving the first problem. For the second problem, we create a new pseudo label for any sample determined to have an uncertain or likely corrupt label. E-NKCVS obtains multiple predicted labels for each sample and the entropy of these labels is used to tune the weight given to the pseudo label and the given label. Theoretical analysis and extensive verification of the algorithms in the noisy label setting are provided. We evaluate our approach on various image and text classification tasks where the labels have been manually corrupted with different noise ratios. Additionally, two large real-world noisy datasets are also used, Clothing-1M and WebVision. E-NKCVS is empirically shown to be highly tolerant to considerable proportions of label noise and has a consistent improvement over state-of-the-art methods. Especially on more difficult datasets with higher noise ratios, we can achieve a significant improvement over the second-best model. Moreover, our proposed approach can easily be integrated into existing DNN methods to improve their robustness against label noise.",
+    "authors": [
+     "Yong Jiang Wen",
+     "Marcus Kalander",
+     "Chanfei Su",
+     "Lujia Pan"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2107.02347"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2561469204",
+    "doi": "https://doi.org/10.1609/aaai.v30i1.10152",
+    "title": "Learning with Marginalized Corrupted Features and Labels Together",
+    "year": 2016,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 10,
+    "abstract": "Tagging has become increasingly important in many real-world applications noticeably including web applications, such as web blogs and resource sharing systems. Despite this importance, tagging methods often face difficult challenges such as limited training samples and incomplete labels, which usually lead to degenerated performance on tag prediction. To improve the generalization performance, in this paper, we propose Regularized Marginalized Cross-View learning (RMCV) by jointly modeling on attribute noise and label noise. In more details, the proposed model constructs infinite training examples with attribute noises from known exponential-family distributions and exploits label noise via marginalized denoising autoencoder. Therefore, the model benefits from its robustness and alleviates the problem of tag sparsity. While RMCV is a general method for learning tagging, in the evaluations we focus on the specific application of multi-label text tagging. Extensive evaluations on three benchmark data sets demonstrate that RMCV outstands with a superior performance in comparison with state-of-the-art methods.",
+    "authors": [
+     "Yingming Li",
+     "Ming Yang",
+     "Zenglin Xu",
+     "Zhongfei Mark Zhang"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v30i1.10152"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4414842884",
+    "doi": "https://doi.org/10.1007/s40304-025-00473-2",
+    "title": "Robust Transfer Regression with Corrupted Labels",
+    "year": 2026,
+    "venue": "Communications in Mathematics and Statistics",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Sheng Pan"
+    ],
+    "url": "https://doi.org/10.1007/s40304-025-00473-2"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4416242635",
+    "doi": "https://doi.org/10.48550/arxiv.2508.07713",
+    "title": "Detecting Mislabeled and Corrupted Data via Pointwise Mutual Information",
+    "year": 2025,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Deep neural networks can memorize corrupted labels, making data quality critical for model performance, yet real-world datasets are frequently compromised by both label noise and input noise. This paper proposes a mutual information-based framework for data selection under hybrid noise scenarios that quantifies statistical dependencies between inputs and labels. We compute each sample's pointwise contribution to the overall mutual information and find that lower contributions indicate noisy or mislabeled instances. Empirical validation on MNIST with different synthetic noise settings demonstrates that the method effectively filters low-quality samples. Under label corruption, training on high-MI samples improves classification accuracy by up to 15\\% compared to random sampling. Furthermore, the method exhibits robustness to benign input modifications, preserving semantically valid data while filtering truly corrupted samples.",
+    "authors": [
+     "Jinghan Yang",
+     "Jiayu Weng"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2508.07713"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4415795465",
+    "doi": "https://doi.org/10.52202/079017-3754",
+    "title": "Large Language Model Unlearning via Embedding-Corrupted Prompts",
+    "year": 2024,
+    "venue": "neural information processing systems",
+    "cited_by": 180,
+    "abstract": "Large language models (LLMs) have advanced to encompass extensive knowledge across diverse domains. Yet controlling what a large language model should not know is important for ensuring alignment and thus safe use. However, accurately and efficiently unlearning knowledge from an LLM remains challenging due to the potential collateral damage caused by the fuzzy boundary between retention and forgetting, and the large computational requirements for optimization across state-of-the-art models with hundreds of billions of parameters. In this work, we present \\textbf{Embedding-COrrupted (ECO) Prompts}, a lightweight unlearning framework for large language models to address both the challenges of knowledge entanglement and unlearning efficiency. Instead of relying on the LLM itself to unlearn, we enforce an unlearned state during inference by employing a prompt classifier to identify and safeguard prompts to forget. We learn corruptions added to prompt embeddings via zeroth order optimization toward the unlearning objective offline and corrupt prompts flagged by the classifier during inference. We find that these embedding-corrupted prompts not only lead to desirable outputs that satisfy the unlearning objective but also closely approximate the output from a model that has never been trained on the data intended for forgetting. Through extensive experiments on unlearning, we demonstrate the superiority of our method in achieving promising unlearning at \\textit{nearly zero side effects} in general domains and domains closely related to the unlearned ones. Additionally, we highlight the scalability of our method to 100 LLMs, ranging from 0.5B to 236B parameters, incurring no additional cost as the number of parameters increases. We have made our code publicly available at \\url{https://github.com/chrisliu298/llm-unlearn-eco}.",
+    "authors": [
+     "Chris Liu",
+     "Yaxuan Wang",
+     "Jeffrey Flanigan",
+     "Yang Liu"
+    ],
+    "url": "https://doi.org/10.52202/079017-3754"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7164356115",
+    "doi": "https://doi.org/10.1016/j.neunet.2026.110007",
+    "title": "Noise-aware framework for correcting corrupted labels",
+    "year": 2026,
+    "venue": "Neural Networks",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Ha-Linh Nguyen",
+     "Hong-Anh Nguyen",
+     "Minh-Duc La",
+     "Phong Lam",
+     "Thu-Trang Nguyen",
+     "Son Nguyen",
+     "Hieu Dinh Vo"
+    ],
+    "url": "https://doi.org/10.1016/j.neunet.2026.110007"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4255295282",
+    "doi": "https://doi.org/10.1023/a:1007344726582",
+    "title": "An Experimental and Theoretical Comparison of Model Selection Methods",
+    "year": 1997,
+    "venue": "Machine Learning",
+    "cited_by": 125,
+    "abstract": "",
+    "authors": [
+     "Michael J. Kearns",
+     "Yishay Mansour",
+     "Andrew Y. Ng",
+     "Dana Ron"
+    ],
+    "url": "https://doi.org/10.1023/a:1007344726582"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3168393738",
+    "doi": "https://doi.org/10.48550/arxiv.2106.00445",
+    "title": "Sample Selection with Uncertainty of Losses for Learning with Noisy Labels",
+    "year": 2022,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 180,
+    "abstract": "In learning with noisy labels, the sample selection approach is very popular, which regards small-loss data as correctly labeled during training. However, losses are generated on-the-fly based on the model being trained with noisy labels, and thus large-loss data are likely but not certainly to be incorrect. There are actually two possibilities of a large-loss data point: (a) it is mislabeled, and then its loss decreases slower than other data, since deep neural networks \"learn patterns first\"; (b) it belongs to an underrepresented group of data and has not been selected yet. In this paper, we incorporate the uncertainty of losses by adopting interval estimation instead of point estimation of losses, where lower bounds of the confidence intervals of losses derived from distribution-free concentration inequalities, but not losses themselves, are used for sample selection. In this way, we also give large-loss but less selected data a try; then, we can better distinguish between the cases (a) and (b) by seeing if the losses effectively decrease with the uncertainty after the try. As a result, we can better explore underrepresented data that are correctly labeled but seem to be mislabeled at first glance. Experiments demonstrate that the proposed method is superior to baselines and robust to a broad range of label noise types.",
+    "authors": [
+     "Xiaobo Xia",
+     "Tongliang Liu",
+     "Bo Han",
+     "Mingming Gong",
+     "Jun Yu",
+     "Niu, Gang",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2106.00445"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4416095701",
+    "doi": "https://doi.org/10.48550/arxiv.2505.04733",
+    "title": "Conformal Prediction with Corrupted Labels: Uncertain Imputation and Robust Re-weighting",
+    "year": 2026,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 9,
+    "abstract": "We introduce a framework for robust uncertainty quantification in situations where labeled training data are corrupted, through noisy or missing labels. We build on conformal prediction, a statistical tool for generating prediction sets that cover the test label with a pre-specified probability. The validity of conformal prediction, however, holds under the i.i.d assumption, which does not hold in our setting due to the corruptions in the data. To account for this distribution shift, the privileged conformal prediction (PCP) method proposed leveraging privileged information (PI)—additional features available only during training—to re-weight the data distribution, yielding valid prediction sets under the assumption that the weights are accurate. In this work, we analyze the robustness of PCP to inaccuracies in the weights. Our analysis indicates that PCP can still yield valid uncertainty estimates even when the weights are poorly estimated. Furthermore, we introduce uncertain imputation (UI), a new conformal method that does not rely on weight estimation. Instead, we impute corrupted labels in a way that preserves their uncertainty. Our approach is supported by theoretical guarantees and validated empirically on both synthetic and real benchmarks. Finally, we show that these techniques can be integrated into a triply robust framework, ensuring statistically valid predictions as long as at least one underlying method is valid.",
+    "authors": [
+     "Shai Feldman",
+     "Stephen Bates",
+     "Yaniv Romano"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2505.04733"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2005201432",
+    "doi": "https://doi.org/10.1145/225298.225301",
+    "title": "An experimental and theoretical comparison of model selection methods",
+    "year": 1995,
+    "venue": "Conference on Learning Theory",
+    "cited_by": 79,
+    "abstract": "In the model selection problem... The goal of this paper is to provide such a comparison, and more importantly, to describe the general conclusions to which it has led. Relying on evidence that is approximately equally divided between controlled experimental results and related formal analysis, we compare three well-known model selection algorithms and attempt to identify their relative and absolute strengths and weaknesses, and we provide some general methods for analyzing the behavior and performance of model selection algorithms. Our hope is that these results will help the informed practitioner make an educated choice of model selection algorithm (perhaps based in part on some known properties of the model selection problem confronting them). The summary of the paper follows. In Section 2, we provide a formalization of the model selection problem. In this formalization, we isolate the problem of choosing the appropriate complexity...",
+    "authors": [
+     "Michael J. Kearns",
+     "Yishay Mansour",
+     "Andrew Y. Ng",
+     "Dana Ron"
+    ],
+    "url": "https://doi.org/10.1145/225298.225301"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7211873012",
+    "doi": "https://doi.org/10.2139/ssrn.7429762",
+    "title": "When Is a Corrupted Calibration Label Detectable?A Model-Relative Detectability Floor for Few-Shot Gaze Personalization",
+    "year": 2026,
+    "venue": "SSRN Electronic Journal",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Wattanapong Kurdthongmee",
+     "Thimaporn Phetkaew",
+     "Korakot Suwannarat",
+     "Karanrat Thammarak"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7429762"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7126073078",
+    "doi": "https://doi.org/10.3390/info17020125",
+    "title": "Complexity-Driven Adversarial Validation for Corrupted Medical Imaging Data",
+    "year": 2026,
+    "venue": "Information",
+    "cited_by": 0,
+    "abstract": "Distribution shifts commonly arise in real-world machine learning scenarios in which the fundamental assumption that training and test data are drawn from independent and identically distributed samples is violated. In the case of medical data, such distribution shifts often occur during data acquisition and pose a significant challenge to the robustness and reliability of artificial intelligence systems in clinical practice. Additionally, quantifying these shifts without training a model remains a key open problem. This paper proposes a comprehensive methodological framework for evaluating the impact of such shifts on medical image datasets under artificial transformations that simulate acquisition variations, leveraging the Cumulative Spectral Gradient (CSG) score as a measure of multiclass classification complexity induced by distributional changes. Building on prior work, the proposed approach is meaningfully extended to twelve 2D medical imaging benchmarks from the MedMNIST collection, covering both binary and multiclass tasks, as well as grayscale and RGB modalities. We evaluate the metric analyzing its robustness to clinically inspired distribution shifts that are systematically simulated through motion blur, additive noise, brightness and contrast variation, and sharpness variation, each applied at three severity levels. This results in a large-scale benchmark that enables a detailed analysis of how dataset characteristics, transformation types, and distortion severity influence distribution shifts. Thus, the findings show that while the metric remains generally stable under noise and focus distortions, it is highly sensitive to variations in brightness and contrast. On the other hand, the proposed methodology is compared against Cleanlab’s widely used Non-IID score on the RetinaMNIST dataset using a pre-trained ResNet-50 model, including both class-wise analysis and correlation assessment between metrics. Finally, interpretability is incorporated through class activation map analysis on BloodMNIST and its corrupted variants to support and contextualize the quantitative findings.",
+    "authors": [
+     "Diego Renza",
+     "Jorge Brieva",
+     "Ernesto Moya-Albor"
+    ],
+    "url": "https://doi.org/10.3390/info17020125"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2896803982",
+    "doi": "https://doi.org/10.48550/arxiv.1810.04327",
+    "title": "Complementary-Label Learning for Arbitrary Losses and Models",
+    "year": 2019,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 108,
+    "abstract": "In contrast to the standard classification paradigm where the true class is given to each training pattern, complementary-label learning only uses training patterns each equipped with a complementary label, which only specifies one of the classes that the pattern does not belong to. The goal of this paper is to derive a novel framework of complementary-label learning with an unbiased estimator of the classification risk, for arbitrary losses and models---all existing methods have failed to achieve this goal. Not only is this beneficial for the learning stage, it also makes model/hyper-parameter selection (through cross-validation) possible without the need of any ordinarily labeled validation data, while using any linear/non-linear models or convex/non-convex loss functions. We further improve the risk estimator by a non-negative correction and gradient ascent trick, and demonstrate its superiority through experiments.",
+    "authors": [
+     "Ishida, Takashi",
+     "Niu, Gang",
+     "Aditya Krishna Menon",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1810.04327"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4312601326",
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.00945",
+    "title": "UNICON: Combating Label Noise Through Uniform Selection and Contrastive Learning",
+    "year": 2022,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 315,
+    "abstract": "Supervised deep learning methods require a large repository of annotated data; hence, label noise is inevitable. Training with such noisy data negatively impacts the generalization performance of deep neural networks. To combat label noise, recent state-of-the-art methods employ some sort of sample selection mechanism to select a possibly clean subset of data. Next, an off-the-shelf semi-supervised learning method is used for training where rejected samples are treated as unlabeled data. Our comprehensive analysis shows that current selection methods disproportionately select samples from easy (fast learnable) classes while rejecting those from relatively harder ones. This creates class imbalance in the selected clean set and in turn, deteriorates performance under high label noise. In this work, we propose UNICON, a simple yet effective sample selection method which is robust to high label noise. To address the disproportionate selection of easy and hard samples, we introduce a Jensen-Shannon divergence based uniform selection mechanism which does not require any probabilistic modeling and hyperparameter tuning. We complement our selection method with contrastive learning to further combat the memorization of noisy labels. Extensive experimentation on multiple benchmark datasets demonstrates the effectiveness of UNICON; we obtain an 11.4% improvement over the current state-of-the-art on CIFAR100 dataset with a 90% noise rate. Our code is publicly available.11https://github.com/nazmul-karim170/UNICON-Noisy-Label",
+    "authors": [
+     "Nazmul Karim",
+     "Mamshad Nayeem Rizve",
+     "Nazanin Rahnavard",
+     "Ajmal Saeed Mian",
+     "Mubarak A. Shah"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52688.2022.00945"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2950914274",
+    "doi": "https://doi.org/10.1098/rsif.2018.0600",
+    "title": "Mechanistic description of spatial processes using integrative modelling of noise-corrupted imaging data",
+    "year": 2018,
+    "venue": "Journal of The Royal Society Interface",
+    "cited_by": 1,
+    "abstract": "Spatial patterns are ubiquitous on the subcellular, cellular and tissue level, and can be studied using imaging techniques such as light and fluorescence microscopy. Imaging data provide quantitative information about biological systems; however, mechanisms causing spatial patterning often remain elusive. In recent years, spatio-temporal mathematical modelling has helped to overcome this problem. Yet, outliers and structured noise limit modelling of whole imaging data, and models often consider spatial summary statistics. Here, we introduce an integrated data-driven modelling approach that can cope with measurement artefacts and whole imaging data. Our approach combines mechanistic models of the biological processes with robust statistical models of the measurement process. The parameters of the integrated model are calibrated using a maximum-likelihood approach. We used this integrated modelling approach to study in vivo gradients of the chemokine (C-C motif) ligand 21 (CCL21). CCL21 gradients guide dendritic cells and are important in the adaptive immune response. Using artificial data, we verified that the integrated modelling approach provides reliable parameter estimates in the presence of measurement noise and that bias and variance of these estimates are reduced compared to conventional approaches. The application to experimental data allowed the parametrization and subsequent refinement of the model using additional mechanisms. Among other results, model-based hypothesis testing predicted lymphatic vessel-dependent concentration of heparan sulfate, the binding partner of CCL21. The selected model provided an accurate description of the experimental data and was partially validated using published data. Our findings demonstrate that integrated statistical modelling of whole imaging data is computationally feasible and can provide novel biological insights.",
+    "authors": [
+     "Sabrina Hroß",
+     "Fabian Joachim Theis",
+     "Michael Sixt",
+     "Jan Hasenauer"
+    ],
+    "url": "https://doi.org/10.1098/rsif.2018.0600"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2950593994",
+    "doi": "https://doi.org/10.1098/rspa.2018.0534",
+    "title": "Model selection for hybrid dynamical systems via sparse regression",
+    "year": 2019,
+    "venue": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
+    "cited_by": 142,
+    "abstract": "Hybrid systems are traditionally difficult to identify and analyse using classical dynamical systems theory. Moreover, recently developed model identification methodologies largely focus on identifying a single set of governing equations solely from measurement data. In this article, we develop a new methodology, Hybrid-Sparse Identification of Nonlinear Dynamics, which identifies separate nonlinear dynamical regimes, employs information theory to manage uncertainty and characterizes switching behaviour. Specifically, we use the nonlinear geometry of data collected from a complex system to construct a set of coordinates based on measurement data and augmented variables. Clustering the data in these measurement-based coordinates enables the identification of nonlinear hybrid systems. This methodology broadly empowers nonlinear system identification without constraining the data locally in time and has direct connections to hybrid systems theory. We demonstrate the success of this method on numerical examples including a mass-spring hopping model and an infectious disease model. Characterizing complex systems that switch between dynamic behaviours is integral to overcoming modern challenges such as eradication of infectious diseases, the design of efficient legged robots and the protection of cyber infrastructures.",
+    "authors": [
+     "Niall M. Mangan",
+     "Travis Askham",
+     "Steven L. Brunton",
+     "J. N. Kutz",
+     "Joshua L. Proctor"
+    ],
+    "url": "https://doi.org/10.1098/rspa.2018.0534"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2093510665",
+    "doi": "https://doi.org/10.3389/fncom.2013.00185",
+    "title": "Model selection for the extraction of movement primitives",
+    "year": 2013,
+    "venue": "Frontiers in Computational Neuroscience",
+    "cited_by": 24,
+    "abstract": "A wide range of blind source separation methods have been used in motor control research for the extraction of movement primitives from EMG and kinematic data. Popular examples are principal component analysis (PCA), independent component analysis (ICA), anechoic demixing, and the time-varying synergy model (d'Avella and Tresch, 2002). However, choosing the parameters of these models, or indeed choosing the type of model, is often done in a heuristic fashion, driven by result expectations as much as by the data. We propose an objective criterion which allows to select the model type, number of primitives and the temporal smoothness prior. Our approach is based on a Laplace approximation to the posterior distribution of the parameters of a given blind source separation model, re-formulated as a Bayesian generative model. We first validate our criterion on ground truth data, showing that it performs at least as good as traditional model selection criteria [Bayesian information criterion, BIC (Schwarz, 1978) and the Akaike Information Criterion (AIC) (Akaike, 1974)]. Then, we analyze human gait data, finding that an anechoic mixture model with a temporal smoothness constraint on the sources can best account for the data.",
+    "authors": [
+     "Dominik Endres",
+     "Enrico Chiovetto",
+     "Martin A. Giese"
+    ],
+    "url": "https://doi.org/10.3389/fncom.2013.00185"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7133188569",
+    "doi": "https://doi.org/10.52202/075280-1437",
+    "title": "LOVM: Language-Only Vision Model Selection",
+    "year": 2023,
+    "venue": "neural information processing systems",
+    "cited_by": 31,
+    "abstract": "Pre-trained multi-modal vision-language models (VLMs) are becoming increasingly popular due to their exceptional performance on downstream vision applications, particularly in the few- and zero-shot settings. However, selecting the best-performing VLM for some downstream applications is non-trivial, as it is dataset and task-dependent. Meanwhile, the exhaustive evaluation of all available VLMs on a novel application is not only time and computationally demanding but also necessitates the collection of a labeled dataset for evaluation. As the number of open-source VLM variants increases, there is a need for an efficient model selection strategy that does not require access to a curated evaluation dataset. This paper proposes a novel task and benchmark for efficiently evaluating VLMs' zero-shot performance on downstream applications without access to the downstream task dataset. Specifically, we introduce a new task LOVM: Language-Only Vision Model Selection, where methods are expected to perform both model selection and performance prediction based solely on a text description of the desired downstream application. We then introduced an extensive LOVM benchmark consisting of ground-truth evaluations of 35 pre-trained VLMs and 23 datasets, where methods are expected to rank the pre-trained VLMs and predict their zero-shot performance.",
+    "authors": [
+     "Orr Zohar",
+     "Shih-Cheng Huang",
+     "Kuan-Chieh Jackson Wang",
+     "Serena Y. Yeung"
+    ],
+    "url": "https://doi.org/10.52202/075280-1437"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4392904447",
+    "doi": "https://doi.org/10.1109/icassp48485.2024.10447639",
+    "title": "FFT-Based Selection and Optimization of Statistics for Robust Recognition of Severely Corrupted Images",
+    "year": 2024,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "cited_by": 3,
+    "abstract": "Improving model robustness in case of corrupted images is among the key challenges to enable robust vision systems on smart devices, such as robotic agents. Particularly, robust test-time performance is imperative for most of the applications. This paper presents a novel approach to improve robustness of any classification model, especially on severely corrupted images. Our method (FROST) employs high-frequency features to detect input image corruption type, and select layer-wise feature normalization statistics. FROST provides the state-of-the-art results for different models and datasets, outperforming competitors on ImageNet-C by up to 37.1% relative gain, improving baseline of 40.9% mCE on severe corruptions.",
+    "authors": [
+     "Elena Camuffo",
+     "Umberto Michieli",
+     "Jijoong Moon",
+     "Daehyun Kim",
+     "Mete Özay"
+    ],
+    "url": "https://doi.org/10.1109/icassp48485.2024.10447639"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2145876651",
+    "doi": "https://doi.org/10.1016/j.sigpro.2009.07.009",
+    "title": "Fast interscale wavelet denoising of Poisson-corrupted images",
+    "year": 2009,
+    "venue": "Signal Processing",
+    "cited_by": 289,
+    "abstract": "",
+    "authors": [
+     "Florian Luisier",
+     "Cédric Vonesch",
+     "Thierry Blu",
+     "Michael A. Unser"
+    ],
+    "url": "https://doi.org/10.1016/j.sigpro.2009.07.009"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7162330374",
+    "doi": "https://doi.org/10.48550/arxiv.2605.23198",
+    "title": "Label-Efficient Dataset Pruning via Semi-Supervised Pseudo-Labeling",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Dataset pruning reduces the storage and training costs of deep learning by selecting an informative subset from a large dataset. However, most existing pruning methods require fully labeled data, which limits their applicability in realistic settings where unlabeled data are abundant and annotation is costly. Recent label-free pruning methods address this issue, but they rely on features from pretrained models to estimate example difficulty. This dependence can be unreliable when the target dataset differs substantially from the pretraining distribution. We propose SemiPrune, a label-efficient dataset pruning framework, using only a small randomly labeled subset, that uses semi-supervised learning to generate pseudo-labels for unlabeled data, allowing existing supervised pruning methods that require label information to be seamlessly applied to the resulting pseudo-labeled training pool. We then estimate example difficulty from pseudo-label-induced training dynamics and select a coreset. By learning directly from the target dataset, our method better captures the target distribution and provides more reliable signals for difficulty estimation and coreset selection. We validate our approach on domain-specific, image-corrupted, and long-tailed datasets, where it achieves state-of-the-art performance among label-free and label-efficient baselines, while also demonstrating competitive performance on standard benchmarks.",
+    "authors": [
+     "Yeseul Cho",
+     "Bong-Ho Shin",
+     "Changmin Kang",
+     "Chulhee Yun"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2605.23198"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W1560659665",
+    "doi": "https://doi.org/10.1023/a:1013947519741",
+    "title": "Metric-Based Methods for Adaptive Model Selection and Regularization",
+    "year": 2002,
+    "venue": "Machine Learning",
+    "cited_by": 53,
+    "abstract": "",
+    "authors": [
+     "Dale Schuurmans",
+     "Finnegan Southey"
+    ],
+    "url": "https://doi.org/10.1023/a:1013947519741"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2783117537",
+    "doi": "https://doi.org/10.48550/arxiv.1801.03132",
+    "title": "Robust Propensity Score Computation Method based on Machine Learning with Label-corrupted Data",
+    "year": 2018,
+    "venue": "arXiv",
+    "cited_by": 12,
+    "abstract": "In biostatistics, propensity score is a common approach to analyze the imbalance of covariate and process confounding covariates to eliminate differences between groups. While there are an abundant amount of methods to compute propensity score, a common issue of them is the corrupted labels in the dataset. For example, the data collected from the patients could contain samples that are treated mistakenly, and the computing methods could incorporate them as a misleading information. In this paper, we propose a Machine Learning-based method to handle the problem. Specifically, we utilize the fact that the majority of sample should be labeled with the correct instance and design an approach to first cluster the data with spectral clustering and then sample a new dataset with a distribution processed from the clustering results. The propensity score is computed by Xgboost, and a mathematical justification of our method is provided in this paper. The experimental results illustrate that xgboost propensity scores computing with the data processed by our method could outperform the same method with original data, and the advantages of our method increases as we add some artificial corruptions to the dataset. Meanwhile, the implementation of xgboost to compute propensity score for multiple treatments is also a pioneering work in the area.",
+    "authors": [
+     "Chen Wang",
+     "Suzhen Wang",
+     "Fuyan Shi",
+     "Zaixiang Wang"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1801.03132"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3146670357",
+    "doi": "https://doi.org/10.48550/arxiv.2103.14749",
+    "title": "Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks",
+    "year": 2021,
+    "venue": "arXiv",
+    "cited_by": 1174,
+    "abstract": "We identify label errors in the test sets of 10 of the most commonly-used computer vision, natural language, and audio datasets, and subsequently study the potential for these label errors to affect benchmark results. Errors in test sets are numerous and widespread: we estimate an average of at least 3.3% errors across the 10 datasets, where for example label errors comprise at least 6% of the ImageNet validation set. Putative label errors are identified using confident learning algorithms and then human-validated via crowdsourcing (51% of the algorithmically-flagged candidates are indeed erroneously labeled, on average across the datasets). Traditionally, machine learning practitioners choose which model to deploy based on test accuracy - our findings advise caution here, proposing that judging models over correctly labeled test sets may be more useful, especially for noisy real-world datasets. Surprisingly, we find that lower capacity models may be practically more useful than higher capacity models in real-world datasets with high proportions of erroneously labeled data. For example, on ImageNet with corrected labels: ResNet-18 outperforms ResNet-50 if the prevalence of originally mislabeled test examples increases by just 6%. On CIFAR-10 with corrected labels: VGG-11 outperforms VGG-19 if the prevalence of originally mislabeled test examples increases by just 5%. Test set errors across the 10 datasets can be viewed at https://labelerrors.com and all label errors can be reproduced by https://github.com/cleanlab/label-errors.",
+    "authors": [
+     "Curtis G. Northcutt",
+     "Anish Athalye",
+     "Jonas Weylin Mueller"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2103.14749"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7110062505",
+    "doi": "https://doi.org/10.1145/3757377.3763817",
+    "title": "StableMotion: Training Motion Cleanup Models with Unpaired Corrupted Data",
+    "year": 2025,
+    "venue": "SIGGRAPH Asia Conference Papers",
+    "cited_by": 13,
+    "abstract": "Motion capture (mocap) data often exhibits visually jarring artifacts due to inaccurate sensors and post-processing. Cleaning this corrupted data can require substantial manual effort from human experts, which can be a costly and time-consuming process. Previous data-driven motion cleanup methods offer the promise of automating this cleanup process, but often require in-domain paired corrupted-to-clean training data. Constructing such paired datasets requires access to high-quality, relatively artifact-free motion clips, which often necessitates laborious manual cleanup. In this work, we present StableMotion, a simple yet effective method for training motion cleanup models directly from unpaired corrupted datasets that need cleanup. The core component of our method is the introduction of motion quality indicators, which can be easily annotated— through manual labeling or heuristic algorithms—and enable training of quality-aware motion generation models on raw motion data with mixed quality. At test time, the model can be prompted to generate high-quality motions using the quality indicators. Our method can be implemented through a simple diffusion-based framework, leading to a unified motion generate-discriminate model, which can be used to both identify and fix corrupted frames. We demonstrate that our proposed method is effective for training motion cleanup models on raw mocap data in production scenarios by applying StableMotion to SoccerMocap, a 245-hour soccer mocap dataset containing real-world motion artifacts. The trained model effectively corrects a wide range of motion artifacts, reducing motion pops and frozen frames by 68% and 81%, respectively. On our benchmark dataset, we further show that cleanup models trained with our method on unpaired corrupted data outperform state-of-the-art methods trained on clean or paired data, while also achieving comparable performance in preserving the content of the original motion clips.",
+    "authors": [
+     "Yuxuan Mu",
+     "Hung Yu Ling",
+     "Yi Shi",
+     "Ismael Baira Ojeda",
+     "Pengcheng Xi",
+     "Chang Shu",
+     "Fabio Zinno",
+     "Xue Bin Peng"
+    ],
+    "url": "https://doi.org/10.1145/3757377.3763817"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2950220059",
+    "doi": "https://doi.org/10.1145/3292500.3330909",
+    "title": "OBOE: Collaborative Filtering for AutoML Model Selection",
+    "year": 2019,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "cited_by": 172,
+    "abstract": "Algorithm selection and hyperparameter tuning remain two of the most challenging tasks in machine learning. Automated machine learning (AutoML) seeks to automate these tasks to enable widespread use of machine learning by non-experts. This paper introduces OBOE, a collaborative filtering method for time-constrained model selection and hyperparameter tuning. OBOE forms a matrix of the cross-validated errors of a large number of supervised learning models (algorithms together with hyperparameters) on a large number of datasets, and fits a low rank model to learn the low-dimensional feature vectors for the models and datasets that best predict the cross-validated errors. To find promising models for a new dataset, OBOE runs a set of fast but informative algorithms on the new dataset and uses their cross-validated errors to infer the feature vector for the new dataset. OBOE can find good models under constraints on the number of models fit or the total time budget. To this end, this paper develops a new heuristic for active learning in time-constrained matrix completion based on optimal experiment design. Our experiments demonstrate that OBOE delivers state-of-the-art performance faster than competing approaches on a test bed of supervised learning problems. Moreover, the success of the bilinear model used by OBOE suggests that AutoML may be simpler than was previously understood.",
+    "authors": [
+     "Chengrun Yang",
+     "Yuji Akimoto",
+     "Dae Won Kim",
+     "Madeleine R Udell"
+    ],
+    "url": "https://doi.org/10.1145/3292500.3330909"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W1504988876",
+    "doi": "https://doi.org/10.48550/arxiv.1402.7001",
+    "title": "Marginalizing Corrupted Features",
+    "year": 2014,
+    "venue": "arXiv",
+    "cited_by": 7,
+    "abstract": "The goal of machine learning is to develop predictors that generalize well to test data. Ideally, this is achieved by training on an almost infinitely large training data set that captures all variations in the data distribution. In practical learning settings, however, we do not have infinite data and our predictors may overfit. Overfitting may be combatted, for example, by adding a regularizer to the training objective or by defining a prior over the model parameters and performing Bayesian inference. In this paper, we propose a third, alternative approach to combat overfitting: we extend the training set with infinitely many artificial training examples that are obtained by corrupting the original training data. We show that this approach is practical and efficient for a range of predictors and corruption models. Our approach, called marginalized corrupted features (MCF), trains robust predictors by minimizing the expected value of the loss function under the corruption model. We show empirically on a variety of data sets that MCF classifiers can be trained efficiently, may generalize substantially better to test data, and are also more robust to feature deletion at test time.",
+    "authors": [
+     "Laurens J. P. van der Maaten",
+     "Minmin Chen",
+     "Stephen Tyree",
+     "Kilian Q. Weinberger"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1402.7001"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3169490769",
+    "doi": "https://doi.org/10.48550/arxiv.2106.07473",
+    "title": "Time Series Anomaly Detection with label-free Model Selection",
+    "year": 2021,
+    "venue": "arXiv",
+    "cited_by": 5,
+    "abstract": "Anomaly detection for time-series data becomes an essential task for many data-driven applications fueled with an abundance of data and out-of-the-box machine-learning algorithms. In many real-world settings, developing a reliable anomaly model is highly challenging due to insufficient anomaly labels and the prohibitively expensive cost of obtaining anomaly examples. It imposes a significant bottleneck to evaluate model quality for model selection and parameter tuning reliably. As a result, many existing anomaly detection algorithms fail to show their promised performance after deployment. In this paper, we propose LaF-AD, a novel anomaly detection algorithm with label-free model selection for unlabeled times-series data. Our proposed algorithm performs a fully unsupervised ensemble learning across a large number of candidate parametric models. We develop a model variance metric that quantifies the sensitivity of anomaly probability with a bootstrapping method. Then it makes a collective decision for anomaly events by model learners using the model variance. Our algorithm is easily parallelizable, more robust for ill-conditioned and seasonal data, and highly scalable for a large number of anomaly models. We evaluate our algorithm against other state-of-the-art methods on a synthetic domain and a benchmark public data set.",
+    "authors": [
+     "Deokwoo Jung",
+     "Nandini Ramanan",
+     "Mehrnaz Amjadi",
+     "Sankeerth Rao Karingula",
+     "Jake Taylor",
+     "Claudionor N. Coelho"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2106.07473"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7238610480",
+    "doi": null,
+    "title": "Provable Guarantees For Robust Feature Selection in Sparse Linear Models in High-Dimensions",
+    "year": 2026,
+    "venue": "Uncertainty in Artificial Intelligence",
+    "cited_by": 0,
+    "abstract": "We study feature selection (support recovery) in sparse linear models, including linear and logistic regression, under a strong adversarial contamination model where an adversary can arbitrarily corrupt a constant fraction of samples in the high-dimensional regime. Most of the existing methods target one or two aspects of this interesting problem: (1) achieving robustness against \\emph{strong} adversaries, (2) handling adversarial corruption in \\emph{both} features and labels, and (3) performing feature selection in \\emph{high dimensions}. Our approach tackles all three issues simultaneously. We propose a trimmed maximum likelihood estimator with $\\ell_1$-regularization, leading to a non-convex relaxation of an NP-hard combinatorial optimization problem. We prove that any locally optimal solution to this non-convex problem achieves \\emph{near-minimax} optimal statistical rates, up to logarithmic factors. Critically, our method recovers the true support in a computationally efficient manner despite the intractability of the exact formulation. The resulting sample complexity scales only logarithmically with the ambient dimension, making it well-suited for high-dimensional settings. Furthermore, our framework accommodates heavy-tailed noise distributions under mild moment assumptions, requiring only that the fourth moment be bounded. We also validate our theoretical findings empirically.",
+    "authors": [
+     "Deepak Maurya",
+     "Adarsh Barik",
+     "Jean Honorio"
+    ],
+    "url": "https://openalex.org/W7238610480"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2059852442",
+    "doi": "https://doi.org/10.1007/s11063-012-9220-6",
+    "title": "Validation of Nonlinear PCA",
+    "year": 2012,
+    "venue": "Neural Processing Letters",
+    "cited_by": 88,
+    "abstract": "",
+    "authors": [
+     "Matthias Uwe Scholz"
+    ],
+    "url": "https://doi.org/10.1007/s11063-012-9220-6"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4319299742",
+    "doi": "https://doi.org/10.1109/wacv56688.2023.00392",
+    "title": "Adaptive Sample Selection for Robust Learning under Label Noise",
+    "year": 2023,
+    "venue": "IEEE Winter Conference on Applications of Computer Vision",
+    "cited_by": 96,
+    "abstract": "Deep Neural Networks (DNNs) have been shown to be susceptible to memorization or overfitting in the presence of noisily-labelled data. For the problem of robust learning under such noisy data, several algorithms have been proposed. A prominent class of algorithms rely on sample selection strategies wherein, essentially, a fraction of samples with loss values below a certain threshold are selected for training. These algorithms are sensitive to such thresholds, and it is difficult to fix or learn these thresholds. Often, these algorithms also require information such as label noise rates which are typically unavailable in practice. In this paper, we propose an adaptive sample selection strategy that relies only on batch statistics of a given mini-batch to provide robustness against label noise. The algorithm does not have any additional hyperparameters for sample selection, does not need any information on noise rates and does not need access to separate data with clean labels. We empirically demonstrate the effectiveness of our algorithm on benchmark datasets.1",
+    "authors": [
+     "Deep Patel",
+     "P. Seshadri Sastry"
+    ],
+    "url": "https://doi.org/10.1109/wacv56688.2023.00392"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7241781273",
+    "doi": "https://doi.org/10.1109/cvpr54509.2026.03654",
+    "title": "TANGO: Text-Anchored Guided Optimization for Robust Fine-tuning Vision-Language Models under Label Noise",
+    "year": 2026,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 0,
+    "abstract": "Fine-tuning large-scale Vision-Language Models (VLMs) is crucial for specialized tasks, but their performance is often undermined by the label noise prevalent in real-world datasets. Traditional approaches to learning with noisy labels typically rely on a self-referential loop, using a model's own predictions to correct errors. While recent VLM-specific methods have begun to leverage cross-modal information to aid in noise detection, we explore an alternative direction: using the text modality not just to identify noise, but to establish a source of ground truth that is fully independent of the training data's potentially corrupt labels. To this end, we propose Text-ANchored Guided Optimization (TANGO), a framework centered on \"semantic anchors\"--a set of pure, immutable reference points generated from diverse text descriptions. Building upon these anchors, our approach reframes two key aspects of learning with noisy labels. First, we replace the conventional linear classifier with a parameter-free Text-Anchored Classifier, making predictions a direct, weighted consensus of the clean anchors. Second, we introduce an Anchor-Guided Refinement mechanism that validates each sample's given label against this external ground truth, providing a more robust signal for sample selection and label correction. Extensive experiments demonstrate that this approach achieves competitive and often state-of-the-art performance. Our code will be publicly available.",
+    "authors": [
+     "Tengfei Ma",
+     "Weiran Pan",
+     "Wei Wei"
+    ],
+    "url": "https://doi.org/10.1109/cvpr54509.2026.03654"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2968635615",
+    "doi": null,
+    "title": "Learning Models For Corrupted Multi-Dimensional Data: Fundamental Limits And Algorithms",
+    "year": 2019,
+    "venue": "Human Biology",
+    "cited_by": 0,
+    "abstract": "Developing machine learning models for unstructured multi-dimensional datasets such as datasets with unreliable labels and noisy multi-dimensional signals with or without missing information have becoming a central necessity. We are not always fortunate enough to get noise-free datasets for developing classification and representation models. Though there is a number of techniques available to deal with noisy datasets, these methods do not exploit the multi-dimensional structures of the signals, which could be used to improve the overall classification and representation performance of the model. In this thesis, we develop a Kronecker-structure (K-S) subspace model that exploits the multi-dimensional structure of the signal. First, we study the classification performance of K-S subspace models in two asymptotic regimes when the signal dimensions go to infinity and when the noise power tends to zero. We characterize the misclassification probability in terms of diversity order and we drive an exact expression for the diversity order. We further derive a tighter bound on misclassification probability in terms of pairwise geometry of the subspaces. The proposed scheme is optimal in most of the signal dimension regimes except in one regime where the signal dimension is less than twice the subspace dimension, however, hitting such a signal dimension regime is very rare in practice. We empirically show that the classification performance of K-S subspace models agrees with the diversity order analysis. We also develop an algorithm, Kronecker- Structured Learning of Discriminative Dictionaries (K-SLD2), for fast and compact K-S subspace learning for better classification and representation of multidimensional signals. We show that the K-SLD2 algorithm balances compact signal representation and good classification performance on synthetic and real-world datasets. Next, we develop a scheme to detect whether a given multi-dimensional signal with missing information lies on a given K-S subspace. We find that under some mild incoherence conditions we must observe ��(��1 log ��1) number of rows and ��(��2 log ��2) number of columns in order to detect the K-S subspace. In order to account for unreliable labels in datasets we present Nonlinear, Noise- aware, Quasiclustering (NNAQC), a method for learning deep convolutional networks from datasets corrupted by unknown label noise. We append a nonlinear noise model to a standard convolutional network, which is learned in tandem with the parameters of the network. Further, we train the network using a loss function that encourages the clustering of training images. We argue that the non-linear noise model, while not rigorous as a probabilistic model, results in a more effective denoising operator during backpropagation. We evaluate the performance of NNAQC on artificially injected label noise to MNIST, CIFAR-10, CIFAR-100, and ImageNet datasets and on a large-scale Clothing1M dataset with inherent label noise. We show that on all these datasets, NNAQC provides significantly improved classification performance over the state of the art and is robust to the amount of label noise and the training samples.",
+    "authors": [
+     "Ishan Jindal"
+    ],
+    "url": "https://openalex.org/W2968635615"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7113472631",
+    "doi": null,
+    "title": "Detection of clean samples in noisy labelled datasets via analysis of artificially corrupted samples",
+    "year": 2022,
+    "venue": "Middle East Technical University - AVESIS",
+    "cited_by": 0,
+    "abstract": "Güdümlü derin öğrenme metodlarındaki son gelişmeler görüntü sınıflandırmada büyük başarılar sergilemiştir fakat bu methodlar başarılarını çok miktarda güvenilir etiketli veriye borçludur. Ancak büyük boyutlu veri setleri oluşturmak, kaçınılamaz olarak değişken seviyelerde gürültülü etiketlerle sonuçlanmaktadır ve bu durum, güdümlü derin öğrenme tabanlı sınıflandırıcıların performansını bozmaktadır. Bu tezde, etiket gürültüsüne karşı gürbüz olan, örneklem seçme tabanlı yöntemler kapsamlı deneysel değerlendirmeler sağlanarak analiz edilmiştir. İlk olarak, gürültülü örneklemleri ezberlemenin kötü yanları temel bir methodun sonuçlarına bakılarak incelenmiştir. İkinci olarak, gürültü bilgisinden faydalanan yöntemler için gürültü seviyesini bilmenin önemi analiz edilmiştir. Üçüncü olarak, yakın geçmişte önerilen, yarı güdümlü yapay öğrenme tabanlı ve gürbüz yöntemlerin güdümlü olanlara üstünlüğü kanıtlanmıştır. Ekstradan, yapay bir şekilde kirletilen kontrollü veri setleri, gürültü seviyesinin eğitim performansı üzerindeki etkisini göstermek için kullanılmışltır. Son olarak, örneklemleri temiz ya da gürültülü diye sınıflandırmak için eğitim kayıp değerlerini inceleyen yeni bir yapı önerilmiştir. Temiz örneklem tespiti esnasında aşırı derecede hassas ayarlanmış paremetreleri önlemek amacıyla önerilen yöntem, gürültülü veri setini sanal bir şekilde ekstradan kirletmekte ve bu yeni, sanal gürültülü örneklemleri temiz/gürültülü oylama işlemi esnasında kullanmaktadır. Ekstradan, son zamanlarda önerilen, yarı güdümlü derin öğrenme tabanlı ve etiket gürültüsüne gürbüz yöntemlere benzer bir şekilde, önerdiğimiz yöntem, örneklemlerin temiz-gürültülü sınıflandırmasından sonra yarı güdümlü ve karşılaştırmalı öğrenmeden faydalanmaktadır. Ayrıca, eş eğitim yaklaşımının yarı güdümlü eğitim esnasındaki etkisi incelenmiş ve yararlılığı kanıtlanmıştır.",
+    "authors": [
+     "Botan Yildirim"
+    ],
+    "url": "https://openalex.org/W7113472631"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4416035610",
+    "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.1317",
+    "title": "Corrupted but Not Broken: Understanding and Mitigating the Negative Impacts of Corrupted Data in Visual Instruction Tuning",
+    "year": 2025,
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "cited_by": 10,
+    "abstract": "Visual Instruction Tuning (VIT) aims to enhance Multimodal Large Language Models (MLLMs), yet its effectiveness is often compromised by corrupted datasets with issues such as hallucinated content, incorrect responses, and poor OCR quality. Previous approaches to address these challenges have focused on refining datasets through high-quality data collection or rule-based filtering that can be costly or limited in scope. In this paper, we conduct a systematic investigation into the impact of corrupted data on MLLMs and discover that, although corrupted data degrade model performance, such adverse effects are largely reversible, and MLLMs are corrupted but not broken . Specifically, we find that disabling a small subset of parameters can almost fully restore performance. Moreover, corrupted MLLMs inherently possess the capability to differentiate between clean and corrupted samples, facilitating dataset cleaning without external intervention. Building on these insights, we introduce a corruption-robust training paradigm that significantly surpasses existing strategies for mitigating the effects of corrupted data.",
+    "authors": [
+     "Yunhao Gou",
+     "Hansi Yang",
+     "Zhili Liu",
+     "Kai Chen",
+     "Yihan Zeng",
+     "Lanqing Hong",
+     "Zhenguo Li",
+     "Qun Liu"
+    ],
+    "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1317"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7242030118",
+    "doi": "https://doi.org/10.48550/arxiv.2612.00586",
+    "title": "Can we skip validation? A cross-family, cost-aware study of generalization measures for model selection",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Generalization measures -quantities computed from a trained model and its training data alone- promise to let us choose among models without held-out validation. But can we really skip validation? So far, large studies of such measures have only concerned deep networks, and examined whether a measure correlates with the generalization gap rather than what we care about in practice: selecting a good model. We compare over 100 statistical and deep-learning measures across 16 model families, 89 datasets and over 102,000 models, scoring each by the model it would select and its compute cost, against cross-validation (CV), cheap resampling and multi-fidelity search. No training-data-only measure matches CV in general: one rivals CV only in 5 identifiable situations` and a single 20% hold-out recovers most of CV's quality at a fifth of its cost. Complexity measures usually rank candidates backwards; we show that this is decided by whether generalization gaps or training errors vary more across the candidates, a detectable condition that holds past the interpolation threshold, where norm, flatness and stability measures can rival CV and extra parameters switch from hurting to helping generalization. Learned combinations of measures help mainly across model families, measures that refit the candidates improve them only at several times the cost of CV, and adding measures to CV does not improve it. Measures earn their place when candidates are already trained, as when choosing among pretrained models. We summarise the results in a decision guide for practitioners and release a benchmark for evaluating newly proposed measures.",
+    "authors": [
+     "Nikolaos Nikolaou"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2612.00586"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4415795487",
+    "doi": "https://doi.org/10.52202/079017-3942",
+    "title": "Robust Reinforcement Learning from Corrupted Human Feedback",
+    "year": 2024,
+    "venue": "neural information processing systems",
+    "cited_by": 36,
+    "abstract": "Reinforcement learning from human feedback (RLHF) provides a principled framework for aligning AI systems with human preference data. For various reasons, e.g., personal bias, context ambiguity, lack of training, etc, human annotators may give incorrect or inconsistent preference labels. To tackle this challenge, we propose a robust RLHF approach -- $R^3M$, which models the potentially corrupted preference label as sparse outliers. Accordingly, we formulate the robust reward learning as an $\\ell_1$-regularized maximum likelihood estimation problem. Computationally, we develop an efficient alternating optimization algorithm, which only incurs negligible computational overhead compared with the standard RLHF approach. Theoretically, we prove that under proper regularity conditions, $R^3M$ can consistently learn the underlying reward and identify outliers, provided that the number of outlier labels scales sublinearly with the preference sample size. Furthermore, we remark that $R^3M$ is versatile and can be extended to various preference optimization methods, including direct preference optimization (DPO). Our experiments on robotic control and natural language generation with large language models (LLMs) show that $R^3M$ improves robustness of the reward against several types of perturbations to the preference data.",
+    "authors": [
+     "Alexander Bukharin",
+     "Ilgee Hong",
+     "Haoming Jiang",
+     "Zichong Li",
+     "Qingru Zhang",
+     "Zixuan Zhang",
+     "Tuo Zhao"
+    ],
+    "url": "https://doi.org/10.52202/079017-3942"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4385428276",
+    "doi": "https://doi.org/10.1145/3611666",
+    "title": "LaF: Labeling-free Model Selection for Automated Deep Neural Network Reusing",
+    "year": 2023,
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "cited_by": 9,
+    "abstract": "Applying deep learning (DL) to science is a new trend in recent years, which leads DL engineering to become an important problem. Although training data preparation, model architecture design, and model training are the normal processes to build DL models, all of them are complex and costly. Therefore, reusing the open-sourced pre-trained model is a practical way to bypass this hurdle for developers. Given a specific task, developers can collect massive pre-trained deep neural networks from public sources for reusing. However, testing the performance (e.g., accuracy and robustness) of multiple deep neural networks (DNNs) and recommending which model should be used is challenging regarding the scarcity of labeled data and the demand for domain expertise. In this article, we propose a labeling-free (LaF) model selection approach to overcome the limitations of labeling efforts for automated model reusing. The main idea is to statistically learn a Bayesian model to infer the models’ specialty only based on predicted labels. We evaluate LaF using nine benchmark datasets, including image, text, and source code, and 165 DNNs, considering both the accuracy and robustness of models. The experimental results demonstrate that LaF outperforms the baseline methods by up to 0.74 and 0.53 on Spearman’s correlation and Kendall’s τ, respectively.",
+    "authors": [
+     "Qiang Hu",
+     "Yuejun Guo",
+     "Xiaofei Xie",
+     "Maxime Cordy",
+     "Mike Papadakis",
+     "Yves Le Traon"
+    ],
+    "url": "https://doi.org/10.1145/3611666"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3182487637",
+    "doi": "https://doi.org/10.1109/access.2021.3095380",
+    "title": "A Novel Non-Invasive Estimation of Respiration Rate From Motion Corrupted Photoplethysmograph Signal Using Machine Learning Model",
+    "year": 2021,
+    "venue": "IEEE Access",
+    "cited_by": 72,
+    "abstract": "Respiratory ailments such as asthma, chronic obstructive pulmonary disease (COPD), pneumonia, and lung cancer are life-threatening. Respiration rate (RR) is a vital indicator of the wellness of a patient. Continuous monitoring of RR can provide early indication and thereby save lives. However, a real-time continuous RR monitoring facility is only available at the intensive care unit (ICU) due to the size and cost of the equipment. Recent researches have proposed Photoplethysmogram (PPG) and/ Electrocardiogram (ECG) signals for RR estimation however, the usage of ECG is limited due to the unavailability of it in wearable devices. Due to the advent of wearable smartwatches with built-in PPG sensors, it is now being considered for continuous monitoring of RR. This paper describes a novel approach for RR estimation using motion artifact correction and machine learning (ML) models with the PPG signal features. Feature selection algorithms were used to reduce computational complexity and the chance of overfitting. The best ML model and the best feature selection algorithm combination were fine-tuned to optimize its performance using hyperparameter optimization. Gaussian Process Regression (GPR) with Fit a Gaussian process regression model (Fitrgp) feature selection algorithm outperformed all other combinations and exhibits a root mean squared error (RMSE), mean absolute error (MAE), and two-standard deviation (2SD) of 2.63, 1.97, and 5.25 breaths per minute, respectively. Patients would be able to track RR at a lower cost and with less inconvenience if RR can be extracted efficiently and reliably from the PPG signal.",
+    "authors": [
+     "Md Nazmul Islam Shuzan",
+     "Moajjem Hossain Chowdhury",
+     "Md Shafayet Hossain",
+     "Muhammad E. H. Chowdhury",
+     "Mamun Bin Ibne Reaz",
+     "Mohammad Monir Uddin",
+     "Amith Abdullah Khandakar",
+     "Zaid Bin Mahbub"
+    ],
+    "url": "https://doi.org/10.1109/access.2021.3095380"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7106149279",
+    "doi": "https://doi.org/10.48550/arxiv.2511.14317",
+    "title": "Intervention Efficiency and Perturbation Validation Framework: Capacity-Aware and Robust Clinical Model Selection under the Rashomon Effect",
+    "year": 2025,
+    "venue": "arXiv",
+    "cited_by": 1,
+    "abstract": "In clinical machine learning, the coexistence of multiple models with comparable performance (a manifestation of the Rashomon Effect) poses fundamental challenges for trustworthy deployment and evaluation. Small, imbalanced, and noisy datasets, coupled with high-dimensional and weakly identified clinical features, amplify this multiplicity and make conventional validation schemes unreliable. As a result, selecting among equally performing models becomes uncertain, particularly when resource constraints and operational priorities are not considered by conventional metrics like F1 score. To address these issues, we propose two complementary tools for robust model assessment and selection: Intervention Efficiency (IE) and the Perturbation Validation Framework (PVF). IE is a capacity-aware metric that quantifies how efficiently a model identifies actionable true positives when only limited interventions are feasible, thereby linking predictive performance with clinical utility. PVF introduces a structured approach to assess the stability of models under data perturbations, identifying models whose performance remains most invariant across noisy or shifted validation sets. Empirical results on synthetic and real-world healthcare datasets show that using these tools facilitates the selection of models that generalize more robustly and align with capacity constraints, offering a new direction for tackling the Rashomon Effect in clinical settings.",
+    "authors": [
+     "Yuwen Zhang",
+     "Viet Tran",
+     "Paul Weng"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2511.14317"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7161701145",
+    "doi": "https://doi.org/10.17863/cam.130295",
+    "title": "(Un)learning to handle sensitive and corrupted data in machine learning models",
+    "year": 2025,
+    "venue": "Apollo (University of Cambridge)",
+    "cited_by": 0,
+    "abstract": "Machine learning models have an increasingly established presence in almost all aspects of our daily lives, ranging from news feed recommendations to predicting the delivery date of global shipments. This is driven by recent technological advancements and unprecedented amounts of training data. However, as the field of machine learning advances rapidly, we have to ensure that models only contain information from training data that are (a) not corrupted, i.e. reflect the true state of the world; and (b) permissible, i.e. not violating regulations such as copyright and privacy via inclusion of sensitive data. In practice, data preparation and unwanted data mitigation processes are imperfect, inevitably resulting in the inclusion of information learned from such unwanted data in the trained model. Retraining a new model from scratch without the unwanted data is possible, but as models grow in size and complexity, they are increasingly costly and time-intensive to train and deploy, making this option economically undesirable. The aim of this thesis is to advance foundational and applied research towards enabling machine learning models to contain only information from data that is permissible and free of corruptions. We approach this problem from two directions: removing unwanted data from already trained models, and mitigation at learning time to minimise unwanted data in trained models. The field studying the removal of data from existing models is called machine unlearning. This thesis contributes foundational advances in the nascent field of machine unlearning. We complement our foundational contributions with an industry perspective in the domain of supply chains due to its value at stake and countless data challenges. First, we overcome efficiency gaps in machine unlearning of sensitive data by developing a method that does not rely on compute intensive fine-tuning epochs or hyperparameter tuning. Second, we uncover previously unknown method failures in machine unlearning of corrupted data and develop methods to overcome known and newly discovered failures. Third, we present the first case study on machine unlearning in supply chains, paired with the first discussion of unlearning applications in supply chains in the literature. Fourth, we develop a method for applications with multiple data owners that keeps both model parameters and data local to address sensitive data challenges and validate it via a supply chain case study.",
+    "authors": [
+     "Stefan Schoepf"
+    ],
+    "url": "https://doi.org/10.17863/cam.130295"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4389252434",
+    "doi": "https://doi.org/10.1109/tpami.2023.3338268",
+    "title": "Knockoffs-SPR: Clean Sample Selection in Learning With Noisy Labels",
+    "year": 2023,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 28,
+    "abstract": "A noisy training set usually leads to the degradation of the generalization and robustness of neural networks. In this article, we propose a novel theoretically guaranteed clean sample selection framework for learning with noisy labels. Specifically, we first present a Scalable Penalized Regression (SPR) method, to model the linear relation between network features and one-hot labels. In SPR, the clean data are identified by the zero mean-shift parameters solved in the regression model. We theoretically show that SPR can recover clean data under some conditions. Under general scenarios, the conditions may be no longer satisfied; and some noisy data are falsely selected as clean data. To solve this problem, we propose a data-adaptive method for Scalable Penalized Regression with Knockoff filters (Knockoffs-SPR), which is provable to control the False-Selection-Rate (FSR) in the selected clean data. To improve the efficiency, we further present a split algorithm that divides the whole training set into small pieces that can be solved in parallel to make the framework scalable to large datasets. While Knockoffs-SPR can be regarded as a sample selection module for a standard supervised training pipeline, we further combine it with a semi-supervised algorithm to exploit the support of noisy data as unlabeled data. Experimental results on several benchmark datasets and real-world noisy datasets show the effectiveness of our framework and validate the theoretical results of Knockoffs-SPR.",
+    "authors": [
+     "Yikai Wang",
+     "Yanwei Fu",
+     "Xinwei Sun"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2023.3338268"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3011157584",
+    "doi": "https://doi.org/10.1016/j.trc.2020.102622",
+    "title": "A variational autoencoder solution for road traffic forecasting systems: Missing data imputation, dimension reduction, model selection and anomaly detection",
+    "year": 2020,
+    "venue": "Transportation Research Part C: Emerging Technologies",
+    "cited_by": 190,
+    "abstract": "",
+    "authors": [
+     "Guillem Boquet",
+     "Antoni Morell",
+     "Javier Serrano",
+     "José López Vicario"
+    ],
+    "url": "https://doi.org/10.1016/j.trc.2020.102622"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4221158158",
+    "doi": "https://doi.org/10.48550/arxiv.2201.10836",
+    "title": "PARS: Pseudo-Label Aware Robust Sample Selection for Learning with Noisy Labels",
+    "year": 2022,
+    "venue": "arXiv",
+    "cited_by": 16,
+    "abstract": "Acquiring accurate labels on large-scale datasets is both time consuming and expensive. To reduce the dependency of deep learning models on learning from clean labeled data, several recent research efforts are focused on learning with noisy labels. These methods typically fall into three design categories to learn a noise robust model: sample selection approaches, noise robust loss functions, or label correction methods. In this paper, we propose PARS: Pseudo-Label Aware Robust Sample Selection, a hybrid approach that combines the best from all three worlds in a joint-training framework to achieve robustness to noisy labels. Specifically, PARS exploits all training samples using both the raw/noisy labels and estimated/refurbished pseudo-labels via self-training, divides samples into an ambiguous and a noisy subset via loss analysis, and designs label-dependent noise-aware loss functions for both sets of filtered labels. Results show that PARS significantly outperforms the state of the art on extensive studies on the noisy CIFAR-10 and CIFAR-100 datasets, particularly on challenging high-noise and low-resource settings. In particular, PARS achieved an absolute 12% improvement in test accuracy on the CIFAR-100 dataset with 90% symmetric label noise, and an absolute 27% improvement in test accuracy when only 1/5 of the noisy labels are available during training as an additional restriction. On a real-world noisy dataset, Clothing1M, PARS achieves competitive results to the state of the art.",
+    "authors": [
+     "Arushi Goel",
+     "Yunlong Jiao",
+     "Jordan Massiah"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2201.10836"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4390618169",
+    "doi": "https://doi.org/10.1007/s10994-023-06478-8",
+    "title": "No regret sample selection with noisy labels",
+    "year": 2024,
+    "venue": "Machine Learning",
+    "cited_by": 9,
+    "abstract": "",
+    "authors": [
+     "Heon Song",
+     "Nariaki Mitsuo",
+     "Seiichi Uchida",
+     "Daiki Suehiro"
+    ],
+    "url": "https://doi.org/10.1007/s10994-023-06478-8"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7160120166",
+    "doi": "https://doi.org/10.65521/intjournalrecadvengtech.v14i1.181",
+    "title": "IntegriScan: A Graph-Aided Model for Detecting Corrupted and Anomalous Data Patterns",
+    "year": 2025,
+    "venue": "International Journal Of Recent Advances in Engineering & Technology",
+    "cited_by": 3,
+    "abstract": "In today's data-driven environments, ensuring data integrity is critical for accurate decision-making. Data corruption—caused by system errors, transmission faults, or malicious attacks—can lead to misleading analytical results. Existing machine learning models like Local Outlier Factor (LOF), Isolation Forest, and One-Class SVM offer partial solutions but often lack the precision required in complex datasets. This paper introduces a novel algorithm, PAACDA (Proximity-based Adamic-Adar Corruption Detection Algorithm), that leverages graph-based Adamic-Adar similarity to identify outlier and corrupted values. The algorithm uses local proximity measurements to determine abnormal data points by comparing feature similarity scores and thresholds derived from mean-based scaling. Additionally, we propose a hybrid model—Hybrid PAACDA—that extracts features from PAACDA and trains a Random Forest classifier to predict corrupted data in future datasets. The system is implemented using a Django-based web interface, providing modules for training and evaluation across multiple algorithms. Experimental results show that PAACDA outperforms traditional methods, achieving 94% accuracy, while the Hybrid PAACDA extension delivers 100% accuracy, confirming its effectiveness in real-time corruption detection.",
+    "authors": [
+     "M. Asha Aruna Sheela",
+     "Mailavarapu Tejaswi",
+     "Nallani Bhanu Prakash",
+     "Manam Dhana Sri Tulasi",
+     "Kongara Anitha"
+    ],
+    "url": "https://doi.org/10.65521/intjournalrecadvengtech.v14i1.181"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3173733742",
+    "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 48,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng‐Ann Heng"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4417095212",
+    "doi": "https://doi.org/10.48550/arxiv.2505.13377",
+    "title": "Score Distillation Beyond Acceleration: Generative Modeling from Corrupted Data",
+    "year": 2026,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 6,
+    "abstract": "Learning generative models directly from corrupted observations is a long standing challenge across natural and scientific domains. We introduce Restoration Score Distillation (RSD), a unified framework for learning high fidelity, one step generative models using only degraded data and the mapping $A$ may be the identity or a non invertible corruption operator (e.g., blur, masking, subsampling, Fourier acquisition). RSD first pretrains a corruption aware diffusion teacher on the observed measurements, then distills it into an efficient one step generator whose samples are statistically closer to the clean distribution p_X. The framework subsumes identity corruption (denoising task) as a special case of our general formulation. Empirically, RSD consistently reduces Frechet Inception Distance (FID) relative to corruption aware diffusion teachers across noisy generation (CIFAR 10, FFHQ, CelebA HQ, AFHQ v2), image restoration (Gaussian deblurring, random inpainting, super resolution, and mixtures with additive noise), and multi coil MRI without access to any clean images. The distilled generator inherits one step sampling efficiency, yielding up to 30x speedups over multi step diffusion while surpassing the teachers after substantially fewer training iterations. These results establish score distillation as a practical tool for generative modeling from corrupted data, not merely for acceleration. We provide theoretical support for the use of distillation in enhancing generation quality in the Appendix.",
+    "authors": [
+     "Yasi Zhang",
+     "Tianyu Chen",
+     "Zhendong Wang",
+     "Ying Nian Wu",
+     "Mingyuan Zhou",
+     "Oscar Leong"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2505.13377"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2913520548",
+   "doi": "https://doi.org/10.48550/arxiv.1901.09314",
+   "title": "On Symmetric Losses for Learning from Corrupted Labels",
+   "year": 2019,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 131,
+   "abstract": "This paper aims to provide a better understanding of a symmetric loss. First, we emphasize that using a symmetric loss is advantageous in the balanced error rate (BER) minimization and area under the receiver operating characteristic curve (AUC) maximization from corrupted labels. Second, we prove general theoretical properties of symmetric losses, including a classification-calibration condition, excess risk bound, conditional risk minimizer, and AUC-consistency condition. Third, since all nonnegative symmetric losses are non-convex, we propose a convex barrier hinge loss that benefits significantly from the symmetric condition, although it is not symmetric everywhere. Finally, we conduct experiments to validate the relevance of the symmetric condition.",
+   "authors": [
+    "Nontawat Charoenphakdee",
+    "Jongyeong Lee",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1901.09314"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4405833985",
+   "doi": "https://doi.org/10.1007/s11263-024-02324-z",
+   "title": "Combating Label Noise with a General Surrogate Model for Sample Selection",
+   "year": 2024,
+   "venue": "International Journal of Computer Vision",
+   "cited_by": 13,
+   "abstract": "",
+   "authors": [
+    "Chao Liang",
+    "Linchao Zhu",
+    "Humphrey Shi",
+    "Yi Yang"
+   ],
+   "url": "https://doi.org/10.1007/s11263-024-02324-z"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3179042185",
+   "doi": "https://doi.org/10.48550/arxiv.2107.02347",
+   "title": "An Ensemble Noise-Robust K-fold Cross-Validation Selection Method for Noisy Labels",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 7,
+   "abstract": "We consider the problem of training robust and accurate deep neural networks (DNNs) when subject to various proportions of noisy labels. Large-scale datasets tend to contain mislabeled samples that can be memorized by DNNs, impeding the performance. With appropriate handling, this degradation can be alleviated. There are two problems to consider: how to distinguish clean samples and how to deal with noisy samples. In this paper, we present Ensemble Noise-robust K-fold Cross-Validation Selection (E-NKCVS) to effectively select clean samples from noisy data, solving the first problem. For the second problem, we create a new pseudo label for any sample determined to have an uncertain or likely corrupt label. E-NKCVS obtains multiple predicted labels for each sample and the entropy of these labels is used to tune the weight given to the pseudo label and the given label. Theoretical analysis and extensive verification of the algorithms in the noisy label setting are provided. We evaluate our approach on various image and text classification tasks where the labels have been manually corrupted with different noise ratios. Additionally, two large real-world noisy datasets are also used, Clothing-1M and WebVision. E-NKCVS is empirically shown to be highly tolerant to considerable proportions of label noise and has a consistent improvement over state-of-the-art methods. Especially on more difficult datasets with higher noise ratios, we can achieve a significant improvement over the second-best model. Moreover, our proposed approach can easily be integrated into existing DNN methods to improve their robustness against label noise.",
+   "authors": [
+    "Yong Jiang Wen",
+    "Marcus Kalander",
+    "Chanfei Su",
+    "Lujia Pan"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2107.02347"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2561469204",
+   "doi": "https://doi.org/10.1609/aaai.v30i1.10152",
+   "title": "Learning with Marginalized Corrupted Features and Labels Together",
+   "year": 2016,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 10,
+   "abstract": "Tagging has become increasingly important in many real-world applications noticeably including web applications, such as web blogs and resource sharing systems. Despite this importance, tagging methods often face difficult challenges such as limited training samples and incomplete labels, which usually lead to degenerated performance on tag prediction. To improve the generalization performance, in this paper, we propose Regularized Marginalized Cross-View learning (RMCV) by jointly modeling on attribute noise and label noise. In more details, the proposed model constructs infinite training examples with attribute noises from known exponential-family distributions and exploits label noise via marginalized denoising autoencoder. Therefore, the model benefits from its robustness and alleviates the problem of tag sparsity. While RMCV is a general method for learning tagging, in the evaluations we focus on the specific application of multi-label text tagging. Extensive evaluations on three benchmark data sets demonstrate that RMCV outstands with a superior performance in comparison with state-of-the-art methods.",
+   "authors": [
+    "Yingming Li",
+    "Ming Yang",
+    "Zenglin Xu",
+    "Zhongfei Mark Zhang"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v30i1.10152"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4414842884",
+   "doi": "https://doi.org/10.1007/s40304-025-00473-2",
+   "title": "Robust Transfer Regression with Corrupted Labels",
+   "year": 2026,
+   "venue": "Communications in Mathematics and Statistics",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Sheng Pan"
+   ],
+   "url": "https://doi.org/10.1007/s40304-025-00473-2"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4416242635",
+   "doi": "https://doi.org/10.48550/arxiv.2508.07713",
+   "title": "Detecting Mislabeled and Corrupted Data via Pointwise Mutual Information",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Deep neural networks can memorize corrupted labels, making data quality critical for model performance, yet real-world datasets are frequently compromised by both label noise and input noise. This paper proposes a mutual information-based framework for data selection under hybrid noise scenarios that quantifies statistical dependencies between inputs and labels. We compute each sample's pointwise contribution to the overall mutual information and find that lower contributions indicate noisy or mislabeled instances. Empirical validation on MNIST with different synthetic noise settings demonstrates that the method effectively filters low-quality samples. Under label corruption, training on high-MI samples improves classification accuracy by up to 15\\% compared to random sampling. Furthermore, the method exhibits robustness to benign input modifications, preserving semantically valid data while filtering truly corrupted samples.",
+   "authors": [
+    "Jinghan Yang",
+    "Jiayu Weng"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2508.07713"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4415795465",
+   "doi": "https://doi.org/10.52202/079017-3754",
+   "title": "Large Language Model Unlearning via Embedding-Corrupted Prompts",
+   "year": 2024,
+   "venue": "neural information processing systems",
+   "cited_by": 180,
+   "abstract": "Large language models (LLMs) have advanced to encompass extensive knowledge across diverse domains. Yet controlling what a large language model should not know is important for ensuring alignment and thus safe use. However, accurately and efficiently unlearning knowledge from an LLM remains challenging due to the potential collateral damage caused by the fuzzy boundary between retention and forgetting, and the large computational requirements for optimization across state-of-the-art models with hundreds of billions of parameters. In this work, we present \\textbf{Embedding-COrrupted (ECO) Prompts}, a lightweight unlearning framework for large language models to address both the challenges of knowledge entanglement and unlearning efficiency. Instead of relying on the LLM itself to unlearn, we enforce an unlearned state during inference by employing a prompt classifier to identify and safeguard prompts to forget. We learn corruptions added to prompt embeddings via zeroth order optimization toward the unlearning objective offline and corrupt prompts flagged by the classifier during inference. We find that these embedding-corrupted prompts not only lead to desirable outputs that satisfy the unlearning objective but also closely approximate the output from a model that has never been trained on the data intended for forgetting. Through extensive experiments on unlearning, we demonstrate the superiority of our method in achieving promising unlearning at \\textit{nearly zero side effects} in general domains and domains closely related to the unlearned ones. Additionally, we highlight the scalability of our method to 100 LLMs, ranging from 0.5B to 236B parameters, incurring no additional cost as the number of parameters increases. We have made our code publicly available at \\url{https://github.com/chrisliu298/llm-unlearn-eco}.",
+   "authors": [
+    "Chris Liu",
+    "Yaxuan Wang",
+    "Jeffrey Flanigan",
+    "Yang Liu"
+   ],
+   "url": "https://doi.org/10.52202/079017-3754"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7164356115",
+   "doi": "https://doi.org/10.1016/j.neunet.2026.110007",
+   "title": "Noise-aware framework for correcting corrupted labels",
+   "year": 2026,
+   "venue": "Neural Networks",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Ha-Linh Nguyen",
+    "Hong-Anh Nguyen",
+    "Minh-Duc La",
+    "Phong Lam",
+    "Thu-Trang Nguyen",
+    "Son Nguyen",
+    "Hieu Dinh Vo"
+   ],
+   "url": "https://doi.org/10.1016/j.neunet.2026.110007"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4255295282",
+   "doi": "https://doi.org/10.1023/a:1007344726582",
+   "title": "An Experimental and Theoretical Comparison of Model Selection Methods",
+   "year": 1997,
+   "venue": "Machine Learning",
+   "cited_by": 125,
+   "abstract": "",
+   "authors": [
+    "Michael J. Kearns",
+    "Yishay Mansour",
+    "Andrew Y. Ng",
+    "Dana Ron"
+   ],
+   "url": "https://doi.org/10.1023/a:1007344726582"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3168393738",
+   "doi": "https://doi.org/10.48550/arxiv.2106.00445",
+   "title": "Sample Selection with Uncertainty of Losses for Learning with Noisy Labels",
+   "year": 2022,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 180,
+   "abstract": "In learning with noisy labels, the sample selection approach is very popular, which regards small-loss data as correctly labeled during training. However, losses are generated on-the-fly based on the model being trained with noisy labels, and thus large-loss data are likely but not certainly to be incorrect. There are actually two possibilities of a large-loss data point: (a) it is mislabeled, and then its loss decreases slower than other data, since deep neural networks \"learn patterns first\"; (b) it belongs to an underrepresented group of data and has not been selected yet. In this paper, we incorporate the uncertainty of losses by adopting interval estimation instead of point estimation of losses, where lower bounds of the confidence intervals of losses derived from distribution-free concentration inequalities, but not losses themselves, are used for sample selection. In this way, we also give large-loss but less selected data a try; then, we can better distinguish between the cases (a) and (b) by seeing if the losses effectively decrease with the uncertainty after the try. As a result, we can better explore underrepresented data that are correctly labeled but seem to be mislabeled at first glance. Experiments demonstrate that the proposed method is superior to baselines and robust to a broad range of label noise types.",
+   "authors": [
+    "Xiaobo Xia",
+    "Tongliang Liu",
+    "Bo Han",
+    "Mingming Gong",
+    "Jun Yu",
+    "Niu, Gang",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2106.00445"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4416095701",
+   "doi": "https://doi.org/10.48550/arxiv.2505.04733",
+   "title": "Conformal Prediction with Corrupted Labels: Uncertain Imputation and Robust Re-weighting",
+   "year": 2026,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 9,
+   "abstract": "We introduce a framework for robust uncertainty quantification in situations where labeled training data are corrupted, through noisy or missing labels. We build on conformal prediction, a statistical tool for generating prediction sets that cover the test label with a pre-specified probability. The validity of conformal prediction, however, holds under the i.i.d assumption, which does not hold in our setting due to the corruptions in the data. To account for this distribution shift, the privileged conformal prediction (PCP) method proposed leveraging privileged information (PI)—additional features available only during training—to re-weight the data distribution, yielding valid prediction sets under the assumption that the weights are accurate. In this work, we analyze the robustness of PCP to inaccuracies in the weights. Our analysis indicates that PCP can still yield valid uncertainty estimates even when the weights are poorly estimated. Furthermore, we introduce uncertain imputation (UI), a new conformal method that does not rely on weight estimation. Instead, we impute corrupted labels in a way that preserves their uncertainty. Our approach is supported by theoretical guarantees and validated empirically on both synthetic and real benchmarks. Finally, we show that these techniques can be integrated into a triply robust framework, ensuring statistically valid predictions as long as at least one underlying method is valid.",
+   "authors": [
+    "Shai Feldman",
+    "Stephen Bates",
+    "Yaniv Romano"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2505.04733"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2005201432",
+   "doi": "https://doi.org/10.1145/225298.225301",
+   "title": "An experimental and theoretical comparison of model selection methods",
+   "year": 1995,
+   "venue": "Conference on Learning Theory",
+   "cited_by": 79,
+   "abstract": "In the model selection problem... The goal of this paper is to provide such a comparison, and more importantly, to describe the general conclusions to which it has led. Relying on evidence that is approximately equally divided between controlled experimental results and related formal analysis, we compare three well-known model selection algorithms and attempt to identify their relative and absolute strengths and weaknesses, and we provide some general methods for analyzing the behavior and performance of model selection algorithms. Our hope is that these results will help the informed practitioner make an educated choice of model selection algorithm (perhaps based in part on some known properties of the model selection problem confronting them). The summary of the paper follows. In Section 2, we provide a formalization of the model selection problem. In this formalization, we isolate the problem of choosing the appropriate complexity...",
+   "authors": [
+    "Michael J. Kearns",
+    "Yishay Mansour",
+    "Andrew Y. Ng",
+    "Dana Ron"
+   ],
+   "url": "https://doi.org/10.1145/225298.225301"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7211873012",
+   "doi": "https://doi.org/10.2139/ssrn.7429762",
+   "title": "When Is a Corrupted Calibration Label Detectable?A Model-Relative Detectability Floor for Few-Shot Gaze Personalization",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Wattanapong Kurdthongmee",
+    "Thimaporn Phetkaew",
+    "Korakot Suwannarat",
+    "Karanrat Thammarak"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7429762"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7126073078",
+   "doi": "https://doi.org/10.3390/info17020125",
+   "title": "Complexity-Driven Adversarial Validation for Corrupted Medical Imaging Data",
+   "year": 2026,
+   "venue": "Information",
+   "cited_by": 0,
+   "abstract": "Distribution shifts commonly arise in real-world machine learning scenarios in which the fundamental assumption that training and test data are drawn from independent and identically distributed samples is violated. In the case of medical data, such distribution shifts often occur during data acquisition and pose a significant challenge to the robustness and reliability of artificial intelligence systems in clinical practice. Additionally, quantifying these shifts without training a model remains a key open problem. This paper proposes a comprehensive methodological framework for evaluating the impact of such shifts on medical image datasets under artificial transformations that simulate acquisition variations, leveraging the Cumulative Spectral Gradient (CSG) score as a measure of multiclass classification complexity induced by distributional changes. Building on prior work, the proposed approach is meaningfully extended to twelve 2D medical imaging benchmarks from the MedMNIST collection, covering both binary and multiclass tasks, as well as grayscale and RGB modalities. We evaluate the metric analyzing its robustness to clinically inspired distribution shifts that are systematically simulated through motion blur, additive noise, brightness and contrast variation, and sharpness variation, each applied at three severity levels. This results in a large-scale benchmark that enables a detailed analysis of how dataset characteristics, transformation types, and distortion severity influence distribution shifts. Thus, the findings show that while the metric remains generally stable under noise and focus distortions, it is highly sensitive to variations in brightness and contrast. On the other hand, the proposed methodology is compared against Cleanlab’s widely used Non-IID score on the RetinaMNIST dataset using a pre-trained ResNet-50 model, including both class-wise analysis and correlation assessment between metrics. Finally, interpretability is incorporated through class activation map analysis on BloodMNIST and its corrupted variants to support and contextualize the quantitative findings.",
+   "authors": [
+    "Diego Renza",
+    "Jorge Brieva",
+    "Ernesto Moya-Albor"
+   ],
+   "url": "https://doi.org/10.3390/info17020125"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2896803982",
+   "doi": "https://doi.org/10.48550/arxiv.1810.04327",
+   "title": "Complementary-Label Learning for Arbitrary Losses and Models",
+   "year": 2019,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 108,
+   "abstract": "In contrast to the standard classification paradigm where the true class is given to each training pattern, complementary-label learning only uses training patterns each equipped with a complementary label, which only specifies one of the classes that the pattern does not belong to. The goal of this paper is to derive a novel framework of complementary-label learning with an unbiased estimator of the classification risk, for arbitrary losses and models---all existing methods have failed to achieve this goal. Not only is this beneficial for the learning stage, it also makes model/hyper-parameter selection (through cross-validation) possible without the need of any ordinarily labeled validation data, while using any linear/non-linear models or convex/non-convex loss functions. We further improve the risk estimator by a non-negative correction and gradient ascent trick, and demonstrate its superiority through experiments.",
+   "authors": [
+    "Ishida, Takashi",
+    "Niu, Gang",
+    "Aditya Krishna Menon",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1810.04327"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4312601326",
+   "doi": "https://doi.org/10.1109/cvpr52688.2022.00945",
+   "title": "UNICON: Combating Label Noise Through Uniform Selection and Contrastive Learning",
+   "year": 2022,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 315,
+   "abstract": "Supervised deep learning methods require a large repository of annotated data; hence, label noise is inevitable. Training with such noisy data negatively impacts the generalization performance of deep neural networks. To combat label noise, recent state-of-the-art methods employ some sort of sample selection mechanism to select a possibly clean subset of data. Next, an off-the-shelf semi-supervised learning method is used for training where rejected samples are treated as unlabeled data. Our comprehensive analysis shows that current selection methods disproportionately select samples from easy (fast learnable) classes while rejecting those from relatively harder ones. This creates class imbalance in the selected clean set and in turn, deteriorates performance under high label noise. In this work, we propose UNICON, a simple yet effective sample selection method which is robust to high label noise. To address the disproportionate selection of easy and hard samples, we introduce a Jensen-Shannon divergence based uniform selection mechanism which does not require any probabilistic modeling and hyperparameter tuning. We complement our selection method with contrastive learning to further combat the memorization of noisy labels. Extensive experimentation on multiple benchmark datasets demonstrates the effectiveness of UNICON; we obtain an 11.4% improvement over the current state-of-the-art on CIFAR100 dataset with a 90% noise rate. Our code is publicly available.11https://github.com/nazmul-karim170/UNICON-Noisy-Label",
+   "authors": [
+    "Nazmul Karim",
+    "Mamshad Nayeem Rizve",
+    "Nazanin Rahnavard",
+    "Ajmal Saeed Mian",
+    "Mubarak A. Shah"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52688.2022.00945"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2950914274",
+   "doi": "https://doi.org/10.1098/rsif.2018.0600",
+   "title": "Mechanistic description of spatial processes using integrative modelling of noise-corrupted imaging data",
+   "year": 2018,
+   "venue": "Journal of The Royal Society Interface",
+   "cited_by": 1,
+   "abstract": "Spatial patterns are ubiquitous on the subcellular, cellular and tissue level, and can be studied using imaging techniques such as light and fluorescence microscopy. Imaging data provide quantitative information about biological systems; however, mechanisms causing spatial patterning often remain elusive. In recent years, spatio-temporal mathematical modelling has helped to overcome this problem. Yet, outliers and structured noise limit modelling of whole imaging data, and models often consider spatial summary statistics. Here, we introduce an integrated data-driven modelling approach that can cope with measurement artefacts and whole imaging data. Our approach combines mechanistic models of the biological processes with robust statistical models of the measurement process. The parameters of the integrated model are calibrated using a maximum-likelihood approach. We used this integrated modelling approach to study in vivo gradients of the chemokine (C-C motif) ligand 21 (CCL21). CCL21 gradients guide dendritic cells and are important in the adaptive immune response. Using artificial data, we verified that the integrated modelling approach provides reliable parameter estimates in the presence of measurement noise and that bias and variance of these estimates are reduced compared to conventional approaches. The application to experimental data allowed the parametrization and subsequent refinement of the model using additional mechanisms. Among other results, model-based hypothesis testing predicted lymphatic vessel-dependent concentration of heparan sulfate, the binding partner of CCL21. The selected model provided an accurate description of the experimental data and was partially validated using published data. Our findings demonstrate that integrated statistical modelling of whole imaging data is computationally feasible and can provide novel biological insights.",
+   "authors": [
+    "Sabrina Hroß",
+    "Fabian Joachim Theis",
+    "Michael Sixt",
+    "Jan Hasenauer"
+   ],
+   "url": "https://doi.org/10.1098/rsif.2018.0600"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2950593994",
+   "doi": "https://doi.org/10.1098/rspa.2018.0534",
+   "title": "Model selection for hybrid dynamical systems via sparse regression",
+   "year": 2019,
+   "venue": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
+   "cited_by": 142,
+   "abstract": "Hybrid systems are traditionally difficult to identify and analyse using classical dynamical systems theory. Moreover, recently developed model identification methodologies largely focus on identifying a single set of governing equations solely from measurement data. In this article, we develop a new methodology, Hybrid-Sparse Identification of Nonlinear Dynamics, which identifies separate nonlinear dynamical regimes, employs information theory to manage uncertainty and characterizes switching behaviour. Specifically, we use the nonlinear geometry of data collected from a complex system to construct a set of coordinates based on measurement data and augmented variables. Clustering the data in these measurement-based coordinates enables the identification of nonlinear hybrid systems. This methodology broadly empowers nonlinear system identification without constraining the data locally in time and has direct connections to hybrid systems theory. We demonstrate the success of this method on numerical examples including a mass-spring hopping model and an infectious disease model. Characterizing complex systems that switch between dynamic behaviours is integral to overcoming modern challenges such as eradication of infectious diseases, the design of efficient legged robots and the protection of cyber infrastructures.",
+   "authors": [
+    "Niall M. Mangan",
+    "Travis Askham",
+    "Steven L. Brunton",
+    "J. N. Kutz",
+    "Joshua L. Proctor"
+   ],
+   "url": "https://doi.org/10.1098/rspa.2018.0534"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2093510665",
+   "doi": "https://doi.org/10.3389/fncom.2013.00185",
+   "title": "Model selection for the extraction of movement primitives",
+   "year": 2013,
+   "venue": "Frontiers in Computational Neuroscience",
+   "cited_by": 24,
+   "abstract": "A wide range of blind source separation methods have been used in motor control research for the extraction of movement primitives from EMG and kinematic data. Popular examples are principal component analysis (PCA), independent component analysis (ICA), anechoic demixing, and the time-varying synergy model (d'Avella and Tresch, 2002). However, choosing the parameters of these models, or indeed choosing the type of model, is often done in a heuristic fashion, driven by result expectations as much as by the data. We propose an objective criterion which allows to select the model type, number of primitives and the temporal smoothness prior. Our approach is based on a Laplace approximation to the posterior distribution of the parameters of a given blind source separation model, re-formulated as a Bayesian generative model. We first validate our criterion on ground truth data, showing that it performs at least as good as traditional model selection criteria [Bayesian information criterion, BIC (Schwarz, 1978) and the Akaike Information Criterion (AIC) (Akaike, 1974)]. Then, we analyze human gait data, finding that an anechoic mixture model with a temporal smoothness constraint on the sources can best account for the data.",
+   "authors": [
+    "Dominik Endres",
+    "Enrico Chiovetto",
+    "Martin A. Giese"
+   ],
+   "url": "https://doi.org/10.3389/fncom.2013.00185"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7133188569",
+   "doi": "https://doi.org/10.52202/075280-1437",
+   "title": "LOVM: Language-Only Vision Model Selection",
+   "year": 2023,
+   "venue": "neural information processing systems",
+   "cited_by": 31,
+   "abstract": "Pre-trained multi-modal vision-language models (VLMs) are becoming increasingly popular due to their exceptional performance on downstream vision applications, particularly in the few- and zero-shot settings. However, selecting the best-performing VLM for some downstream applications is non-trivial, as it is dataset and task-dependent. Meanwhile, the exhaustive evaluation of all available VLMs on a novel application is not only time and computationally demanding but also necessitates the collection of a labeled dataset for evaluation. As the number of open-source VLM variants increases, there is a need for an efficient model selection strategy that does not require access to a curated evaluation dataset. This paper proposes a novel task and benchmark for efficiently evaluating VLMs' zero-shot performance on downstream applications without access to the downstream task dataset. Specifically, we introduce a new task LOVM: Language-Only Vision Model Selection, where methods are expected to perform both model selection and performance prediction based solely on a text description of the desired downstream application. We then introduced an extensive LOVM benchmark consisting of ground-truth evaluations of 35 pre-trained VLMs and 23 datasets, where methods are expected to rank the pre-trained VLMs and predict their zero-shot performance.",
+   "authors": [
+    "Orr Zohar",
+    "Shih-Cheng Huang",
+    "Kuan-Chieh Jackson Wang",
+    "Serena Y. Yeung"
+   ],
+   "url": "https://doi.org/10.52202/075280-1437"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4392904447",
+   "doi": "https://doi.org/10.1109/icassp48485.2024.10447639",
+   "title": "FFT-Based Selection and Optimization of Statistics for Robust Recognition of Severely Corrupted Images",
+   "year": 2024,
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "cited_by": 3,
+   "abstract": "Improving model robustness in case of corrupted images is among the key challenges to enable robust vision systems on smart devices, such as robotic agents. Particularly, robust test-time performance is imperative for most of the applications. This paper presents a novel approach to improve robustness of any classification model, especially on severely corrupted images. Our method (FROST) employs high-frequency features to detect input image corruption type, and select layer-wise feature normalization statistics. FROST provides the state-of-the-art results for different models and datasets, outperforming competitors on ImageNet-C by up to 37.1% relative gain, improving baseline of 40.9% mCE on severe corruptions.",
+   "authors": [
+    "Elena Camuffo",
+    "Umberto Michieli",
+    "Jijoong Moon",
+    "Daehyun Kim",
+    "Mete Özay"
+   ],
+   "url": "https://doi.org/10.1109/icassp48485.2024.10447639"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2145876651",
+   "doi": "https://doi.org/10.1016/j.sigpro.2009.07.009",
+   "title": "Fast interscale wavelet denoising of Poisson-corrupted images",
+   "year": 2009,
+   "venue": "Signal Processing",
+   "cited_by": 289,
+   "abstract": "",
+   "authors": [
+    "Florian Luisier",
+    "Cédric Vonesch",
+    "Thierry Blu",
+    "Michael A. Unser"
+   ],
+   "url": "https://doi.org/10.1016/j.sigpro.2009.07.009"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7162330374",
+   "doi": "https://doi.org/10.48550/arxiv.2605.23198",
+   "title": "Label-Efficient Dataset Pruning via Semi-Supervised Pseudo-Labeling",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Dataset pruning reduces the storage and training costs of deep learning by selecting an informative subset from a large dataset. However, most existing pruning methods require fully labeled data, which limits their applicability in realistic settings where unlabeled data are abundant and annotation is costly. Recent label-free pruning methods address this issue, but they rely on features from pretrained models to estimate example difficulty. This dependence can be unreliable when the target dataset differs substantially from the pretraining distribution. We propose SemiPrune, a label-efficient dataset pruning framework, using only a small randomly labeled subset, that uses semi-supervised learning to generate pseudo-labels for unlabeled data, allowing existing supervised pruning methods that require label information to be seamlessly applied to the resulting pseudo-labeled training pool. We then estimate example difficulty from pseudo-label-induced training dynamics and select a coreset. By learning directly from the target dataset, our method better captures the target distribution and provides more reliable signals for difficulty estimation and coreset selection. We validate our approach on domain-specific, image-corrupted, and long-tailed datasets, where it achieves state-of-the-art performance among label-free and label-efficient baselines, while also demonstrating competitive performance on standard benchmarks.",
+   "authors": [
+    "Yeseul Cho",
+    "Bong-Ho Shin",
+    "Changmin Kang",
+    "Chulhee Yun"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2605.23198"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W1560659665",
+   "doi": "https://doi.org/10.1023/a:1013947519741",
+   "title": "Metric-Based Methods for Adaptive Model Selection and Regularization",
+   "year": 2002,
+   "venue": "Machine Learning",
+   "cited_by": 53,
+   "abstract": "",
+   "authors": [
+    "Dale Schuurmans",
+    "Finnegan Southey"
+   ],
+   "url": "https://doi.org/10.1023/a:1013947519741"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2783117537",
+   "doi": "https://doi.org/10.48550/arxiv.1801.03132",
+   "title": "Robust Propensity Score Computation Method based on Machine Learning with Label-corrupted Data",
+   "year": 2018,
+   "venue": "arXiv",
+   "cited_by": 12,
+   "abstract": "In biostatistics, propensity score is a common approach to analyze the imbalance of covariate and process confounding covariates to eliminate differences between groups. While there are an abundant amount of methods to compute propensity score, a common issue of them is the corrupted labels in the dataset. For example, the data collected from the patients could contain samples that are treated mistakenly, and the computing methods could incorporate them as a misleading information. In this paper, we propose a Machine Learning-based method to handle the problem. Specifically, we utilize the fact that the majority of sample should be labeled with the correct instance and design an approach to first cluster the data with spectral clustering and then sample a new dataset with a distribution processed from the clustering results. The propensity score is computed by Xgboost, and a mathematical justification of our method is provided in this paper. The experimental results illustrate that xgboost propensity scores computing with the data processed by our method could outperform the same method with original data, and the advantages of our method increases as we add some artificial corruptions to the dataset. Meanwhile, the implementation of xgboost to compute propensity score for multiple treatments is also a pioneering work in the area.",
+   "authors": [
+    "Chen Wang",
+    "Suzhen Wang",
+    "Fuyan Shi",
+    "Zaixiang Wang"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1801.03132"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3146670357",
+   "doi": "https://doi.org/10.48550/arxiv.2103.14749",
+   "title": "Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 1174,
+   "abstract": "We identify label errors in the test sets of 10 of the most commonly-used computer vision, natural language, and audio datasets, and subsequently study the potential for these label errors to affect benchmark results. Errors in test sets are numerous and widespread: we estimate an average of at least 3.3% errors across the 10 datasets, where for example label errors comprise at least 6% of the ImageNet validation set. Putative label errors are identified using confident learning algorithms and then human-validated via crowdsourcing (51% of the algorithmically-flagged candidates are indeed erroneously labeled, on average across the datasets). Traditionally, machine learning practitioners choose which model to deploy based on test accuracy - our findings advise caution here, proposing that judging models over correctly labeled test sets may be more useful, especially for noisy real-world datasets. Surprisingly, we find that lower capacity models may be practically more useful than higher capacity models in real-world datasets with high proportions of erroneously labeled data. For example, on ImageNet with corrected labels: ResNet-18 outperforms ResNet-50 if the prevalence of originally mislabeled test examples increases by just 6%. On CIFAR-10 with corrected labels: VGG-11 outperforms VGG-19 if the prevalence of originally mislabeled test examples increases by just 5%. Test set errors across the 10 datasets can be viewed at https://labelerrors.com and all label errors can be reproduced by https://github.com/cleanlab/label-errors.",
+   "authors": [
+    "Curtis G. Northcutt",
+    "Anish Athalye",
+    "Jonas Weylin Mueller"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2103.14749"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7110062505",
+   "doi": "https://doi.org/10.1145/3757377.3763817",
+   "title": "StableMotion: Training Motion Cleanup Models with Unpaired Corrupted Data",
+   "year": 2025,
+   "venue": "SIGGRAPH Asia Conference Papers",
+   "cited_by": 13,
+   "abstract": "Motion capture (mocap) data often exhibits visually jarring artifacts due to inaccurate sensors and post-processing. Cleaning this corrupted data can require substantial manual effort from human experts, which can be a costly and time-consuming process. Previous data-driven motion cleanup methods offer the promise of automating this cleanup process, but often require in-domain paired corrupted-to-clean training data. Constructing such paired datasets requires access to high-quality, relatively artifact-free motion clips, which often necessitates laborious manual cleanup. In this work, we present StableMotion, a simple yet effective method for training motion cleanup models directly from unpaired corrupted datasets that need cleanup. The core component of our method is the introduction of motion quality indicators, which can be easily annotated— through manual labeling or heuristic algorithms—and enable training of quality-aware motion generation models on raw motion data with mixed quality. At test time, the model can be prompted to generate high-quality motions using the quality indicators. Our method can be implemented through a simple diffusion-based framework, leading to a unified motion generate-discriminate model, which can be used to both identify and fix corrupted frames. We demonstrate that our proposed method is effective for training motion cleanup models on raw mocap data in production scenarios by applying StableMotion to SoccerMocap, a 245-hour soccer mocap dataset containing real-world motion artifacts. The trained model effectively corrects a wide range of motion artifacts, reducing motion pops and frozen frames by 68% and 81%, respectively. On our benchmark dataset, we further show that cleanup models trained with our method on unpaired corrupted data outperform state-of-the-art methods trained on clean or paired data, while also achieving comparable performance in preserving the content of the original motion clips.",
+   "authors": [
+    "Yuxuan Mu",
+    "Hung Yu Ling",
+    "Yi Shi",
+    "Ismael Baira Ojeda",
+    "Pengcheng Xi",
+    "Chang Shu",
+    "Fabio Zinno",
+    "Xue Bin Peng"
+   ],
+   "url": "https://doi.org/10.1145/3757377.3763817"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2950220059",
+   "doi": "https://doi.org/10.1145/3292500.3330909",
+   "title": "OBOE: Collaborative Filtering for AutoML Model Selection",
+   "year": 2019,
+   "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+   "cited_by": 172,
+   "abstract": "Algorithm selection and hyperparameter tuning remain two of the most challenging tasks in machine learning. Automated machine learning (AutoML) seeks to automate these tasks to enable widespread use of machine learning by non-experts. This paper introduces OBOE, a collaborative filtering method for time-constrained model selection and hyperparameter tuning. OBOE forms a matrix of the cross-validated errors of a large number of supervised learning models (algorithms together with hyperparameters) on a large number of datasets, and fits a low rank model to learn the low-dimensional feature vectors for the models and datasets that best predict the cross-validated errors. To find promising models for a new dataset, OBOE runs a set of fast but informative algorithms on the new dataset and uses their cross-validated errors to infer the feature vector for the new dataset. OBOE can find good models under constraints on the number of models fit or the total time budget. To this end, this paper develops a new heuristic for active learning in time-constrained matrix completion based on optimal experiment design. Our experiments demonstrate that OBOE delivers state-of-the-art performance faster than competing approaches on a test bed of supervised learning problems. Moreover, the success of the bilinear model used by OBOE suggests that AutoML may be simpler than was previously understood.",
+   "authors": [
+    "Chengrun Yang",
+    "Yuji Akimoto",
+    "Dae Won Kim",
+    "Madeleine R Udell"
+   ],
+   "url": "https://doi.org/10.1145/3292500.3330909"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W1504988876",
+   "doi": "https://doi.org/10.48550/arxiv.1402.7001",
+   "title": "Marginalizing Corrupted Features",
+   "year": 2014,
+   "venue": "arXiv",
+   "cited_by": 7,
+   "abstract": "The goal of machine learning is to develop predictors that generalize well to test data. Ideally, this is achieved by training on an almost infinitely large training data set that captures all variations in the data distribution. In practical learning settings, however, we do not have infinite data and our predictors may overfit. Overfitting may be combatted, for example, by adding a regularizer to the training objective or by defining a prior over the model parameters and performing Bayesian inference. In this paper, we propose a third, alternative approach to combat overfitting: we extend the training set with infinitely many artificial training examples that are obtained by corrupting the original training data. We show that this approach is practical and efficient for a range of predictors and corruption models. Our approach, called marginalized corrupted features (MCF), trains robust predictors by minimizing the expected value of the loss function under the corruption model. We show empirically on a variety of data sets that MCF classifiers can be trained efficiently, may generalize substantially better to test data, and are also more robust to feature deletion at test time.",
+   "authors": [
+    "Laurens J. P. van der Maaten",
+    "Minmin Chen",
+    "Stephen Tyree",
+    "Kilian Q. Weinberger"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1402.7001"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3169490769",
+   "doi": "https://doi.org/10.48550/arxiv.2106.07473",
+   "title": "Time Series Anomaly Detection with label-free Model Selection",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 5,
+   "abstract": "Anomaly detection for time-series data becomes an essential task for many data-driven applications fueled with an abundance of data and out-of-the-box machine-learning algorithms. In many real-world settings, developing a reliable anomaly model is highly challenging due to insufficient anomaly labels and the prohibitively expensive cost of obtaining anomaly examples. It imposes a significant bottleneck to evaluate model quality for model selection and parameter tuning reliably. As a result, many existing anomaly detection algorithms fail to show their promised performance after deployment. In this paper, we propose LaF-AD, a novel anomaly detection algorithm with label-free model selection for unlabeled times-series data. Our proposed algorithm performs a fully unsupervised ensemble learning across a large number of candidate parametric models. We develop a model variance metric that quantifies the sensitivity of anomaly probability with a bootstrapping method. Then it makes a collective decision for anomaly events by model learners using the model variance. Our algorithm is easily parallelizable, more robust for ill-conditioned and seasonal data, and highly scalable for a large number of anomaly models. We evaluate our algorithm against other state-of-the-art methods on a synthetic domain and a benchmark public data set.",
+   "authors": [
+    "Deokwoo Jung",
+    "Nandini Ramanan",
+    "Mehrnaz Amjadi",
+    "Sankeerth Rao Karingula",
+    "Jake Taylor",
+    "Claudionor N. Coelho"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2106.07473"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7238610480",
+   "doi": null,
+   "title": "Provable Guarantees For Robust Feature Selection in Sparse Linear Models in High-Dimensions",
+   "year": 2026,
+   "venue": "Uncertainty in Artificial Intelligence",
+   "cited_by": 0,
+   "abstract": "We study feature selection (support recovery) in sparse linear models, including linear and logistic regression, under a strong adversarial contamination model where an adversary can arbitrarily corrupt a constant fraction of samples in the high-dimensional regime. Most of the existing methods target one or two aspects of this interesting problem: (1) achieving robustness against \\emph{strong} adversaries, (2) handling adversarial corruption in \\emph{both} features and labels, and (3) performing feature selection in \\emph{high dimensions}. Our approach tackles all three issues simultaneously. We propose a trimmed maximum likelihood estimator with $\\ell_1$-regularization, leading to a non-convex relaxation of an NP-hard combinatorial optimization problem. We prove that any locally optimal solution to this non-convex problem achieves \\emph{near-minimax} optimal statistical rates, up to logarithmic factors. Critically, our method recovers the true support in a computationally efficient manner despite the intractability of the exact formulation. The resulting sample complexity scales only logarithmically with the ambient dimension, making it well-suited for high-dimensional settings. Furthermore, our framework accommodates heavy-tailed noise distributions under mild moment assumptions, requiring only that the fourth moment be bounded. We also validate our theoretical findings empirically.",
+   "authors": [
+    "Deepak Maurya",
+    "Adarsh Barik",
+    "Jean Honorio"
+   ],
+   "url": "https://openalex.org/W7238610480"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2059852442",
+   "doi": "https://doi.org/10.1007/s11063-012-9220-6",
+   "title": "Validation of Nonlinear PCA",
+   "year": 2012,
+   "venue": "Neural Processing Letters",
+   "cited_by": 88,
+   "abstract": "",
+   "authors": [
+    "Matthias Uwe Scholz"
+   ],
+   "url": "https://doi.org/10.1007/s11063-012-9220-6"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4319299742",
+   "doi": "https://doi.org/10.1109/wacv56688.2023.00392",
+   "title": "Adaptive Sample Selection for Robust Learning under Label Noise",
+   "year": 2023,
+   "venue": "IEEE Winter Conference on Applications of Computer Vision",
+   "cited_by": 96,
+   "abstract": "Deep Neural Networks (DNNs) have been shown to be susceptible to memorization or overfitting in the presence of noisily-labelled data. For the problem of robust learning under such noisy data, several algorithms have been proposed. A prominent class of algorithms rely on sample selection strategies wherein, essentially, a fraction of samples with loss values below a certain threshold are selected for training. These algorithms are sensitive to such thresholds, and it is difficult to fix or learn these thresholds. Often, these algorithms also require information such as label noise rates which are typically unavailable in practice. In this paper, we propose an adaptive sample selection strategy that relies only on batch statistics of a given mini-batch to provide robustness against label noise. The algorithm does not have any additional hyperparameters for sample selection, does not need any information on noise rates and does not need access to separate data with clean labels. We empirically demonstrate the effectiveness of our algorithm on benchmark datasets.1",
+   "authors": [
+    "Deep Patel",
+    "P. Seshadri Sastry"
+   ],
+   "url": "https://doi.org/10.1109/wacv56688.2023.00392"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7241781273",
+   "doi": "https://doi.org/10.1109/cvpr54509.2026.03654",
+   "title": "TANGO: Text-Anchored Guided Optimization for Robust Fine-tuning Vision-Language Models under Label Noise",
+   "year": 2026,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 0,
+   "abstract": "Fine-tuning large-scale Vision-Language Models (VLMs) is crucial for specialized tasks, but their performance is often undermined by the label noise prevalent in real-world datasets. Traditional approaches to learning with noisy labels typically rely on a self-referential loop, using a model's own predictions to correct errors. While recent VLM-specific methods have begun to leverage cross-modal information to aid in noise detection, we explore an alternative direction: using the text modality not just to identify noise, but to establish a source of ground truth that is fully independent of the training data's potentially corrupt labels. To this end, we propose Text-ANchored Guided Optimization (TANGO), a framework centered on \"semantic anchors\"--a set of pure, immutable reference points generated from diverse text descriptions. Building upon these anchors, our approach reframes two key aspects of learning with noisy labels. First, we replace the conventional linear classifier with a parameter-free Text-Anchored Classifier, making predictions a direct, weighted consensus of the clean anchors. Second, we introduce an Anchor-Guided Refinement mechanism that validates each sample's given label against this external ground truth, providing a more robust signal for sample selection and label correction. Extensive experiments demonstrate that this approach achieves competitive and often state-of-the-art performance. Our code will be publicly available.",
+   "authors": [
+    "Tengfei Ma",
+    "Weiran Pan",
+    "Wei Wei"
+   ],
+   "url": "https://doi.org/10.1109/cvpr54509.2026.03654"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2968635615",
+   "doi": null,
+   "title": "Learning Models For Corrupted Multi-Dimensional Data: Fundamental Limits And Algorithms",
+   "year": 2019,
+   "venue": "Human Biology",
+   "cited_by": 0,
+   "abstract": "Developing machine learning models for unstructured multi-dimensional datasets such as datasets with unreliable labels and noisy multi-dimensional signals with or without missing information have becoming a central necessity. We are not always fortunate enough to get noise-free datasets for developing classification and representation models. Though there is a number of techniques available to deal with noisy datasets, these methods do not exploit the multi-dimensional structures of the signals, which could be used to improve the overall classification and representation performance of the model. In this thesis, we develop a Kronecker-structure (K-S) subspace model that exploits the multi-dimensional structure of the signal. First, we study the classification performance of K-S subspace models in two asymptotic regimes when the signal dimensions go to infinity and when the noise power tends to zero. We characterize the misclassification probability in terms of diversity order and we drive an exact expression for the diversity order. We further derive a tighter bound on misclassification probability in terms of pairwise geometry of the subspaces. The proposed scheme is optimal in most of the signal dimension regimes except in one regime where the signal dimension is less than twice the subspace dimension, however, hitting such a signal dimension regime is very rare in practice. We empirically show that the classification performance of K-S subspace models agrees with the diversity order analysis. We also develop an algorithm, Kronecker- Structured Learning of Discriminative Dictionaries (K-SLD2), for fast and compact K-S subspace learning for better classification and representation of multidimensional signals. We show that the K-SLD2 algorithm balances compact signal representation and good classification performance on synthetic and real-world datasets. Next, we develop a scheme to detect whether a given multi-dimensional signal with missing information lies on a given K-S subspace. We find that under some mild incoherence conditions we must observe ��(��1 log ��1) number of rows and ��(��2 log ��2) number of columns in order to detect the K-S subspace. In order to account for unreliable labels in datasets we present Nonlinear, Noise- aware, Quasiclustering (NNAQC), a method for learning deep convolutional networks from datasets corrupted by unknown label noise. We append a nonlinear noise model to a standard convolutional network, which is learned in tandem with the parameters of the network. Further, we train the network using a loss function that encourages the clustering of training images. We argue that the non-linear noise model, while not rigorous as a probabilistic model, results in a more effective denoising operator during backpropagation. We evaluate the performance of NNAQC on artificially injected label noise to MNIST, CIFAR-10, CIFAR-100, and ImageNet datasets and on a large-scale Clothing1M dataset with inherent label noise. We show that on all these datasets, NNAQC provides significantly improved classification performance over the state of the art and is robust to the amount of label noise and the training samples.",
+   "authors": [
+    "Ishan Jindal"
+   ],
+   "url": "https://openalex.org/W2968635615"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7113472631",
+   "doi": null,
+   "title": "Detection of clean samples in noisy labelled datasets via analysis of artificially corrupted samples",
+   "year": 2022,
+   "venue": "Middle East Technical University - AVESIS",
+   "cited_by": 0,
+   "abstract": "Güdümlü derin öğrenme metodlarındaki son gelişmeler görüntü sınıflandırmada büyük başarılar sergilemiştir fakat bu methodlar başarılarını çok miktarda güvenilir etiketli veriye borçludur. Ancak büyük boyutlu veri setleri oluşturmak, kaçınılamaz olarak değişken seviyelerde gürültülü etiketlerle sonuçlanmaktadır ve bu durum, güdümlü derin öğrenme tabanlı sınıflandırıcıların performansını bozmaktadır. Bu tezde, etiket gürültüsüne karşı gürbüz olan, örneklem seçme tabanlı yöntemler kapsamlı deneysel değerlendirmeler sağlanarak analiz edilmiştir. İlk olarak, gürültülü örneklemleri ezberlemenin kötü yanları temel bir methodun sonuçlarına bakılarak incelenmiştir. İkinci olarak, gürültü bilgisinden faydalanan yöntemler için gürültü seviyesini bilmenin önemi analiz edilmiştir. Üçüncü olarak, yakın geçmişte önerilen, yarı güdümlü yapay öğrenme tabanlı ve gürbüz yöntemlerin güdümlü olanlara üstünlüğü kanıtlanmıştır. Ekstradan, yapay bir şekilde kirletilen kontrollü veri setleri, gürültü seviyesinin eğitim performansı üzerindeki etkisini göstermek için kullanılmışltır. Son olarak, örneklemleri temiz ya da gürültülü diye sınıflandırmak için eğitim kayıp değerlerini inceleyen yeni bir yapı önerilmiştir. Temiz örneklem tespiti esnasında aşırı derecede hassas ayarlanmış paremetreleri önlemek amacıyla önerilen yöntem, gürültülü veri setini sanal bir şekilde ekstradan kirletmekte ve bu yeni, sanal gürültülü örneklemleri temiz/gürültülü oylama işlemi esnasında kullanmaktadır. Ekstradan, son zamanlarda önerilen, yarı güdümlü derin öğrenme tabanlı ve etiket gürültüsüne gürbüz yöntemlere benzer bir şekilde, önerdiğimiz yöntem, örneklemlerin temiz-gürültülü sınıflandırmasından sonra yarı güdümlü ve karşılaştırmalı öğrenmeden faydalanmaktadır. Ayrıca, eş eğitim yaklaşımının yarı güdümlü eğitim esnasındaki etkisi incelenmiş ve yararlılığı kanıtlanmıştır.",
+   "authors": [
+    "Botan Yildirim"
+   ],
+   "url": "https://openalex.org/W7113472631"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4416035610",
+   "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.1317",
+   "title": "Corrupted but Not Broken: Understanding and Mitigating the Negative Impacts of Corrupted Data in Visual Instruction Tuning",
+   "year": 2025,
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "cited_by": 10,
+   "abstract": "Visual Instruction Tuning (VIT) aims to enhance Multimodal Large Language Models (MLLMs), yet its effectiveness is often compromised by corrupted datasets with issues such as hallucinated content, incorrect responses, and poor OCR quality. Previous approaches to address these challenges have focused on refining datasets through high-quality data collection or rule-based filtering that can be costly or limited in scope. In this paper, we conduct a systematic investigation into the impact of corrupted data on MLLMs and discover that, although corrupted data degrade model performance, such adverse effects are largely reversible, and MLLMs are corrupted but not broken . Specifically, we find that disabling a small subset of parameters can almost fully restore performance. Moreover, corrupted MLLMs inherently possess the capability to differentiate between clean and corrupted samples, facilitating dataset cleaning without external intervention. Building on these insights, we introduce a corruption-robust training paradigm that significantly surpasses existing strategies for mitigating the effects of corrupted data.",
+   "authors": [
+    "Yunhao Gou",
+    "Hansi Yang",
+    "Zhili Liu",
+    "Kai Chen",
+    "Yihan Zeng",
+    "Lanqing Hong",
+    "Zhenguo Li",
+    "Qun Liu"
+   ],
+   "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1317"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7242030118",
+   "doi": "https://doi.org/10.48550/arxiv.2612.00586",
+   "title": "Can we skip validation? A cross-family, cost-aware study of generalization measures for model selection",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Generalization measures -quantities computed from a trained model and its training data alone- promise to let us choose among models without held-out validation. But can we really skip validation? So far, large studies of such measures have only concerned deep networks, and examined whether a measure correlates with the generalization gap rather than what we care about in practice: selecting a good model. We compare over 100 statistical and deep-learning measures across 16 model families, 89 datasets and over 102,000 models, scoring each by the model it would select and its compute cost, against cross-validation (CV), cheap resampling and multi-fidelity search. No training-data-only measure matches CV in general: one rivals CV only in 5 identifiable situations` and a single 20% hold-out recovers most of CV's quality at a fifth of its cost. Complexity measures usually rank candidates backwards; we show that this is decided by whether generalization gaps or training errors vary more across the candidates, a detectable condition that holds past the interpolation threshold, where norm, flatness and stability measures can rival CV and extra parameters switch from hurting to helping generalization. Learned combinations of measures help mainly across model families, measures that refit the candidates improve them only at several times the cost of CV, and adding measures to CV does not improve it. Measures earn their place when candidates are already trained, as when choosing among pretrained models. We summarise the results in a decision guide for practitioners and release a benchmark for evaluating newly proposed measures.",
+   "authors": [
+    "Nikolaos Nikolaou"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2612.00586"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4415795487",
+   "doi": "https://doi.org/10.52202/079017-3942",
+   "title": "Robust Reinforcement Learning from Corrupted Human Feedback",
+   "year": 2024,
+   "venue": "neural information processing systems",
+   "cited_by": 36,
+   "abstract": "Reinforcement learning from human feedback (RLHF) provides a principled framework for aligning AI systems with human preference data. For various reasons, e.g., personal bias, context ambiguity, lack of training, etc, human annotators may give incorrect or inconsistent preference labels. To tackle this challenge, we propose a robust RLHF approach -- $R^3M$, which models the potentially corrupted preference label as sparse outliers. Accordingly, we formulate the robust reward learning as an $\\ell_1$-regularized maximum likelihood estimation problem. Computationally, we develop an efficient alternating optimization algorithm, which only incurs negligible computational overhead compared with the standard RLHF approach. Theoretically, we prove that under proper regularity conditions, $R^3M$ can consistently learn the underlying reward and identify outliers, provided that the number of outlier labels scales sublinearly with the preference sample size. Furthermore, we remark that $R^3M$ is versatile and can be extended to various preference optimization methods, including direct preference optimization (DPO). Our experiments on robotic control and natural language generation with large language models (LLMs) show that $R^3M$ improves robustness of the reward against several types of perturbations to the preference data.",
+   "authors": [
+    "Alexander Bukharin",
+    "Ilgee Hong",
+    "Haoming Jiang",
+    "Zichong Li",
+    "Qingru Zhang",
+    "Zixuan Zhang",
+    "Tuo Zhao"
+   ],
+   "url": "https://doi.org/10.52202/079017-3942"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4385428276",
+   "doi": "https://doi.org/10.1145/3611666",
+   "title": "LaF: Labeling-free Model Selection for Automated Deep Neural Network Reusing",
+   "year": 2023,
+   "venue": "ACM Transactions on Software Engineering and Methodology",
+   "cited_by": 9,
+   "abstract": "Applying deep learning (DL) to science is a new trend in recent years, which leads DL engineering to become an important problem. Although training data preparation, model architecture design, and model training are the normal processes to build DL models, all of them are complex and costly. Therefore, reusing the open-sourced pre-trained model is a practical way to bypass this hurdle for developers. Given a specific task, developers can collect massive pre-trained deep neural networks from public sources for reusing. However, testing the performance (e.g., accuracy and robustness) of multiple deep neural networks (DNNs) and recommending which model should be used is challenging regarding the scarcity of labeled data and the demand for domain expertise. In this article, we propose a labeling-free (LaF) model selection approach to overcome the limitations of labeling efforts for automated model reusing. The main idea is to statistically learn a Bayesian model to infer the models’ specialty only based on predicted labels. We evaluate LaF using nine benchmark datasets, including image, text, and source code, and 165 DNNs, considering both the accuracy and robustness of models. The experimental results demonstrate that LaF outperforms the baseline methods by up to 0.74 and 0.53 on Spearman’s correlation and Kendall’s τ, respectively.",
+   "authors": [
+    "Qiang Hu",
+    "Yuejun Guo",
+    "Xiaofei Xie",
+    "Maxime Cordy",
+    "Mike Papadakis",
+    "Yves Le Traon"
+   ],
+   "url": "https://doi.org/10.1145/3611666"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3182487637",
+   "doi": "https://doi.org/10.1109/access.2021.3095380",
+   "title": "A Novel Non-Invasive Estimation of Respiration Rate From Motion Corrupted Photoplethysmograph Signal Using Machine Learning Model",
+   "year": 2021,
+   "venue": "IEEE Access",
+   "cited_by": 72,
+   "abstract": "Respiratory ailments such as asthma, chronic obstructive pulmonary disease (COPD), pneumonia, and lung cancer are life-threatening. Respiration rate (RR) is a vital indicator of the wellness of a patient. Continuous monitoring of RR can provide early indication and thereby save lives. However, a real-time continuous RR monitoring facility is only available at the intensive care unit (ICU) due to the size and cost of the equipment. Recent researches have proposed Photoplethysmogram (PPG) and/ Electrocardiogram (ECG) signals for RR estimation however, the usage of ECG is limited due to the unavailability of it in wearable devices. Due to the advent of wearable smartwatches with built-in PPG sensors, it is now being considered for continuous monitoring of RR. This paper describes a novel approach for RR estimation using motion artifact correction and machine learning (ML) models with the PPG signal features. Feature selection algorithms were used to reduce computational complexity and the chance of overfitting. The best ML model and the best feature selection algorithm combination were fine-tuned to optimize its performance using hyperparameter optimization. Gaussian Process Regression (GPR) with Fit a Gaussian process regression model (Fitrgp) feature selection algorithm outperformed all other combinations and exhibits a root mean squared error (RMSE), mean absolute error (MAE), and two-standard deviation (2SD) of 2.63, 1.97, and 5.25 breaths per minute, respectively. Patients would be able to track RR at a lower cost and with less inconvenience if RR can be extracted efficiently and reliably from the PPG signal.",
+   "authors": [
+    "Md Nazmul Islam Shuzan",
+    "Moajjem Hossain Chowdhury",
+    "Md Shafayet Hossain",
+    "Muhammad E. H. Chowdhury",
+    "Mamun Bin Ibne Reaz",
+    "Mohammad Monir Uddin",
+    "Amith Abdullah Khandakar",
+    "Zaid Bin Mahbub"
+   ],
+   "url": "https://doi.org/10.1109/access.2021.3095380"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7106149279",
+   "doi": "https://doi.org/10.48550/arxiv.2511.14317",
+   "title": "Intervention Efficiency and Perturbation Validation Framework: Capacity-Aware and Robust Clinical Model Selection under the Rashomon Effect",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "abstract": "In clinical machine learning, the coexistence of multiple models with comparable performance (a manifestation of the Rashomon Effect) poses fundamental challenges for trustworthy deployment and evaluation. Small, imbalanced, and noisy datasets, coupled with high-dimensional and weakly identified clinical features, amplify this multiplicity and make conventional validation schemes unreliable. As a result, selecting among equally performing models becomes uncertain, particularly when resource constraints and operational priorities are not considered by conventional metrics like F1 score. To address these issues, we propose two complementary tools for robust model assessment and selection: Intervention Efficiency (IE) and the Perturbation Validation Framework (PVF). IE is a capacity-aware metric that quantifies how efficiently a model identifies actionable true positives when only limited interventions are feasible, thereby linking predictive performance with clinical utility. PVF introduces a structured approach to assess the stability of models under data perturbations, identifying models whose performance remains most invariant across noisy or shifted validation sets. Empirical results on synthetic and real-world healthcare datasets show that using these tools facilitates the selection of models that generalize more robustly and align with capacity constraints, offering a new direction for tackling the Rashomon Effect in clinical settings.",
+   "authors": [
+    "Yuwen Zhang",
+    "Viet Tran",
+    "Paul Weng"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2511.14317"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7161701145",
+   "doi": "https://doi.org/10.17863/cam.130295",
+   "title": "(Un)learning to handle sensitive and corrupted data in machine learning models",
+   "year": 2025,
+   "venue": "Apollo (University of Cambridge)",
+   "cited_by": 0,
+   "abstract": "Machine learning models have an increasingly established presence in almost all aspects of our daily lives, ranging from news feed recommendations to predicting the delivery date of global shipments. This is driven by recent technological advancements and unprecedented amounts of training data. However, as the field of machine learning advances rapidly, we have to ensure that models only contain information from training data that are (a) not corrupted, i.e. reflect the true state of the world; and (b) permissible, i.e. not violating regulations such as copyright and privacy via inclusion of sensitive data. In practice, data preparation and unwanted data mitigation processes are imperfect, inevitably resulting in the inclusion of information learned from such unwanted data in the trained model. Retraining a new model from scratch without the unwanted data is possible, but as models grow in size and complexity, they are increasingly costly and time-intensive to train and deploy, making this option economically undesirable. The aim of this thesis is to advance foundational and applied research towards enabling machine learning models to contain only information from data that is permissible and free of corruptions. We approach this problem from two directions: removing unwanted data from already trained models, and mitigation at learning time to minimise unwanted data in trained models. The field studying the removal of data from existing models is called machine unlearning. This thesis contributes foundational advances in the nascent field of machine unlearning. We complement our foundational contributions with an industry perspective in the domain of supply chains due to its value at stake and countless data challenges. First, we overcome efficiency gaps in machine unlearning of sensitive data by developing a method that does not rely on compute intensive fine-tuning epochs or hyperparameter tuning. Second, we uncover previously unknown method failures in machine unlearning of corrupted data and develop methods to overcome known and newly discovered failures. Third, we present the first case study on machine unlearning in supply chains, paired with the first discussion of unlearning applications in supply chains in the literature. Fourth, we develop a method for applications with multiple data owners that keeps both model parameters and data local to address sensitive data challenges and validate it via a supply chain case study.",
+   "authors": [
+    "Stefan Schoepf"
+   ],
+   "url": "https://doi.org/10.17863/cam.130295"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4389252434",
+   "doi": "https://doi.org/10.1109/tpami.2023.3338268",
+   "title": "Knockoffs-SPR: Clean Sample Selection in Learning With Noisy Labels",
+   "year": 2023,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 28,
+   "abstract": "A noisy training set usually leads to the degradation of the generalization and robustness of neural networks. In this article, we propose a novel theoretically guaranteed clean sample selection framework for learning with noisy labels. Specifically, we first present a Scalable Penalized Regression (SPR) method, to model the linear relation between network features and one-hot labels. In SPR, the clean data are identified by the zero mean-shift parameters solved in the regression model. We theoretically show that SPR can recover clean data under some conditions. Under general scenarios, the conditions may be no longer satisfied; and some noisy data are falsely selected as clean data. To solve this problem, we propose a data-adaptive method for Scalable Penalized Regression with Knockoff filters (Knockoffs-SPR), which is provable to control the False-Selection-Rate (FSR) in the selected clean data. To improve the efficiency, we further present a split algorithm that divides the whole training set into small pieces that can be solved in parallel to make the framework scalable to large datasets. While Knockoffs-SPR can be regarded as a sample selection module for a standard supervised training pipeline, we further combine it with a semi-supervised algorithm to exploit the support of noisy data as unlabeled data. Experimental results on several benchmark datasets and real-world noisy datasets show the effectiveness of our framework and validate the theoretical results of Knockoffs-SPR.",
+   "authors": [
+    "Yikai Wang",
+    "Yanwei Fu",
+    "Xinwei Sun"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2023.3338268"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3011157584",
+   "doi": "https://doi.org/10.1016/j.trc.2020.102622",
+   "title": "A variational autoencoder solution for road traffic forecasting systems: Missing data imputation, dimension reduction, model selection and anomaly detection",
+   "year": 2020,
+   "venue": "Transportation Research Part C: Emerging Technologies",
+   "cited_by": 190,
+   "abstract": "",
+   "authors": [
+    "Guillem Boquet",
+    "Antoni Morell",
+    "Javier Serrano",
+    "José López Vicario"
+   ],
+   "url": "https://doi.org/10.1016/j.trc.2020.102622"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4221158158",
+   "doi": "https://doi.org/10.48550/arxiv.2201.10836",
+   "title": "PARS: Pseudo-Label Aware Robust Sample Selection for Learning with Noisy Labels",
+   "year": 2022,
+   "venue": "arXiv",
+   "cited_by": 16,
+   "abstract": "Acquiring accurate labels on large-scale datasets is both time consuming and expensive. To reduce the dependency of deep learning models on learning from clean labeled data, several recent research efforts are focused on learning with noisy labels. These methods typically fall into three design categories to learn a noise robust model: sample selection approaches, noise robust loss functions, or label correction methods. In this paper, we propose PARS: Pseudo-Label Aware Robust Sample Selection, a hybrid approach that combines the best from all three worlds in a joint-training framework to achieve robustness to noisy labels. Specifically, PARS exploits all training samples using both the raw/noisy labels and estimated/refurbished pseudo-labels via self-training, divides samples into an ambiguous and a noisy subset via loss analysis, and designs label-dependent noise-aware loss functions for both sets of filtered labels. Results show that PARS significantly outperforms the state of the art on extensive studies on the noisy CIFAR-10 and CIFAR-100 datasets, particularly on challenging high-noise and low-resource settings. In particular, PARS achieved an absolute 12% improvement in test accuracy on the CIFAR-100 dataset with 90% symmetric label noise, and an absolute 27% improvement in test accuracy when only 1/5 of the noisy labels are available during training as an additional restriction. On a real-world noisy dataset, Clothing1M, PARS achieves competitive results to the state of the art.",
+   "authors": [
+    "Arushi Goel",
+    "Yunlong Jiao",
+    "Jordan Massiah"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2201.10836"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4390618169",
+   "doi": "https://doi.org/10.1007/s10994-023-06478-8",
+   "title": "No regret sample selection with noisy labels",
+   "year": 2024,
+   "venue": "Machine Learning",
+   "cited_by": 9,
+   "abstract": "",
+   "authors": [
+    "Heon Song",
+    "Nariaki Mitsuo",
+    "Seiichi Uchida",
+    "Daiki Suehiro"
+   ],
+   "url": "https://doi.org/10.1007/s10994-023-06478-8"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7160120166",
+   "doi": "https://doi.org/10.65521/intjournalrecadvengtech.v14i1.181",
+   "title": "IntegriScan: A Graph-Aided Model for Detecting Corrupted and Anomalous Data Patterns",
+   "year": 2025,
+   "venue": "International Journal Of Recent Advances in Engineering & Technology",
+   "cited_by": 3,
+   "abstract": "In today's data-driven environments, ensuring data integrity is critical for accurate decision-making. Data corruption—caused by system errors, transmission faults, or malicious attacks—can lead to misleading analytical results. Existing machine learning models like Local Outlier Factor (LOF), Isolation Forest, and One-Class SVM offer partial solutions but often lack the precision required in complex datasets. This paper introduces a novel algorithm, PAACDA (Proximity-based Adamic-Adar Corruption Detection Algorithm), that leverages graph-based Adamic-Adar similarity to identify outlier and corrupted values. The algorithm uses local proximity measurements to determine abnormal data points by comparing feature similarity scores and thresholds derived from mean-based scaling. Additionally, we propose a hybrid model—Hybrid PAACDA—that extracts features from PAACDA and trains a Random Forest classifier to predict corrupted data in future datasets. The system is implemented using a Django-based web interface, providing modules for training and evaluation across multiple algorithms. Experimental results show that PAACDA outperforms traditional methods, achieving 94% accuracy, while the Hybrid PAACDA extension delivers 100% accuracy, confirming its effectiveness in real-time corruption detection.",
+   "authors": [
+    "M. Asha Aruna Sheela",
+    "Mailavarapu Tejaswi",
+    "Nallani Bhanu Prakash",
+    "Manam Dhana Sri Tulasi",
+    "Kongara Anitha"
+   ],
+   "url": "https://doi.org/10.65521/intjournalrecadvengtech.v14i1.181"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3173733742",
+   "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 48,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng‐Ann Heng"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4417095212",
+   "doi": "https://doi.org/10.48550/arxiv.2505.13377",
+   "title": "Score Distillation Beyond Acceleration: Generative Modeling from Corrupted Data",
+   "year": 2026,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 6,
+   "abstract": "Learning generative models directly from corrupted observations is a long standing challenge across natural and scientific domains. We introduce Restoration Score Distillation (RSD), a unified framework for learning high fidelity, one step generative models using only degraded data and the mapping $A$ may be the identity or a non invertible corruption operator (e.g., blur, masking, subsampling, Fourier acquisition). RSD first pretrains a corruption aware diffusion teacher on the observed measurements, then distills it into an efficient one step generator whose samples are statistically closer to the clean distribution p_X. The framework subsumes identity corruption (denoising task) as a special case of our general formulation. Empirically, RSD consistently reduces Frechet Inception Distance (FID) relative to corruption aware diffusion teachers across noisy generation (CIFAR 10, FFHQ, CelebA HQ, AFHQ v2), image restoration (Gaussian deblurring, random inpainting, super resolution, and mixtures with additive noise), and multi coil MRI without access to any clean images. The distilled generator inherits one step sampling efficiency, yielding up to 30x speedups over multi step diffusion while surpassing the teachers after substantially fewer training iterations. These results establish score distillation as a practical tool for generative modeling from corrupted data, not merely for acceleration. We provide theoretical support for the use of distillation in enhancing generation quality in the Appendix.",
+   "authors": [
+    "Yasi Zhang",
+    "Tianyu Chen",
+    "Zhendong Wang",
+    "Ying Nian Wu",
+    "Mingyuan Zhou",
+    "Oscar Leong"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2505.13377"
+  }
+ ]
+}

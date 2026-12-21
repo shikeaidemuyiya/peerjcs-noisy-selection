@@ -1,0 +1,275 @@
+{
+ "per_fit_seconds_pilot": {
+  "HGB": 6.854700038298255,
+  "XGB": 3.5101717505223897,
+  "RF": 3.1045560631901026,
+  "kNN": 0.038366973187242234,
+  "LR": 0.1390974750476224,
+  "MLP": 1.0836674203830106,
+  "HGB_ref": 5.131102690696716
+ },
+ "pilot_empirical_projection": {
+  "0": {
+   "level": 0,
+   "n_configs": 39,
+   "fits_per_realization": 305,
+   "pilot_empirical_seconds_per_realization": 1085.5061869323254,
+   "pilot_empirical_cpu_hours_total": 723.670791288217,
+   "pilot_empirical_wall_hours_8cores": 90.45884891102712,
+   "within_budget_48": false
+  },
+  "1": {
+   "level": 1,
+   "n_configs": 37,
+   "fits_per_realization": 291,
+   "pilot_empirical_seconds_per_realization": 1070.3348430469632,
+   "pilot_empirical_cpu_hours_total": 713.5565620313088,
+   "pilot_empirical_wall_hours_8cores": 89.1945702539136,
+   "within_budget_48": false
+  },
+  "2": {
+   "level": 2,
+   "n_configs": 33,
+   "fits_per_realization": 263,
+   "pilot_empirical_seconds_per_realization": 878.403241974612,
+   "pilot_empirical_cpu_hours_total": 585.602161316408,
+   "pilot_empirical_wall_hours_8cores": 73.200270164551,
+   "within_budget_48": false
+  },
+  "3": {
+   "level": 3,
+   "n_configs": 28,
+   "fits_per_realization": 228,
+   "pilot_empirical_seconds_per_realization": 750.6953350774133,
+   "pilot_empirical_cpu_hours_total": 500.4635567182756,
+   "pilot_empirical_wall_hours_8cores": 62.55794458978445,
+   "within_budget_48": false
+  },
+  "4": {
+   "level": 4,
+   "n_configs": 24,
+   "fits_per_realization": 200,
+   "pilot_empirical_seconds_per_realization": 748.2108328021252,
+   "pilot_empirical_cpu_hours_total": 498.80722186808345,
+   "pilot_empirical_wall_hours_8cores": 62.35090273351043,
+   "within_budget_48": false
+  }
+ },
+ "worst_case_projection": {
+  "0": {
+   "level": 0,
+   "n_configs": 39,
+   "fits_per_realization": 305,
+   "projected_seconds_per_realization": 4973.673268899969,
+   "projected_cpu_hours_total": 3315.782179266646,
+   "projected_wall_hours_8cores": 414.47277240833074,
+   "within_budget": false
+  },
+  "1": {
+   "level": 1,
+   "n_configs": 37,
+   "fits_per_realization": 291,
+   "projected_seconds_per_realization": 4862.9974175999705,
+   "projected_cpu_hours_total": 3241.9982783999803,
+   "projected_wall_hours_8cores": 405.24978479999754,
+   "within_budget": false
+  },
+  "2": {
+   "level": 2,
+   "n_configs": 33,
+   "fits_per_realization": 263,
+   "projected_seconds_per_realization": 4256.564969999938,
+   "projected_cpu_hours_total": 2837.7099799999583,
+   "projected_wall_hours_8cores": 354.7137474999948,
+   "within_budget": false
+  },
+  "3": {
+   "level": 3,
+   "n_configs": 28,
+   "fits_per_realization": 228,
+   "projected_seconds_per_realization": 2979.6440921999383,
+   "projected_cpu_hours_total": 1986.4293947999588,
+   "projected_wall_hours_8cores": 248.30367434999485,
+   "within_budget": false
+  },
+  "4": {
+   "level": 4,
+   "n_configs": 24,
+   "fits_per_realization": 200,
+   "projected_seconds_per_realization": 2978.1872234999537,
+   "projected_cpu_hours_total": 1985.4581489999691,
+   "projected_wall_hours_8cores": 248.18226862499614,
+   "within_budget": false
+  }
+ },
+ "worst_case_bench_note": {
+  "n": 10000,
+  "d": 60,
+  "K": 5,
+  "synthetic": "make_classification(n=10000,d=60,n_informative=25,n_redundant=10,K=5,flip_y=0.05,seed=0)",
+  "timings": {
+   "c00": {
+    "family": "HGB",
+    "seconds": 3.27924239999993
+   },
+   "c01": {
+    "family": "HGB",
+    "seconds": 7.833047799998894
+   },
+   "c02": {
+    "family": "HGB",
+    "seconds": 5.23848469999939
+   },
+   "c03": {
+    "family": "HGB",
+    "seconds": 22.881167200001073
+   },
+   "c04": {
+    "family": "HGB",
+    "seconds": 11.257848200002627
+   },
+   "c05": {
+    "family": "HGB",
+    "seconds": 36.068859599999996
+   },
+   "c06": {
+    "family": "HGB",
+    "seconds": 4.092860400000063
+   },
+   "c07": {
+    "family": "HGB",
+    "seconds": 12.336917900000117
+   },
+   "c08": {
+    "family": "HGB",
+    "seconds": 6.172019400000863
+   },
+   "c09": {
+    "family": "HGB",
+    "seconds": 24.80169919999753
+   },
+   "c10": {
+    "family": "HGB",
+    "seconds": 13.980468200003088
+   },
+   "c11": {
+    "family": "HGB",
+    "seconds": 25.32603079999899
+   },
+   "c12": {
+    "family": "XGB",
+    "seconds": 1.5971122999981162
+   },
+   "c13": {
+    "family": "XGB",
+    "seconds": 9.63663390000147
+   },
+   "c14": {
+    "family": "XGB",
+    "seconds": 7.286591000000044
+   },
+   "c15": {
+    "family": "XGB",
+    "seconds": 18.470396400000027
+   },
+   "c16": {
+    "family": "XGB",
+    "seconds": 15.682237499997427
+   },
+   "c17": {
+    "family": "XGB",
+    "seconds": 39.43901239999832
+   },
+   "c18": {
+    "family": "RF",
+    "seconds": 19.813833899999736
+   },
+   "c19": {
+    "family": "RF",
+    "seconds": 82.01413200000025
+   },
+   "c20": {
+    "family": "RF",
+    "seconds": 14.708767899999657
+   },
+   "c21": {
+    "family": "RF",
+    "seconds": 66.86255270000038
+   },
+   "c22": {
+    "family": "RF",
+    "seconds": 13.050636200001463
+   },
+   "c23": {
+    "family": "RF",
+    "seconds": 40.95022880000033
+   },
+   "c24": {
+    "family": "RF",
+    "seconds": 21.352624899998773
+   },
+   "c25": {
+    "family": "RF",
+    "seconds": 55.82967319999807
+   },
+   "c26": {
+    "family": "kNN",
+    "seconds": 0.017575699999724748
+   },
+   "c27": {
+    "family": "kNN",
+    "seconds": 0.015100999997230247
+   },
+   "c28": {
+    "family": "kNN",
+    "seconds": 0.014907800003129523
+   },
+   "c29": {
+    "family": "kNN",
+    "seconds": 0.013796100000035949
+   },
+   "c30": {
+    "family": "kNN",
+    "seconds": 0.01521820000198204
+   },
+   "c31": {
+    "family": "LR",
+    "seconds": 0.0805724999991071
+   },
+   "c32": {
+    "family": "LR",
+    "seconds": 0.08465029999933904
+   },
+   "c33": {
+    "family": "LR",
+    "seconds": 0.09270370000012917
+   },
+   "c34": {
+    "family": "LR",
+    "seconds": 0.09346499999810476
+   },
+   "c35": {
+    "family": "MLP",
+    "seconds": 5.808532300001389
+   },
+   "c36": {
+    "family": "MLP",
+    "seconds": 6.145134099999268
+   },
+   "c37": {
+    "family": "MLP",
+    "seconds": 7.856823999998596
+   },
+   "c38": {
+    "family": "MLP",
+    "seconds": 7.9540119000012055
+   }
+  },
+  "t_ref_hgb": 23.401330900000175,
+  "peak_mem_mb": 0.0,
+  "wall_seconds": 631.7648222446442
+ },
+ "B_max_cpu_h": 48.0,
+ "pilot_total_CPU_wall_hours_32_realizations": 10.063663111792671,
+ "pilot_mean_wall_seconds_per_realization": 1132.1621000766754
+}

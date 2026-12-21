@@ -1,0 +1,23 @@
+{
+  "title": "When Noisy Validation Misleads: A Pre-Registered Audit of Model Selection under Label Noise in Tabular Learning (Stage 1 Registered Report archive)",
+  "description": "Stage 1 Registered Report archive: protocol (v4, frozen 2026-12-21), analysis code (39-configuration pool, 13 selection rules, noise generators, calibration), frozen dataset identifiers and SHA256 hashes (20 confirmatory + 8 backups), and pilot calibration outputs (32 realisations, 9,760 fits).",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "label noise",
+    "model selection",
+    "noisy validation labels",
+    "tabular learning",
+    "noise transition matrix",
+    "confident learning",
+    "registered report",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/shikeaidemuyiya/peerjcs-noisy-selection",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

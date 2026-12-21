@@ -1,0 +1,141 @@
+{
+ "query": "\"corrupted validation\"",
+ "meta": {
+  "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22corrupted+validation%22&per-page=100&mailto=peerjcs.audit%40example.org&sort=cited_by_count%3Adesc",
+  "count": 4,
+  "items": [
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3110297359",
+    "doi": "https://doi.org/10.3390/s20236718",
+    "title": "Label Noise Cleaning with an Adaptive Ensemble Method Based on Noise Detection Metric",
+    "year": 2020,
+    "venue": "Sensors",
+    "cited_by": 36,
+    "abstract": "Real-world datasets are often contaminated with label noise; labeling is not a clear-cut process and reliable methods tend to be expensive or time-consuming. Depending on the learning technique used, such label noise is potentially harmful, requiring an increased size of the training set, making the trained model more complex and more prone to overfitting and yielding less accurate prediction. This work proposes a cleaning technique called the ensemble method based on the noise detection metric (ENDM). From the corrupted training set, an ensemble classifier is first learned and used to derive four metrics assessing the likelihood for a sample to be mislabeled. For each metric, three thresholds are set to maximize the classifying performance on a corrupted validation dataset when using three different ensemble classifiers, namely Bagging, AdaBoost and k-nearest neighbor (k-NN). These thresholds are used to identify and then either remove or correct the corrupted samples. The effectiveness of the ENDM is demonstrated in performing the classification of 15 public datasets. A comparative analysis is conducted concerning the homogeneous-ensembles-based majority vote method and consensus vote method, two popular ensemble-based label noise filters.",
+    "authors": [
+     "Wei Feng",
+     "Yinghui Quan",
+     "Gabriel Dauphin"
+    ],
+    "url": "https://doi.org/10.3390/s20236718"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4311902946",
+    "doi": "https://doi.org/10.1016/j.patcog.2022.109212",
+    "title": "Interpreting denoising autoencoders with complex perturbation approach",
+    "year": 2022,
+    "venue": "Pattern Recognition",
+    "cited_by": 12,
+    "abstract": "",
+    "authors": [
+     "Dharanidharan Arumugam",
+     "Ravi Kiran"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2022.109212"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4378696921",
+    "doi": "https://doi.org/10.1109/tase.2023.3276361",
+    "title": "Confidence-Aware Paced-Curriculum Learning by Label Smoothing for Surgical Scene Understanding",
+    "year": 2023,
+    "venue": "IEEE Transactions on Automation Science and Engineering",
+    "cited_by": 8,
+    "abstract": "Curriculum learning and self-paced learning are the training strategies that gradually feed the samples from easy to more complex. They have captivated increasing attention due to their excellent performance in robotic vision. Most recent works focus on designing curricula based on difficulty levels in input samples or smoothing the feature maps. However, smoothing labels to control the learning utility in a curriculum manner is still unexplored. In this work, we design a paced curriculum by label smoothing (P-CBLS) using paced learning with uniform label smoothing (ULS) for classification tasks and fuse uniform and spatially varying label smoothing (SVLS) for semantic segmentation tasks in a curriculum manner. In ULS and SVLS, a bigger smoothing factor value enforces a heavy smoothing penalty in the true label and limits learning less information. Therefore, we design the curriculum by label smoothing (CBLS). We set a bigger smoothing value at the beginning of training and gradually decreased it to zero to control the model learning utility from lower to higher. We also designed a confidence-aware pacing function and combined it with our CBLS to investigate the benefits of various curricula. The proposed techniques are validated on four robotic surgery datasets of multi-class, multi-label classification, captioning, and segmentation tasks. We also investigate the robustness of our method by corrupting validation data into different severity levels. Our extensive analysis shows that the proposed method improves prediction accuracy and robustness. The code is publicly available at https://github.com/XuMengyaAmy/P-CBLS.Note to Practitioners—The motivation of this article is to improve the performance and robustness of deep neural networks in safety-critical applications such as robotic surgery by controlling the learning ability of the model in a curriculum learning manner and allowing the model to imitate the cognitive process of humans and animals. The designed approaches do not add parameters that require additional computational resources.",
+    "authors": [
+     "Mengya Xu",
+     "Mobarakol Islam",
+     "Ben Glocker",
+     "Hongliang Ren"
+    ],
+    "url": "https://doi.org/10.1109/tase.2023.3276361"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W1500538714",
+    "doi": null,
+    "title": "Vulnerability Analysis in Web Distributed Applications",
+    "year": 2011,
+    "venue": "Journal of Mobile, Embedded and Distributed Systems",
+    "cited_by": 1,
+    "abstract": "Abstract: The paper analyze vulnerabilities found on web based distributed applications from different perspectives. Classes of vulnerabilities types are identified in order to cope with their different characteristics that each one develops. Methods for analyzing vulnerabilities of an authentication process are developed and solutions are proposed. A model for vulnerability minimization is discussed based on an indicator built on the amount of sensitive data revealed to the end users. Risks are analyzed together with the vulnerabilities that they exploit and measures are identified to combat these pairs. Key-words: security, vulnerabilities, risks, optimization, distributed applications. 1. Vulnerability Types Vulnerabilities are constituted in classes which are susceptible to certain types of attacks. Authentication is the vulnerability class that is opened to attacks that aim to corrupt validation procedures meant to establish the identity of application users.",
+    "authors": [
+     "Ion Ivan",
+     "Dragoş Palaghiţă",
+     "Sorin Vinturis",
+     "Mihai Doinea"
+    ],
+    "url": "https://openalex.org/W1500538714"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3110297359",
+   "doi": "https://doi.org/10.3390/s20236718",
+   "title": "Label Noise Cleaning with an Adaptive Ensemble Method Based on Noise Detection Metric",
+   "year": 2020,
+   "venue": "Sensors",
+   "cited_by": 36,
+   "abstract": "Real-world datasets are often contaminated with label noise; labeling is not a clear-cut process and reliable methods tend to be expensive or time-consuming. Depending on the learning technique used, such label noise is potentially harmful, requiring an increased size of the training set, making the trained model more complex and more prone to overfitting and yielding less accurate prediction. This work proposes a cleaning technique called the ensemble method based on the noise detection metric (ENDM). From the corrupted training set, an ensemble classifier is first learned and used to derive four metrics assessing the likelihood for a sample to be mislabeled. For each metric, three thresholds are set to maximize the classifying performance on a corrupted validation dataset when using three different ensemble classifiers, namely Bagging, AdaBoost and k-nearest neighbor (k-NN). These thresholds are used to identify and then either remove or correct the corrupted samples. The effectiveness of the ENDM is demonstrated in performing the classification of 15 public datasets. A comparative analysis is conducted concerning the homogeneous-ensembles-based majority vote method and consensus vote method, two popular ensemble-based label noise filters.",
+   "authors": [
+    "Wei Feng",
+    "Yinghui Quan",
+    "Gabriel Dauphin"
+   ],
+   "url": "https://doi.org/10.3390/s20236718"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4311902946",
+   "doi": "https://doi.org/10.1016/j.patcog.2022.109212",
+   "title": "Interpreting denoising autoencoders with complex perturbation approach",
+   "year": 2022,
+   "venue": "Pattern Recognition",
+   "cited_by": 12,
+   "abstract": "",
+   "authors": [
+    "Dharanidharan Arumugam",
+    "Ravi Kiran"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2022.109212"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4378696921",
+   "doi": "https://doi.org/10.1109/tase.2023.3276361",
+   "title": "Confidence-Aware Paced-Curriculum Learning by Label Smoothing for Surgical Scene Understanding",
+   "year": 2023,
+   "venue": "IEEE Transactions on Automation Science and Engineering",
+   "cited_by": 8,
+   "abstract": "Curriculum learning and self-paced learning are the training strategies that gradually feed the samples from easy to more complex. They have captivated increasing attention due to their excellent performance in robotic vision. Most recent works focus on designing curricula based on difficulty levels in input samples or smoothing the feature maps. However, smoothing labels to control the learning utility in a curriculum manner is still unexplored. In this work, we design a paced curriculum by label smoothing (P-CBLS) using paced learning with uniform label smoothing (ULS) for classification tasks and fuse uniform and spatially varying label smoothing (SVLS) for semantic segmentation tasks in a curriculum manner. In ULS and SVLS, a bigger smoothing factor value enforces a heavy smoothing penalty in the true label and limits learning less information. Therefore, we design the curriculum by label smoothing (CBLS). We set a bigger smoothing value at the beginning of training and gradually decreased it to zero to control the model learning utility from lower to higher. We also designed a confidence-aware pacing function and combined it with our CBLS to investigate the benefits of various curricula. The proposed techniques are validated on four robotic surgery datasets of multi-class, multi-label classification, captioning, and segmentation tasks. We also investigate the robustness of our method by corrupting validation data into different severity levels. Our extensive analysis shows that the proposed method improves prediction accuracy and robustness. The code is publicly available at https://github.com/XuMengyaAmy/P-CBLS.Note to Practitioners—The motivation of this article is to improve the performance and robustness of deep neural networks in safety-critical applications such as robotic surgery by controlling the learning ability of the model in a curriculum learning manner and allowing the model to imitate the cognitive process of humans and animals. The designed approaches do not add parameters that require additional computational resources.",
+   "authors": [
+    "Mengya Xu",
+    "Mobarakol Islam",
+    "Ben Glocker",
+    "Hongliang Ren"
+   ],
+   "url": "https://doi.org/10.1109/tase.2023.3276361"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W1500538714",
+   "doi": null,
+   "title": "Vulnerability Analysis in Web Distributed Applications",
+   "year": 2011,
+   "venue": "Journal of Mobile, Embedded and Distributed Systems",
+   "cited_by": 1,
+   "abstract": "Abstract: The paper analyze vulnerabilities found on web based distributed applications from different perspectives. Classes of vulnerabilities types are identified in order to cope with their different characteristics that each one develops. Methods for analyzing vulnerabilities of an authentication process are developed and solutions are proposed. A model for vulnerability minimization is discussed based on an indicator built on the amount of sensitive data revealed to the end users. Risks are analyzed together with the vulnerabilities that they exploit and measures are identified to combat these pairs. Key-words: security, vulnerabilities, risks, optimization, distributed applications. 1. Vulnerability Types Vulnerabilities are constituted in classes which are susceptible to certain types of attacks. Authentication is the vulnerability class that is opened to attacks that aim to corrupt validation procedures meant to establish the identity of application users.",
+   "authors": [
+    "Ion Ivan",
+    "Dragoş Palaghiţă",
+    "Sorin Vinturis",
+    "Mihai Doinea"
+   ],
+   "url": "https://openalex.org/W1500538714"
+  }
+ ]
+}

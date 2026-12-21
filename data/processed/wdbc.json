@@ -1,0 +1,19 @@
+{
+ "name": "wdbc",
+ "openml_id": 1510,
+ "version": "1",
+ "target": "Class",
+ "parquet_url": "https://data.openml.org/datasets/0000/1510/dataset_1510.pq",
+ "parquet_sha256": "b41bfce7a29ebccca5603afe64a82b669ddfd4845e2a9085f2fbdeed757fd528",
+ "openml_md5": "7aa183d3657e364911ced0cbd6b272bd",
+ "n": 569,
+ "d_raw": 30,
+ "d_used": 30,
+ "K": 2,
+ "num_cols": 30,
+ "cat_cols": 0,
+ "class_counts": {
+  "1": 357,
+  "2": 212
+ }
+}

@@ -1,0 +1,1209 @@
+{
+ "query": "label noise model selection early stopping validation",
+ "meta": {
+  "url": "https://api.crossref.org/works?query.bibliographic=label+noise+model+selection+early+stopping+validation&rows=40&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cis-referenced-by-count%2Cabstract%2Cauthor",
+  "count": 5793328,
+  "items": [
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7733459",
+    "doi": "https://doi.org/10.2139/ssrn.7733459",
+    "title": "Quantum Noise-Model Selection Using Random and Mirror Validation Circuits",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Validation can guide a choice among quantum noise models only when its observations distinguish the candidates. For Clifford circuits with Pauli noise, backward propagation identifies probes whose probabilities are exactly one-half for every candidate. We examine this structural blindness and its consequences for attenuation correction in a simulation with six devices, two noise classes, and two training budgets. Recording one marginal per depth-24 random circuit leaves three of six validation sets blind; in a six-qubit sweep at that depth, 54.6% of sets are blind. Recording complete computational-basis outcomes on those circuit designs exposes informative parities and removes blindness in the six sets. It does not ensure agreement with the target task. For one low-budget Pauli-Lindblad fit, the informative random rule selects the best correction for mirror targets in 44.6% of acquisitions at 1,024 shots and 21.9% at 8,192 shots. Its exact limit favors the other candidate in 286 of 400 redrawn validation sets. A second fit disagrees in 15 of 400 sets; the other ten cases agree throughout the redraws. Mirror validation scored by total variation (TV) selects the lowest-risk candidate in at least 97.1% of acquisitions at 1,024 shots, but the lowest-risk candidate changes in two cases when target depth doubles. Full-distribution plug-in TV also exhibits a finite-shot ranking reversal that empiricalbootstrap correction only partly resolves. These results separate structural sensitivity, finite-shot selection, and agreement with target correction risk, conditional on the evaluated fits and targets.",
+    "authors": [
+     "Kevin Walczak"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7733459"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1145/3587168",
+    "doi": "https://doi.org/10.1145/3587168",
+    "title": "How to Limit Label Dissipation in Neural-network Validation: Exploring Label-free Early-stopping Heuristics",
+    "year": 2023,
+    "venue": "Journal on Computing and Cultural Heritage",
+    "cited_by": 2,
+    "abstract": "In recent years,\n             deep learning (DL) \n            has achieved impressive successes in many application domains, including Handwritten-Text Recognition. However, DL methods demand a long training process and a huge amount of human-based labeled data. To address these issues, we explore several label-free heuristics for detecting the early-stopping point in training convolutional-neural networks: (1) Cumulative Distribution of the\n             standard deviation of kernel weights (SKW) \n            ; (2) the moving standard deviation of SKW, and (3) the standard deviation of the sum of weights over a window in the epoch series. We applied the proposed methods to the common RIMES and Bentham data sets as well as another highly challenging historical data set. In comparison with the usual stopping criterion which uses labels for validation, the label-free heuristics are at least 10 times faster per epoch when the same training set is used. The use of alternative stopping heuristics may require additional epochs, however, they never require the original computing time. The character error rate (%) on the test set of the label-free heuristics is about a percentage point less in comparison to the usual stopping criterion. The label-free early-stopping methods have two benefits: They do not require a computationally intensive evaluation of a validation set per epoch and all labels can be used for training, specifically benefitting the underrepresented word or letter classes.",
+    "authors": [
+     "Mahya Ameryan",
+     "Lambert Schomaker"
+    ],
+    "url": "https://doi.org/10.1145/3587168"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.21243/fig-4",
+    "doi": "https://doi.org/10.7717/peerj.21243/fig-4",
+    "title": "Figure 4: Validation diagnostics and early stopping criteria during ANN training.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.21243/fig-4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.55529/jaimlnn.62.84.97",
+    "doi": "https://doi.org/10.55529/jaimlnn.62.84.97",
+    "title": "Learning before memorising: How far does early stopping protect multilayer perceptrons from label noise?",
+    "year": 2026,
+    "venue": "Journal of Artificial Intelligence Machine Learning and Neural Network",
+    "cited_by": 0,
+    "abstract": "Supervised neural networks are trained on labels that are frequently wrong, and over-parameterised models are able to fit such errors exactly. This study quantifies, on a controlled benchmark, how much of the resulting damage is prevented by early stopping when the stopping signal itself comes from a validation split carrying the same label noise. Using the UCI handwritten digits dataset, training labels were corrupted with symmetric noise (0–60%) and with structured pair-flip noise (10–40%), and a multilayer perceptron (MLP) trained without regularisation, with strong weight decay (MLP-L2) or with early stopping (MLP-ES) was compared with logistic regression, a support vector machine, a random forest and k-nearest-neighbour classifiers over five random splits. Per-epoch tracking showed a clear learning-before-memorising phase under symmetric noise: with 40% corrupted labels, the MLP fitted 95% of the correctly labelled training examples by epoch 14 while reproducing only 2.2% of the corrupted ones, whereas memorisation of the latter exceeded 50% only after about 89 epochs. Consequently, clean test accuracy fell from a peak of 0.928 to 0.646 when training continued, while early stopping on noisy validation data retained 0.911. Across symmetric noise levels, MLP-ES improved on the unregularised MLP by 0.239 in accuracy on average (30 of 30 paired comparisons, Holm-adjusted p &lt; 0.001) and reached 0.873 at 60% noise. Under pair-flip noise, however, the learning and memorising phases overlapped, the benefit shrank to 0.084, and MLP-ES was no better than weight decay. A random forest reproduced every corrupted label yet remained accurate, showing that memorisation alone does not determine harm. Early stopping is therefore an effective and nearly free defence against random label noise, but not a substitute for noise-aware methods when errors are systematic.",
+    "authors": [
+     "Muntaser Syed",
+     "Hidayath Ali Baig Mohammed"
+    ],
+    "url": "https://doi.org/10.55529/jaimlnn.62.84.97"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.24963/ijcai.2024/599",
+    "doi": "https://doi.org/10.24963/ijcai.2024/599",
+    "title": "FedES: Federated Early-Stopping for Hindering Memorizing Heterogeneous Label Noise",
+    "year": 2024,
+    "venue": "Proceedings of the Thirty-ThirdInternational Joint Conference on Artificial Intelligence",
+    "cited_by": 6,
+    "abstract": "Federated learning (FL) facilitates collaborative model training across distributed clients while maintaining privacy. Federated noisy label learning (FNLL) is more of a challenge for data inaccessibility and noise heterogeneity. Existing works primarily assume clients are either noisy or clean, which may lack the flexibility to adapt to diverse label noise across different clients, especially when entirely clean or noisy clients are not the majority. To address this, we propose a general noise-robust federated learning framework called Federated Early-Stopping (FedES), which adaptively updates critical parameters of each local model based on their noise rates, thereby avoiding overfitting to noisy labels. FedES is composed of two stages: federated noise estimation and parameter-adaptive local updating \\&amp; global aggregation. We introduce a signed distance based on local and global gradients during a federated round to estimate clients' noise rates without requiring additional information. Based on this measure, we employ various degrees of early-stopping during local updating on the clients, and further, a noise-aware global aggregation is employed to achieve noise-robust learning. Extensive experiments conducted on varying synthetic and real-world label noise demonstrate the superior performance of FedES over the state-of-the-art methods.",
+    "authors": [
+     "Bixiao Zeng",
+     "Xiaodong Yang",
+     "Yiqiang Chen",
+     "Zhiqi Shen",
+     "Hanchao Yu",
+     "Yingwei Zhang"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2024/599"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tpami.2026.3712551/mm1",
+    "doi": "https://doi.org/10.1109/tpami.2026.3712551/mm1",
+    "title": "Early Stopping Without Validation Data in Weakly Supervised Learning_supp1-3712551.pdf",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2026.3712551/mm1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52202/075280-2988",
+    "doi": "https://doi.org/10.52202/075280-2988",
+    "title": "Subclass-Dominant Label Noise: A Counterexample for the Success of Early Stopping",
+    "year": 2023,
+    "venue": "Advances in Neural Information Processing Systems 36",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Yingbin Bai",
+     "Zhongyi Han",
+     "Erkun Yang",
+     "Jun Yu",
+     "Bo Han",
+     "Dadong Wang",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.52202/075280-2988"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/s0129-0657(00)00003-x",
+    "doi": "https://doi.org/10.1016/s0129-0657(00)00003-x",
+    "title": "A Study of Early Stopping and Model Selection Applied to the Papermaking Industry",
+    "year": 2000,
+    "venue": "International Journal of Neural Systems",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "P Edwards"
+    ],
+    "url": "https://doi.org/10.1016/s0129-0657(00)00003-x"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1145/3845872.3845904",
+    "doi": "https://doi.org/10.1145/3845872.3845904",
+    "title": "An Adaptive Optimal Stopping Model for Uncertain Sequence Selection Tasks and Computer Simulation Validation",
+    "year": 2026,
+    "venue": "Proceedings of the 2026 2nd International Conference on Digital Economy and Information Systems",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Liyang Shi"
+    ],
+    "url": "https://doi.org/10.1145/3845872.3845904"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4676432",
+    "doi": "https://doi.org/10.2139/ssrn.4676432",
+    "title": "Combating Label Noise by Uncertainty-Aware Neighborhood Sample Selection",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Yiliang Zhang",
+     "Yang Lu",
+     "Hanzi Wang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4676432"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/prni.2015.19",
+    "doi": "https://doi.org/10.1109/prni.2015.19",
+    "title": "Speeding-Up Model-Selection in Graphnet via Early-Stopping and Univariate Feature-Screening",
+    "year": 2015,
+    "venue": "2015 International Workshop on Pattern Recognition in NeuroImaging",
+    "cited_by": 8,
+    "abstract": "",
+    "authors": [
+     "Elvis Dohmatob",
+     "Michael Eickenberg",
+     "Bertrand Thirion",
+     "Gael Varoquaux"
+    ],
+    "url": "https://doi.org/10.1109/prni.2015.19"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tnnls.2026.3704362/mm1",
+    "doi": "https://doi.org/10.1109/tnnls.2026.3704362/mm1",
+    "title": "Granular Ball-Based Noise-Resistant Fuzzy Multineighborhood Feature Selection via Label Enhancement and Feature Graph_supp1-3704362.docx",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Weiping Ding"
+    ],
+    "url": "https://doi.org/10.1109/tnnls.2026.3704362/mm1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tetci.2023.3306232/mm1",
+    "doi": "https://doi.org/10.1109/tetci.2023.3306232/mm1",
+    "title": "A Robust Multilabel Method Integrating Rule-Based Transparent Model, Soft Label Correlation Learning and Label Noise Resistance_supp1-3306232.pdf",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Zhaohong Deng"
+    ],
+    "url": "https://doi.org/10.1109/tetci.2023.3306232/mm1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerjcs.2221/table-2",
+    "doi": "https://doi.org/10.7717/peerjcs.2221/table-2",
+    "title": "Table 2: Model selection cross-validation accuracy metrics.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerjcs.2221/table-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/s0893-6080(98)00010-0",
+    "doi": "https://doi.org/10.1016/s0893-6080(98)00010-0",
+    "title": "Automatic early stopping using cross validation: quantifying the criteria",
+    "year": 1998,
+    "venue": "Neural Networks",
+    "cited_by": 847,
+    "abstract": "",
+    "authors": [
+     "Lutz Prechelt"
+    ],
+    "url": "https://doi.org/10.1016/s0893-6080(98)00010-0"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/978-1-84628-347-5_1",
+    "doi": "https://doi.org/10.1007/978-1-84628-347-5_1",
+    "title": "Feature Selection, Model Creation, and Model Validation",
+    "year": null,
+    "venue": "Evolving Connectionist Systems",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1007/978-1-84628-347-5_1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21203/rs.3.rs-10101757/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10101757/v1",
+    "title": "Singular model selection for trustworthy label-free classifier evaluation",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Abstract \n                 Trustworthy deployment of a machine learning classifier requires honest uncertainty about its measured performance, including the common case where that performance is estimated without ground-truth labels by pooling several imperfect raters or models. We show that this label-free evaluation problem is singular by construction: the latent-class likelihood it relies on has a degenerate Fisher information, so the classical justification of the Akaike and Bayesian information criteria, and of likelihood-ratio asymptotics, silently fails, and the effective model complexity is governed by the real log-canonical threshold rather than by the Euclidean parameter count. The resulting trustworthiness failure is measurable: in the weak signal, low prevalence regime, the Bayesian information criterion systematically under-selects the latent structure and collapses it to a single class, at which point the reported per-rater accuracies drift toward the marginal base rate and cease to be interpretable. Two criteria built for singular models, the singular and the widely applicable Bayesian information criteria, restore honest complexity control and recover the structure where the classical criterion fails; we close the circularity objection on the learning coefficient by thermodynamic integration in the singular regime itself. A conditional-dependence analysis delimits validity: selecting the number of classes is singular, whereas modeling dependence is a regular extension, and the recovery guarantee holds only once dependence is specified. We instantiate the method on two real label-free evaluations with no reference standard, a clinical panel of seven raters and a crowd-sourced machine-learning dataset, and on a controlled synthetic machine learning-rater study; in each, the classical criterion under-counts the latent structure while the singular criteria recover it. This is the same generative structure that underlies recent latent-variable approaches to evaluating large language models without labels.",
+    "authors": [
+     "Vincent Looten"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-10101757/v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1142/s012906570000003x",
+    "doi": "https://doi.org/10.1142/s012906570000003x",
+    "title": "A STUDY OF EARLY STOPPING AND MODEL SELECTION  APPLIED TO THE PAPERMAKING INDUSTRY",
+    "year": 2000,
+    "venue": "International Journal of Neural Systems",
+    "cited_by": 6,
+    "abstract": "This paper addresses the issues of neural network model development and maintenance in the context of a complex task taken from the papermaking industry. In particular, it describes a comparison study of early stopping techniques and model selection, both to optimise neural network models for generalisation performance. The results presented here show that early stopping via use of a Bayesian model evidence measure is a viable way of optimising performance while also making maximum use of all the data. In addition, they show that ten-fold cross-validation performs well as a model selector and as an estimator of prediction accuracy. These results are important in that they show how neural network models may be optimally trained and selected for highly complex industrial tasks where the data are noisy and limited in number.",
+    "authors": [
+     "PETER J. EDWARDS",
+     "ALAN F. MURRAY"
+    ],
+    "url": "https://doi.org/10.1142/s012906570000003x"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.24963/ijcai.2025/576",
+    "doi": "https://doi.org/10.24963/ijcai.2025/576",
+    "title": "Noise-Resistant Label Reconstruction Feature Selection for Partial Multi-Label Learning",
+    "year": 2025,
+    "venue": "Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence",
+    "cited_by": 4,
+    "abstract": "The \"Curse of dimensionality\" is prevalent across various data patterns, which increases the risk of model overfitting and leads to a decline in model classification performance. However, few studies have focused on this issue in Partial Multi-label Learning (PML), where each sample is associated with a set of candidate labels, at least one of which is correct. Existing PML methods addressing this problem are mainly based on the low-rank assumption. However, low-rank assumption is difficult to be satisfied in practical situations and may lead to loss of high-dimensional information. Furthermore, we find that existing methods have poor ability to identify positive labels, which is important in real-world scenarios. In this paper,  a PML feature selection method  is proposed considering two important characteristics of dataset: label relationship's noise-resistance and label connectivity. Our proposed method utilizes label relationship's noise-resistance to disambiguate labels. Then the learning process is designed through the reformed low-rank assumption. Finally, representative labels are found through label connectivity, and the weight matrix is reconstructed to select features with strong identification ability to these labels. The experimental results on benchmark datasets demonstrate the superiority of the proposed method.",
+    "authors": [
+     "Wanfu Gao",
+     "Hanlin Pan",
+     "Qingqi Han",
+     "Kunpeng Liu"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2025/576"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s11263-024-02324-z",
+    "doi": "https://doi.org/10.1007/s11263-024-02324-z",
+    "title": "Combating Label Noise with a General Surrogate Model for Sample Selection",
+    "year": 2024,
+    "venue": "International Journal of Computer Vision",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "Chao Liang",
+     "Linchao Zhu",
+     "Humphrey Shi",
+     "Yi Yang"
+    ],
+    "url": "https://doi.org/10.1007/s11263-024-02324-z"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2026.114089",
+    "doi": "https://doi.org/10.1016/j.patcog.2026.114089",
+    "title": "Multi-label feature selection by transitive label pairs and symmetric distinction degree using neighborhood noise-tolerant discrimination index",
+    "year": 2026,
+    "venue": "Pattern Recognition",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Yun Kang",
+     "Jiaxin Li",
+     "Jianhua Dai"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2026.114089"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2024.111310",
+    "doi": "https://doi.org/10.1016/j.patcog.2024.111310",
+    "title": "Partial multi-label feature selection with feature noise",
+    "year": 2025,
+    "venue": "Pattern Recognition",
+    "cited_by": 42,
+    "abstract": "",
+    "authors": [
+     "You Wu",
+     "Peipei Li",
+     "Yizhang Zou"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2024.111310"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/is.2018.8710495",
+    "doi": "https://doi.org/10.1109/is.2018.8710495",
+    "title": "Cluster Validation Measures for Label Noise Filtering",
+    "year": 2018,
+    "venue": "2018 International Conference on Intelligent Systems (IS)",
+    "cited_by": 4,
+    "abstract": "",
+    "authors": [
+     "Veselka Boeva",
+     "Lars Lundberg",
+     "Milena Angelova",
+     "Jan Kohstall"
+    ],
+    "url": "https://doi.org/10.1109/is.2018.8710495"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1201/9781315140056-3",
+    "doi": "https://doi.org/10.1201/9781315140056-3",
+    "title": "Cross validation",
+    "year": 2017,
+    "venue": "Computer Intensive Statistical Methods",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "J.S. Urban Hjorth"
+    ],
+    "url": "https://doi.org/10.1201/9781315140056-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.15415/mjis.2013.12012",
+    "doi": "https://doi.org/10.15415/mjis.2013.12012",
+    "title": "A Teaching Note for Model Selection and Validation",
+    "year": 2013,
+    "venue": "Mathematical Journal of Interdisciplinary Sciences",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "K. Muralidharan"
+    ],
+    "url": "https://doi.org/10.15415/mjis.2013.12012"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s10994-024-06637-5",
+    "doi": "https://doi.org/10.1007/s10994-024-06637-5",
+    "title": "An interpretable sample selection framework against numerical label noise",
+    "year": 2025,
+    "venue": "Machine Learning",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "Gaoxia Jiang",
+     "Wenjian Wang"
+    ],
+    "url": "https://doi.org/10.1007/s10994-024-06637-5"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/access.2025.3623015",
+    "doi": "https://doi.org/10.1109/access.2025.3623015",
+    "title": "KFold Cross-Validation and Early Stopping in Foodomics Neural Networks: Practices, Pitfalls, and Recommendations",
+    "year": 2025,
+    "venue": "IEEE Access",
+    "cited_by": 10,
+    "abstract": "",
+    "authors": [
+     "Dario Ruggeri",
+     "László Vidács"
+    ],
+    "url": "https://doi.org/10.1109/access.2025.3623015"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1021/acs.jpcb.7b11871.s001",
+    "doi": "https://doi.org/10.1021/acs.jpcb.7b11871.s001",
+    "title": "Model Selection Using BICePs: A Bayesian Approach for Force Field Validation and Parameterization",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1021/acs.jpcb.7b11871.s001"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.knosys.2026.117524",
+    "doi": "https://doi.org/10.1016/j.knosys.2026.117524",
+    "title": "Partial multi-label feature selection with noise detection and learnable correction",
+    "year": 2027,
+    "venue": "Knowledge-Based Systems",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Ruijia Li",
+     "Sanyang Liu"
+    ],
+    "url": "https://doi.org/10.1016/j.knosys.2026.117524"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1093/jge/gxad005",
+    "doi": "https://doi.org/10.1093/jge/gxad005",
+    "title": "Unsupervised deep learning seismic data random noise attenuation with early stopping",
+    "year": 2023,
+    "venue": "Journal of Geophysics and Engineering",
+    "cited_by": 16,
+    "abstract": "Abstract  Suppression of seismic random noise is one critical step in seismic data processing. In recent years, the outstanding ability of deep learning to denoise seismic data is impressive. The unsupervised deep image prior (DIP) model has achieved promising denoising results without training labels. However, during training, these models first learn the effective seismic events in the noisy data, and then pick up the random noise afterwards, i.e. overfitting. Thus, the practicability of DIP hinges on good early stopping (ES) that catches the potentially noise-free seismic data. In this respect, most DIP studies only demonstrate potential of the models by showing the peak performance accessing the ground truth as reference, but provide no clue about how to operationally catch near-peak output without the ground truth. In this paper, we investigate the ES strategy in seismic data denoising using DIP method, which consistently detects the performance of reconstruction sequence by observing its running variance (VAR). The adopted ES method incurs low computational overhead. Numerical tests on 2D/3D synthetic and field data demonstrate that compared with other stopping criteria, the ES method exhibits superiority in suppressing random noise and preserves the effective signals better.",
+    "authors": [
+     "Zitai Xu",
+     "Bangyu Wu"
+    ],
+    "url": "https://doi.org/10.1093/jge/gxad005"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a",
+    "doi": "https://doi.org/10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a",
+    "title": "Data-driven model reference control in the frequency-domain : From model reference selection to controller validation",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Contrôle direct dans le domaine fréquentiel : Du choix du modèle de référence à la validation du contrôleur \n                 Dans de nombreuses applications, aucun modèle physique du système n'est disponible, il s'agit alors de contrôler le système à partir de mesures entrées-sorties. Deux types d'approches sont envisageables : identifier un modèle du système puis l'utiliser afin de synthétiser un contrôleur, ce sont les méthodes indirectes, ou identifier le contrôleur directement à partir des données du système, ce sont les méthodes directes. Cette thèse se concentre sur les méthodes directes : l'objectif du travail présenté est de mettre en place une nouvelle méthode directe basée sur des données fréquentielles du système à contrôler. Après un tour d’horizon des méthodes indirectes existantes la méthode proposée est introduite. Il s’agit de résoudre un problème de suivi de modèle de référence : le problème d’identification est déporté du système vers le contrôleur. Dans ce cadre, deux techniques d’identification sont considérées dans cette thèse : l’interpolation de Loewner et l’approche des sous-espaces. De plus, les instabilités du système sont estimées en projetant les données fréquentielles disponibles. Cela permet de connaître les limites en performances du système et, par conséquent, de choisir des spécifications atteignables. Enfin, une analyse de la stabilité en boucle fermée permet d’obtenir un contrôleur stabilisant d’ordre réduit. Tout au long de ce travail, les différentes étapes de la méthode sont appliquées progressivement sur des exemples numériques. Pour finir, la méthode proposée est appliquée sur deux systèmes irrationnels, décrits par des équations aux dérivées partielles: un cristalliseur continu et un canal de génération. Ces deux exemples sont représentatifs de la catégorie de systèmes pour lesquels utiliser une méthode de contrôle directe est plus pertinent.",
+    "authors": [
+     "Pauline Kergus"
+    ],
+    "url": "https://doi.org/10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1201/9781315140056-4",
+    "doi": "https://doi.org/10.1201/9781315140056-4",
+    "title": "Validation of time series problems",
+    "year": 2017,
+    "venue": "Computer Intensive Statistical Methods",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "J.S. Urban Hjorth"
+    ],
+    "url": "https://doi.org/10.1201/9781315140056-4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1201/9781315140056",
+    "doi": "https://doi.org/10.1201/9781315140056",
+    "title": "Computer Intensive Statistical Methods",
+    "year": 2017,
+    "venue": "",
+    "cited_by": 14,
+    "abstract": "",
+    "authors": [
+     "J.S. Urban Hjorth"
+    ],
+    "url": "https://doi.org/10.1201/9781315140056"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patrec.2024.09.012",
+    "doi": "https://doi.org/10.1016/j.patrec.2024.09.012",
+    "title": "Label-noise learning via uncertainty-aware neighborhood sample selection",
+    "year": 2024,
+    "venue": "Pattern Recognition Letters",
+    "cited_by": 7,
+    "abstract": "",
+    "authors": [
+     "Yiliang Zhang",
+     "Yang Lu",
+     "Hanzi Wang"
+    ],
+    "url": "https://doi.org/10.1016/j.patrec.2024.09.012"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/wacv56688.2023.00392",
+    "doi": "https://doi.org/10.1109/wacv56688.2023.00392",
+    "title": "Adaptive Sample Selection for Robust Learning under Label Noise",
+    "year": 2023,
+    "venue": "2023 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+    "cited_by": 61,
+    "abstract": "",
+    "authors": [
+     "Deep Patel",
+     "P S Sastry"
+    ],
+    "url": "https://doi.org/10.1109/wacv56688.2023.00392"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3726/978-3-653-03418-9/11",
+    "doi": "https://doi.org/10.3726/978-3-653-03418-9/11",
+    "title": "5. Empirical Validation",
+    "year": null,
+    "venue": "Information Seeking Stopping Behavior in Online Scenarios",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.3726/978-3-653-03418-9/11"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5966992",
+    "doi": "https://doi.org/10.2139/ssrn.5966992",
+    "title": "Dawid-Skene-Model-Based Label-Noise Mitigation for Federated Learning",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Jia Dong",
+     "Rui Zhu",
+     "Xinyi Shang",
+     "Jing-Hao Xue"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5966992"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7570486",
+    "doi": "https://doi.org/10.2139/ssrn.7570486",
+    "title": "A Hierarchy-Aware Deep Reinforcement Learning Method for Label-Noise Sample Selection in Substation Equipment Images",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Accurate classification of power equipment defects is a critical component of intelligent perception and diagnosis for power transformation equipment. However, defect datasets collected in real-world scenarios inevitably contain noisy labels, which substantially degrade the classification performance and generalization capability of supervised learning models. To address this issue, this paper proposes a hierarchy-aware deep reinforcement learning (HDRL) framework for noisy label cleansing. The proposed framework formulates the noisy label cleansing process as a Markov decision process (MDP), enabling the agent to learn an effective sample selection policy through sequential decision-making. Specifically, a frozen quality evaluator is first trained using a small set of ground-truth samples to estimate a label quality confidence vector for each sample. By exploiting the inherent parent–child hierarchical structure of power equipment defect labels, label hierarchy consistency, sample quality scores, and sample retention probabilities are jointly incorporated into the reinforcement learning reward function, guiding the agent toward learning sample selection policies that comply with hierarchical semantic constraints. Furthermore, to alleviate policy degradation caused by the random initialization of deep deterministic policy gradient (DDPG), behavior cloning is employed to pretrain the actor network, providing a high-quality policy initialization that improves training stability and convergence efficiency. Experimental results demonstrate that the proposed method maintains reliable sample discrimination while improving training data quality, enhancing the robust recognition of substation equipment defects.",
+    "authors": [
+     "Haokun Lin",
+     "Jiajun Liu",
+     "Na Zhi",
+     "Lin Cheng",
+     "Xiaohan Zhao"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7570486"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3397/in-2021-2842",
+    "doi": "https://doi.org/10.3397/in-2021-2842",
+    "title": "Advanced procedure noise model validation using Seattle International Airport noise monitor networks",
+    "year": 2021,
+    "venue": "INTER-NOISE and NOISE-CON Congress and Conference Proceedings",
+    "cited_by": 3,
+    "abstract": "Advanced operational flight procedures that utilize modifications to thrust, airspeed, altitude, and configuration can be implemented to mitigate noise impacts for communities surrounding airports. Evaluating and designing such procedures requires accurate modeling of the aircraft performance,\n source noise, and atmospheric propagation of the source noise to the ground. Modeling frameworks to assess advanced procedures have been developed but must be validated to ensure their results are reasonable. This paper presents validation of such noise models using a network of ground noise\n monitoring data at Seattle-Tacoma International airport and ADS-B operational radar flight profiles from the OpenSky database. Modeled noise from operational flights of several aircraft types are shown to be consistent with noise monitor data when reasonable flap settings and atmospheric corrections\n for the actual weather at the time of flight are used. Discrepancies that exist between the modeled and measured noise results are identified to determine where current noise modeling methods must be improved to accurately represent all relevant noise sources.",
+    "authors": [
+     "Ara Mahseredjian",
+     "Jacqueline Thomas",
+     "R. John Hansman"
+    ],
+    "url": "https://doi.org/10.3397/in-2021-2842"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21236/adb046900",
+    "doi": "https://doi.org/10.21236/adb046900",
+    "title": "Selection and Validation of a Multiple Fiber Model",
+    "year": 1980,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Jill H. Smith",
+     "John A. Morrissey"
+    ],
+    "url": "https://doi.org/10.21236/adb046900"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7733459",
+   "doi": "https://doi.org/10.2139/ssrn.7733459",
+   "title": "Quantum Noise-Model Selection Using Random and Mirror Validation Circuits",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Validation can guide a choice among quantum noise models only when its observations distinguish the candidates. For Clifford circuits with Pauli noise, backward propagation identifies probes whose probabilities are exactly one-half for every candidate. We examine this structural blindness and its consequences for attenuation correction in a simulation with six devices, two noise classes, and two training budgets. Recording one marginal per depth-24 random circuit leaves three of six validation sets blind; in a six-qubit sweep at that depth, 54.6% of sets are blind. Recording complete computational-basis outcomes on those circuit designs exposes informative parities and removes blindness in the six sets. It does not ensure agreement with the target task. For one low-budget Pauli-Lindblad fit, the informative random rule selects the best correction for mirror targets in 44.6% of acquisitions at 1,024 shots and 21.9% at 8,192 shots. Its exact limit favors the other candidate in 286 of 400 redrawn validation sets. A second fit disagrees in 15 of 400 sets; the other ten cases agree throughout the redraws. Mirror validation scored by total variation (TV) selects the lowest-risk candidate in at least 97.1% of acquisitions at 1,024 shots, but the lowest-risk candidate changes in two cases when target depth doubles. Full-distribution plug-in TV also exhibits a finite-shot ranking reversal that empiricalbootstrap correction only partly resolves. These results separate structural sensitivity, finite-shot selection, and agreement with target correction risk, conditional on the evaluated fits and targets.",
+   "authors": [
+    "Kevin Walczak"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7733459"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1145/3587168",
+   "doi": "https://doi.org/10.1145/3587168",
+   "title": "How to Limit Label Dissipation in Neural-network Validation: Exploring Label-free Early-stopping Heuristics",
+   "year": 2023,
+   "venue": "Journal on Computing and Cultural Heritage",
+   "cited_by": 2,
+   "abstract": "In recent years,\n             deep learning (DL) \n            has achieved impressive successes in many application domains, including Handwritten-Text Recognition. However, DL methods demand a long training process and a huge amount of human-based labeled data. To address these issues, we explore several label-free heuristics for detecting the early-stopping point in training convolutional-neural networks: (1) Cumulative Distribution of the\n             standard deviation of kernel weights (SKW) \n            ; (2) the moving standard deviation of SKW, and (3) the standard deviation of the sum of weights over a window in the epoch series. We applied the proposed methods to the common RIMES and Bentham data sets as well as another highly challenging historical data set. In comparison with the usual stopping criterion which uses labels for validation, the label-free heuristics are at least 10 times faster per epoch when the same training set is used. The use of alternative stopping heuristics may require additional epochs, however, they never require the original computing time. The character error rate (%) on the test set of the label-free heuristics is about a percentage point less in comparison to the usual stopping criterion. The label-free early-stopping methods have two benefits: They do not require a computationally intensive evaluation of a validation set per epoch and all labels can be used for training, specifically benefitting the underrepresented word or letter classes.",
+   "authors": [
+    "Mahya Ameryan",
+    "Lambert Schomaker"
+   ],
+   "url": "https://doi.org/10.1145/3587168"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.21243/fig-4",
+   "doi": "https://doi.org/10.7717/peerj.21243/fig-4",
+   "title": "Figure 4: Validation diagnostics and early stopping criteria during ANN training.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.21243/fig-4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.55529/jaimlnn.62.84.97",
+   "doi": "https://doi.org/10.55529/jaimlnn.62.84.97",
+   "title": "Learning before memorising: How far does early stopping protect multilayer perceptrons from label noise?",
+   "year": 2026,
+   "venue": "Journal of Artificial Intelligence Machine Learning and Neural Network",
+   "cited_by": 0,
+   "abstract": "Supervised neural networks are trained on labels that are frequently wrong, and over-parameterised models are able to fit such errors exactly. This study quantifies, on a controlled benchmark, how much of the resulting damage is prevented by early stopping when the stopping signal itself comes from a validation split carrying the same label noise. Using the UCI handwritten digits dataset, training labels were corrupted with symmetric noise (0–60%) and with structured pair-flip noise (10–40%), and a multilayer perceptron (MLP) trained without regularisation, with strong weight decay (MLP-L2) or with early stopping (MLP-ES) was compared with logistic regression, a support vector machine, a random forest and k-nearest-neighbour classifiers over five random splits. Per-epoch tracking showed a clear learning-before-memorising phase under symmetric noise: with 40% corrupted labels, the MLP fitted 95% of the correctly labelled training examples by epoch 14 while reproducing only 2.2% of the corrupted ones, whereas memorisation of the latter exceeded 50% only after about 89 epochs. Consequently, clean test accuracy fell from a peak of 0.928 to 0.646 when training continued, while early stopping on noisy validation data retained 0.911. Across symmetric noise levels, MLP-ES improved on the unregularised MLP by 0.239 in accuracy on average (30 of 30 paired comparisons, Holm-adjusted p &lt; 0.001) and reached 0.873 at 60% noise. Under pair-flip noise, however, the learning and memorising phases overlapped, the benefit shrank to 0.084, and MLP-ES was no better than weight decay. A random forest reproduced every corrupted label yet remained accurate, showing that memorisation alone does not determine harm. Early stopping is therefore an effective and nearly free defence against random label noise, but not a substitute for noise-aware methods when errors are systematic.",
+   "authors": [
+    "Muntaser Syed",
+    "Hidayath Ali Baig Mohammed"
+   ],
+   "url": "https://doi.org/10.55529/jaimlnn.62.84.97"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.24963/ijcai.2024/599",
+   "doi": "https://doi.org/10.24963/ijcai.2024/599",
+   "title": "FedES: Federated Early-Stopping for Hindering Memorizing Heterogeneous Label Noise",
+   "year": 2024,
+   "venue": "Proceedings of the Thirty-ThirdInternational Joint Conference on Artificial Intelligence",
+   "cited_by": 6,
+   "abstract": "Federated learning (FL) facilitates collaborative model training across distributed clients while maintaining privacy. Federated noisy label learning (FNLL) is more of a challenge for data inaccessibility and noise heterogeneity. Existing works primarily assume clients are either noisy or clean, which may lack the flexibility to adapt to diverse label noise across different clients, especially when entirely clean or noisy clients are not the majority. To address this, we propose a general noise-robust federated learning framework called Federated Early-Stopping (FedES), which adaptively updates critical parameters of each local model based on their noise rates, thereby avoiding overfitting to noisy labels. FedES is composed of two stages: federated noise estimation and parameter-adaptive local updating \\&amp; global aggregation. We introduce a signed distance based on local and global gradients during a federated round to estimate clients' noise rates without requiring additional information. Based on this measure, we employ various degrees of early-stopping during local updating on the clients, and further, a noise-aware global aggregation is employed to achieve noise-robust learning. Extensive experiments conducted on varying synthetic and real-world label noise demonstrate the superior performance of FedES over the state-of-the-art methods.",
+   "authors": [
+    "Bixiao Zeng",
+    "Xiaodong Yang",
+    "Yiqiang Chen",
+    "Zhiqi Shen",
+    "Hanchao Yu",
+    "Yingwei Zhang"
+   ],
+   "url": "https://doi.org/10.24963/ijcai.2024/599"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tpami.2026.3712551/mm1",
+   "doi": "https://doi.org/10.1109/tpami.2026.3712551/mm1",
+   "title": "Early Stopping Without Validation Data in Weakly Supervised Learning_supp1-3712551.pdf",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2026.3712551/mm1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52202/075280-2988",
+   "doi": "https://doi.org/10.52202/075280-2988",
+   "title": "Subclass-Dominant Label Noise: A Counterexample for the Success of Early Stopping",
+   "year": 2023,
+   "venue": "Advances in Neural Information Processing Systems 36",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Yingbin Bai",
+    "Zhongyi Han",
+    "Erkun Yang",
+    "Jun Yu",
+    "Bo Han",
+    "Dadong Wang",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.52202/075280-2988"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/s0129-0657(00)00003-x",
+   "doi": "https://doi.org/10.1016/s0129-0657(00)00003-x",
+   "title": "A Study of Early Stopping and Model Selection Applied to the Papermaking Industry",
+   "year": 2000,
+   "venue": "International Journal of Neural Systems",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "P Edwards"
+   ],
+   "url": "https://doi.org/10.1016/s0129-0657(00)00003-x"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1145/3845872.3845904",
+   "doi": "https://doi.org/10.1145/3845872.3845904",
+   "title": "An Adaptive Optimal Stopping Model for Uncertain Sequence Selection Tasks and Computer Simulation Validation",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 2nd International Conference on Digital Economy and Information Systems",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Liyang Shi"
+   ],
+   "url": "https://doi.org/10.1145/3845872.3845904"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4676432",
+   "doi": "https://doi.org/10.2139/ssrn.4676432",
+   "title": "Combating Label Noise by Uncertainty-Aware Neighborhood Sample Selection",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Yiliang Zhang",
+    "Yang Lu",
+    "Hanzi Wang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4676432"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/prni.2015.19",
+   "doi": "https://doi.org/10.1109/prni.2015.19",
+   "title": "Speeding-Up Model-Selection in Graphnet via Early-Stopping and Univariate Feature-Screening",
+   "year": 2015,
+   "venue": "2015 International Workshop on Pattern Recognition in NeuroImaging",
+   "cited_by": 8,
+   "abstract": "",
+   "authors": [
+    "Elvis Dohmatob",
+    "Michael Eickenberg",
+    "Bertrand Thirion",
+    "Gael Varoquaux"
+   ],
+   "url": "https://doi.org/10.1109/prni.2015.19"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tnnls.2026.3704362/mm1",
+   "doi": "https://doi.org/10.1109/tnnls.2026.3704362/mm1",
+   "title": "Granular Ball-Based Noise-Resistant Fuzzy Multineighborhood Feature Selection via Label Enhancement and Feature Graph_supp1-3704362.docx",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Weiping Ding"
+   ],
+   "url": "https://doi.org/10.1109/tnnls.2026.3704362/mm1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tetci.2023.3306232/mm1",
+   "doi": "https://doi.org/10.1109/tetci.2023.3306232/mm1",
+   "title": "A Robust Multilabel Method Integrating Rule-Based Transparent Model, Soft Label Correlation Learning and Label Noise Resistance_supp1-3306232.pdf",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Zhaohong Deng"
+   ],
+   "url": "https://doi.org/10.1109/tetci.2023.3306232/mm1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerjcs.2221/table-2",
+   "doi": "https://doi.org/10.7717/peerjcs.2221/table-2",
+   "title": "Table 2: Model selection cross-validation accuracy metrics.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerjcs.2221/table-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/s0893-6080(98)00010-0",
+   "doi": "https://doi.org/10.1016/s0893-6080(98)00010-0",
+   "title": "Automatic early stopping using cross validation: quantifying the criteria",
+   "year": 1998,
+   "venue": "Neural Networks",
+   "cited_by": 847,
+   "abstract": "",
+   "authors": [
+    "Lutz Prechelt"
+   ],
+   "url": "https://doi.org/10.1016/s0893-6080(98)00010-0"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/978-1-84628-347-5_1",
+   "doi": "https://doi.org/10.1007/978-1-84628-347-5_1",
+   "title": "Feature Selection, Model Creation, and Model Validation",
+   "year": null,
+   "venue": "Evolving Connectionist Systems",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1007/978-1-84628-347-5_1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21203/rs.3.rs-10101757/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-10101757/v1",
+   "title": "Singular model selection for trustworthy label-free classifier evaluation",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Abstract \n                 Trustworthy deployment of a machine learning classifier requires honest uncertainty about its measured performance, including the common case where that performance is estimated without ground-truth labels by pooling several imperfect raters or models. We show that this label-free evaluation problem is singular by construction: the latent-class likelihood it relies on has a degenerate Fisher information, so the classical justification of the Akaike and Bayesian information criteria, and of likelihood-ratio asymptotics, silently fails, and the effective model complexity is governed by the real log-canonical threshold rather than by the Euclidean parameter count. The resulting trustworthiness failure is measurable: in the weak signal, low prevalence regime, the Bayesian information criterion systematically under-selects the latent structure and collapses it to a single class, at which point the reported per-rater accuracies drift toward the marginal base rate and cease to be interpretable. Two criteria built for singular models, the singular and the widely applicable Bayesian information criteria, restore honest complexity control and recover the structure where the classical criterion fails; we close the circularity objection on the learning coefficient by thermodynamic integration in the singular regime itself. A conditional-dependence analysis delimits validity: selecting the number of classes is singular, whereas modeling dependence is a regular extension, and the recovery guarantee holds only once dependence is specified. We instantiate the method on two real label-free evaluations with no reference standard, a clinical panel of seven raters and a crowd-sourced machine-learning dataset, and on a controlled synthetic machine learning-rater study; in each, the classical criterion under-counts the latent structure while the singular criteria recover it. This is the same generative structure that underlies recent latent-variable approaches to evaluating large language models without labels.",
+   "authors": [
+    "Vincent Looten"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-10101757/v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1142/s012906570000003x",
+   "doi": "https://doi.org/10.1142/s012906570000003x",
+   "title": "A STUDY OF EARLY STOPPING AND MODEL SELECTION  APPLIED TO THE PAPERMAKING INDUSTRY",
+   "year": 2000,
+   "venue": "International Journal of Neural Systems",
+   "cited_by": 6,
+   "abstract": "This paper addresses the issues of neural network model development and maintenance in the context of a complex task taken from the papermaking industry. In particular, it describes a comparison study of early stopping techniques and model selection, both to optimise neural network models for generalisation performance. The results presented here show that early stopping via use of a Bayesian model evidence measure is a viable way of optimising performance while also making maximum use of all the data. In addition, they show that ten-fold cross-validation performs well as a model selector and as an estimator of prediction accuracy. These results are important in that they show how neural network models may be optimally trained and selected for highly complex industrial tasks where the data are noisy and limited in number.",
+   "authors": [
+    "PETER J. EDWARDS",
+    "ALAN F. MURRAY"
+   ],
+   "url": "https://doi.org/10.1142/s012906570000003x"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.24963/ijcai.2025/576",
+   "doi": "https://doi.org/10.24963/ijcai.2025/576",
+   "title": "Noise-Resistant Label Reconstruction Feature Selection for Partial Multi-Label Learning",
+   "year": 2025,
+   "venue": "Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence",
+   "cited_by": 4,
+   "abstract": "The \"Curse of dimensionality\" is prevalent across various data patterns, which increases the risk of model overfitting and leads to a decline in model classification performance. However, few studies have focused on this issue in Partial Multi-label Learning (PML), where each sample is associated with a set of candidate labels, at least one of which is correct. Existing PML methods addressing this problem are mainly based on the low-rank assumption. However, low-rank assumption is difficult to be satisfied in practical situations and may lead to loss of high-dimensional information. Furthermore, we find that existing methods have poor ability to identify positive labels, which is important in real-world scenarios. In this paper,  a PML feature selection method  is proposed considering two important characteristics of dataset: label relationship's noise-resistance and label connectivity. Our proposed method utilizes label relationship's noise-resistance to disambiguate labels. Then the learning process is designed through the reformed low-rank assumption. Finally, representative labels are found through label connectivity, and the weight matrix is reconstructed to select features with strong identification ability to these labels. The experimental results on benchmark datasets demonstrate the superiority of the proposed method.",
+   "authors": [
+    "Wanfu Gao",
+    "Hanlin Pan",
+    "Qingqi Han",
+    "Kunpeng Liu"
+   ],
+   "url": "https://doi.org/10.24963/ijcai.2025/576"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s11263-024-02324-z",
+   "doi": "https://doi.org/10.1007/s11263-024-02324-z",
+   "title": "Combating Label Noise with a General Surrogate Model for Sample Selection",
+   "year": 2024,
+   "venue": "International Journal of Computer Vision",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "Chao Liang",
+    "Linchao Zhu",
+    "Humphrey Shi",
+    "Yi Yang"
+   ],
+   "url": "https://doi.org/10.1007/s11263-024-02324-z"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2026.114089",
+   "doi": "https://doi.org/10.1016/j.patcog.2026.114089",
+   "title": "Multi-label feature selection by transitive label pairs and symmetric distinction degree using neighborhood noise-tolerant discrimination index",
+   "year": 2026,
+   "venue": "Pattern Recognition",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Yun Kang",
+    "Jiaxin Li",
+    "Jianhua Dai"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2026.114089"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2024.111310",
+   "doi": "https://doi.org/10.1016/j.patcog.2024.111310",
+   "title": "Partial multi-label feature selection with feature noise",
+   "year": 2025,
+   "venue": "Pattern Recognition",
+   "cited_by": 42,
+   "abstract": "",
+   "authors": [
+    "You Wu",
+    "Peipei Li",
+    "Yizhang Zou"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2024.111310"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/is.2018.8710495",
+   "doi": "https://doi.org/10.1109/is.2018.8710495",
+   "title": "Cluster Validation Measures for Label Noise Filtering",
+   "year": 2018,
+   "venue": "2018 International Conference on Intelligent Systems (IS)",
+   "cited_by": 4,
+   "abstract": "",
+   "authors": [
+    "Veselka Boeva",
+    "Lars Lundberg",
+    "Milena Angelova",
+    "Jan Kohstall"
+   ],
+   "url": "https://doi.org/10.1109/is.2018.8710495"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1201/9781315140056-3",
+   "doi": "https://doi.org/10.1201/9781315140056-3",
+   "title": "Cross validation",
+   "year": 2017,
+   "venue": "Computer Intensive Statistical Methods",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "J.S. Urban Hjorth"
+   ],
+   "url": "https://doi.org/10.1201/9781315140056-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.15415/mjis.2013.12012",
+   "doi": "https://doi.org/10.15415/mjis.2013.12012",
+   "title": "A Teaching Note for Model Selection and Validation",
+   "year": 2013,
+   "venue": "Mathematical Journal of Interdisciplinary Sciences",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "K. Muralidharan"
+   ],
+   "url": "https://doi.org/10.15415/mjis.2013.12012"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s10994-024-06637-5",
+   "doi": "https://doi.org/10.1007/s10994-024-06637-5",
+   "title": "An interpretable sample selection framework against numerical label noise",
+   "year": 2025,
+   "venue": "Machine Learning",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "Gaoxia Jiang",
+    "Wenjian Wang"
+   ],
+   "url": "https://doi.org/10.1007/s10994-024-06637-5"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/access.2025.3623015",
+   "doi": "https://doi.org/10.1109/access.2025.3623015",
+   "title": "KFold Cross-Validation and Early Stopping in Foodomics Neural Networks: Practices, Pitfalls, and Recommendations",
+   "year": 2025,
+   "venue": "IEEE Access",
+   "cited_by": 10,
+   "abstract": "",
+   "authors": [
+    "Dario Ruggeri",
+    "László Vidács"
+   ],
+   "url": "https://doi.org/10.1109/access.2025.3623015"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1021/acs.jpcb.7b11871.s001",
+   "doi": "https://doi.org/10.1021/acs.jpcb.7b11871.s001",
+   "title": "Model Selection Using BICePs: A Bayesian Approach for Force Field Validation and Parameterization",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1021/acs.jpcb.7b11871.s001"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.knosys.2026.117524",
+   "doi": "https://doi.org/10.1016/j.knosys.2026.117524",
+   "title": "Partial multi-label feature selection with noise detection and learnable correction",
+   "year": 2027,
+   "venue": "Knowledge-Based Systems",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Ruijia Li",
+    "Sanyang Liu"
+   ],
+   "url": "https://doi.org/10.1016/j.knosys.2026.117524"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1093/jge/gxad005",
+   "doi": "https://doi.org/10.1093/jge/gxad005",
+   "title": "Unsupervised deep learning seismic data random noise attenuation with early stopping",
+   "year": 2023,
+   "venue": "Journal of Geophysics and Engineering",
+   "cited_by": 16,
+   "abstract": "Abstract  Suppression of seismic random noise is one critical step in seismic data processing. In recent years, the outstanding ability of deep learning to denoise seismic data is impressive. The unsupervised deep image prior (DIP) model has achieved promising denoising results without training labels. However, during training, these models first learn the effective seismic events in the noisy data, and then pick up the random noise afterwards, i.e. overfitting. Thus, the practicability of DIP hinges on good early stopping (ES) that catches the potentially noise-free seismic data. In this respect, most DIP studies only demonstrate potential of the models by showing the peak performance accessing the ground truth as reference, but provide no clue about how to operationally catch near-peak output without the ground truth. In this paper, we investigate the ES strategy in seismic data denoising using DIP method, which consistently detects the performance of reconstruction sequence by observing its running variance (VAR). The adopted ES method incurs low computational overhead. Numerical tests on 2D/3D synthetic and field data demonstrate that compared with other stopping criteria, the ES method exhibits superiority in suppressing random noise and preserves the effective signals better.",
+   "authors": [
+    "Zitai Xu",
+    "Bangyu Wu"
+   ],
+   "url": "https://doi.org/10.1093/jge/gxad005"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a",
+   "doi": "https://doi.org/10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a",
+   "title": "Data-driven model reference control in the frequency-domain : From model reference selection to controller validation",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Contrôle direct dans le domaine fréquentiel : Du choix du modèle de référence à la validation du contrôleur \n                 Dans de nombreuses applications, aucun modèle physique du système n'est disponible, il s'agit alors de contrôler le système à partir de mesures entrées-sorties. Deux types d'approches sont envisageables : identifier un modèle du système puis l'utiliser afin de synthétiser un contrôleur, ce sont les méthodes indirectes, ou identifier le contrôleur directement à partir des données du système, ce sont les méthodes directes. Cette thèse se concentre sur les méthodes directes : l'objectif du travail présenté est de mettre en place une nouvelle méthode directe basée sur des données fréquentielles du système à contrôler. Après un tour d’horizon des méthodes indirectes existantes la méthode proposée est introduite. Il s’agit de résoudre un problème de suivi de modèle de référence : le problème d’identification est déporté du système vers le contrôleur. Dans ce cadre, deux techniques d’identification sont considérées dans cette thèse : l’interpolation de Loewner et l’approche des sous-espaces. De plus, les instabilités du système sont estimées en projetant les données fréquentielles disponibles. Cela permet de connaître les limites en performances du système et, par conséquent, de choisir des spécifications atteignables. Enfin, une analyse de la stabilité en boucle fermée permet d’obtenir un contrôleur stabilisant d’ordre réduit. Tout au long de ce travail, les différentes étapes de la méthode sont appliquées progressivement sur des exemples numériques. Pour finir, la méthode proposée est appliquée sur deux systèmes irrationnels, décrits par des équations aux dérivées partielles: un cristalliseur continu et un canal de génération. Ces deux exemples sont représentatifs de la catégorie de systèmes pour lesquels utiliser une méthode de contrôle directe est plus pertinent.",
+   "authors": [
+    "Pauline Kergus"
+   ],
+   "url": "https://doi.org/10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1201/9781315140056-4",
+   "doi": "https://doi.org/10.1201/9781315140056-4",
+   "title": "Validation of time series problems",
+   "year": 2017,
+   "venue": "Computer Intensive Statistical Methods",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "J.S. Urban Hjorth"
+   ],
+   "url": "https://doi.org/10.1201/9781315140056-4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1201/9781315140056",
+   "doi": "https://doi.org/10.1201/9781315140056",
+   "title": "Computer Intensive Statistical Methods",
+   "year": 2017,
+   "venue": "",
+   "cited_by": 14,
+   "abstract": "",
+   "authors": [
+    "J.S. Urban Hjorth"
+   ],
+   "url": "https://doi.org/10.1201/9781315140056"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patrec.2024.09.012",
+   "doi": "https://doi.org/10.1016/j.patrec.2024.09.012",
+   "title": "Label-noise learning via uncertainty-aware neighborhood sample selection",
+   "year": 2024,
+   "venue": "Pattern Recognition Letters",
+   "cited_by": 7,
+   "abstract": "",
+   "authors": [
+    "Yiliang Zhang",
+    "Yang Lu",
+    "Hanzi Wang"
+   ],
+   "url": "https://doi.org/10.1016/j.patrec.2024.09.012"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/wacv56688.2023.00392",
+   "doi": "https://doi.org/10.1109/wacv56688.2023.00392",
+   "title": "Adaptive Sample Selection for Robust Learning under Label Noise",
+   "year": 2023,
+   "venue": "2023 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+   "cited_by": 61,
+   "abstract": "",
+   "authors": [
+    "Deep Patel",
+    "P S Sastry"
+   ],
+   "url": "https://doi.org/10.1109/wacv56688.2023.00392"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3726/978-3-653-03418-9/11",
+   "doi": "https://doi.org/10.3726/978-3-653-03418-9/11",
+   "title": "5. Empirical Validation",
+   "year": null,
+   "venue": "Information Seeking Stopping Behavior in Online Scenarios",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.3726/978-3-653-03418-9/11"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5966992",
+   "doi": "https://doi.org/10.2139/ssrn.5966992",
+   "title": "Dawid-Skene-Model-Based Label-Noise Mitigation for Federated Learning",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Jia Dong",
+    "Rui Zhu",
+    "Xinyi Shang",
+    "Jing-Hao Xue"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5966992"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7570486",
+   "doi": "https://doi.org/10.2139/ssrn.7570486",
+   "title": "A Hierarchy-Aware Deep Reinforcement Learning Method for Label-Noise Sample Selection in Substation Equipment Images",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Accurate classification of power equipment defects is a critical component of intelligent perception and diagnosis for power transformation equipment. However, defect datasets collected in real-world scenarios inevitably contain noisy labels, which substantially degrade the classification performance and generalization capability of supervised learning models. To address this issue, this paper proposes a hierarchy-aware deep reinforcement learning (HDRL) framework for noisy label cleansing. The proposed framework formulates the noisy label cleansing process as a Markov decision process (MDP), enabling the agent to learn an effective sample selection policy through sequential decision-making. Specifically, a frozen quality evaluator is first trained using a small set of ground-truth samples to estimate a label quality confidence vector for each sample. By exploiting the inherent parent–child hierarchical structure of power equipment defect labels, label hierarchy consistency, sample quality scores, and sample retention probabilities are jointly incorporated into the reinforcement learning reward function, guiding the agent toward learning sample selection policies that comply with hierarchical semantic constraints. Furthermore, to alleviate policy degradation caused by the random initialization of deep deterministic policy gradient (DDPG), behavior cloning is employed to pretrain the actor network, providing a high-quality policy initialization that improves training stability and convergence efficiency. Experimental results demonstrate that the proposed method maintains reliable sample discrimination while improving training data quality, enhancing the robust recognition of substation equipment defects.",
+   "authors": [
+    "Haokun Lin",
+    "Jiajun Liu",
+    "Na Zhi",
+    "Lin Cheng",
+    "Xiaohan Zhao"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7570486"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3397/in-2021-2842",
+   "doi": "https://doi.org/10.3397/in-2021-2842",
+   "title": "Advanced procedure noise model validation using Seattle International Airport noise monitor networks",
+   "year": 2021,
+   "venue": "INTER-NOISE and NOISE-CON Congress and Conference Proceedings",
+   "cited_by": 3,
+   "abstract": "Advanced operational flight procedures that utilize modifications to thrust, airspeed, altitude, and configuration can be implemented to mitigate noise impacts for communities surrounding airports. Evaluating and designing such procedures requires accurate modeling of the aircraft performance,\n source noise, and atmospheric propagation of the source noise to the ground. Modeling frameworks to assess advanced procedures have been developed but must be validated to ensure their results are reasonable. This paper presents validation of such noise models using a network of ground noise\n monitoring data at Seattle-Tacoma International airport and ADS-B operational radar flight profiles from the OpenSky database. Modeled noise from operational flights of several aircraft types are shown to be consistent with noise monitor data when reasonable flap settings and atmospheric corrections\n for the actual weather at the time of flight are used. Discrepancies that exist between the modeled and measured noise results are identified to determine where current noise modeling methods must be improved to accurately represent all relevant noise sources.",
+   "authors": [
+    "Ara Mahseredjian",
+    "Jacqueline Thomas",
+    "R. John Hansman"
+   ],
+   "url": "https://doi.org/10.3397/in-2021-2842"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21236/adb046900",
+   "doi": "https://doi.org/10.21236/adb046900",
+   "title": "Selection and Validation of a Multiple Fiber Model",
+   "year": 1980,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Jill H. Smith",
+    "John A. Morrissey"
+   ],
+   "url": "https://doi.org/10.21236/adb046900"
+  }
+ ]
+}

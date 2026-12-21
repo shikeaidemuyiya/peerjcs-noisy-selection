@@ -1,0 +1,259 @@
+{
+ "query": "noisy validation labels hyperparameter selection",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=all%3Anoisy+AND+all%3Avalidation+AND+all%3Alabels+AND+all%3Ahyperparameter+AND+all%3Aselection+AND+%28cat%3Acs.LG+OR+cat%3Astat.ML+OR+cat%3Acs.AI%29&start=0&max_results=50&sortBy=relevance",
+  "count": 7,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2504.09085v2",
+    "doi": null,
+    "title": "crowd-hpo: Realistic Hyperparameter Optimization and Benchmarking for Learning from Crowds with Noisy Labels",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Crowdworking is a cost-efficient solution for acquiring class labels. Since these labels are subject to noise, various approaches to learning from crowds have been proposed. Typically, these approaches are evaluated with default hyperparameter configurations, resulting in unfair and suboptimal performance, or with hyperparameter configurations tuned via a validation set with ground truth class labels, representing an often unrealistic scenario. Moreover, both setups can produce different approach rankings, complicating study comparisons. Therefore, we introduce crowd-hpo as a framework for evaluating approaches to learning from crowds in combination with criteria to select well-performing hyperparameter configurations with access only to noisy crowd-labeled validation data. Extensive experiments with neural networks demonstrate that these criteria select hyperparameter configurations, which improve the learning from crowd approaches' generalization performances, measured on separate test sets with ground truth labels. Hence, incorporating such criteria into experimental studies is essential for enabling fairer and more realistic benchmarking.",
+    "authors": [
+     "Marek Herde",
+     "Lukas Lührs",
+     "Denis Huseljic",
+     "Bernhard Sick"
+    ],
+    "url": "http://arxiv.org/abs/2504.09085v2",
+    "arxiv": "2504.09085v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2012.04193v1",
+    "doi": null,
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng-Ann Heng"
+    ],
+    "url": "http://arxiv.org/abs/2012.04193v1",
+    "arxiv": "2012.04193v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2107.02569v1",
+    "doi": null,
+    "title": "Self-training with noisy student model and semi-supervised loss function for dcase 2021 challenge task 4",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "This report proposes a polyphonic sound event detection (SED) method for the DCASE 2021 Challenge Task 4. The proposed SED model consists of two stages: a mean-teacher model for providing target labels regarding weakly labeled or unlabeled data and a self-training-based noisy student model for predicting strong labels for sound events. The mean-teacher model, which is based on the residual convolutional recurrent neural network (RCRNN) for the teacher and student model, is first trained using all the training data from a weakly labeled dataset, an unlabeled dataset, and a strongly labeled synthetic dataset. Then, the trained mean-teacher model predicts the strong label to each of the weakly labeled and unlabeled datasets, which is brought to the noisy student model in the second stage of the proposed SED model. Here, the structure of the noisy student model is identical to the RCRNN-based student model of the mean-teacher model in the first stage. Then, it is self-trained by adding feature noises, such as time-frequency shift, mixup, SpecAugment, and dropout-based model noise. In addition, a semi-supervised loss function is applied to train the noisy student model, which acts as label noise injection. The performance of the proposed SED model is evaluated on the validation set of the DCASE 2021 Challenge Task 4, and then, several ensemble models that combine five-fold validation models with different hyperparameters of the semi-supervised loss function are finally selected as our final models.",
+    "authors": [
+     "Nam Kyun Kim",
+     "Hong Kook Kim"
+    ],
+    "url": "http://arxiv.org/abs/2107.02569v1",
+    "arxiv": "2107.02569v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2012.10630v4",
+    "doi": null,
+    "title": "GLISTER: Generalization based Data Subset Selection for Efficient and Robust Learning",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Large scale machine learning and deep models are extremely data-hungry. Unfortunately, obtaining large amounts of labeled data is expensive, and training state-of-the-art models (with hyperparameter tuning) requires significant computing resources and time. Secondly, real-world data is noisy and imbalanced. As a result, several recent papers try to make the training process more efficient and robust. However, most existing work either focuses on robustness or efficiency, but not both. In this work, we introduce Glister, a GeneraLIzation based data Subset selecTion for Efficient and Robust learning framework. We formulate Glister as a mixed discrete-continuous bi-level optimization problem to select a subset of the training data, which maximizes the log-likelihood on a held-out validation set. Next, we propose an iterative online algorithm Glister-Online, which performs data selection iteratively along with the parameter updates and can be applied to any loss-based learning algorithm. We then show that for a rich class of loss functions including cross-entropy, hinge-loss, squared-loss, and logistic-loss, the inner discrete data selection is an instance of (weakly) submodular optimization, and we analyze conditions for which Glister-Online reduces the validation loss and converges. Finally, we propose Glister-Active, an extension to batch active learning, and we empirically demonstrate the performance of Glister on a wide range of tasks including, (a) data selection to reduce training time, (b) robust learning under label noise and imbalance settings, and (c) batch-active learning with several deep and shallow models. We show that our framework improves upon state of the art both in efficiency and accuracy (in cases (a) and (c)) and is more efficient compared to other state-of-the-art robust learning algorithms in case (b).",
+    "authors": [
+     "Krishnateja Killamsetty",
+     "Durga Sivasubramanian",
+     "Ganesh Ramakrishnan",
+     "Rishabh Iyer"
+    ],
+    "url": "http://arxiv.org/abs/2012.10630v4",
+    "arxiv": "2012.10630v4"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2404.17173v1",
+    "doi": null,
+    "title": "Exploring Beyond Logits: Hierarchical Dynamic Labeling Based on Embeddings for Semi-Supervised Classification",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In semi-supervised learning, methods that rely on confidence learning to generate pseudo-labels have been widely proposed. However, increasing research finds that when faced with noisy and biased data, the model's representation network is more reliable than the classification network. Additionally, label generation methods based on model predictions often show poor adaptability across different datasets, necessitating customization of the classification network. Therefore, we propose a Hierarchical Dynamic Labeling (HDL) algorithm that does not depend on model predictions and utilizes image embeddings to generate sample labels. We also introduce an adaptive method for selecting hyperparameters in HDL, enhancing its versatility. Moreover, HDL can be combined with general image encoders (e.g., CLIP) to serve as a fundamental data processing module. We extract embeddings from datasets with class-balanced and long-tailed distributions using pre-trained semi-supervised models. Subsequently, samples are re-labeled using HDL, and the re-labeled samples are used to further train the semi-supervised models. Experiments demonstrate improved model performance, validating the motivation that representation networks are more reliable than classifiers or predictors. Our approach has the potential to change the paradigm of pseudo-label generation in semi-supervised learning.",
+    "authors": [
+     "Yanbiao Ma",
+     "Licheng Jiao",
+     "Fang Liu",
+     "Lingling Li",
+     "Shuyuan Yang",
+     "Xu Liu"
+    ],
+    "url": "http://arxiv.org/abs/2404.17173v1",
+    "arxiv": "2404.17173v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2411.00586v1",
+    "doi": null,
+    "title": "Improving self-training under distribution shifts via anchored confidence with theoretical guarantees",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Self-training often falls short under distribution shifts due to an increased discrepancy between prediction confidence and actual accuracy. This typically necessitates computationally demanding methods such as neighborhood or ensemble-based label corrections. Drawing inspiration from insights on early learning regularization, we develop a principled method to improve self-training under distribution shifts based on temporal consistency. Specifically, we build an uncertainty-aware temporal ensemble with a simple relative thresholding. Then, this ensemble smooths noisy pseudo labels to promote selective temporal consistency. We show that our temporal ensemble is asymptotically correct and our label smoothing technique can reduce the optimality gap of self-training. Our extensive experiments validate that our approach consistently improves self-training performances by 8% to 16% across diverse distribution shift scenarios without a computational overhead. Besides, our method exhibits attractive properties, such as improved calibration performance and robustness to different hyperparameter choices.",
+    "authors": [
+     "Taejong Joo",
+     "Diego Klabjan"
+    ],
+    "url": "http://arxiv.org/abs/2411.00586v1",
+    "arxiv": "2411.00586v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2611.07257v1",
+    "doi": null,
+    "title": "Evolutionary Adaptive Neighborhood Learning: A Genetic Algorithm for Instance-Dependent k Optimization in Nearest Neighbor Classification",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The number of neighbours k is the central hyperparameter of the k-nearest neighbour (k-NN) classifier and is usually selected globally through cross-validation or evolutionary search. However, the bias-variance trade-off is inherently local: dense and noise-free regions may favour small neighbourhoods, whereas sparse or noisy regions may require larger ones. Since global-k optimization is one-dimensional, replacing exhaustive search with a genetic algorithm offers little computational advantage. We therefore optimize an instance-dependent neighbourhood policy instead. We propose EANK (Evolutionary Adaptive Neighborhood K), which uses a low-dimensional policy to map local neighbourhood descriptors, including density, label entropy, vote margin, and concentration, to an adaptive number of neighbours k(x). A real-coded elitist genetic algorithm optimizes this policy using leave-one-out accuracy with a neighbourhood-smoothness penalty. Precomputed neighbour votes reduce fitness evaluation costs. We investigate theoretical properties of the method, including dominance over global-k solutions on the training criterion, evolutionary convergence, policy regularity, and generalization guarantees. Experiments on synthetic data with spatially heterogeneous structure and twelve public datasets evaluate predictive performance, robustness, and computational cost. Under nested cross-validation, EANK achieves competitive performance relative to tuned global-k baselines and improves upon the default k=5. We also examine the gap between training and test performance to assess the practical value of adaptive neighbourhood selection.",
+    "authors": [
+     "Isaac Touza",
+     "Kaladzavi Guidedi",
+     " Kolyang"
+    ],
+    "url": "http://arxiv.org/abs/2611.07257v1",
+    "arxiv": "2611.07257v1"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2504.09085v2",
+   "doi": null,
+   "title": "crowd-hpo: Realistic Hyperparameter Optimization and Benchmarking for Learning from Crowds with Noisy Labels",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Crowdworking is a cost-efficient solution for acquiring class labels. Since these labels are subject to noise, various approaches to learning from crowds have been proposed. Typically, these approaches are evaluated with default hyperparameter configurations, resulting in unfair and suboptimal performance, or with hyperparameter configurations tuned via a validation set with ground truth class labels, representing an often unrealistic scenario. Moreover, both setups can produce different approach rankings, complicating study comparisons. Therefore, we introduce crowd-hpo as a framework for evaluating approaches to learning from crowds in combination with criteria to select well-performing hyperparameter configurations with access only to noisy crowd-labeled validation data. Extensive experiments with neural networks demonstrate that these criteria select hyperparameter configurations, which improve the learning from crowd approaches' generalization performances, measured on separate test sets with ground truth labels. Hence, incorporating such criteria into experimental studies is essential for enabling fairer and more realistic benchmarking.",
+   "authors": [
+    "Marek Herde",
+    "Lukas Lührs",
+    "Denis Huseljic",
+    "Bernhard Sick"
+   ],
+   "url": "http://arxiv.org/abs/2504.09085v2",
+   "arxiv": "2504.09085v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2012.04193v1",
+   "doi": null,
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng-Ann Heng"
+   ],
+   "url": "http://arxiv.org/abs/2012.04193v1",
+   "arxiv": "2012.04193v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2107.02569v1",
+   "doi": null,
+   "title": "Self-training with noisy student model and semi-supervised loss function for dcase 2021 challenge task 4",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "This report proposes a polyphonic sound event detection (SED) method for the DCASE 2021 Challenge Task 4. The proposed SED model consists of two stages: a mean-teacher model for providing target labels regarding weakly labeled or unlabeled data and a self-training-based noisy student model for predicting strong labels for sound events. The mean-teacher model, which is based on the residual convolutional recurrent neural network (RCRNN) for the teacher and student model, is first trained using all the training data from a weakly labeled dataset, an unlabeled dataset, and a strongly labeled synthetic dataset. Then, the trained mean-teacher model predicts the strong label to each of the weakly labeled and unlabeled datasets, which is brought to the noisy student model in the second stage of the proposed SED model. Here, the structure of the noisy student model is identical to the RCRNN-based student model of the mean-teacher model in the first stage. Then, it is self-trained by adding feature noises, such as time-frequency shift, mixup, SpecAugment, and dropout-based model noise. In addition, a semi-supervised loss function is applied to train the noisy student model, which acts as label noise injection. The performance of the proposed SED model is evaluated on the validation set of the DCASE 2021 Challenge Task 4, and then, several ensemble models that combine five-fold validation models with different hyperparameters of the semi-supervised loss function are finally selected as our final models.",
+   "authors": [
+    "Nam Kyun Kim",
+    "Hong Kook Kim"
+   ],
+   "url": "http://arxiv.org/abs/2107.02569v1",
+   "arxiv": "2107.02569v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2012.10630v4",
+   "doi": null,
+   "title": "GLISTER: Generalization based Data Subset Selection for Efficient and Robust Learning",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Large scale machine learning and deep models are extremely data-hungry. Unfortunately, obtaining large amounts of labeled data is expensive, and training state-of-the-art models (with hyperparameter tuning) requires significant computing resources and time. Secondly, real-world data is noisy and imbalanced. As a result, several recent papers try to make the training process more efficient and robust. However, most existing work either focuses on robustness or efficiency, but not both. In this work, we introduce Glister, a GeneraLIzation based data Subset selecTion for Efficient and Robust learning framework. We formulate Glister as a mixed discrete-continuous bi-level optimization problem to select a subset of the training data, which maximizes the log-likelihood on a held-out validation set. Next, we propose an iterative online algorithm Glister-Online, which performs data selection iteratively along with the parameter updates and can be applied to any loss-based learning algorithm. We then show that for a rich class of loss functions including cross-entropy, hinge-loss, squared-loss, and logistic-loss, the inner discrete data selection is an instance of (weakly) submodular optimization, and we analyze conditions for which Glister-Online reduces the validation loss and converges. Finally, we propose Glister-Active, an extension to batch active learning, and we empirically demonstrate the performance of Glister on a wide range of tasks including, (a) data selection to reduce training time, (b) robust learning under label noise and imbalance settings, and (c) batch-active learning with several deep and shallow models. We show that our framework improves upon state of the art both in efficiency and accuracy (in cases (a) and (c)) and is more efficient compared to other state-of-the-art robust learning algorithms in case (b).",
+   "authors": [
+    "Krishnateja Killamsetty",
+    "Durga Sivasubramanian",
+    "Ganesh Ramakrishnan",
+    "Rishabh Iyer"
+   ],
+   "url": "http://arxiv.org/abs/2012.10630v4",
+   "arxiv": "2012.10630v4"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2404.17173v1",
+   "doi": null,
+   "title": "Exploring Beyond Logits: Hierarchical Dynamic Labeling Based on Embeddings for Semi-Supervised Classification",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In semi-supervised learning, methods that rely on confidence learning to generate pseudo-labels have been widely proposed. However, increasing research finds that when faced with noisy and biased data, the model's representation network is more reliable than the classification network. Additionally, label generation methods based on model predictions often show poor adaptability across different datasets, necessitating customization of the classification network. Therefore, we propose a Hierarchical Dynamic Labeling (HDL) algorithm that does not depend on model predictions and utilizes image embeddings to generate sample labels. We also introduce an adaptive method for selecting hyperparameters in HDL, enhancing its versatility. Moreover, HDL can be combined with general image encoders (e.g., CLIP) to serve as a fundamental data processing module. We extract embeddings from datasets with class-balanced and long-tailed distributions using pre-trained semi-supervised models. Subsequently, samples are re-labeled using HDL, and the re-labeled samples are used to further train the semi-supervised models. Experiments demonstrate improved model performance, validating the motivation that representation networks are more reliable than classifiers or predictors. Our approach has the potential to change the paradigm of pseudo-label generation in semi-supervised learning.",
+   "authors": [
+    "Yanbiao Ma",
+    "Licheng Jiao",
+    "Fang Liu",
+    "Lingling Li",
+    "Shuyuan Yang",
+    "Xu Liu"
+   ],
+   "url": "http://arxiv.org/abs/2404.17173v1",
+   "arxiv": "2404.17173v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2411.00586v1",
+   "doi": null,
+   "title": "Improving self-training under distribution shifts via anchored confidence with theoretical guarantees",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Self-training often falls short under distribution shifts due to an increased discrepancy between prediction confidence and actual accuracy. This typically necessitates computationally demanding methods such as neighborhood or ensemble-based label corrections. Drawing inspiration from insights on early learning regularization, we develop a principled method to improve self-training under distribution shifts based on temporal consistency. Specifically, we build an uncertainty-aware temporal ensemble with a simple relative thresholding. Then, this ensemble smooths noisy pseudo labels to promote selective temporal consistency. We show that our temporal ensemble is asymptotically correct and our label smoothing technique can reduce the optimality gap of self-training. Our extensive experiments validate that our approach consistently improves self-training performances by 8% to 16% across diverse distribution shift scenarios without a computational overhead. Besides, our method exhibits attractive properties, such as improved calibration performance and robustness to different hyperparameter choices.",
+   "authors": [
+    "Taejong Joo",
+    "Diego Klabjan"
+   ],
+   "url": "http://arxiv.org/abs/2411.00586v1",
+   "arxiv": "2411.00586v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2611.07257v1",
+   "doi": null,
+   "title": "Evolutionary Adaptive Neighborhood Learning: A Genetic Algorithm for Instance-Dependent k Optimization in Nearest Neighbor Classification",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The number of neighbours k is the central hyperparameter of the k-nearest neighbour (k-NN) classifier and is usually selected globally through cross-validation or evolutionary search. However, the bias-variance trade-off is inherently local: dense and noise-free regions may favour small neighbourhoods, whereas sparse or noisy regions may require larger ones. Since global-k optimization is one-dimensional, replacing exhaustive search with a genetic algorithm offers little computational advantage. We therefore optimize an instance-dependent neighbourhood policy instead. We propose EANK (Evolutionary Adaptive Neighborhood K), which uses a low-dimensional policy to map local neighbourhood descriptors, including density, label entropy, vote margin, and concentration, to an adaptive number of neighbours k(x). A real-coded elitist genetic algorithm optimizes this policy using leave-one-out accuracy with a neighbourhood-smoothness penalty. Precomputed neighbour votes reduce fitness evaluation costs. We investigate theoretical properties of the method, including dominance over global-k solutions on the training criterion, evolutionary convergence, policy regularity, and generalization guarantees. Experiments on synthetic data with spatially heterogeneous structure and twelve public datasets evaluate predictive performance, robustness, and computational cost. Under nested cross-validation, EANK achieves competitive performance relative to tuned global-k baselines and improves upon the default k=5. We also examine the gap between training and test performance to assess the practical value of adaptive neighbourhood selection.",
+   "authors": [
+    "Isaac Touza",
+    "Kaladzavi Guidedi",
+    " Kolyang"
+   ],
+   "url": "http://arxiv.org/abs/2611.07257v1",
+   "arxiv": "2611.07257v1"
+  }
+ ]
+}

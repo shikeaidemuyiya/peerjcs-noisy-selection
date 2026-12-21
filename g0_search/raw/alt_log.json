@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-21 16:26:01",
+ "runs": [
+  {
+   "qid": "D1",
+   "source": "DBLP",
+   "query": "noisy validation",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D2",
+   "source": "DBLP",
+   "query": "label noise model selection",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D3",
+   "source": "DBLP",
+   "query": "noisy labels model selection",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D4",
+   "source": "DBLP",
+   "query": "noisy labels hyperparameter",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D5",
+   "source": "DBLP",
+   "query": "label noise hyperparameter",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D6",
+   "source": "DBLP",
+   "query": "noisy labels cross-validation",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D7",
+   "source": "DBLP",
+   "query": "confident learning",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D8",
+   "source": "DBLP",
+   "query": "noisy labels tabular",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D9",
+   "source": "DBLP",
+   "query": "noise transition matrix",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D10",
+   "source": "DBLP",
+   "query": "noisy labels early stopping",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D11",
+   "source": "DBLP",
+   "query": "cleanlab",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "D12",
+   "source": "DBLP",
+   "query": "label noise validation set",
+   "count": null,
+   "n": 0
+  },
+  {
+   "qid": "T1",
+   "source": "OpenAlexTA",
+   "query": "\"noisy validation\"",
+   "count": 24,
+   "n": 24,
+   "error": null
+  },
+  {
+   "qid": "T2",
+   "source": "OpenAlexTA",
+   "query": "\"corrupted validation\"",
+   "count": 4,
+   "n": 4,
+   "error": null
+  },
+  {
+   "qid": "T3",
+   "source": "OpenAlexTA",
+   "query": "\"validation label noise\" OR \"noisy validation labels\"",
+   "count": 0,
+   "n": 0,
+   "error": null
+  },
+  {
+   "qid": "T4",
+   "source": "OpenAlexTA",
+   "query": "\"label noise\" AND \"model selection\"",
+   "count": 28,
+   "n": 28,
+   "error": null
+  },
+  {
+   "qid": "T5",
+   "source": "OpenAlexTA",
+   "query": "\"noisy labels\" AND \"model selection\"",
+   "count": 13,
+   "n": 13,
+   "error": null
+  },
+  {
+   "qid": "T6",
+   "source": "OpenAlexTA",
+   "query": "\"label noise\" AND \"hyperparameter\"",
+   "count": 121,
+   "n": 100,
+   "error": null
+  },
+  {
+   "qid": "T7",
+   "source": "OpenAlexTA",
+   "query": "\"noisy labels\" AND \"cross-validation\"",
+   "count": 42,
+   "n": 42,
+   "error": null
+  },
+  {
+   "qid": "T8",
+   "source": "OpenAlexTA",
+   "query": "\"label noise\" AND \"tabular\"",
+   "count": 83,
+   "n": 83,
+   "error": null
+  },
+  {
+   "qid": "T9",
+   "source": "OpenAlexTA",
+   "query": "\"confident learning\"",
+   "count": 236,
+   "n": 100,
+   "error": null
+  },
+  {
+   "qid": "T10",
+   "source": "OpenAlexTA",
+   "query": "\"noise transition matrix\"",
+   "count": 75,
+   "n": 75,
+   "error": null
+  },
+  {
+   "qid": "T11",
+   "source": "OpenAlexTA",
+   "query": "\"noisy labels\" AND \"early stopping\"",
+   "count": 49,
+   "n": 49,
+   "error": null
+  },
+  {
+   "qid": "T12",
+   "source": "OpenAlexTA",
+   "query": "\"label noise\" AND \"validation set\"",
+   "count": 64,
+   "n": 64,
+   "error": null
+  },
+  {
+   "qid": "E1",
+   "source": "EuropePMC",
+   "query": "\"noisy validation\" AND (\"model selection\" OR \"hyperparameter\" OR \"early stopping\")",
+   "count": 15,
+   "n": 15
+  },
+  {
+   "qid": "E2",
+   "source": "EuropePMC",
+   "query": "(\"label noise\" OR \"noisy labels\") AND (\"model selection\" OR \"hyperparameter\")",
+   "count": 1304,
+   "n": 25
+  },
+  {
+   "qid": "E3",
+   "source": "EuropePMC",
+   "query": "\"confident learning\" AND (\"label noise\" OR \"noisy labels\")",
+   "count": 35,
+   "n": 25
+  },
+  {
+   "qid": "S1",
+   "source": "SemanticScholarRetry",
+   "query": "noisy validation model selection",
+   "count": null,
+   "n": 0,
+   "ok": false
+  },
+  {
+   "qid": "S2",
+   "source": "SemanticScholarRetry",
+   "query": "noisy validation labels hyperparameter selection",
+   "count": null,
+   "n": 0,
+   "ok": false
+  },
+  {
+   "qid": "S3",
+   "source": "SemanticScholarRetry",
+   "query": "label noise model selection early stopping validation",
+   "count": null,
+   "n": 0,
+   "ok": false
+  },
+  {
+   "qid": "S4",
+   "source": "SemanticScholarRetry",
+   "query": "noise transition matrix model selection",
+   "count": null,
+   "n": 0,
+   "ok": false
+  },
+  {
+   "qid": "S5",
+   "source": "SemanticScholarRetry",
+   "query": "corrupted validation labels model selection",
+   "count": null,
+   "n": 0,
+   "ok": false
+  }
+ ]
+}

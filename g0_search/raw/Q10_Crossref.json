@@ -1,0 +1,1027 @@
+{
+ "query": "validation accuracy misleading noisy labels hyperparameter tuning",
+ "meta": {
+  "url": "https://api.crossref.org/works?query.bibliographic=validation+accuracy+misleading+noisy+labels+hyperparameter+tuning&rows=40&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cis-referenced-by-count%2Cabstract%2Cauthor",
+  "count": 793586,
+  "items": [
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerjcs.2131/fig-1",
+    "doi": "https://doi.org/10.7717/peerjcs.2131/fig-1",
+    "title": "Figure 1: Accuracy of all models after hyperparameter tuning on both datasets.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerjcs.2131/fig-1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2131/supp-7",
+    "doi": "https://doi.org/10.7717/peerj-cs.2131/supp-7",
+    "title": "Figure S7: Accuracy of all models before hyperparameter tuning on both datasets",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2131/supp-7"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.16131/fig-3",
+    "doi": "https://doi.org/10.7717/peerj.16131/fig-3",
+    "title": "Figure 3: Flowchart of the k-fold cross-validation for hyperparameter tuning.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.16131/fig-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-13728/table-3",
+    "doi": "https://doi.org/10.7717/peerj-13728/table-3",
+    "title": "Table 3: Hyperparameter tuning, cross validation and prediction time for each model and distribution task.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-13728/table-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21203/rs.3.rs-2314580/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-2314580/v1",
+    "title": "Short Review: Automated Hyperparameter Tuning Methods for High Accuracy Tabular Classification",
+    "year": 2022,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Abstract \n         The problem of very high-accuracy classification has led to the development of several methods, systems like – XGBoost which often get state-of-the-art on tabular data classification and regression tasks. Deep learning methods on the other hand fail to achieve high accuracy most of the time where – 1. The dataset size is restricted 2. The tabular format of the dataset. We demonstrate custom models that get generated from AutoML systems and automatically tuned for peak hyperparameter settings, perform competitively well, with no human intervention for model creation, hyperparameter tuning, and dataset manipulation tasks to achieve state-of-the-art results compared to other methods and systems out there. We briefly discuss the approaches in AutoML to construct, train and tune deep learning models automatically and discuss the results we got from it on a hackathon competition organized by NCPI.",
+    "authors": [
+     "Abhas Kumar Sinha"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-2314580/v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21203/rs.3.rs-3221138/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-3221138/v1",
+    "title": "Blocked Cross–Validation: A Precise and Efficient Method for Hyperparameter Tuning",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "Abstract \n         Hyperparameter tuning plays a crucial role in optimizing the performance of predictive learners. Cross--validation (CV) is a widely adopted technique for estimating the error of different hyperparameter settings. Repeated cross--validation (RCV) has been commonly employed to reduce the variability of CV errors. In this paper, we introduce a novel approach called blocked cross--validation (BCV), where the repetitions are blocked with respect to both CV partition and the random behavior of the learner. Theoretical analysis and empirical experiments demonstrate that BCV provides more precise error estimates compared to RCV, even with a significantly reduced number of runs. We present extensive examples using real--world data sets to showcase the effectiveness and efficiency of BCV in hyperparameter tuning. Our results indicate that BCV outperforms RCV in hyperparameter tuning, achieving greater precision with fewer computations.",
+    "authors": [
+     "Giovanni Maria Merola"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-3221138/v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52783/jisem.v10i25s.4174",
+    "doi": "https://doi.org/10.52783/jisem.v10i25s.4174",
+    "title": "Enhancing the Accuracy of Airline Review Classification Using SMOTE and Grid Search with Cross Validation for Hyperparameter Tuning",
+    "year": 2025,
+    "venue": "Journal of Information Systems Engineering and Management",
+    "cited_by": 1,
+    "abstract": "This research aims to improve the classification accuracy of online airline reviews using SMOTE (Synthetic Minority Over-sampling Technique) and Grid Search with Cross Validation (CV) for hyperparameter tuning. The dataset includes 23,170 airline reviews processed through preprocessing, feature extraction, and data sharing stages. Ensemble models such as, LightGBM, XGBoost, GBM, and Random Forest were applied. SMOTE handles data imbalance, while Grid Search improves model performance. Results show that the optimized LightGBM achieved the highest accuracy of 99.10%, surpassing other models in precision, recall, and F1-score. This research provides important insights for airlines in understanding customer satisfaction and improving data-driven services.",
+    "authors": [
+     "Ekka Pujo Ariesanto Akhmad"
+    ],
+    "url": "https://doi.org/10.52783/jisem.v10i25s.4174"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5030511",
+    "doi": "https://doi.org/10.2139/ssrn.5030511",
+    "title": "Adaptive and Efficient Gpu Sharing for High-Accuracy Hyperparameter Tuning",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Liu Liu",
+     "Jian Yu",
+     "Zhijun Ding",
+     "Xiaobo Zhou"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5030511"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.1005/table-1",
+    "doi": "https://doi.org/10.7717/peerj-cs.1005/table-1",
+    "title": "Table 1: Hyperparameter tuning.",
+    "year": null,
+    "venue": "",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.1005/table-1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.3002/table-1",
+    "doi": "https://doi.org/10.7717/peerj-cs.3002/table-1",
+    "title": "Table 1: Hyperparameter tuning.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.3002/table-1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.3411/table-6",
+    "doi": "https://doi.org/10.7717/peerj-cs.3411/table-6",
+    "title": "Table 6: Hyperparameter tuning results.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.3411/table-6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.3796/table-10",
+    "doi": "https://doi.org/10.7717/peerj-cs.3796/table-10",
+    "title": "Table 10: Hyperparameter tuning results.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.3796/table-10"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2893/table-1",
+    "doi": "https://doi.org/10.7717/peerj-cs.2893/table-1",
+    "title": "Table 1: Hyperparameter tuning table.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2893/table-1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.37394/232018.2024.12.10",
+    "doi": "https://doi.org/10.37394/232018.2024.12.10",
+    "title": "Hyperparameter Tuning for Address Validation using Optuna",
+    "year": 2023,
+    "venue": "WSEAS TRANSACTIONS ON COMPUTER RESEARCH",
+    "cited_by": 0,
+    "abstract": "Public institutions generally share personal information on their websites. That allows the possibility to find personal information when performing internet searches quickly. However, the personal information that is on the internet is not always accurate and can lead to misunderstandings and ambiguity concerning the accessible postal address information. That can be crucial if the information is used to find the location of the corresponding person or to use it as a postal address for correspondence. Many websites contain personal information, but sometimes as people change the web address, information is not up to date or is incorrect. To synchronize the available personal information on the internet could be used an algorithm for validation and verification of the personal addresses. In the paper, a hyperparameter tuning for address validation using the ROBERTa model of the Hugging Face Transformers library. It discusses the implementation of hyperparameter tuning for address validation and its evaluation to achieve high precision and accuracy.",
+    "authors": [
+     "Mariya Evtimova"
+    ],
+    "url": "https://doi.org/10.37394/232018.2024.12.10"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.20978/table-1",
+    "doi": "https://doi.org/10.7717/peerj.20978/table-1",
+    "title": "Table 1: Hyperparameter tuning table.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.20978/table-1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.1333/table-4",
+    "doi": "https://doi.org/10.7717/peerj-cs.1333/table-4",
+    "title": "Table 4: Automatic hyperparameter tuning results.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.1333/table-4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.15852/table-7",
+    "doi": "https://doi.org/10.7717/peerj.15852/table-7",
+    "title": "Table 7: Hyperparameter tuning for epochs.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.15852/table-7"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.3643/fig-3",
+    "doi": "https://doi.org/10.7717/peerj-cs.3643/fig-3",
+    "title": "Figure 3: Training and validation curves during full fine-tuning phase (Accuracy and Loss).",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.3643/fig-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.3643/fig-2",
+    "doi": "https://doi.org/10.7717/peerj-cs.3643/fig-2",
+    "title": "Figure 2: Training and validation curves during partial fine-tuning phase (Accuracy and Loss).",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.3643/fig-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s10994-024-06630-y",
+    "doi": "https://doi.org/10.1007/s10994-024-06630-y",
+    "title": "Reducing cross-validation variance through seed blocking in hyperparameter tuning",
+    "year": 2025,
+    "venue": "Machine Learning",
+    "cited_by": 9,
+    "abstract": "",
+    "authors": [
+     "Giovanni Maria Merola"
+    ],
+    "url": "https://doi.org/10.1007/s10994-024-06630-y"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.15852/table-6",
+    "doi": "https://doi.org/10.7717/peerj.15852/table-6",
+    "title": "Table 6: Hyperparameter tuning for batch size.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.15852/table-6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.15852/table-4",
+    "doi": "https://doi.org/10.7717/peerj.15852/table-4",
+    "title": "Table 4: Hyperparameter tuning for layer structure.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.15852/table-4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2246/table-2",
+    "doi": "https://doi.org/10.7717/peerj-cs.2246/table-2",
+    "title": "Table 2: Evaluation of kmodes hyperparameter tuning.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2246/table-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.15852/table-5",
+    "doi": "https://doi.org/10.7717/peerj.15852/table-5",
+    "title": "Table 5: Hyperparameter tuning for activation function.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.15852/table-5"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/978-981-19-5170-1_6",
+    "doi": "https://doi.org/10.1007/978-981-19-5170-1_6",
+    "title": "Hyperparameter Tuning and Optimization Applications",
+    "year": 2023,
+    "venue": "Hyperparameter Tuning for Machine and Deep Learning with R",
+    "cited_by": 5,
+    "abstract": "Abstract \n                   This chapter reflects on advantages and sense of use of Hyperparameter Tuning (HPT) and its disadvantages. In particular it shows how important it is, to keep the human in the loop, even if HPT works perfectly. The chapter presents a collection of HPT studies. First, HPT applications in Machine Learning (ML) and Deep Learning (DL) are described. A special focus lies on automated ML, neural architecture search, and combined approaches. HPT software is presented. Finally, model based approaches, especially applications with Sequential Parameter Optimization Toolbox (SPOT) are discussed.",
+    "authors": [
+     "Thomas Bartz-Beielstein"
+    ],
+    "url": "https://doi.org/10.1007/978-981-19-5170-1_6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2131/supp-22",
+    "doi": "https://doi.org/10.7717/peerj-cs.2131/supp-22",
+    "title": "Supplemental Information 22: Code for Hyperparameter Tuning",
+    "year": null,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2131/supp-22"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2518/table-4",
+    "doi": "https://doi.org/10.7717/peerj-cs.2518/table-4",
+    "title": "Table 4: Hyperparameter tuning results for HierbaNetV1.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2518/table-4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.3026/table-3",
+    "doi": "https://doi.org/10.7717/peerj-cs.3026/table-3",
+    "title": "Table 3: Final hyperparameter settings and tuning ranges.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.3026/table-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2319/supp-12",
+    "doi": "https://doi.org/10.7717/peerj-cs.2319/supp-12",
+    "title": "Supplemental Information 12: Grid search hyperparameter tuning algorithm.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2319/supp-12"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.54014/fkzt-kjxg",
+    "doi": "https://doi.org/10.54014/fkzt-kjxg",
+    "title": "Learning from hierarchical and noisy labels",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "",
+     "Wenting Qi"
+    ],
+    "url": "https://doi.org/10.54014/fkzt-kjxg"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.15033/supp-2",
+    "doi": "https://doi.org/10.7717/peerj.15033/supp-2",
+    "title": "Supplemental Information 2: The ANN hyperparameter tuning results",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.15033/supp-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/978-981-19-5170-1_4",
+    "doi": "https://doi.org/10.1007/978-981-19-5170-1_4",
+    "title": "Hyperparameter Tuning Approaches",
+    "year": 2023,
+    "venue": "Hyperparameter Tuning for Machine and Deep Learning with R",
+    "cited_by": 4,
+    "abstract": "Abstract \n                   This chapter provides a broad overview over the different hyperparameter tunings. It details the process of HPT, and discusses popular HPT approaches and difficulties. It focuses on surrogate optimization, because this is the most powerful approach. It introduces Sequential Parameter Optimization Toolbox (SPOT) as one typical surrogate method. SPOT is well established and maintained, open source, available on Comprehensive R Archive Network (CRAN), and catches mistakes. Because SPOT is open source and well documented, the human remains in the loop of decision-making. The introduction of SPOT is accompanied by detailed descriptions of the implementation and program code. This chapter particularly provides a deep insight in Kriging (aka Gaussian Process (GP) aka Bayesian Optimization (BO)) as a workhorse of this methodology. Thus it is very hands-on and practical.",
+    "authors": [
+     "Thomas Bartz-Beielstein",
+     "Martin Zaefferer"
+    ],
+    "url": "https://doi.org/10.1007/978-981-19-5170-1_4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2652/table-2",
+    "doi": "https://doi.org/10.7717/peerj-cs.2652/table-2",
+    "title": "Table 2: Hyperparameter tuning of machine learning algorithms.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2652/table-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2590/table-5",
+    "doi": "https://doi.org/10.7717/peerj-cs.2590/table-5",
+    "title": "Table 5: Hyperparameter tuning in machine learning models.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2590/table-5"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.1878/table-7",
+    "doi": "https://doi.org/10.7717/peerj-cs.1878/table-7",
+    "title": "Algorithm 1: Algorithm for hyperparameter tuning of CNN.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.1878/table-7"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.1878/table-8",
+    "doi": "https://doi.org/10.7717/peerj-cs.1878/table-8",
+    "title": "Algorithm 2: Fine-tuned hyperparameter tuning of CNN.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.1878/table-8"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.22215/etd/2020-14143",
+    "doi": "https://doi.org/10.22215/etd/2020-14143",
+    "title": "Text Classification with Noisy Class Labels",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Andrea Pagotto"
+    ],
+    "url": "https://doi.org/10.22215/etd/2020-14143"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.3774/table-6",
+    "doi": "https://doi.org/10.7717/peerj-cs.3774/table-6",
+    "title": "Table 6: Model performance comparison with hyperparameter tuning.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.3774/table-6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2977/table-3",
+    "doi": "https://doi.org/10.7717/peerj-cs.2977/table-3",
+    "title": "Table 3: Hyperparameter tuning settings for our models.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2977/table-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1145/3731763.3731797",
+    "doi": "https://doi.org/10.1145/3731763.3731797",
+    "title": "Parallel-processed Hyperparameter Tuning for Higher Accuracy of Malware Detection",
+    "year": 2025,
+    "venue": "Proceedings of the 2025 10th International Conference on Intelligent Information Technology",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Gakuto Sangawa",
+     "Satoshi Masuda"
+    ],
+    "url": "https://doi.org/10.1145/3731763.3731797"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerjcs.2131/fig-1",
+   "doi": "https://doi.org/10.7717/peerjcs.2131/fig-1",
+   "title": "Figure 1: Accuracy of all models after hyperparameter tuning on both datasets.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerjcs.2131/fig-1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2131/supp-7",
+   "doi": "https://doi.org/10.7717/peerj-cs.2131/supp-7",
+   "title": "Figure S7: Accuracy of all models before hyperparameter tuning on both datasets",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2131/supp-7"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.16131/fig-3",
+   "doi": "https://doi.org/10.7717/peerj.16131/fig-3",
+   "title": "Figure 3: Flowchart of the k-fold cross-validation for hyperparameter tuning.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.16131/fig-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-13728/table-3",
+   "doi": "https://doi.org/10.7717/peerj-13728/table-3",
+   "title": "Table 3: Hyperparameter tuning, cross validation and prediction time for each model and distribution task.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-13728/table-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21203/rs.3.rs-2314580/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-2314580/v1",
+   "title": "Short Review: Automated Hyperparameter Tuning Methods for High Accuracy Tabular Classification",
+   "year": 2022,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Abstract \n         The problem of very high-accuracy classification has led to the development of several methods, systems like – XGBoost which often get state-of-the-art on tabular data classification and regression tasks. Deep learning methods on the other hand fail to achieve high accuracy most of the time where – 1. The dataset size is restricted 2. The tabular format of the dataset. We demonstrate custom models that get generated from AutoML systems and automatically tuned for peak hyperparameter settings, perform competitively well, with no human intervention for model creation, hyperparameter tuning, and dataset manipulation tasks to achieve state-of-the-art results compared to other methods and systems out there. We briefly discuss the approaches in AutoML to construct, train and tune deep learning models automatically and discuss the results we got from it on a hackathon competition organized by NCPI.",
+   "authors": [
+    "Abhas Kumar Sinha"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-2314580/v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21203/rs.3.rs-3221138/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-3221138/v1",
+   "title": "Blocked Cross–Validation: A Precise and Efficient Method for Hyperparameter Tuning",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "Abstract \n         Hyperparameter tuning plays a crucial role in optimizing the performance of predictive learners. Cross--validation (CV) is a widely adopted technique for estimating the error of different hyperparameter settings. Repeated cross--validation (RCV) has been commonly employed to reduce the variability of CV errors. In this paper, we introduce a novel approach called blocked cross--validation (BCV), where the repetitions are blocked with respect to both CV partition and the random behavior of the learner. Theoretical analysis and empirical experiments demonstrate that BCV provides more precise error estimates compared to RCV, even with a significantly reduced number of runs. We present extensive examples using real--world data sets to showcase the effectiveness and efficiency of BCV in hyperparameter tuning. Our results indicate that BCV outperforms RCV in hyperparameter tuning, achieving greater precision with fewer computations.",
+   "authors": [
+    "Giovanni Maria Merola"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-3221138/v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52783/jisem.v10i25s.4174",
+   "doi": "https://doi.org/10.52783/jisem.v10i25s.4174",
+   "title": "Enhancing the Accuracy of Airline Review Classification Using SMOTE and Grid Search with Cross Validation for Hyperparameter Tuning",
+   "year": 2025,
+   "venue": "Journal of Information Systems Engineering and Management",
+   "cited_by": 1,
+   "abstract": "This research aims to improve the classification accuracy of online airline reviews using SMOTE (Synthetic Minority Over-sampling Technique) and Grid Search with Cross Validation (CV) for hyperparameter tuning. The dataset includes 23,170 airline reviews processed through preprocessing, feature extraction, and data sharing stages. Ensemble models such as, LightGBM, XGBoost, GBM, and Random Forest were applied. SMOTE handles data imbalance, while Grid Search improves model performance. Results show that the optimized LightGBM achieved the highest accuracy of 99.10%, surpassing other models in precision, recall, and F1-score. This research provides important insights for airlines in understanding customer satisfaction and improving data-driven services.",
+   "authors": [
+    "Ekka Pujo Ariesanto Akhmad"
+   ],
+   "url": "https://doi.org/10.52783/jisem.v10i25s.4174"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5030511",
+   "doi": "https://doi.org/10.2139/ssrn.5030511",
+   "title": "Adaptive and Efficient Gpu Sharing for High-Accuracy Hyperparameter Tuning",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Liu Liu",
+    "Jian Yu",
+    "Zhijun Ding",
+    "Xiaobo Zhou"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5030511"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.1005/table-1",
+   "doi": "https://doi.org/10.7717/peerj-cs.1005/table-1",
+   "title": "Table 1: Hyperparameter tuning.",
+   "year": null,
+   "venue": "",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.1005/table-1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.3002/table-1",
+   "doi": "https://doi.org/10.7717/peerj-cs.3002/table-1",
+   "title": "Table 1: Hyperparameter tuning.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.3002/table-1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.3411/table-6",
+   "doi": "https://doi.org/10.7717/peerj-cs.3411/table-6",
+   "title": "Table 6: Hyperparameter tuning results.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.3411/table-6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.3796/table-10",
+   "doi": "https://doi.org/10.7717/peerj-cs.3796/table-10",
+   "title": "Table 10: Hyperparameter tuning results.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.3796/table-10"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2893/table-1",
+   "doi": "https://doi.org/10.7717/peerj-cs.2893/table-1",
+   "title": "Table 1: Hyperparameter tuning table.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2893/table-1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.37394/232018.2024.12.10",
+   "doi": "https://doi.org/10.37394/232018.2024.12.10",
+   "title": "Hyperparameter Tuning for Address Validation using Optuna",
+   "year": 2023,
+   "venue": "WSEAS TRANSACTIONS ON COMPUTER RESEARCH",
+   "cited_by": 0,
+   "abstract": "Public institutions generally share personal information on their websites. That allows the possibility to find personal information when performing internet searches quickly. However, the personal information that is on the internet is not always accurate and can lead to misunderstandings and ambiguity concerning the accessible postal address information. That can be crucial if the information is used to find the location of the corresponding person or to use it as a postal address for correspondence. Many websites contain personal information, but sometimes as people change the web address, information is not up to date or is incorrect. To synchronize the available personal information on the internet could be used an algorithm for validation and verification of the personal addresses. In the paper, a hyperparameter tuning for address validation using the ROBERTa model of the Hugging Face Transformers library. It discusses the implementation of hyperparameter tuning for address validation and its evaluation to achieve high precision and accuracy.",
+   "authors": [
+    "Mariya Evtimova"
+   ],
+   "url": "https://doi.org/10.37394/232018.2024.12.10"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.20978/table-1",
+   "doi": "https://doi.org/10.7717/peerj.20978/table-1",
+   "title": "Table 1: Hyperparameter tuning table.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.20978/table-1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.1333/table-4",
+   "doi": "https://doi.org/10.7717/peerj-cs.1333/table-4",
+   "title": "Table 4: Automatic hyperparameter tuning results.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.1333/table-4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.15852/table-7",
+   "doi": "https://doi.org/10.7717/peerj.15852/table-7",
+   "title": "Table 7: Hyperparameter tuning for epochs.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.15852/table-7"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.3643/fig-3",
+   "doi": "https://doi.org/10.7717/peerj-cs.3643/fig-3",
+   "title": "Figure 3: Training and validation curves during full fine-tuning phase (Accuracy and Loss).",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.3643/fig-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.3643/fig-2",
+   "doi": "https://doi.org/10.7717/peerj-cs.3643/fig-2",
+   "title": "Figure 2: Training and validation curves during partial fine-tuning phase (Accuracy and Loss).",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.3643/fig-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s10994-024-06630-y",
+   "doi": "https://doi.org/10.1007/s10994-024-06630-y",
+   "title": "Reducing cross-validation variance through seed blocking in hyperparameter tuning",
+   "year": 2025,
+   "venue": "Machine Learning",
+   "cited_by": 9,
+   "abstract": "",
+   "authors": [
+    "Giovanni Maria Merola"
+   ],
+   "url": "https://doi.org/10.1007/s10994-024-06630-y"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.15852/table-6",
+   "doi": "https://doi.org/10.7717/peerj.15852/table-6",
+   "title": "Table 6: Hyperparameter tuning for batch size.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.15852/table-6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.15852/table-4",
+   "doi": "https://doi.org/10.7717/peerj.15852/table-4",
+   "title": "Table 4: Hyperparameter tuning for layer structure.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.15852/table-4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2246/table-2",
+   "doi": "https://doi.org/10.7717/peerj-cs.2246/table-2",
+   "title": "Table 2: Evaluation of kmodes hyperparameter tuning.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2246/table-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.15852/table-5",
+   "doi": "https://doi.org/10.7717/peerj.15852/table-5",
+   "title": "Table 5: Hyperparameter tuning for activation function.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.15852/table-5"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/978-981-19-5170-1_6",
+   "doi": "https://doi.org/10.1007/978-981-19-5170-1_6",
+   "title": "Hyperparameter Tuning and Optimization Applications",
+   "year": 2023,
+   "venue": "Hyperparameter Tuning for Machine and Deep Learning with R",
+   "cited_by": 5,
+   "abstract": "Abstract \n                   This chapter reflects on advantages and sense of use of Hyperparameter Tuning (HPT) and its disadvantages. In particular it shows how important it is, to keep the human in the loop, even if HPT works perfectly. The chapter presents a collection of HPT studies. First, HPT applications in Machine Learning (ML) and Deep Learning (DL) are described. A special focus lies on automated ML, neural architecture search, and combined approaches. HPT software is presented. Finally, model based approaches, especially applications with Sequential Parameter Optimization Toolbox (SPOT) are discussed.",
+   "authors": [
+    "Thomas Bartz-Beielstein"
+   ],
+   "url": "https://doi.org/10.1007/978-981-19-5170-1_6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2131/supp-22",
+   "doi": "https://doi.org/10.7717/peerj-cs.2131/supp-22",
+   "title": "Supplemental Information 22: Code for Hyperparameter Tuning",
+   "year": null,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2131/supp-22"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2518/table-4",
+   "doi": "https://doi.org/10.7717/peerj-cs.2518/table-4",
+   "title": "Table 4: Hyperparameter tuning results for HierbaNetV1.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2518/table-4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.3026/table-3",
+   "doi": "https://doi.org/10.7717/peerj-cs.3026/table-3",
+   "title": "Table 3: Final hyperparameter settings and tuning ranges.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.3026/table-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2319/supp-12",
+   "doi": "https://doi.org/10.7717/peerj-cs.2319/supp-12",
+   "title": "Supplemental Information 12: Grid search hyperparameter tuning algorithm.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2319/supp-12"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.54014/fkzt-kjxg",
+   "doi": "https://doi.org/10.54014/fkzt-kjxg",
+   "title": "Learning from hierarchical and noisy labels",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "",
+    "Wenting Qi"
+   ],
+   "url": "https://doi.org/10.54014/fkzt-kjxg"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.15033/supp-2",
+   "doi": "https://doi.org/10.7717/peerj.15033/supp-2",
+   "title": "Supplemental Information 2: The ANN hyperparameter tuning results",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.15033/supp-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/978-981-19-5170-1_4",
+   "doi": "https://doi.org/10.1007/978-981-19-5170-1_4",
+   "title": "Hyperparameter Tuning Approaches",
+   "year": 2023,
+   "venue": "Hyperparameter Tuning for Machine and Deep Learning with R",
+   "cited_by": 4,
+   "abstract": "Abstract \n                   This chapter provides a broad overview over the different hyperparameter tunings. It details the process of HPT, and discusses popular HPT approaches and difficulties. It focuses on surrogate optimization, because this is the most powerful approach. It introduces Sequential Parameter Optimization Toolbox (SPOT) as one typical surrogate method. SPOT is well established and maintained, open source, available on Comprehensive R Archive Network (CRAN), and catches mistakes. Because SPOT is open source and well documented, the human remains in the loop of decision-making. The introduction of SPOT is accompanied by detailed descriptions of the implementation and program code. This chapter particularly provides a deep insight in Kriging (aka Gaussian Process (GP) aka Bayesian Optimization (BO)) as a workhorse of this methodology. Thus it is very hands-on and practical.",
+   "authors": [
+    "Thomas Bartz-Beielstein",
+    "Martin Zaefferer"
+   ],
+   "url": "https://doi.org/10.1007/978-981-19-5170-1_4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2652/table-2",
+   "doi": "https://doi.org/10.7717/peerj-cs.2652/table-2",
+   "title": "Table 2: Hyperparameter tuning of machine learning algorithms.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2652/table-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2590/table-5",
+   "doi": "https://doi.org/10.7717/peerj-cs.2590/table-5",
+   "title": "Table 5: Hyperparameter tuning in machine learning models.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2590/table-5"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.1878/table-7",
+   "doi": "https://doi.org/10.7717/peerj-cs.1878/table-7",
+   "title": "Algorithm 1: Algorithm for hyperparameter tuning of CNN.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.1878/table-7"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.1878/table-8",
+   "doi": "https://doi.org/10.7717/peerj-cs.1878/table-8",
+   "title": "Algorithm 2: Fine-tuned hyperparameter tuning of CNN.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.1878/table-8"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.22215/etd/2020-14143",
+   "doi": "https://doi.org/10.22215/etd/2020-14143",
+   "title": "Text Classification with Noisy Class Labels",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Andrea Pagotto"
+   ],
+   "url": "https://doi.org/10.22215/etd/2020-14143"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.3774/table-6",
+   "doi": "https://doi.org/10.7717/peerj-cs.3774/table-6",
+   "title": "Table 6: Model performance comparison with hyperparameter tuning.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.3774/table-6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2977/table-3",
+   "doi": "https://doi.org/10.7717/peerj-cs.2977/table-3",
+   "title": "Table 3: Hyperparameter tuning settings for our models.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2977/table-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1145/3731763.3731797",
+   "doi": "https://doi.org/10.1145/3731763.3731797",
+   "title": "Parallel-processed Hyperparameter Tuning for Higher Accuracy of Malware Detection",
+   "year": 2025,
+   "venue": "Proceedings of the 2025 10th International Conference on Intelligent Information Technology",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Gakuto Sangawa",
+    "Satoshi Masuda"
+   ],
+   "url": "https://doi.org/10.1145/3731763.3731797"
+  }
+ ]
+}

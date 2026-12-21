@@ -1,0 +1,89 @@
+{
+ "query": "T-revision anchor points label noise transition matrix",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=all%3AT-revision+AND+all%3Aanchor+AND+all%3Apoints+AND+all%3Alabel+AND+all%3Anoise+AND+all%3Atransition+AND+all%3Amatrix+AND+%28cat%3Acs.LG+OR+cat%3Astat.ML+OR+cat%3Acs.AI%29&start=0&max_results=50&sortBy=relevance",
+  "count": 2,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2501.01402v1",
+    "doi": null,
+    "title": "Best Transition Matrix Esitimation or Best Label Noise Robustness Classifier? Two Possible Methods to Enhance the Performance of T-revision",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Label noise refers to incorrect labels in a dataset caused by human errors or collection defects, which is common in real-world applications and can significantly reduce the accuracy of models. This report explores how to estimate noise transition matrices and construct deep learning classifiers that are robust against label noise. In cases where the transition matrix is known, we apply forward correction and importance reweighting methods to correct the impact of label noise using the transition matrix. When the transition matrix is unknown or inaccurate, we use the anchor point assumption and T-Revision series methods to estimate or correct the noise matrix. In this study, we further improved the T-Revision method by developing T-Revision-Alpha and T-Revision-Softmax to enhance stability and robustness. Additionally, we designed and implemented two baseline classifiers, a Multi-Layer Perceptron (MLP) and ResNet-18, based on the cross-entropy loss function. We compared the performance of these methods on predicting clean labels and estimating transition matrices using the FashionMINIST dataset with known noise transition matrices. For the CIFAR-10 dataset, where the noise transition matrix is unknown, we estimated the noise matrix and evaluated the ability of the methods to predict clean labels.",
+    "authors": [
+     "Haixu Liu",
+     "Zerui Tao",
+     "Naihui Zhang",
+     "Sixing Liu"
+    ],
+    "url": "http://arxiv.org/abs/2501.01402v1",
+    "arxiv": "2501.01402v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1906.00189v2",
+    "doi": null,
+    "title": "Are Anchor Points Really Indispensable in Label-Noise Learning?",
+    "year": "2019",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In label-noise learning, \\textit{noise transition matrix}, denoting the probabilities that clean labels flip into noisy labels, plays a central role in building \\textit{statistically consistent classifiers}. Existing theories have shown that the transition matrix can be learned by exploiting \\textit{anchor points} (i.e., data points that belong to a specific class almost surely). However, when there are no anchor points, the transition matrix will be poorly learned, and those current consistent classifiers will significantly degenerate. In this paper, without employing anchor points, we propose a \\textit{transition-revision} ($T$-Revision) method to effectively learn transition matrices, leading to better classifiers. Specifically, to learn a transition matrix, we first initialize it by exploiting data points that are similar to anchor points, having high \\textit{noisy class posterior probabilities}. Then, we modify the initialized matrix by adding a \\textit{slack variable}, which can be learned and validated together with the classifier by using noisy data. Empirical results on benchmark-simulated and real-world label-noise datasets demonstrate that without using exact anchor points, the proposed method is superior to the state-of-the-art label-noise learning methods.",
+    "authors": [
+     "Xiaobo Xia",
+     "Tongliang Liu",
+     "Nannan Wang",
+     "Bo Han",
+     "Chen Gong",
+     "Gang Niu",
+     "Masashi Sugiyama"
+    ],
+    "url": "http://arxiv.org/abs/1906.00189v2",
+    "arxiv": "1906.00189v2"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2501.01402v1",
+   "doi": null,
+   "title": "Best Transition Matrix Esitimation or Best Label Noise Robustness Classifier? Two Possible Methods to Enhance the Performance of T-revision",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Label noise refers to incorrect labels in a dataset caused by human errors or collection defects, which is common in real-world applications and can significantly reduce the accuracy of models. This report explores how to estimate noise transition matrices and construct deep learning classifiers that are robust against label noise. In cases where the transition matrix is known, we apply forward correction and importance reweighting methods to correct the impact of label noise using the transition matrix. When the transition matrix is unknown or inaccurate, we use the anchor point assumption and T-Revision series methods to estimate or correct the noise matrix. In this study, we further improved the T-Revision method by developing T-Revision-Alpha and T-Revision-Softmax to enhance stability and robustness. Additionally, we designed and implemented two baseline classifiers, a Multi-Layer Perceptron (MLP) and ResNet-18, based on the cross-entropy loss function. We compared the performance of these methods on predicting clean labels and estimating transition matrices using the FashionMINIST dataset with known noise transition matrices. For the CIFAR-10 dataset, where the noise transition matrix is unknown, we estimated the noise matrix and evaluated the ability of the methods to predict clean labels.",
+   "authors": [
+    "Haixu Liu",
+    "Zerui Tao",
+    "Naihui Zhang",
+    "Sixing Liu"
+   ],
+   "url": "http://arxiv.org/abs/2501.01402v1",
+   "arxiv": "2501.01402v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1906.00189v2",
+   "doi": null,
+   "title": "Are Anchor Points Really Indispensable in Label-Noise Learning?",
+   "year": "2019",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In label-noise learning, \\textit{noise transition matrix}, denoting the probabilities that clean labels flip into noisy labels, plays a central role in building \\textit{statistically consistent classifiers}. Existing theories have shown that the transition matrix can be learned by exploiting \\textit{anchor points} (i.e., data points that belong to a specific class almost surely). However, when there are no anchor points, the transition matrix will be poorly learned, and those current consistent classifiers will significantly degenerate. In this paper, without employing anchor points, we propose a \\textit{transition-revision} ($T$-Revision) method to effectively learn transition matrices, leading to better classifiers. Specifically, to learn a transition matrix, we first initialize it by exploiting data points that are similar to anchor points, having high \\textit{noisy class posterior probabilities}. Then, we modify the initialized matrix by adding a \\textit{slack variable}, which can be learned and validated together with the classifier by using noisy data. Empirical results on benchmark-simulated and real-world label-noise datasets demonstrate that without using exact anchor points, the proposed method is superior to the state-of-the-art label-noise learning methods.",
+   "authors": [
+    "Xiaobo Xia",
+    "Tongliang Liu",
+    "Nannan Wang",
+    "Bo Han",
+    "Chen Gong",
+    "Gang Niu",
+    "Masashi Sugiyama"
+   ],
+   "url": "http://arxiv.org/abs/1906.00189v2",
+   "arxiv": "1906.00189v2"
+  }
+ ]
+}

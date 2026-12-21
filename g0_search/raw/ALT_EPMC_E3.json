@@ -1,0 +1,907 @@
+{
+ "query": "\"confident learning\" AND (\"label noise\" OR \"noisy labels\")",
+ "meta": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22confident+learning%22+AND+%28%22label+noise%22+OR+%22noisy+labels%22%29&format=json&pageSize=25&resultType=core",
+  "count": 35,
+  "items": [
+   {
+    "source": "EuropePMC",
+    "id": "39905140",
+    "doi": "10.1038/s41598-025-87046-z",
+    "title": "Learning under label noise through few-shot human-in-the-loop refinement.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 1,
+    "abstract": "Wearable technologies enable continuous monitoring of various health metrics, such as physical activity, heart rate, sleep, and stress levels. A key challenge with wearable data is obtaining quality labels. Unlike modalities like video where the videos themselves can be effectively used to label objects or events, wearable data do not contain obvious cues about the physical manifestation of the users and usually require rich metadata. As a result, label noise can become an increasingly thorny issue when labeling wearable data. In this paper, we propose a novel solution to address noisy label learning, entitled Few-Shot Human-in-the-Loop Refinement (FHLR). Our method initially learns a seed model using weak labels. Next, it fine-tunes the seed model using a handful of expert corrections. Finally, it achieves better generalizability and robustness by merging the seed and fine-tuned models via weighted parameter averaging. We evaluate our approach on four challenging tasks and datasets, and compare it against eight competitive baselines designed to deal with noisy labels. We show that FHLR achieves significantly better performance when learning from noisy labels and achieves state-of-the-art by a large margin, with up to [Formula: see text] accuracy improvement under symmetric and asymmetric noise. Notably, we find that FHLR is particularly robust to increased label noise, unlike prior works that suffer from severe performance degradation. Our work not only achieves better generalization in high-stakes health sensing benchmarks but also sheds light on how noise affects commonly-used models.",
+    "authors": [
+     "Saeed A",
+     "Spathis D",
+     "Oh J",
+     "Choi E",
+     "Etemad A"
+    ],
+    "url": "https://doi.org/10.1038/s41598-025-87046-z"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42855822",
+    "doi": "10.14814/phy2.71127",
+    "title": "Ensemble-based label adjudication (EBLA): A method for validating continuous physiological measures against observer-dependent reference standards.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 1,
+    "abstract": "Comparing a novel physiological measure against an observer-dependent reference standard creates uncertainty when results disagree because errors may arise from either method. We propose ensemble-based label adjudication (EBLA), a computational framework that uses agreement between two imperfect instruments to create a high-confidence training set for adjudicating discordant observations. EBLA was validated using the Wisconsin Breast Cancer Dataset (n = 569) with simulated label noise (10%-30%). Five classifiers were trained on concordant cases using stratified 5-fold cross-validation. In the primary 15%/15% noise scenario, majority-vote EBLA improved accuracy from 0.85 to 0.97, sensitivity from 0.87 to 0.98, and specificity from 0.84 to 0.97. Supermajority and unanimity thresholds did not improve accuracy and excluded 1.4% and 2.5% of cases. EBLA consistently outperformed Cleanlab across all noise conditions. Application to 281 paired Mechanical Ventilation Respiratory Distress Observation Scale (MV-RDOS) assessments and inspiratory effort measurements (PmusPTP) from 45 mechanically ventilated patients increased accuracy from 0.81 to 0.86, primarily by improving specificity from 0.88 to 0.94. EBLA provides a transparent, interpretable framework for sensitivity analysis when validating physiological measurements against imperfect observer-dependent reference standards.",
+    "authors": [
+     "Gutierrez G",
+     "Papa F"
+    ],
+    "url": "https://doi.org/10.14814/phy2.71127"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "40722485",
+    "doi": "10.3390/diagnostics15141735",
+    "title": "Confident Learning-Based Label Correction for Retinal Image Segmentation.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 1,
+    "abstract": " Background/Objectives:  In automatic medical image analysis, particularly for diabetic retinopathy, the accuracy of labeled data is crucial, as label noise can significantly complicate the analysis and lead to diagnostic errors. To tackle the issue of label noise in retinal image segmentation, an innovative label correction framework is introduced that combines Confident Learning (CL) with a human-in-the-loop re-annotation process to meticulously detect and rectify pixel-level labeling inaccuracies.  Methods:  Two CL-oriented strategies are assessed: Confident Joint Analysis (CJA) employing DeeplabV3+ with a ResNet-50 architecture, and Prune by Noise Rate (PBNR) utilizing ResNet-18. These methodologies are implemented on four publicly available retinal image datasets: HRF, STARE, DRIVE, and CHASE_DB1. After the models have been trained on the original labeled datasets, label noise is quantified, and amendments are executed on suspected misclassified pixels prior to the assessment of model performance.  Results:  The reduction in label noise yielded consistent advancements in accuracy, Intersection over Union (IoU), and weighted IoU across all the datasets. The segmentation of tiny structures, such as the fovea, demonstrated a significant enhancement following refinement. The Mean Boundary F1 Score (MeanBFScore) remained invariant, signifying the maintenance of boundary integrity. CJA and PBNR demonstrated strengths under different conditions, producing variations in performance that were dependent on the noise level and dataset characteristics. CL-based label correction techniques, when amalgamated with human refinement, could significantly enhance the segmentation accuracy and evaluation robustness for Accuracy, IoU, and MeanBFScore, achieving values of 0.9156, 0.8037, and 0.9856, respectively, with regard to the original ground truth, reflecting increases of 4.05%, 9.95%, and 1.28% respectively.  Conclusions:  This methodology represents a feasible and scalable solution to the challenge of label noise in medical image analysis, holding particular significance for real-world clinical applications.",
+    "authors": [
+     "Pethmunee T",
+     "Kansomkeat S",
+     "Bhurayanontachai P",
+     "Intajag S"
+    ],
+    "url": "https://doi.org/10.3390/diagnostics15141735"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "41775661",
+    "doi": "10.1049/syb2.70055",
+    "title": "TSSP-UNet: A Two-Stage Weakly Supervised Pathological Image Segmentation With Point Annotations.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Deep convolutional neural networks have demonstrated remarkable effectiveness in image segmentation. However, segmentation becomes challenging when training on images with complex instances. Moreover, obtaining annotations for high-precision data is also difficult. Weakly supervised learning can address this issue by using nonspecialised annotations or supervised information from segmentation algorithms. In this study, we proposed TSSP-UNet: a two-stage weakly supervised segmentation approach. In the first stage, we trained a segmentation network augmented with constraint and attention mechanisms. These mechanisms are designed to operate on boundaries and superpixels generated from pseudo-labels. For the attention network, two pseudo-labels were used with a binary mask to add contour information to the segmentation process. Furthermore, a feature aggregation segmentation network was applied to the prominent foreground area in the image by incrementally adding elements. In the second stage, a refined confident learning algorithm improved the pseudo-labels at the pixel level and then TSSP-UNet was retrained using the modified superpixel labels. Testing on the MoNuSeg and TNBC datasets demonstrates that the approach performs well in the weakly supervised cell nucleus segmentation task compared with baseline methods.",
+    "authors": [
+     "Wang S",
+     "Shi G",
+     "Wang Y",
+     "Li Q",
+     "Zhao Y",
+     "Cheng X"
+    ],
+    "url": "https://doi.org/10.1049/syb2.70055"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "43138237",
+    "doi": "10.1371/journal.pone.0357338",
+    "title": "Benchmark integrity in three COVID-19 and mpox misinformation datasets: Duplicate overlap, cross-dataset contamination and exploratory label-quality signals.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 1,
+    "abstract": "Reliable health misinformation detection depends on benchmark integrity, yet duplicate content, cross-dataset overlap and uncertain labels may compromise model evaluation. This study audited three health-misinformation datasets, COVID-19-FNIR, Constraint and an mpox misinformation-versus-good-information analytic subset, using normalised exact matching, character n-gram similarity, cross-dataset transfer evaluation, grouped cross-validation and exploratory out-of-fold label screening. Additional exact duplicate rows accounted for 5.43% of COVID-19-FNIR, 1.07% of Constraint and 17.83% of the mpox analytic subset. The datasets shared 556 distinct normalised texts with concordant labels. Removing overlapping target observations reduced F1-score from 0.7086 to 0.6817 for COVID-19-FNIR-to-Constraint transfer and from 0.6859 to 0.6462 in the reverse direction. However, these changes were confounded by substantial shifts in target class composition, since filtering disproportionately excluded misinformation-labelled records. The resulting differences therefore represent evaluation sensitivity rather than evidence that textual overlap independently caused performance inflation. Across five random seeds, exact-duplicate-controlled evaluation produced limited mean F1 changes in COVID-19-FNIR and Constraint, with a larger reduction of 0.0105 in the mpox analytic subset. Exploratory out-of-fold model disagreement identified observations warranting further examination, although no flagged observation was manually inspected or independently adjudicated. Consequently, these screening indicators cannot establish annotation errors. These findings demonstrate that duplicate prevalence, textual overlap and label-quality signals represent distinct benchmark-integrity concerns. Their implications are specific to the three datasets and evaluated linear classifiers. The near-ceiling performance of the COVID-19-FNIR surface-feature classifier suggests the possible influence of dataset-specific characteristics, including source-associated cues, but their contribution remains unverified and requires future source-controlled analysis. To support independent verification and replication, the benchmark-integrity analysis code and accompanying reproducibility documentation are openly archived on Zenodo (DOI: https://doi.org/10.5281/zenodo.23484409).",
+    "authors": [
+     "Sikosana M"
+    ],
+    "url": "https://doi.org/10.1371/journal.pone.0357338"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "43048206",
+    "doi": "10.1093/pnasnexus/pgag359",
+    "title": "Machine learning detection of small Strombolian eruptions in noisy multitemporal infrared images: Toward continuous monitoring.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "We show that a convolutional neural network (CNN) trained on denoised multitemporal infrared images (single images whose red, green, and blue channels hold three consecutive frames so that change between them appears as color) can detect small Strombolian eruptions that previously fell below the detection limits of conventional automated methods. Strombolian eruptions at Mount Erebus, Antarctica, range from large eruptions that eject lava throughout the crater to small eruptions that are mostly contained within the lake. We built these images from thermal imagery of the Ray lava lake and trained a CNN to classify them into three categories: \"no eruption,\" \"small eruption,\" and \"large eruption.\" A training and verification dataset of more than 54,000 images was built through a three-stage process,  Clean    →   Expanded    →   Denoised , starting from a curated set of eruptions. We applied confident learning (Cleanlab) with five iterations of 5-fold Stratified Group K-Fold cross-validation. On the held-out test set, the denoised model achieved a macro F1 of 0.9782, Matthews correlation coefficient = 0.9397, and macro area under the receiver operating characteristic curve = 0.9981. To test temporal generalization, we applied the model to all December 2015 images, recorded over 10 months after the latest training images, during which the lake's morphology changed. The network detected 49 large and 420 small eruptions. Manual verification of all detections and 2,461 stratified-sampled \"no eruption\" frames confirmed per-class precision of 0.98 for \"large eruption\" and 0.97 for \"small eruption,\" with a population-weighted macro F1 of 0.93.",
+    "authors": [
+     "Dye BC",
+     "Morra G"
+    ],
+    "url": "https://doi.org/10.1093/pnasnexus/pgag359"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "PPR1309365",
+    "doi": "10.20944/preprints202608.2090.v1",
+    "title": "When Data Quality Outperforms Architecture: An Empirical Investigation of the Architecture-Selection Threshold in NLP Text Classification",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "The data-centric artificial intelligence (AI) paradigm posits that improvements to training data quality yield greater performance increases compared to changes to model architecture; however, the claim is currently supported by case studies and demonstrations rather than controlled experiments. The experiments used five corpora with varying amounts of label noise (0.0% to 54.7%) and three distinct model architectures (LinearSVC, DistilBERT, and RoBERTa), resulting in 135 total experimental conditions based on the combination of two remediation strategies applied across five thresholds. All conditions were assessed via five-fold stratified cross-validation. Label errors within the five corpora were identified using confident learning (a probabilistic approach to flagging potentially mislabeled training examples by comparing predicted class probabilities with observed labels). The identification of label errors were validated independently against the CIFAR-N benchmark prior to conducting downstream analyses. To aid in connecting the results of this research to practice, cost-performance Pareto frontiers were created for each of four distinct levels of annotation costs. Lastly, a theoretical framework was developed to explain the observed architecture-noise interaction patterns.",
+    "authors": [
+     "Senne JA"
+    ],
+    "url": "https://doi.org/10.20944/preprints202608.2090.v1"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "39333381",
+    "doi": "10.1038/s41598-024-73643-x",
+    "title": "A Data-Centric Approach to improve performance of deep learning models.",
+    "year": "2024",
+    "venue": null,
+    "cited_by": 26,
+    "abstract": "The Artificial Intelligence has evolved and is now associated with Deep Learning, driven by availability of vast amount of data and computing power. Traditionally, researchers have adopted a Model-Centric Approach, focusing on developing new algorithms and models to enhance performance without altering the underlying data. However, Andrew Ng, a prominent figure in the AI community, has recently emphasized on better (quality) data rather than better models, which has given birth to Data Centric Approach, also known as Data Oriented technique. The transition from model oriented to data oriented approach has rapidly gained momentum within the realm of deep learning. Despite its promise, the Data-Centric Approach faces several challenges, including (a) generating high-quality data, (b) ensuring data privacy, and (c) addressing biases to achieve fairness in datasets. Currently, there has been limited effort in preparing quality data. Our work aims to address this gap by focusing on the generation of high-quality data through methods such as data augmentation, multi-stage hashing to eliminate duplicate instances, to detect and correct noisy labels, using confident learning. The experiments on popular datasets, namely MNIST, Fashion MNIST, and CIFAR-10 were performed by utilizing ResNet-18 as the common framework followed by both Model Centric and Data Centric Approach. Comparative performance analysis revealed that the Data Centric Approach consistently outperformed the Model Centric Approach by a relative margin of at least 3%. This finding highlights the potential for further exploration and adoption of the Data-Centric Approach in various domains such as healthcare, finance, education, and entertainment, where the quality of data could significantly enhance the performance.",
+    "authors": [
+     "Bhatt N",
+     "Bhatt N",
+     "Prajapati P",
+     "Sorathiya V",
+     "Alshathri S",
+     "El-Shafai W"
+    ],
+    "url": "https://doi.org/10.1038/s41598-024-73643-x"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "39757295",
+    "doi": "10.1038/s41746-024-01424-x",
+    "title": "Efficiency and safety of automated label cleaning on multimodal retinal images.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 3,
+    "abstract": "Label noise is a common and important issue that would affect the model's performance in artificial intelligence. This study assessed the effectiveness and potential risks of automated label cleaning using an open-source framework, Cleanlab, in multi-category datasets of fundus photography and optical coherence tomography, with intentionally introduced label noise ranging from 0 to 70%. After six cycles of automatic cleaning, significant improvements are achieved in label accuracies (3.4-62.9%) and dataset quality scores (DQS, 5.1-74.4%). The majority (86.6 to 97.5%) of label errors were accurately modified, with minimal missed (0.5-2.8%) or misclassified (0.4-10.6%). The classification accuracy of RETFound significantly improved by 0.3-52.9% when trained with the datasets after cleaning. We also developed a DQS-guided cleaning strategy to mitigate over-cleaning. Furthermore, external validation on EyePACS and APTOS-2019 datasets boosted label accuracy by 1.3 and 1.8%, respectively. This approach automates label correction, enhances dataset reliability, and strengthens model performance efficiently and safely.",
+    "authors": [
+     "Lin T",
+     "Wang M",
+     "Lin A",
+     "Mai X",
+     "Liang H",
+     "Tham YC",
+     "Chen H"
+    ],
+    "url": "https://doi.org/10.1038/s41746-024-01424-x"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "39698466",
+    "doi": "10.3389/fgene.2024.1400228",
+    "title": "OCRClassifier: integrating statistical control chart into machine learning framework for better detecting open chromatin regions.",
+    "year": "2024",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Open chromatin regions (OCRs) play a crucial role in transcriptional regulation and gene expression. In recent years, there has been a growing interest in using plasma cell-free DNA (cfDNA) sequencing data to detect OCRs. By analyzing the characteristics of cfDNA fragments and their sequencing coverage, researchers can differentiate OCRs from non-OCRs. However, the presence of noise and variability in cfDNA-seq data poses challenges for the training data used in the noise-tolerance learning-based OCR estimation approach, as it contains numerous noisy labels that may impact the accuracy of the results. For current methods of detecting OCRs, they rely on statistical features derived from typical open and closed chromatin regions to determine whether a region is OCR or non-OCR. However, there are some atypical regions that exhibit statistical features that fall between the two categories, making it difficult to classify them definitively as either open or closed chromatin regions (CCRs). These regions should be considered as partially open chromatin regions (pOCRs). In this paper, we present OCRClassifier, a novel framework that combines control charts and machine learning to address the impact of high-proportion noisy labels in the training set and classify the chromatin open states into three classes accurately. Our method comprises two control charts. We first design a robust Hotelling T 2  control chart and create new run rules to accurately identify reliable OCRs and CCRs within the initial training set. Then, we exclusively utilize the pure training set consisting of OCRs and CCRs to create and train a sensitized T 2  control chart. This sensitized T 2  control chart is specifically designed to accurately differentiate between the three categories of chromatin states: open, partially open, and closed. Experimental results demonstrate that under this framework, the model exhibits not only excellent performance in terms of three-class classification, but also higher accuracy and sensitivity in binary classification compared to the state-of-the-art models currently available.",
+    "authors": [
+     "Lai X",
+     "Liu M",
+     "Liu Y",
+     "Zhu X",
+     "Wang J"
+    ],
+    "url": "https://doi.org/10.3389/fgene.2024.1400228"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "40064111",
+    "doi": "10.1088/1741-2552/adbec0",
+    "title": "Select for better learning: identifying high-quality training data for a multimodal cyclic transformer.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": " Objective . Tonic-clonic seizures (TCSs), which present a significant risk for sudden unexpected death in epilepsy, require accurate detection to enable effective long-term monitoring. Previous studies have demonstrated the advantages of multimodal seizure detection systems in reliably detecting TCSs over extended periods. However, the effectiveness of these data-driven systems depends heavily on the availability of reliable training data. Approach . To address this need, we propose an innovative data selection method designed to identify high-quality training samples. Our approach evaluates sample quality based on learning difficulty, classifying samples with lower learning difficulty as higher quality. We then introduce a confidence-based method to quantify the proportion of high-quality samples within the dataset. Main results . Experimental results show that our method improves the performance of a state-of-the-art TCS detection model by 11%. Significance . Using this data selection method, we develop a training pipeline that enhances the training process of multimodal seizure detection models.",
+    "authors": [
+     "Zhang J",
+     "Liu Z",
+     "Chatzichristos C",
+     "Michiels S",
+     "Van Paesschen W",
+     "Hughes D",
+     "De Vos M"
+    ],
+    "url": "https://doi.org/10.1088/1741-2552/adbec0"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42581207",
+    "doi": "10.1038/s44385-026-00095-5",
+    "title": "Machine learning-guided bioelectrical impedance mapping for rapid adjunctive margin assessment in Mohs surgery.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "A label-free high-frequency bioelectrical impedance spectroscopy method, coupled with supervised machine learning, was evaluated as an adjunct to histopathology by generating probability heat maps of excised dermal specimens to estimate the risk of basal cell carcinoma at the surgical margin during Mohs micrographic surgery. In an IRB-approved study of 98 specimens from 55 patients with nodular BCC, a two-step cascade machine-learning algorithm identified cancer-positive tissue locations (ROC AUC 0.878 ± 0.048). To account for tumor-boundary label noise from manual histology misregistration, spatial-tolerance scoring yielded an ROC AUC of 0.993 ± 0.003, with sensitivity of 95.6% ± 4.7% and specificity of 96.1% ± 5.0%. Clinical relevance was addressed by recognizing that, with a median acquisition time of 3.7 min (IQR 2.6-5.5) per specimen, this technology is a non-destructive mapping tool that is easily integrated into the workflow to provide early surgical guidance while preserving frozen sections as the definitive clearance assessment.",
+    "authors": [
+     "Ceres DM",
+     "Gharia MJ",
+     "Harvey K",
+     "Quinn N"
+    ],
+    "url": "https://doi.org/10.1038/s44385-026-00095-5"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42950830",
+    "doi": "10.1016/j.xcrm.2026.103124",
+    "title": "Moving beyond overconfidence: A clinical roadmap for integrating uncertainty-aware AI models into medical workflows.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Conventional artificial intelligence (AI) models can remain overconfident when their predictions are unreliable, limiting clinical adoption. Uncertainty quantification (UQ) supplements predictions with information about confidence, but the literature is often mathematically dense and difficult to translate into action. In this clinically oriented review, we synthesize current evidence and offer a practical perspective on the deployment of uncertainty-aware AI. We describe how uncertainty arises, summarize four principal computational approaches, and examine applications across clinical tasks, model development, foundation models, large language models, and agentic workflows. Uncertainty estimates may identify outputs requiring review, but they do not independently establish safety; their value depends on validation against relevant errors and linkage to appropriate actions in the intended setting. We, therefore, propose an adaptable roadmap connecting local reliability evaluation and threshold selection with subgroup assessment, prospective clinical evaluation, ongoing monitoring, and governance.",
+    "authors": [
+     "Luo Y",
+     "Wang M",
+     "Lin T",
+     "Lin A",
+     "Chen Y",
+     "He G",
+     "Lin Z",
+     "Chen LJ"
+    ],
+    "url": "https://doi.org/10.1016/j.xcrm.2026.103124"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "39402190",
+    "doi": "10.1038/s41598-024-75263-x",
+    "title": "EEG-based emotional valence and emotion regulation classification: a data-centric and explainable approach.",
+    "year": "2024",
+    "venue": null,
+    "cited_by": 2,
+    "abstract": "Emotion classification using electroencephalographic (EEG) data is a challenging task in the field of Artificial Intelligence. While many researchers have focused on finding the best model or feature extraction technique to achieve optimal results, few have attempted to select the best methodological steps for working with the dataset. In this study, we applied two different theoretical approaches based on the noise of the dataset: curriculum learning and confident learning. Curriculum learning involves presenting training examples to the model in a specific order, starting with easier examples and gradually increasing in difficulty. This approach has been shown to improve model performance. Confident learning is a method for identifying and correcting label errors in datasets. By identifying and correcting these errors, confident learning can improve the performance of machine learning models trained on noisy datasets. We then applied the Integrated Gradient technique in order to assess the explainability of each model. Our aim was to explore the impact of different models and methods on emotion classification performance using EEG data. We collected and used an EEG dataset in which participants rated the emotional valence of positive and negative pictures while performing an emotion regulation (ER) task, comparing a control condition (Look) with two ER strategies: cognitive reappraisal and expressive suppression. We performed a multilabel classification to identify emotional neutrality or polarization of emotional valence (both positive and negative) rated by participants and the emotion regulation strategy adopted during the task. We compared the performance of models trained on three datasets selected based on label noise and evaluated their suitability for this task. Our results suggest different patterns based on the architecture used for feature importance, highlighting both advantages and criticisms.",
+    "authors": [
+     "Fiorini L",
+     "Bossi F",
+     "Di Gruttola F"
+    ],
+    "url": "https://doi.org/10.1038/s41598-024-75263-x"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42421200",
+    "doi": "10.1093/bioinformatics/btag504",
+    "title": "RLAnOxPeptide: an integrated framework combining transformer and reinforcement learning for efficient antioxidant peptide prediction and innovative design.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": " Motivation Bioactive peptides exhibit immense potential in pharmaceutical and food science domains, with antioxidant peptides (AOPs) garnering significant attention for their roles in scavenging free radicals. However, traditional discovery methods are inefficient and costly. This study introduces RLAnOxPeptide, an integrated computational framework that merges machine learning and reinforcement learning for the efficient prediction and de novo design of AOPs. Results The framework initially establishes a high-precision predictor, RLP-T5Pred, based on the ProtT5 model via a 'protein-to-peptide' knowledge transfer strategy. By employing label smoothing and logit penalty regularization, it achieves state-of-the-art accuracy (AUC-ROC: 0.9692) and robust calibration. The second component is the generator, RLP-T5Gen, which is trained in an iterative 'Yin-Yang' loop combining supervised learning (to maintain sequence syntax) and reinforcement learning (to drive innovation). Guided by RLP-T5Pred serving as a fixed evaluator and a multi-objective reward function, the generator efficiently designs novel AOPs with high predicted activity. We experimentally validated the framework by synthesizing 17 designed peptides. Most candidates demonstrated potent radical scavenging abilities in chemical assays (DPPH and ABTS), leading to the selection of the top five candidates for cellular validation. In a t-BHP-induced HepG2 cell model, peptides Pep4, Pep5, Pep10, and Pep11 exhibited significant protective effects against oxidative damage. Consequently, the RLAnOxPeptide framework provides a powerful, experimentally verified paradigm for accelerating the discovery of novel antioxidant peptides. Availability The datasets generated and/or analysed during the current study, along with model outputs and representative peptide sequences, have been deposited in a public repository. The RLAnOxPeptide framework source code is available at GitHub: https://github.com/changshh/RLAnOxPeptide. An archival snapshot of the code used to perform the experiments described in this manuscript has been deposited in Zenodo with the DOI: 10.5281/zenodo.20078425. An interactive online demonstration is also available via Hugging Face Spaces: https://huggingface.co/spaces/chshan/RLAnOxPeptide.",
+    "authors": [
+     "Han C",
+     "Yue J",
+     "Li Y",
+     "Li H",
+     "Tan H",
+     "Wang Z",
+     "Qi Z",
+     "Zhou J"
+    ],
+    "url": "https://doi.org/10.1093/bioinformatics/btag504"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "37705638",
+    "doi": "10.7717/peerj-cs.1480",
+    "title": "Active learning with label quality control.",
+    "year": "2023",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Training deep neural networks requires a large number of labeled samples, which are typically provided by crowdsourced workers or professionals at a high cost. To obtain qualified labels, samples need to be relabeled for inspection to control the quality of the labels, which further increases the cost. Active learning methods aim to select the most valuable samples for labeling to reduce labeling costs. We designed a practical active learning method that adaptively allocates labeling resources to the most valuable unlabeled samples and the most likely mislabeled labeled samples, thus significantly reducing the overall labeling cost. We prove that the probability of our proposed method labeling more than one sample from any redundant sample set in the same batch is less than 1/k, where k is the number of the k-fold experiment used in the method, thus significantly reducing the labeling resources wasted on redundant samples. Our proposed method achieves the best level of results on benchmark datasets, and it performs well in an industrial application of automatic optical inspection.",
+    "authors": [
+     "Wang X",
+     "Chi X",
+     "Song Y",
+     "Yang Z"
+    ],
+    "url": "https://doi.org/10.7717/peerj-cs.1480"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "37022855",
+    "doi": "10.1109/tnnls.2023.3242075",
+    "title": "Semisupervised Change Detection Based on Bihierarchical Feature Aggregation and Extraction Network.",
+    "year": "2024",
+    "venue": null,
+    "cited_by": 3,
+    "abstract": "With the rapid development of remote sensing (RS) technology, high-resolution RS image change detection (CD) has been widely used in many applications. Pixel-based CD techniques are maneuverable and widely used, but vulnerable to noise interference. Object-based CD techniques can effectively utilize the abundant spectrum, texture, shape, and spatial information but easy-to-ignore details of RS images. How to combine the advantages of pixel-based methods and object-based methods remains a challenging problem. Besides, although supervised methods have the capability to learn from data, the true labels representing changed information of RS images are often hard to obtain. To address these issues, this article proposes a novel semisupervised CD framework for high-resolution RS images, which employs small amounts of true labeled data and a lot of unlabeled data to train the CD network. A bihierarchical feature aggregation and extraction network (BFAEN) is designed to achieve the pixelwise together with objectwise feature concatenation feature representation for the comprehensive utilization of the two-level features. In order to alleviate the coarseness and insufficiency of labeled samples, a confident learning algorithm is used to eliminate noisy labels and a novel loss function is designed for training the model using true- and pseudo-labels in a semisupervised fashion. Experimental results on real datasets demonstrate the effectiveness and superiority of the proposed method.",
+    "authors": [
+     "Zhang M",
+     "Gao T",
+     "Gong M",
+     "Zhu S",
+     "Wu Y",
+     "Li H"
+    ],
+    "url": "https://doi.org/10.1109/tnnls.2023.3242075"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "PPR716992",
+    "doi": "10.20944/preprints202308.2081.v1",
+    "title": "Neither Zero-Catch Data nor Model Structure. Noisy Labels Are the Key Hindrance of Improving Fisheries Forecasting Performance",
+    "year": "2023",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "The zero-catch problem is a key issue in CPUE(Catch Per Unit Effort) standardization, and previous studies have treated all zero-catch data uniformly, but this actually loses some correctly-labeled samples. On the other hand, for the main catches with few zero-catch samples, the problem of low performance of fisheries forecasting remains unsolved even though the forecasting model structure is updating constantly, since we cannot know whether the samples are correctly recorded. In this paper, we propose a method based on confident learning theory to detect anomalous samples in the datasets and unify zero-catch and non-zero samples as noise through an overarching framework of learning with noisy labels, which reveals the heterogeneity among zero-catch samples (as well as among non-zero samples) and the homogeneity between zero-catch samples and non-zero samples. Using three species of tuna in the tropical Atlantic Ocean with the spatial resolution of 0.5 ◦ &times; 0.5 ◦ and time resolution of days from 2016 to 2019 as experimental material, performance on all three classical machine learning models(Random forest, Support Vector Machine and XGBoost) is significantly improved compared to each baseline.This confirms that we propose a self-adaptive, effective method for detecting and repairing anomalous samples in the fishery dataset.",
+    "authors": [
+     "Li Z",
+     "Zhang T"
+    ],
+    "url": "https://doi.org/10.20944/preprints202308.2081.v1"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "35604969",
+    "doi": "10.1109/tmi.2022.3176915",
+    "title": "Anti-Interference From Noisy Labels: Mean-Teacher-Assisted Confident Learning for Medical Image Segmentation.",
+    "year": "2022",
+    "venue": null,
+    "cited_by": 29,
+    "abstract": "Manually segmenting medical images is expertise-demanding, time-consuming and laborious. Acquiring massive high-quality labeled data from experts is often infeasible. Unfortunately, without sufficient high-quality pixel-level labels, the usual data-driven learning-based segmentation methods often struggle with deficient training. As a result, we are often forced to collect additional labeled data from multiple sources with varying label qualities. However, directly introducing additional data with low-quality noisy labels may mislead the network training and undesirably offset the efficacy provided by those high-quality labels. To address this issue, we propose a Mean-Teacher-assisted Confident Learning (MTCL) framework constructed by a teacher-student architecture and a label self-denoising process to robustly learn segmentation from a small set of high-quality labeled data and plentiful low-quality noisy labeled data. Particularly, such a synergistic framework is capable of simultaneously and robustly exploiting (i) the additional dark knowledge inside the images of low-quality labeled set via perturbation-based unsupervised consistency, and (ii) the productive information of their low-quality noisy labels via explicit label refinement. Comprehensive experiments on left atrium segmentation with simulated noisy labels and hepatic and retinal vessel segmentation with real-world noisy labels demonstrate the superior segmentation performance of our approach as well as its effectiveness on label denoising.",
+    "authors": [
+     "Xu Z",
+     "Lu D",
+     "Luo J",
+     "Wang Y",
+     "Yan J",
+     "Ma K",
+     "Zheng Y",
+     "Tong RK"
+    ],
+    "url": "https://doi.org/10.1109/tmi.2022.3176915"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "43029855",
+    "doi": "10.3390/s26217056",
+    "title": "Ambiguity-Aware Part Annotation Refinement via Ontology Constraints.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Part annotation of 3D objects is important for part-level analysis, but local geometric evidence may not determine a unique semantic label. We propose an ontology-based annotation refinement framework that represents multiple semantic interpretations and filters candidates using structural and spatial constraints. For each point, a semantic interpretation set is constructed from labels observed in its local neighborhood, and ontology constraints yield a feasible subset without introducing new labels or forcing a single interpretation. We consider boundary ambiguity, part-definition ambiguity, and label-set incompleteness and evaluate the framework on the Airplane, Knife, and Skateboard categories of ShapeNet Part. Since feasible sets are subsets of semantic sets by construction, reductions in Ambiguity Size (AS) and Multi-label Ratio (MLR) are inherent properties of filtering, not independent evidence of improved annotation accuracy. The macro-average Ontology Filtering Rate (OFR) is 0.0947. Point-level analysis distinguishes unchanged candidate sets, partial filtering, and empty feasible sets, characterizing how the adopted ontology constraints affect candidate feasibility. The framework supports ambiguity-aware assessment of existing part annotations while preserving feasible alternatives, without claiming to resolve semantic ambiguity or recover ground-truth labels.",
+    "authors": [
+     "Lee S",
+     "Lee S",
+     "Yi J"
+    ],
+    "url": "https://doi.org/10.3390/s26217056"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "39906028",
+    "doi": "10.2147/oaem.s494280",
+    "title": "Examining the Use of Machine Learning Algorithms to Enhance the Pediatric Triaging Approach.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 2,
+    "abstract": " Purpose Triage systems play a vital role in effectively prioritizing patients according to the seriousness of their condition. However, conventional emergency triage systems in pediatric care predominantly rely on subjective evaluations. Machine learning technologies have shown significant potential in various medical fields, including pediatric emergency medicine. Therefore, this study seeks to employ pediatric emergency department records to train machine learning algorithms and evaluate their effectiveness and outcomes in the triaging system. This model will improve accuracy in pediatric emergency triage by categorizing cases into three urgency levels (nonurgent, urgent, and emergency). Patients and methods This is a retrospective observational cohort study that used emergency patient records obtained from the Emergency Department at King Faisal Specialist Hospital & Research Centre. Using the emergency severity index (a scale of 1 to 5), various machine learning techniques were employed to build different machine learning models, such as regression, instance-based, regularization, tree-based, Bayesian, dimensionality reduction, and ensemble algorithms. The accuracy of these models was compared to reach the most accurate and precise model. Results A total of 38,891 pediatric emergency patient records were collected. However, due to numerous outliers and incorrectly labeled data, clinical knowledge and a confident learning algorithm were employed to preprocess the dataset, leaving 18,237 patient records. Notably, ensemble algorithms surpassed other models in all evaluation metrics, with CatBoost achieving an F-1 score of 90%. Importantly, the model never misclassified an urgent patient as nonurgent or vice versa. Conclusion The study successfully created a machine learning model to classify pediatric emergency department patients into three urgency levels. The model, tailored to the specific needs of pediatric patients, shows promise in improving triage accuracy and patient care in pediatric emergency departments. The implication of this model in the real-life sitting will increase the accuracy of the pediatric emergency triage and will reduce the possibilities of over or under triaging.",
+    "authors": [
+     "Aljubran HJ",
+     "Aljubran MJ",
+     "AlAwami AM",
+     "Aljubran MJ",
+     "Alkhalifah MA",
+     "Alkhalifah MM",
+     "Alkhalifah AS",
+     "Alabdullah TS"
+    ],
+    "url": "https://doi.org/10.2147/oaem.s494280"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "36878159",
+    "doi": "10.1016/j.media.2023.102790",
+    "title": "SAC-Net: Learning with weak and noisy labels in histopathology image segmentation.",
+    "year": "2023",
+    "venue": null,
+    "cited_by": 20,
+    "abstract": "Deep convolutional neural networks have been highly effective in segmentation tasks. However, segmentation becomes more difficult when training images include many complex instances to segment, such as the task of nuclei segmentation in histopathology images. Weakly supervised learning can reduce the need for large-scale, high-quality ground truth annotations by involving non-expert annotators or algorithms to generate supervision information for segmentation. However, there is still a significant performance gap between weakly supervised learning and fully supervised learning approaches. In this work, we propose a weakly-supervised nuclei segmentation method in a two-stage training manner that only requires annotation of the nuclear centroids. First, we generate boundary and superpixel-based masks as pseudo ground truth labels to train our SAC-Net, which is a segmentation network enhanced by a constraint network and an attention network to effectively address the problems caused by noisy labels. Then, we refine the pseudo labels at the pixel level based on Confident Learning to train the network again. Our method shows highly competitive performance of cell nuclei segmentation in histopathology images on three public datasets. Code will be available at: https://github.com/RuoyuGuo/MaskGA_Net.",
+    "authors": [
+     "Guo R",
+     "Xie K",
+     "Pagnucco M",
+     "Song Y"
+    ],
+    "url": "https://doi.org/10.1016/j.media.2023.102790"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "PPR713594",
+    "doi": "10.21203/rs.3.rs-3129216/v1",
+    "title": "EEG-based Emotional Valence and Emotion Regulation Classification: A Data-centric and Explainable Approach",
+    "year": "2023",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Emotion classification using electroencephalographic (EEG) data is a challenging task in the field of Artificial Intelligence. While many researchers have focused on finding the best model or feature extraction technique to achieve optimal results, few have attempted to select the best methodological steps for working with the dataset. In this study, we applied two different theoretical approaches based on the noise of the dataset: curriculum learning and confident learning. Curriculum learning involves presenting training examples to a machine learning model in a specific order, starting with easier examples and gradually increasing in difficulty. This approach has been shown to improve model performance. Confident learning, on the other hand, is a method for identifying and correcting label errors in datasets. By identifying and correcting these errors, confident learning can improve the performance of machine learning models trained on noisy datasets. Our aim was to explore the impact of different models and methods on emotion classification performance using EEG data. We used an EEG dataset in which participants rated the emotional valence of pictures while performing an emotion regulation (ER) task, comparing a control condition (Look) with two ER strategies: cognitive reappraisal and expressive suppression. We performed a multilabel classification to identify emotional neutrality or polarization of emotional valence (positive or negative) rated by participants and the emotion regulation strategy adopted during the task. We compared the performance of models trained on three datasets selected based on label noise and evaluated their suitability for this task. We then applied the Integrated Gradient technique to each model in order to assess the explainability of each model. Our results suggest different patterns based on the architecture used for feature importance, highlighting both advantages and criticisms.",
+    "authors": [
+     "Fiorini L",
+     "Bossi F",
+     "Gruttola FD"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-3129216/v1"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "35881210",
+    "doi": "10.1007/s11548-022-02707-y",
+    "title": "Training deep neural networks with noisy clinical labels: toward accurate detection of prostate cancer in US data.",
+    "year": "2022",
+    "venue": null,
+    "cited_by": 4,
+    "abstract": " Purpose Ultrasound is the standard-of-care to guide the systematic biopsy of the prostate. During the biopsy procedure, up to 12 biopsy cores are randomly sampled from six zones within the prostate, where the histopathology of those cores is used to determine the presence and grade of the cancer. Histopathology reports only provide statistical information on the presence of cancer and do not normally contain fine-grain information of cancer distribution within each core. This limitation hinders the development of machine learning models to detect the presence of cancer in ultrasound so that biopsy can be more targeted to highly suspicious prostate regions. Methods In this paper, we tackle this challenge in the form of training with noisy labels derived from histopathology. Noisy labels often result in the model overfitting to the training data, hence limiting its generalizability. To avoid overfitting, we focus on the generalization of the features of the model and present an iterative data label refinement algorithm to amend the labels gradually. We simultaneously train two classifiers, with the same structure, and automatically stop the training when we observe any sign of overfitting. Then, we use a confident learning approach to clean the data labels and continue with the training. This process is iteratively applied to the training data and labels until convergence. Results We illustrate the performance of the proposed method by classifying prostate cancer using a dataset of ultrasound images from 353 biopsy cores obtained from 90 patients. We achieve area under the curve, sensitivity, specificity, and accuracy of 0.73, 0.80, 0.63, and 0.69, respectively. Conclusion Our approach is able to provide clinicians with a visualization of regions that likely contain cancerous tissue to obtain more accurate biopsy samples. The results demonstrate that our proposed method produces superior accuracy compared to the state-of-the-art methods.",
+    "authors": [
+     "Javadi G",
+     "Samadi S",
+     "Bayat S",
+     "Sojoudi S",
+     "Hurtado A",
+     "Eshumani W",
+     "Chang S",
+     "Black P"
+    ],
+    "url": "https://doi.org/10.1007/s11548-022-02707-y"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "39263594",
+    "doi": "10.34133/plantphenomics.0251",
+    "title": "Phenotyping Alfalfa (&lt;i&gt;Medicago sativa&lt;/i&gt; L.) Root Structure Architecture via Integrating Confident Machine Learning with ResNet-18.",
+    "year": "2024",
+    "venue": null,
+    "cited_by": 5,
+    "abstract": " Background:  Root system architecture (RSA) is of growing interest in implementing plant improvements with belowground root traits. Modern computing technology applied to images offers new pathways forward to plant trait improvements and selection through RSA analysis (using images to discern/classify root types and traits). However, a major stumbling block to image-based RSA phenotyping is image label noise, which reduces the accuracies of models that take images as direct inputs. To address the label noise problem, this study utilized an artificial intelligence model capable of classifying the RSA of alfalfa ( Medicago sativa  L.) directly from images and coupled it with downstream label improvement methods. Images were compared with different model outputs with manual root classifications, and confident machine learning (CL) and reactive machine learning (RL) methods were tested to minimize the effects of subjective labeling to improve labeling and prediction accuracies.  Results:  The CL algorithm modestly improved the Random Forest model's overall prediction accuracy of the Minnesota dataset (1%) while larger gains in accuracy were observed with the ResNet-18 model results. The ResNet-18 cross-population prediction accuracy was improved (~8% to 13%) with CL compared to the original/preprocessed datasets. Training and testing data combinations with the highest accuracies (86%) resulted from the CL- and/or RL-corrected datasets for predicting taproot RSAs. Similarly, the highest accuracies achieved for the intermediate RSA class resulted from corrected data combinations. The highest overall accuracy (~75%) using the ResNet-18 model involved CL on a pooled dataset containing images from both sample locations.  Conclusions:  ResNet-18 DNN prediction accuracies of alfalfa RSA image labels are increased when CL and RL are employed. By increasing the dataset to reduce overfitting while concurrently finding and correcting image label errors, it is demonstrated here that accuracy increases by as much as ~11% to 13% can be achieved with semi-automated, computer-assisted preprocessing and data cleaning (CL/RL).",
+    "authors": [
+     "Weihs BJ",
+     "Tang Z",
+     "Tian Z",
+     "Heuschele DJ",
+     "Siddique A",
+     "Terrill TH",
+     "Zhang Z",
+     "York LM"
+    ],
+    "url": "https://doi.org/10.34133/plantphenomics.0251"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "EuropePMC",
+   "id": "39905140",
+   "doi": "10.1038/s41598-025-87046-z",
+   "title": "Learning under label noise through few-shot human-in-the-loop refinement.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 1,
+   "abstract": "Wearable technologies enable continuous monitoring of various health metrics, such as physical activity, heart rate, sleep, and stress levels. A key challenge with wearable data is obtaining quality labels. Unlike modalities like video where the videos themselves can be effectively used to label objects or events, wearable data do not contain obvious cues about the physical manifestation of the users and usually require rich metadata. As a result, label noise can become an increasingly thorny issue when labeling wearable data. In this paper, we propose a novel solution to address noisy label learning, entitled Few-Shot Human-in-the-Loop Refinement (FHLR). Our method initially learns a seed model using weak labels. Next, it fine-tunes the seed model using a handful of expert corrections. Finally, it achieves better generalizability and robustness by merging the seed and fine-tuned models via weighted parameter averaging. We evaluate our approach on four challenging tasks and datasets, and compare it against eight competitive baselines designed to deal with noisy labels. We show that FHLR achieves significantly better performance when learning from noisy labels and achieves state-of-the-art by a large margin, with up to [Formula: see text] accuracy improvement under symmetric and asymmetric noise. Notably, we find that FHLR is particularly robust to increased label noise, unlike prior works that suffer from severe performance degradation. Our work not only achieves better generalization in high-stakes health sensing benchmarks but also sheds light on how noise affects commonly-used models.",
+   "authors": [
+    "Saeed A",
+    "Spathis D",
+    "Oh J",
+    "Choi E",
+    "Etemad A"
+   ],
+   "url": "https://doi.org/10.1038/s41598-025-87046-z"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42855822",
+   "doi": "10.14814/phy2.71127",
+   "title": "Ensemble-based label adjudication (EBLA): A method for validating continuous physiological measures against observer-dependent reference standards.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 1,
+   "abstract": "Comparing a novel physiological measure against an observer-dependent reference standard creates uncertainty when results disagree because errors may arise from either method. We propose ensemble-based label adjudication (EBLA), a computational framework that uses agreement between two imperfect instruments to create a high-confidence training set for adjudicating discordant observations. EBLA was validated using the Wisconsin Breast Cancer Dataset (n = 569) with simulated label noise (10%-30%). Five classifiers were trained on concordant cases using stratified 5-fold cross-validation. In the primary 15%/15% noise scenario, majority-vote EBLA improved accuracy from 0.85 to 0.97, sensitivity from 0.87 to 0.98, and specificity from 0.84 to 0.97. Supermajority and unanimity thresholds did not improve accuracy and excluded 1.4% and 2.5% of cases. EBLA consistently outperformed Cleanlab across all noise conditions. Application to 281 paired Mechanical Ventilation Respiratory Distress Observation Scale (MV-RDOS) assessments and inspiratory effort measurements (PmusPTP) from 45 mechanically ventilated patients increased accuracy from 0.81 to 0.86, primarily by improving specificity from 0.88 to 0.94. EBLA provides a transparent, interpretable framework for sensitivity analysis when validating physiological measurements against imperfect observer-dependent reference standards.",
+   "authors": [
+    "Gutierrez G",
+    "Papa F"
+   ],
+   "url": "https://doi.org/10.14814/phy2.71127"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "40722485",
+   "doi": "10.3390/diagnostics15141735",
+   "title": "Confident Learning-Based Label Correction for Retinal Image Segmentation.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 1,
+   "abstract": " Background/Objectives:  In automatic medical image analysis, particularly for diabetic retinopathy, the accuracy of labeled data is crucial, as label noise can significantly complicate the analysis and lead to diagnostic errors. To tackle the issue of label noise in retinal image segmentation, an innovative label correction framework is introduced that combines Confident Learning (CL) with a human-in-the-loop re-annotation process to meticulously detect and rectify pixel-level labeling inaccuracies.  Methods:  Two CL-oriented strategies are assessed: Confident Joint Analysis (CJA) employing DeeplabV3+ with a ResNet-50 architecture, and Prune by Noise Rate (PBNR) utilizing ResNet-18. These methodologies are implemented on four publicly available retinal image datasets: HRF, STARE, DRIVE, and CHASE_DB1. After the models have been trained on the original labeled datasets, label noise is quantified, and amendments are executed on suspected misclassified pixels prior to the assessment of model performance.  Results:  The reduction in label noise yielded consistent advancements in accuracy, Intersection over Union (IoU), and weighted IoU across all the datasets. The segmentation of tiny structures, such as the fovea, demonstrated a significant enhancement following refinement. The Mean Boundary F1 Score (MeanBFScore) remained invariant, signifying the maintenance of boundary integrity. CJA and PBNR demonstrated strengths under different conditions, producing variations in performance that were dependent on the noise level and dataset characteristics. CL-based label correction techniques, when amalgamated with human refinement, could significantly enhance the segmentation accuracy and evaluation robustness for Accuracy, IoU, and MeanBFScore, achieving values of 0.9156, 0.8037, and 0.9856, respectively, with regard to the original ground truth, reflecting increases of 4.05%, 9.95%, and 1.28% respectively.  Conclusions:  This methodology represents a feasible and scalable solution to the challenge of label noise in medical image analysis, holding particular significance for real-world clinical applications.",
+   "authors": [
+    "Pethmunee T",
+    "Kansomkeat S",
+    "Bhurayanontachai P",
+    "Intajag S"
+   ],
+   "url": "https://doi.org/10.3390/diagnostics15141735"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "41775661",
+   "doi": "10.1049/syb2.70055",
+   "title": "TSSP-UNet: A Two-Stage Weakly Supervised Pathological Image Segmentation With Point Annotations.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Deep convolutional neural networks have demonstrated remarkable effectiveness in image segmentation. However, segmentation becomes challenging when training on images with complex instances. Moreover, obtaining annotations for high-precision data is also difficult. Weakly supervised learning can address this issue by using nonspecialised annotations or supervised information from segmentation algorithms. In this study, we proposed TSSP-UNet: a two-stage weakly supervised segmentation approach. In the first stage, we trained a segmentation network augmented with constraint and attention mechanisms. These mechanisms are designed to operate on boundaries and superpixels generated from pseudo-labels. For the attention network, two pseudo-labels were used with a binary mask to add contour information to the segmentation process. Furthermore, a feature aggregation segmentation network was applied to the prominent foreground area in the image by incrementally adding elements. In the second stage, a refined confident learning algorithm improved the pseudo-labels at the pixel level and then TSSP-UNet was retrained using the modified superpixel labels. Testing on the MoNuSeg and TNBC datasets demonstrates that the approach performs well in the weakly supervised cell nucleus segmentation task compared with baseline methods.",
+   "authors": [
+    "Wang S",
+    "Shi G",
+    "Wang Y",
+    "Li Q",
+    "Zhao Y",
+    "Cheng X"
+   ],
+   "url": "https://doi.org/10.1049/syb2.70055"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "43138237",
+   "doi": "10.1371/journal.pone.0357338",
+   "title": "Benchmark integrity in three COVID-19 and mpox misinformation datasets: Duplicate overlap, cross-dataset contamination and exploratory label-quality signals.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 1,
+   "abstract": "Reliable health misinformation detection depends on benchmark integrity, yet duplicate content, cross-dataset overlap and uncertain labels may compromise model evaluation. This study audited three health-misinformation datasets, COVID-19-FNIR, Constraint and an mpox misinformation-versus-good-information analytic subset, using normalised exact matching, character n-gram similarity, cross-dataset transfer evaluation, grouped cross-validation and exploratory out-of-fold label screening. Additional exact duplicate rows accounted for 5.43% of COVID-19-FNIR, 1.07% of Constraint and 17.83% of the mpox analytic subset. The datasets shared 556 distinct normalised texts with concordant labels. Removing overlapping target observations reduced F1-score from 0.7086 to 0.6817 for COVID-19-FNIR-to-Constraint transfer and from 0.6859 to 0.6462 in the reverse direction. However, these changes were confounded by substantial shifts in target class composition, since filtering disproportionately excluded misinformation-labelled records. The resulting differences therefore represent evaluation sensitivity rather than evidence that textual overlap independently caused performance inflation. Across five random seeds, exact-duplicate-controlled evaluation produced limited mean F1 changes in COVID-19-FNIR and Constraint, with a larger reduction of 0.0105 in the mpox analytic subset. Exploratory out-of-fold model disagreement identified observations warranting further examination, although no flagged observation was manually inspected or independently adjudicated. Consequently, these screening indicators cannot establish annotation errors. These findings demonstrate that duplicate prevalence, textual overlap and label-quality signals represent distinct benchmark-integrity concerns. Their implications are specific to the three datasets and evaluated linear classifiers. The near-ceiling performance of the COVID-19-FNIR surface-feature classifier suggests the possible influence of dataset-specific characteristics, including source-associated cues, but their contribution remains unverified and requires future source-controlled analysis. To support independent verification and replication, the benchmark-integrity analysis code and accompanying reproducibility documentation are openly archived on Zenodo (DOI: https://doi.org/10.5281/zenodo.23484409).",
+   "authors": [
+    "Sikosana M"
+   ],
+   "url": "https://doi.org/10.1371/journal.pone.0357338"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "43048206",
+   "doi": "10.1093/pnasnexus/pgag359",
+   "title": "Machine learning detection of small Strombolian eruptions in noisy multitemporal infrared images: Toward continuous monitoring.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "We show that a convolutional neural network (CNN) trained on denoised multitemporal infrared images (single images whose red, green, and blue channels hold three consecutive frames so that change between them appears as color) can detect small Strombolian eruptions that previously fell below the detection limits of conventional automated methods. Strombolian eruptions at Mount Erebus, Antarctica, range from large eruptions that eject lava throughout the crater to small eruptions that are mostly contained within the lake. We built these images from thermal imagery of the Ray lava lake and trained a CNN to classify them into three categories: \"no eruption,\" \"small eruption,\" and \"large eruption.\" A training and verification dataset of more than 54,000 images was built through a three-stage process,  Clean    →   Expanded    →   Denoised , starting from a curated set of eruptions. We applied confident learning (Cleanlab) with five iterations of 5-fold Stratified Group K-Fold cross-validation. On the held-out test set, the denoised model achieved a macro F1 of 0.9782, Matthews correlation coefficient = 0.9397, and macro area under the receiver operating characteristic curve = 0.9981. To test temporal generalization, we applied the model to all December 2015 images, recorded over 10 months after the latest training images, during which the lake's morphology changed. The network detected 49 large and 420 small eruptions. Manual verification of all detections and 2,461 stratified-sampled \"no eruption\" frames confirmed per-class precision of 0.98 for \"large eruption\" and 0.97 for \"small eruption,\" with a population-weighted macro F1 of 0.93.",
+   "authors": [
+    "Dye BC",
+    "Morra G"
+   ],
+   "url": "https://doi.org/10.1093/pnasnexus/pgag359"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "PPR1309365",
+   "doi": "10.20944/preprints202608.2090.v1",
+   "title": "When Data Quality Outperforms Architecture: An Empirical Investigation of the Architecture-Selection Threshold in NLP Text Classification",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "The data-centric artificial intelligence (AI) paradigm posits that improvements to training data quality yield greater performance increases compared to changes to model architecture; however, the claim is currently supported by case studies and demonstrations rather than controlled experiments. The experiments used five corpora with varying amounts of label noise (0.0% to 54.7%) and three distinct model architectures (LinearSVC, DistilBERT, and RoBERTa), resulting in 135 total experimental conditions based on the combination of two remediation strategies applied across five thresholds. All conditions were assessed via five-fold stratified cross-validation. Label errors within the five corpora were identified using confident learning (a probabilistic approach to flagging potentially mislabeled training examples by comparing predicted class probabilities with observed labels). The identification of label errors were validated independently against the CIFAR-N benchmark prior to conducting downstream analyses. To aid in connecting the results of this research to practice, cost-performance Pareto frontiers were created for each of four distinct levels of annotation costs. Lastly, a theoretical framework was developed to explain the observed architecture-noise interaction patterns.",
+   "authors": [
+    "Senne JA"
+   ],
+   "url": "https://doi.org/10.20944/preprints202608.2090.v1"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "39333381",
+   "doi": "10.1038/s41598-024-73643-x",
+   "title": "A Data-Centric Approach to improve performance of deep learning models.",
+   "year": "2024",
+   "venue": null,
+   "cited_by": 26,
+   "abstract": "The Artificial Intelligence has evolved and is now associated with Deep Learning, driven by availability of vast amount of data and computing power. Traditionally, researchers have adopted a Model-Centric Approach, focusing on developing new algorithms and models to enhance performance without altering the underlying data. However, Andrew Ng, a prominent figure in the AI community, has recently emphasized on better (quality) data rather than better models, which has given birth to Data Centric Approach, also known as Data Oriented technique. The transition from model oriented to data oriented approach has rapidly gained momentum within the realm of deep learning. Despite its promise, the Data-Centric Approach faces several challenges, including (a) generating high-quality data, (b) ensuring data privacy, and (c) addressing biases to achieve fairness in datasets. Currently, there has been limited effort in preparing quality data. Our work aims to address this gap by focusing on the generation of high-quality data through methods such as data augmentation, multi-stage hashing to eliminate duplicate instances, to detect and correct noisy labels, using confident learning. The experiments on popular datasets, namely MNIST, Fashion MNIST, and CIFAR-10 were performed by utilizing ResNet-18 as the common framework followed by both Model Centric and Data Centric Approach. Comparative performance analysis revealed that the Data Centric Approach consistently outperformed the Model Centric Approach by a relative margin of at least 3%. This finding highlights the potential for further exploration and adoption of the Data-Centric Approach in various domains such as healthcare, finance, education, and entertainment, where the quality of data could significantly enhance the performance.",
+   "authors": [
+    "Bhatt N",
+    "Bhatt N",
+    "Prajapati P",
+    "Sorathiya V",
+    "Alshathri S",
+    "El-Shafai W"
+   ],
+   "url": "https://doi.org/10.1038/s41598-024-73643-x"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "39757295",
+   "doi": "10.1038/s41746-024-01424-x",
+   "title": "Efficiency and safety of automated label cleaning on multimodal retinal images.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 3,
+   "abstract": "Label noise is a common and important issue that would affect the model's performance in artificial intelligence. This study assessed the effectiveness and potential risks of automated label cleaning using an open-source framework, Cleanlab, in multi-category datasets of fundus photography and optical coherence tomography, with intentionally introduced label noise ranging from 0 to 70%. After six cycles of automatic cleaning, significant improvements are achieved in label accuracies (3.4-62.9%) and dataset quality scores (DQS, 5.1-74.4%). The majority (86.6 to 97.5%) of label errors were accurately modified, with minimal missed (0.5-2.8%) or misclassified (0.4-10.6%). The classification accuracy of RETFound significantly improved by 0.3-52.9% when trained with the datasets after cleaning. We also developed a DQS-guided cleaning strategy to mitigate over-cleaning. Furthermore, external validation on EyePACS and APTOS-2019 datasets boosted label accuracy by 1.3 and 1.8%, respectively. This approach automates label correction, enhances dataset reliability, and strengthens model performance efficiently and safely.",
+   "authors": [
+    "Lin T",
+    "Wang M",
+    "Lin A",
+    "Mai X",
+    "Liang H",
+    "Tham YC",
+    "Chen H"
+   ],
+   "url": "https://doi.org/10.1038/s41746-024-01424-x"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "39698466",
+   "doi": "10.3389/fgene.2024.1400228",
+   "title": "OCRClassifier: integrating statistical control chart into machine learning framework for better detecting open chromatin regions.",
+   "year": "2024",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Open chromatin regions (OCRs) play a crucial role in transcriptional regulation and gene expression. In recent years, there has been a growing interest in using plasma cell-free DNA (cfDNA) sequencing data to detect OCRs. By analyzing the characteristics of cfDNA fragments and their sequencing coverage, researchers can differentiate OCRs from non-OCRs. However, the presence of noise and variability in cfDNA-seq data poses challenges for the training data used in the noise-tolerance learning-based OCR estimation approach, as it contains numerous noisy labels that may impact the accuracy of the results. For current methods of detecting OCRs, they rely on statistical features derived from typical open and closed chromatin regions to determine whether a region is OCR or non-OCR. However, there are some atypical regions that exhibit statistical features that fall between the two categories, making it difficult to classify them definitively as either open or closed chromatin regions (CCRs). These regions should be considered as partially open chromatin regions (pOCRs). In this paper, we present OCRClassifier, a novel framework that combines control charts and machine learning to address the impact of high-proportion noisy labels in the training set and classify the chromatin open states into three classes accurately. Our method comprises two control charts. We first design a robust Hotelling T 2  control chart and create new run rules to accurately identify reliable OCRs and CCRs within the initial training set. Then, we exclusively utilize the pure training set consisting of OCRs and CCRs to create and train a sensitized T 2  control chart. This sensitized T 2  control chart is specifically designed to accurately differentiate between the three categories of chromatin states: open, partially open, and closed. Experimental results demonstrate that under this framework, the model exhibits not only excellent performance in terms of three-class classification, but also higher accuracy and sensitivity in binary classification compared to the state-of-the-art models currently available.",
+   "authors": [
+    "Lai X",
+    "Liu M",
+    "Liu Y",
+    "Zhu X",
+    "Wang J"
+   ],
+   "url": "https://doi.org/10.3389/fgene.2024.1400228"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "40064111",
+   "doi": "10.1088/1741-2552/adbec0",
+   "title": "Select for better learning: identifying high-quality training data for a multimodal cyclic transformer.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": " Objective . Tonic-clonic seizures (TCSs), which present a significant risk for sudden unexpected death in epilepsy, require accurate detection to enable effective long-term monitoring. Previous studies have demonstrated the advantages of multimodal seizure detection systems in reliably detecting TCSs over extended periods. However, the effectiveness of these data-driven systems depends heavily on the availability of reliable training data. Approach . To address this need, we propose an innovative data selection method designed to identify high-quality training samples. Our approach evaluates sample quality based on learning difficulty, classifying samples with lower learning difficulty as higher quality. We then introduce a confidence-based method to quantify the proportion of high-quality samples within the dataset. Main results . Experimental results show that our method improves the performance of a state-of-the-art TCS detection model by 11%. Significance . Using this data selection method, we develop a training pipeline that enhances the training process of multimodal seizure detection models.",
+   "authors": [
+    "Zhang J",
+    "Liu Z",
+    "Chatzichristos C",
+    "Michiels S",
+    "Van Paesschen W",
+    "Hughes D",
+    "De Vos M"
+   ],
+   "url": "https://doi.org/10.1088/1741-2552/adbec0"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42581207",
+   "doi": "10.1038/s44385-026-00095-5",
+   "title": "Machine learning-guided bioelectrical impedance mapping for rapid adjunctive margin assessment in Mohs surgery.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "A label-free high-frequency bioelectrical impedance spectroscopy method, coupled with supervised machine learning, was evaluated as an adjunct to histopathology by generating probability heat maps of excised dermal specimens to estimate the risk of basal cell carcinoma at the surgical margin during Mohs micrographic surgery. In an IRB-approved study of 98 specimens from 55 patients with nodular BCC, a two-step cascade machine-learning algorithm identified cancer-positive tissue locations (ROC AUC 0.878 ± 0.048). To account for tumor-boundary label noise from manual histology misregistration, spatial-tolerance scoring yielded an ROC AUC of 0.993 ± 0.003, with sensitivity of 95.6% ± 4.7% and specificity of 96.1% ± 5.0%. Clinical relevance was addressed by recognizing that, with a median acquisition time of 3.7 min (IQR 2.6-5.5) per specimen, this technology is a non-destructive mapping tool that is easily integrated into the workflow to provide early surgical guidance while preserving frozen sections as the definitive clearance assessment.",
+   "authors": [
+    "Ceres DM",
+    "Gharia MJ",
+    "Harvey K",
+    "Quinn N"
+   ],
+   "url": "https://doi.org/10.1038/s44385-026-00095-5"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42950830",
+   "doi": "10.1016/j.xcrm.2026.103124",
+   "title": "Moving beyond overconfidence: A clinical roadmap for integrating uncertainty-aware AI models into medical workflows.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Conventional artificial intelligence (AI) models can remain overconfident when their predictions are unreliable, limiting clinical adoption. Uncertainty quantification (UQ) supplements predictions with information about confidence, but the literature is often mathematically dense and difficult to translate into action. In this clinically oriented review, we synthesize current evidence and offer a practical perspective on the deployment of uncertainty-aware AI. We describe how uncertainty arises, summarize four principal computational approaches, and examine applications across clinical tasks, model development, foundation models, large language models, and agentic workflows. Uncertainty estimates may identify outputs requiring review, but they do not independently establish safety; their value depends on validation against relevant errors and linkage to appropriate actions in the intended setting. We, therefore, propose an adaptable roadmap connecting local reliability evaluation and threshold selection with subgroup assessment, prospective clinical evaluation, ongoing monitoring, and governance.",
+   "authors": [
+    "Luo Y",
+    "Wang M",
+    "Lin T",
+    "Lin A",
+    "Chen Y",
+    "He G",
+    "Lin Z",
+    "Chen LJ"
+   ],
+   "url": "https://doi.org/10.1016/j.xcrm.2026.103124"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "39402190",
+   "doi": "10.1038/s41598-024-75263-x",
+   "title": "EEG-based emotional valence and emotion regulation classification: a data-centric and explainable approach.",
+   "year": "2024",
+   "venue": null,
+   "cited_by": 2,
+   "abstract": "Emotion classification using electroencephalographic (EEG) data is a challenging task in the field of Artificial Intelligence. While many researchers have focused on finding the best model or feature extraction technique to achieve optimal results, few have attempted to select the best methodological steps for working with the dataset. In this study, we applied two different theoretical approaches based on the noise of the dataset: curriculum learning and confident learning. Curriculum learning involves presenting training examples to the model in a specific order, starting with easier examples and gradually increasing in difficulty. This approach has been shown to improve model performance. Confident learning is a method for identifying and correcting label errors in datasets. By identifying and correcting these errors, confident learning can improve the performance of machine learning models trained on noisy datasets. We then applied the Integrated Gradient technique in order to assess the explainability of each model. Our aim was to explore the impact of different models and methods on emotion classification performance using EEG data. We collected and used an EEG dataset in which participants rated the emotional valence of positive and negative pictures while performing an emotion regulation (ER) task, comparing a control condition (Look) with two ER strategies: cognitive reappraisal and expressive suppression. We performed a multilabel classification to identify emotional neutrality or polarization of emotional valence (both positive and negative) rated by participants and the emotion regulation strategy adopted during the task. We compared the performance of models trained on three datasets selected based on label noise and evaluated their suitability for this task. Our results suggest different patterns based on the architecture used for feature importance, highlighting both advantages and criticisms.",
+   "authors": [
+    "Fiorini L",
+    "Bossi F",
+    "Di Gruttola F"
+   ],
+   "url": "https://doi.org/10.1038/s41598-024-75263-x"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42421200",
+   "doi": "10.1093/bioinformatics/btag504",
+   "title": "RLAnOxPeptide: an integrated framework combining transformer and reinforcement learning for efficient antioxidant peptide prediction and innovative design.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": " Motivation Bioactive peptides exhibit immense potential in pharmaceutical and food science domains, with antioxidant peptides (AOPs) garnering significant attention for their roles in scavenging free radicals. However, traditional discovery methods are inefficient and costly. This study introduces RLAnOxPeptide, an integrated computational framework that merges machine learning and reinforcement learning for the efficient prediction and de novo design of AOPs. Results The framework initially establishes a high-precision predictor, RLP-T5Pred, based on the ProtT5 model via a 'protein-to-peptide' knowledge transfer strategy. By employing label smoothing and logit penalty regularization, it achieves state-of-the-art accuracy (AUC-ROC: 0.9692) and robust calibration. The second component is the generator, RLP-T5Gen, which is trained in an iterative 'Yin-Yang' loop combining supervised learning (to maintain sequence syntax) and reinforcement learning (to drive innovation). Guided by RLP-T5Pred serving as a fixed evaluator and a multi-objective reward function, the generator efficiently designs novel AOPs with high predicted activity. We experimentally validated the framework by synthesizing 17 designed peptides. Most candidates demonstrated potent radical scavenging abilities in chemical assays (DPPH and ABTS), leading to the selection of the top five candidates for cellular validation. In a t-BHP-induced HepG2 cell model, peptides Pep4, Pep5, Pep10, and Pep11 exhibited significant protective effects against oxidative damage. Consequently, the RLAnOxPeptide framework provides a powerful, experimentally verified paradigm for accelerating the discovery of novel antioxidant peptides. Availability The datasets generated and/or analysed during the current study, along with model outputs and representative peptide sequences, have been deposited in a public repository. The RLAnOxPeptide framework source code is available at GitHub: https://github.com/changshh/RLAnOxPeptide. An archival snapshot of the code used to perform the experiments described in this manuscript has been deposited in Zenodo with the DOI: 10.5281/zenodo.20078425. An interactive online demonstration is also available via Hugging Face Spaces: https://huggingface.co/spaces/chshan/RLAnOxPeptide.",
+   "authors": [
+    "Han C",
+    "Yue J",
+    "Li Y",
+    "Li H",
+    "Tan H",
+    "Wang Z",
+    "Qi Z",
+    "Zhou J"
+   ],
+   "url": "https://doi.org/10.1093/bioinformatics/btag504"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "37705638",
+   "doi": "10.7717/peerj-cs.1480",
+   "title": "Active learning with label quality control.",
+   "year": "2023",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Training deep neural networks requires a large number of labeled samples, which are typically provided by crowdsourced workers or professionals at a high cost. To obtain qualified labels, samples need to be relabeled for inspection to control the quality of the labels, which further increases the cost. Active learning methods aim to select the most valuable samples for labeling to reduce labeling costs. We designed a practical active learning method that adaptively allocates labeling resources to the most valuable unlabeled samples and the most likely mislabeled labeled samples, thus significantly reducing the overall labeling cost. We prove that the probability of our proposed method labeling more than one sample from any redundant sample set in the same batch is less than 1/k, where k is the number of the k-fold experiment used in the method, thus significantly reducing the labeling resources wasted on redundant samples. Our proposed method achieves the best level of results on benchmark datasets, and it performs well in an industrial application of automatic optical inspection.",
+   "authors": [
+    "Wang X",
+    "Chi X",
+    "Song Y",
+    "Yang Z"
+   ],
+   "url": "https://doi.org/10.7717/peerj-cs.1480"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "37022855",
+   "doi": "10.1109/tnnls.2023.3242075",
+   "title": "Semisupervised Change Detection Based on Bihierarchical Feature Aggregation and Extraction Network.",
+   "year": "2024",
+   "venue": null,
+   "cited_by": 3,
+   "abstract": "With the rapid development of remote sensing (RS) technology, high-resolution RS image change detection (CD) has been widely used in many applications. Pixel-based CD techniques are maneuverable and widely used, but vulnerable to noise interference. Object-based CD techniques can effectively utilize the abundant spectrum, texture, shape, and spatial information but easy-to-ignore details of RS images. How to combine the advantages of pixel-based methods and object-based methods remains a challenging problem. Besides, although supervised methods have the capability to learn from data, the true labels representing changed information of RS images are often hard to obtain. To address these issues, this article proposes a novel semisupervised CD framework for high-resolution RS images, which employs small amounts of true labeled data and a lot of unlabeled data to train the CD network. A bihierarchical feature aggregation and extraction network (BFAEN) is designed to achieve the pixelwise together with objectwise feature concatenation feature representation for the comprehensive utilization of the two-level features. In order to alleviate the coarseness and insufficiency of labeled samples, a confident learning algorithm is used to eliminate noisy labels and a novel loss function is designed for training the model using true- and pseudo-labels in a semisupervised fashion. Experimental results on real datasets demonstrate the effectiveness and superiority of the proposed method.",
+   "authors": [
+    "Zhang M",
+    "Gao T",
+    "Gong M",
+    "Zhu S",
+    "Wu Y",
+    "Li H"
+   ],
+   "url": "https://doi.org/10.1109/tnnls.2023.3242075"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "PPR716992",
+   "doi": "10.20944/preprints202308.2081.v1",
+   "title": "Neither Zero-Catch Data nor Model Structure. Noisy Labels Are the Key Hindrance of Improving Fisheries Forecasting Performance",
+   "year": "2023",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "The zero-catch problem is a key issue in CPUE(Catch Per Unit Effort) standardization, and previous studies have treated all zero-catch data uniformly, but this actually loses some correctly-labeled samples. On the other hand, for the main catches with few zero-catch samples, the problem of low performance of fisheries forecasting remains unsolved even though the forecasting model structure is updating constantly, since we cannot know whether the samples are correctly recorded. In this paper, we propose a method based on confident learning theory to detect anomalous samples in the datasets and unify zero-catch and non-zero samples as noise through an overarching framework of learning with noisy labels, which reveals the heterogeneity among zero-catch samples (as well as among non-zero samples) and the homogeneity between zero-catch samples and non-zero samples. Using three species of tuna in the tropical Atlantic Ocean with the spatial resolution of 0.5 ◦ &times; 0.5 ◦ and time resolution of days from 2016 to 2019 as experimental material, performance on all three classical machine learning models(Random forest, Support Vector Machine and XGBoost) is significantly improved compared to each baseline.This confirms that we propose a self-adaptive, effective method for detecting and repairing anomalous samples in the fishery dataset.",
+   "authors": [
+    "Li Z",
+    "Zhang T"
+   ],
+   "url": "https://doi.org/10.20944/preprints202308.2081.v1"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "35604969",
+   "doi": "10.1109/tmi.2022.3176915",
+   "title": "Anti-Interference From Noisy Labels: Mean-Teacher-Assisted Confident Learning for Medical Image Segmentation.",
+   "year": "2022",
+   "venue": null,
+   "cited_by": 29,
+   "abstract": "Manually segmenting medical images is expertise-demanding, time-consuming and laborious. Acquiring massive high-quality labeled data from experts is often infeasible. Unfortunately, without sufficient high-quality pixel-level labels, the usual data-driven learning-based segmentation methods often struggle with deficient training. As a result, we are often forced to collect additional labeled data from multiple sources with varying label qualities. However, directly introducing additional data with low-quality noisy labels may mislead the network training and undesirably offset the efficacy provided by those high-quality labels. To address this issue, we propose a Mean-Teacher-assisted Confident Learning (MTCL) framework constructed by a teacher-student architecture and a label self-denoising process to robustly learn segmentation from a small set of high-quality labeled data and plentiful low-quality noisy labeled data. Particularly, such a synergistic framework is capable of simultaneously and robustly exploiting (i) the additional dark knowledge inside the images of low-quality labeled set via perturbation-based unsupervised consistency, and (ii) the productive information of their low-quality noisy labels via explicit label refinement. Comprehensive experiments on left atrium segmentation with simulated noisy labels and hepatic and retinal vessel segmentation with real-world noisy labels demonstrate the superior segmentation performance of our approach as well as its effectiveness on label denoising.",
+   "authors": [
+    "Xu Z",
+    "Lu D",
+    "Luo J",
+    "Wang Y",
+    "Yan J",
+    "Ma K",
+    "Zheng Y",
+    "Tong RK"
+   ],
+   "url": "https://doi.org/10.1109/tmi.2022.3176915"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "43029855",
+   "doi": "10.3390/s26217056",
+   "title": "Ambiguity-Aware Part Annotation Refinement via Ontology Constraints.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Part annotation of 3D objects is important for part-level analysis, but local geometric evidence may not determine a unique semantic label. We propose an ontology-based annotation refinement framework that represents multiple semantic interpretations and filters candidates using structural and spatial constraints. For each point, a semantic interpretation set is constructed from labels observed in its local neighborhood, and ontology constraints yield a feasible subset without introducing new labels or forcing a single interpretation. We consider boundary ambiguity, part-definition ambiguity, and label-set incompleteness and evaluate the framework on the Airplane, Knife, and Skateboard categories of ShapeNet Part. Since feasible sets are subsets of semantic sets by construction, reductions in Ambiguity Size (AS) and Multi-label Ratio (MLR) are inherent properties of filtering, not independent evidence of improved annotation accuracy. The macro-average Ontology Filtering Rate (OFR) is 0.0947. Point-level analysis distinguishes unchanged candidate sets, partial filtering, and empty feasible sets, characterizing how the adopted ontology constraints affect candidate feasibility. The framework supports ambiguity-aware assessment of existing part annotations while preserving feasible alternatives, without claiming to resolve semantic ambiguity or recover ground-truth labels.",
+   "authors": [
+    "Lee S",
+    "Lee S",
+    "Yi J"
+   ],
+   "url": "https://doi.org/10.3390/s26217056"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "39906028",
+   "doi": "10.2147/oaem.s494280",
+   "title": "Examining the Use of Machine Learning Algorithms to Enhance the Pediatric Triaging Approach.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 2,
+   "abstract": " Purpose Triage systems play a vital role in effectively prioritizing patients according to the seriousness of their condition. However, conventional emergency triage systems in pediatric care predominantly rely on subjective evaluations. Machine learning technologies have shown significant potential in various medical fields, including pediatric emergency medicine. Therefore, this study seeks to employ pediatric emergency department records to train machine learning algorithms and evaluate their effectiveness and outcomes in the triaging system. This model will improve accuracy in pediatric emergency triage by categorizing cases into three urgency levels (nonurgent, urgent, and emergency). Patients and methods This is a retrospective observational cohort study that used emergency patient records obtained from the Emergency Department at King Faisal Specialist Hospital & Research Centre. Using the emergency severity index (a scale of 1 to 5), various machine learning techniques were employed to build different machine learning models, such as regression, instance-based, regularization, tree-based, Bayesian, dimensionality reduction, and ensemble algorithms. The accuracy of these models was compared to reach the most accurate and precise model. Results A total of 38,891 pediatric emergency patient records were collected. However, due to numerous outliers and incorrectly labeled data, clinical knowledge and a confident learning algorithm were employed to preprocess the dataset, leaving 18,237 patient records. Notably, ensemble algorithms surpassed other models in all evaluation metrics, with CatBoost achieving an F-1 score of 90%. Importantly, the model never misclassified an urgent patient as nonurgent or vice versa. Conclusion The study successfully created a machine learning model to classify pediatric emergency department patients into three urgency levels. The model, tailored to the specific needs of pediatric patients, shows promise in improving triage accuracy and patient care in pediatric emergency departments. The implication of this model in the real-life sitting will increase the accuracy of the pediatric emergency triage and will reduce the possibilities of over or under triaging.",
+   "authors": [
+    "Aljubran HJ",
+    "Aljubran MJ",
+    "AlAwami AM",
+    "Aljubran MJ",
+    "Alkhalifah MA",
+    "Alkhalifah MM",
+    "Alkhalifah AS",
+    "Alabdullah TS"
+   ],
+   "url": "https://doi.org/10.2147/oaem.s494280"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "36878159",
+   "doi": "10.1016/j.media.2023.102790",
+   "title": "SAC-Net: Learning with weak and noisy labels in histopathology image segmentation.",
+   "year": "2023",
+   "venue": null,
+   "cited_by": 20,
+   "abstract": "Deep convolutional neural networks have been highly effective in segmentation tasks. However, segmentation becomes more difficult when training images include many complex instances to segment, such as the task of nuclei segmentation in histopathology images. Weakly supervised learning can reduce the need for large-scale, high-quality ground truth annotations by involving non-expert annotators or algorithms to generate supervision information for segmentation. However, there is still a significant performance gap between weakly supervised learning and fully supervised learning approaches. In this work, we propose a weakly-supervised nuclei segmentation method in a two-stage training manner that only requires annotation of the nuclear centroids. First, we generate boundary and superpixel-based masks as pseudo ground truth labels to train our SAC-Net, which is a segmentation network enhanced by a constraint network and an attention network to effectively address the problems caused by noisy labels. Then, we refine the pseudo labels at the pixel level based on Confident Learning to train the network again. Our method shows highly competitive performance of cell nuclei segmentation in histopathology images on three public datasets. Code will be available at: https://github.com/RuoyuGuo/MaskGA_Net.",
+   "authors": [
+    "Guo R",
+    "Xie K",
+    "Pagnucco M",
+    "Song Y"
+   ],
+   "url": "https://doi.org/10.1016/j.media.2023.102790"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "PPR713594",
+   "doi": "10.21203/rs.3.rs-3129216/v1",
+   "title": "EEG-based Emotional Valence and Emotion Regulation Classification: A Data-centric and Explainable Approach",
+   "year": "2023",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Emotion classification using electroencephalographic (EEG) data is a challenging task in the field of Artificial Intelligence. While many researchers have focused on finding the best model or feature extraction technique to achieve optimal results, few have attempted to select the best methodological steps for working with the dataset. In this study, we applied two different theoretical approaches based on the noise of the dataset: curriculum learning and confident learning. Curriculum learning involves presenting training examples to a machine learning model in a specific order, starting with easier examples and gradually increasing in difficulty. This approach has been shown to improve model performance. Confident learning, on the other hand, is a method for identifying and correcting label errors in datasets. By identifying and correcting these errors, confident learning can improve the performance of machine learning models trained on noisy datasets. Our aim was to explore the impact of different models and methods on emotion classification performance using EEG data. We used an EEG dataset in which participants rated the emotional valence of pictures while performing an emotion regulation (ER) task, comparing a control condition (Look) with two ER strategies: cognitive reappraisal and expressive suppression. We performed a multilabel classification to identify emotional neutrality or polarization of emotional valence (positive or negative) rated by participants and the emotion regulation strategy adopted during the task. We compared the performance of models trained on three datasets selected based on label noise and evaluated their suitability for this task. We then applied the Integrated Gradient technique to each model in order to assess the explainability of each model. Our results suggest different patterns based on the architecture used for feature importance, highlighting both advantages and criticisms.",
+   "authors": [
+    "Fiorini L",
+    "Bossi F",
+    "Gruttola FD"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-3129216/v1"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "35881210",
+   "doi": "10.1007/s11548-022-02707-y",
+   "title": "Training deep neural networks with noisy clinical labels: toward accurate detection of prostate cancer in US data.",
+   "year": "2022",
+   "venue": null,
+   "cited_by": 4,
+   "abstract": " Purpose Ultrasound is the standard-of-care to guide the systematic biopsy of the prostate. During the biopsy procedure, up to 12 biopsy cores are randomly sampled from six zones within the prostate, where the histopathology of those cores is used to determine the presence and grade of the cancer. Histopathology reports only provide statistical information on the presence of cancer and do not normally contain fine-grain information of cancer distribution within each core. This limitation hinders the development of machine learning models to detect the presence of cancer in ultrasound so that biopsy can be more targeted to highly suspicious prostate regions. Methods In this paper, we tackle this challenge in the form of training with noisy labels derived from histopathology. Noisy labels often result in the model overfitting to the training data, hence limiting its generalizability. To avoid overfitting, we focus on the generalization of the features of the model and present an iterative data label refinement algorithm to amend the labels gradually. We simultaneously train two classifiers, with the same structure, and automatically stop the training when we observe any sign of overfitting. Then, we use a confident learning approach to clean the data labels and continue with the training. This process is iteratively applied to the training data and labels until convergence. Results We illustrate the performance of the proposed method by classifying prostate cancer using a dataset of ultrasound images from 353 biopsy cores obtained from 90 patients. We achieve area under the curve, sensitivity, specificity, and accuracy of 0.73, 0.80, 0.63, and 0.69, respectively. Conclusion Our approach is able to provide clinicians with a visualization of regions that likely contain cancerous tissue to obtain more accurate biopsy samples. The results demonstrate that our proposed method produces superior accuracy compared to the state-of-the-art methods.",
+   "authors": [
+    "Javadi G",
+    "Samadi S",
+    "Bayat S",
+    "Sojoudi S",
+    "Hurtado A",
+    "Eshumani W",
+    "Chang S",
+    "Black P"
+   ],
+   "url": "https://doi.org/10.1007/s11548-022-02707-y"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "39263594",
+   "doi": "10.34133/plantphenomics.0251",
+   "title": "Phenotyping Alfalfa (&lt;i&gt;Medicago sativa&lt;/i&gt; L.) Root Structure Architecture via Integrating Confident Machine Learning with ResNet-18.",
+   "year": "2024",
+   "venue": null,
+   "cited_by": 5,
+   "abstract": " Background:  Root system architecture (RSA) is of growing interest in implementing plant improvements with belowground root traits. Modern computing technology applied to images offers new pathways forward to plant trait improvements and selection through RSA analysis (using images to discern/classify root types and traits). However, a major stumbling block to image-based RSA phenotyping is image label noise, which reduces the accuracies of models that take images as direct inputs. To address the label noise problem, this study utilized an artificial intelligence model capable of classifying the RSA of alfalfa ( Medicago sativa  L.) directly from images and coupled it with downstream label improvement methods. Images were compared with different model outputs with manual root classifications, and confident machine learning (CL) and reactive machine learning (RL) methods were tested to minimize the effects of subjective labeling to improve labeling and prediction accuracies.  Results:  The CL algorithm modestly improved the Random Forest model's overall prediction accuracy of the Minnesota dataset (1%) while larger gains in accuracy were observed with the ResNet-18 model results. The ResNet-18 cross-population prediction accuracy was improved (~8% to 13%) with CL compared to the original/preprocessed datasets. Training and testing data combinations with the highest accuracies (86%) resulted from the CL- and/or RL-corrected datasets for predicting taproot RSAs. Similarly, the highest accuracies achieved for the intermediate RSA class resulted from corrected data combinations. The highest overall accuracy (~75%) using the ResNet-18 model involved CL on a pooled dataset containing images from both sample locations.  Conclusions:  ResNet-18 DNN prediction accuracies of alfalfa RSA image labels are increased when CL and RL are employed. By increasing the dataset to reduce overfitting while concurrently finding and correcting image label errors, it is demonstrated here that accuracy increases by as much as ~11% to 13% can be achieved with semi-automated, computer-assisted preprocessing and data cleaning (CL/RL).",
+   "authors": [
+    "Weihs BJ",
+    "Tang Z",
+    "Tian Z",
+    "Heuschele DJ",
+    "Siddique A",
+    "Terrill TH",
+    "Zhang Z",
+    "York LM"
+   ],
+   "url": "https://doi.org/10.34133/plantphenomics.0251"
+  }
+ ]
+}

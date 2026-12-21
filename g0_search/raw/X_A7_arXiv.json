@@ -1,0 +1,1397 @@
+{
+ "query": "abs:\"transition matrix\" AND abs:\"noisy labels\"",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22transition+matrix%22+AND+abs%3A%22noisy+labels%22&start=0&max_results=60&sortBy=relevance",
+  "count": 37,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2202.02016v3",
+    "doi": null,
+    "title": "Identifiability of Label Noise Transition Matrix",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The noise transition matrix plays a central role in the problem of learning with noisy labels. Among many other reasons, a large number of existing solutions rely on access to it. Identifying and estimating the transition matrix without ground truth labels is a critical and challenging task. When label noise transition depends on each instance, the problem of identifying the instance-dependent noise transition matrix becomes substantially more challenging. Despite recent works proposing solutions for learning from instance-dependent noisy labels, the field lacks a unified understanding of when such a problem remains identifiable. The goal of this paper is to characterize the identifiability of the label noise transition matrix. Building on Kruskal's identifiability results, we are able to show the necessity of multiple noisy labels in identifying the noise transition matrix for the generic case at the instance level. We further instantiate the results to explain the successes of the state-of-the-art solutions and how additional assumptions alleviated the requirement of multiple noisy labels. Our result also reveals that disentangled features are helpful in the above identification task and we provide empirical evidence.",
+    "authors": [
+     "Yang Liu",
+     "Hao Cheng",
+     "Kun Zhang"
+    ],
+    "url": "http://arxiv.org/abs/2202.02016v3",
+    "arxiv": "2202.02016v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2003.11904v1",
+    "doi": null,
+    "title": "Matrix Smoothing: A Regularization for DNN with Transition Matrix under Noisy Labels",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Training deep neural networks (DNNs) in the presence of noisy labels is an important and challenging task. Probabilistic modeling, which consists of a classifier and a transition matrix, depicts the transformation from true labels to noisy labels and is a promising approach. However, recent probabilistic methods directly apply transition matrix to DNN, neglect DNN's susceptibility to overfitting, and achieve unsatisfactory performance, especially under the uniform noise. In this paper, inspired by label smoothing, we proposed a novel method, in which a smoothed transition matrix is used for updating DNN, to restrict the overfitting of DNN in probabilistic modeling. Our method is termed Matrix Smoothing. We also empirically demonstrate that our method not only improves the robustness of probabilistic modeling significantly, but also even obtains a better estimation of the transition matrix.",
+    "authors": [
+     "Xianbin Lv",
+     "Dongxian Wu",
+     "Shu-Tao Xia"
+    ],
+    "url": "http://arxiv.org/abs/2003.11904v1",
+    "arxiv": "2003.11904v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2312.10324v3",
+    "doi": null,
+    "title": "Federated Learning with Instance-Dependent Noisy Label",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Federated learning (FL) with noisy labels poses a significant challenge. Existing methods designed for handling noisy labels in centralized learning tend to lose their effectiveness in the FL setting, mainly due to the small dataset size and the heterogeneity of client data. While some attempts have been made to tackle FL with noisy labels, they primarily focused on scenarios involving class-conditional noise. In this paper, we study the more challenging and practical issue of instance-dependent noise (IDN) in FL. We introduce a novel algorithm called FedBeat (Federated Learning with Bayesian Ensemble-Assisted Transition Matrix Estimation). FedBeat aims to build a global statistically consistent classifier using the IDN transition matrix (IDNTM), which encompasses three synergistic steps: (1) A federated data extraction step that constructs a weak global model and extracts high-confidence data using a Bayesian model ensemble method. (2) A federated transition matrix estimation step in which clients collaboratively train an IDNTM estimation network based on the extracted data. (3) A federated classifier correction step that enhances the global model's performance by training it using a loss function tailored for noisy labels, leveraging the IDNTM. Experiments conducted on CIFAR-10 and SVHN verify that the proposed method significantly outperforms state-of-the-art methods.",
+    "authors": [
+     "Lei Wang",
+     "Jieming Bian",
+     "Jie Xu"
+    ],
+    "url": "http://arxiv.org/abs/2312.10324v3",
+    "arxiv": "2312.10324v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2102.05291v2",
+    "doi": null,
+    "title": "Clusterability as an Alternative to Anchor Points When Learning with Noisy Labels",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The label noise transition matrix, characterizing the probabilities of a training instance being wrongly annotated, is crucial to designing popular solutions to learning with noisy labels. Existing works heavily rely on finding \"anchor points\" or their approximates, defined as instances belonging to a particular class almost surely. Nonetheless, finding anchor points remains a non-trivial task, and the estimation accuracy is also often throttled by the number of available anchor points. In this paper, we propose an alternative option to the above task. Our main contribution is the discovery of an efficient estimation procedure based on a clusterability condition. We prove that with clusterable representations of features, using up to third-order consensuses of noisy labels among neighbor representations is sufficient to estimate a unique transition matrix. Compared with methods using anchor points, our approach uses substantially more instances and benefits from a much better sample complexity. We demonstrate the estimation accuracy and advantages of our estimates using both synthetic noisy labels (on CIFAR-10/100) and real human-level noisy labels (on Clothing1M and our self-collected human-annotated CIFAR-10). Our code and human-level noisy CIFAR-10 labels are available at https://github.com/UCSC-REAL/HOC.",
+    "authors": [
+     "Zhaowei Zhu",
+     "Yiwen Song",
+     "Yang Liu"
+    ],
+    "url": "http://arxiv.org/abs/2102.05291v2",
+    "arxiv": "2102.05291v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2202.01273v2",
+    "doi": null,
+    "title": "Beyond Images: Label Noise Transition Matrix Estimation for Tasks with Lower-Quality Features",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The label noise transition matrix, denoting the transition probabilities from clean labels to noisy labels, is crucial for designing statistically robust solutions. Existing estimators for noise transition matrices, e.g., using either anchor points or clusterability, focus on computer vision tasks that are relatively easier to obtain high-quality representations. We observe that tasks with lower-quality features fail to meet the anchor-point or clusterability condition, due to the coexistence of both uninformative and informative representations. To handle this issue, we propose a generic and practical information-theoretic approach to down-weight the less informative parts of the lower-quality features. This improvement is crucial to identifying and estimating the label noise transition matrix. The salient technical challenge is to compute the relevant information-theoretical metrics using only noisy labels instead of clean ones. We prove that the celebrated $f$-mutual information measure can often preserve the order when calculated using noisy labels. We then build our transition matrix estimator using this distilled version of features. The necessity and effectiveness of the proposed method are also demonstrated by evaluating the estimation error on a varied set of tabular data and text classification tasks with lower-quality features. Code is available at github.com/UCSC-REAL/BeyondImages.",
+    "authors": [
+     "Zhaowei Zhu",
+     "Jialu Wang",
+     "Yang Liu"
+    ],
+    "url": "http://arxiv.org/abs/2202.01273v2",
+    "arxiv": "2202.01273v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2205.00690v3",
+    "doi": null,
+    "title": "From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Noisy labels are inevitable yet problematic in machine learning society. It ruins the generalization of a classifier by making the classifier over-fitted to noisy labels. Existing methods on noisy label have focused on modifying the classifier during the training procedure. It has two potential problems. First, these methods are not applicable to a pre-trained classifier without further access to training. Second, it is not easy to train a classifier and regularize all negative effects from noisy labels, simultaneously. We suggest a new branch of method, Noisy Prediction Calibration (NPC) in learning with noisy labels. Through the introduction and estimation of a new type of transition matrix via generative model, NPC corrects the noisy prediction from the pre-trained classifier to the true label as a post-processing scheme. We prove that NPC theoretically aligns with the transition matrix based methods. Yet, NPC empirically provides more accurate pathway to estimate true label, even without involvement in classifier learning. Also, NPC is applicable to any classifier trained with noisy label methods, if training instances and its predictions are available. Our method, NPC, boosts the classification performances of all baseline models on both synthetic and real-world datasets. The implemented code is available at https://github.com/BaeHeeSun/NPC.",
+    "authors": [
+     "HeeSun Bae",
+     "Seungjae Shin",
+     "Byeonghu Na",
+     "JoonHo Jang",
+     "Kyungwoo Song",
+     "Il-Chul Moon"
+    ],
+    "url": "http://arxiv.org/abs/2205.00690v3",
+    "arxiv": "2205.00690v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2111.14932v2",
+    "doi": null,
+    "title": "Learning with Noisy Labels by Efficient Transition Matrix Estimation to Combat Label Miscorrection",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Recent studies on learning with noisy labels have shown remarkable performance by exploiting a small clean dataset. In particular, model agnostic meta-learning-based label correction methods further improve performance by correcting noisy labels on the fly. However, there is no safeguard on the label miscorrection, resulting in unavoidable performance degradation. Moreover, every training step requires at least three back-propagations, significantly slowing down the training speed. To mitigate these issues, we propose a robust and efficient method that learns a label transition matrix on the fly. Employing the transition matrix makes the classifier skeptical about all the corrected samples, which alleviates the miscorrection issue. We also introduce a two-head architecture to efficiently estimate the label transition matrix every iteration within a single back-propagation, so that the estimated matrix closely follows the shifting noise distribution induced by label correction. Extensive experiments demonstrate that our approach shows the best performance in training efficiency while having comparable or better accuracy than existing methods.",
+    "authors": [
+     "Seong Min Kye",
+     "Kwanghee Choi",
+     "Joonyoung Yi",
+     "Buru Chang"
+    ],
+    "url": "http://arxiv.org/abs/2111.14932v2",
+    "arxiv": "2111.14932v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2403.02690v1",
+    "doi": null,
+    "title": "Dirichlet-based Per-Sample Weighting by Transition Matrix for Noisy Label Learning",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "For learning with noisy labels, the transition matrix, which explicitly models the relation between noisy label distribution and clean label distribution, has been utilized to achieve the statistical consistency of either the classifier or the risk. Previous researches have focused more on how to estimate this transition matrix well, rather than how to utilize it. We propose good utilization of the transition matrix is crucial and suggest a new utilization method based on resampling, coined RENT. Specifically, we first demonstrate current utilizations can have potential limitations for implementation. As an extension to Reweighting, we suggest the Dirichlet distribution-based per-sample Weight Sampling (DWS) framework, and compare reweighting and resampling under DWS framework. With the analyses from DWS, we propose RENT, a REsampling method with Noise Transition matrix. Empirically, RENT consistently outperforms existing transition matrix utilization methods, which includes reweighting, on various benchmark datasets. Our code is available at \\url{https://github.com/BaeHeeSun/RENT}.",
+    "authors": [
+     "HeeSun Bae",
+     "Seungjae Shin",
+     "Byeonghu Na",
+     "Il-Chul Moon"
+    ],
+    "url": "http://arxiv.org/abs/2403.02690v1",
+    "arxiv": "2403.02690v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2603.12997v1",
+    "doi": null,
+    "title": "Deconstructing the Failure of Ideal Noise Correction: A Three-Pillar Diagnosis",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Statistically consistent methods based on the noise transition matrix ($T$) offer a theoretically grounded solution to Learning with Noisy Labels (LNL), with guarantees of convergence to the optimal clean-data classifier. In practice, however, these methods are often outperformed by empirical approaches such as sample selection, and this gap is usually attributed to the difficulty of accurately estimating $T$. The common assumption is that, given a perfect $T$, noise-correction methods would recover their theoretical advantage. In this work, we put this longstanding hypothesis to a decisive test. We conduct experiments under idealized conditions, providing correction methods with a perfect, oracle transition matrix. Even under these ideal conditions, we observe that these methods still suffer from performance collapse during training. This compellingly demonstrates that the failure is not fundamentally a $T$-estimation problem, but stems from a more deeply rooted flaw. To explain this behaviour, we provide a unified analysis that links three levels: macroscopic convergence states, microscopic optimisation dynamics, and information-theoretic limits on what can be learned from noisy labels. Together, these results give a formal account of why ideal noise correction fails and offer concrete guidance for designing more reliable methods for learning with noisy labels.",
+    "authors": [
+     "Chen Feng",
+     "Zhuo Zhi",
+     "Zhao Huang",
+     "Jiawei Ge",
+     "Ling Xiao",
+     "Nicu Sebe",
+     "Georgios Tzimiropoulos",
+     "Ioannis Patras"
+    ],
+    "url": "http://arxiv.org/abs/2603.12997v1",
+    "arxiv": "2603.12997v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2305.06247v2",
+    "doi": null,
+    "title": "Rethinking the Value of Labels for Instance-Dependent Label Noise Learning",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Label noise widely exists in large-scale datasets and significantly degenerates the performances of deep learning algorithms. Due to the non-identifiability of the instance-dependent noise transition matrix, most existing algorithms address the problem by assuming the noisy label generation process to be independent of the instance features. Unfortunately, noisy labels in real-world applications often depend on both the true label and the features. In this work, we tackle instance-dependent label noise with a novel deep generative model that avoids explicitly modeling the noise transition matrix. Our algorithm leverages casual representation learning and simultaneously identifies the high-level content and style latent factors from the data. By exploiting the supervision information of noisy labels with structural causal models, our empirical evaluations on a wide range of synthetic and real-world instance-dependent label noise datasets demonstrate that the proposed algorithm significantly outperforms the state-of-the-art counterparts.",
+    "authors": [
+     "Hanwen Deng",
+     "Weijia Zhang",
+     "Min-Ling Zhang"
+    ],
+    "url": "http://arxiv.org/abs/2305.06247v2",
+    "arxiv": "2305.06247v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1805.08193v2",
+    "doi": null,
+    "title": "Masking: A New Perspective of Noisy Supervision",
+    "year": "2018",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "It is important to learn various types of classifiers given training data with noisy labels. Noisy labels, in the most popular noise model hitherto, are corrupted from ground-truth labels by an unknown noise transition matrix. Thus, by estimating this matrix, classifiers can escape from overfitting those noisy labels. However, such estimation is practically difficult, due to either the indirect nature of two-step approaches, or not big enough data to afford end-to-end approaches. In this paper, we propose a human-assisted approach called Masking that conveys human cognition of invalid class transitions and naturally speculates the structure of the noise transition matrix. To this end, we derive a structure-aware probabilistic model incorporating a structure prior, and solve the challenges from structure extraction and structure alignment. Thanks to Masking, we only estimate unmasked noise transition probabilities and the burden of estimation is tremendously reduced. We conduct extensive experiments on CIFAR-10 and CIFAR-100 with three noise structures as well as the industrial-level Clothing1M with agnostic noise structure, and the results show that Masking can improve the robustness of classifiers significantly.",
+    "authors": [
+     "Bo Han",
+     "Jiangchao Yao",
+     "Gang Niu",
+     "Mingyuan Zhou",
+     "Ivor Tsang",
+     "Ya Zhang",
+     "Masashi Sugiyama"
+    ],
+    "url": "http://arxiv.org/abs/1805.08193v2",
+    "arxiv": "1805.08193v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2412.13516v4",
+    "doi": null,
+    "title": "Learning Causal Transition Matrix for Instance-dependent Label Noise",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Noisy labels are both inevitable and problematic in machine learning methods, as they negatively impact models' generalization ability by causing overfitting. In the context of learning with noise, the transition matrix plays a crucial role in the design of statistically consistent algorithms. However, the transition matrix is often considered unidentifiable. One strand of methods typically addresses this problem by assuming that the transition matrix is instance-independent; that is, the probability of mislabeling a particular instance is not influenced by its characteristics or attributes. This assumption is clearly invalid in complex real-world scenarios. To better understand the transition relationship and relax this assumption, we propose to study the data generation process of noisy labels from a causal perspective. We discover that an unobservable latent variable can affect either the instance itself, the label annotation procedure, or both, which complicates the identification of the transition matrix. To address various scenarios, we have unified these observations within a new causal graph. In this graph, the input instance is divided into a noise-resistant component and a noise-sensitive component based on whether they are affected by the latent variable. These two components contribute to identifying the ``causal transition matrix'', which approximates the true transition matrix with theoretical guarantee. In line with this, we have designed a novel training framework that explicitly models this causal relationship and, as a result, achieves a more accurate model for inferring the clean label.",
+    "authors": [
+     "Jiahui Li",
+     "Tai-Wei Chang",
+     "Kun Kuang",
+     "Ximing Li",
+     "Long Chen",
+     "Jun Zhou"
+    ],
+    "url": "http://arxiv.org/abs/2412.13516v4",
+    "arxiv": "2412.13516v4"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2110.08866v2",
+    "doi": null,
+    "title": "Alleviating Noisy-label Effects in Image Classification via Probability Transition Matrix",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Deep-learning-based image classification frameworks often suffer from the noisy label problem caused by the inter-observer variation. Recent studies employed learning-to-learn paradigms (e.g., Co-teaching and JoCoR) to filter the samples with noisy labels from the training set. However, most of them use a simple cross-entropy loss as the criterion for noisy label identification. The hard samples, which are beneficial for classifier learning, are often mistakenly treated as noises in such a setting since both the hard samples and ones with noisy labels lead to a relatively larger loss value than the easy cases. In this paper, we propose a plugin module, namely noise ignoring block (NIB), consisting of a probability transition matrix and an inter-class correlation (IC) loss, to separate the hard samples from the mislabeled ones, and further boost the accuracy of image classification network trained with noisy labels. Concretely, our IC loss is calculated as Kullback-Leibler divergence between the network prediction and the accumulative soft label generated by the probability transition matrix. Such that, with the lower value of IC loss, the hard cases can be easily distinguished from mislabeled cases. Extensive experiments are conducted on natural and medical image datasets (CIFAR-10 and ISIC 2019). The experimental results show that our NIB module consistently improves the performances of the state-of-the-art robust training methods.",
+    "authors": [
+     "Ziqi Zhang",
+     "Yuexiang Li",
+     "Hongxin Wei",
+     "Kai Ma",
+     "Tao Xu",
+     "Yefeng Zheng"
+    ],
+    "url": "http://arxiv.org/abs/2110.08866v2",
+    "arxiv": "2110.08866v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2012.00932v1",
+    "doi": null,
+    "title": "Extended T: Learning with Mixed Closed-set and Open-set Noisy Labels",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The label noise transition matrix $T$, reflecting the probabilities that true labels flip into noisy ones, is of vital importance to model label noise and design statistically consistent classifiers. The traditional transition matrix is limited to model closed-set label noise, where noisy training data has true class labels within the noisy label set. It is unfitted to employ such a transition matrix to model open-set label noise, where some true class labels are outside the noisy label set. Thus when considering a more realistic situation, i.e., both closed-set and open-set label noise occurs, existing methods will undesirably give biased solutions. Besides, the traditional transition matrix is limited to model instance-independent label noise, which may not perform well in practice. In this paper, we focus on learning under the mixed closed-set and open-set label noise. We address the aforementioned issues by extending the traditional transition matrix to be able to model mixed label noise, and further to the cluster-dependent transition matrix to better approximate the instance-dependent label noise in real-world applications. We term the proposed transition matrix as the cluster-dependent extended transition matrix. An unbiased estimator (i.e., extended $T$-estimator) has been designed to estimate the cluster-dependent extended transition matrix by only exploiting the noisy data. Comprehensive synthetic and real experiments validate that our method can better model the mixed label noise, following its more robust performance than the prior state-of-the-art label-noise learning methods.",
+    "authors": [
+     "Xiaobo Xia",
+     "Tongliang Liu",
+     "Bo Han",
+     "Nannan Wang",
+     "Jiankang Deng",
+     "Jiatong Li",
+     "Yinian Mao"
+    ],
+    "url": "http://arxiv.org/abs/2012.00932v1",
+    "arxiv": "2012.00932v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2105.13001v3",
+    "doi": null,
+    "title": "Estimating Instance-dependent Bayes-label Transition Matrix using a Deep Neural Network",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In label-noise learning, estimating the transition matrix is a hot topic as the matrix plays an important role in building statistically consistent classifiers. Traditionally, the transition from clean labels to noisy labels (i.e., clean-label transition matrix (CLTM)) has been widely exploited to learn a clean label classifier by employing the noisy data. Motivated by that classifiers mostly output Bayes optimal labels for prediction, in this paper, we study to directly model the transition from Bayes optimal labels to noisy labels (i.e., Bayes-label transition matrix (BLTM)) and learn a classifier to predict Bayes optimal labels. Note that given only noisy data, it is ill-posed to estimate either the CLTM or the BLTM. But favorably, Bayes optimal labels have less uncertainty compared with the clean labels, i.e., the class posteriors of Bayes optimal labels are one-hot vectors while those of clean labels are not. This enables two advantages to estimate the BLTM, i.e., (a) a set of examples with theoretically guaranteed Bayes optimal labels can be collected out of noisy data; (b) the feasible solution space is much smaller. By exploiting the advantages, we estimate the BLTM parametrically by employing a deep neural network, leading to better generalization and superior classification performance.",
+    "authors": [
+     "Shuo Yang",
+     "Erkun Yang",
+     "Bo Han",
+     "Yang Liu",
+     "Min Xu",
+     "Gang Niu",
+     "Tongliang Liu"
+    ],
+    "url": "http://arxiv.org/abs/2105.13001v3",
+    "arxiv": "2105.13001v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2201.12739v1",
+    "doi": null,
+    "title": "Do We Need to Penalize Variance of Losses for Learning with Label Noise?",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Algorithms which minimize the averaged loss have been widely designed for dealing with noisy labels. Intuitively, when there is a finite training sample, penalizing the variance of losses will improve the stability and generalization of the algorithms. Interestingly, we found that the variance should be increased for the problem of learning with noisy labels. Specifically, increasing the variance will boost the memorization effects and reduce the harmfulness of incorrect labels. By exploiting the label noise transition matrix, regularizers can be easily designed to reduce the variance of losses and be plugged in many existing algorithms. Empirically, the proposed method by increasing the variance of losses significantly improves the generalization ability of baselines on both synthetic and real-world datasets.",
+    "authors": [
+     "Yexiong Lin",
+     "Yu Yao",
+     "Yuxuan Du",
+     "Jun Yu",
+     "Bo Han",
+     "Mingming Gong",
+     "Tongliang Liu"
+    ],
+    "url": "http://arxiv.org/abs/2201.12739v1",
+    "arxiv": "2201.12739v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2405.12969v3",
+    "doi": "10.1007/s11704-026-51604-z",
+    "title": "EchoAlign: Bridging Generative and Discriminative Learning under Noisy Labels",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Noisy labels severely hinder the accuracy and generalization of machine learning models, especially when ambiguous instance features make reliable annotation difficult. Existing approaches, including transition-matrix-based label correction, struggle to capture complex relationships between instances and noisy labels, limiting their effectiveness in such settings. We present EchoAlign, a framework that bridges generative and discriminative learning under noisy labels. Instead of correcting labels, EchoAlign treats noisy labels as supervision targets and modifies the corresponding instances to align with them. The framework has two components: EchoMod uses controllable generative models to adjust instance features while preserving key instance-level structural cues, such as shape and edges, and avoiding excessive distortion; EchoSelect mitigates distribution shifts by retaining a reliable subset of original instances, guided by feature similarity between original and modified samples. This generative-discriminative interplay enables robust learning in highly noisy settings. Experiments on three benchmark datasets show that EchoAlign outperforms state-of-the-art methods in most evaluated settings. Under 30% instance-dependent noise, EchoSelect retains nearly twice as many correctly labeled samples as competing approaches while maintaining 99% selection accuracy, demonstrating the robustness and effectiveness of EchoAlign.",
+    "authors": [
+     "Yuxiang Zheng",
+     "Zhongyi Han",
+     "Yilong Yin"
+    ],
+    "url": "http://arxiv.org/abs/2405.12969v3",
+    "arxiv": "2405.12969v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2505.13342v1",
+    "doi": "10.24132/CSRN.2025-19",
+    "title": "Detect and Correct: A Selective Noise Correction Method for Learning with Noisy Labels",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Falsely annotated samples, also known as noisy labels, can significantly harm the performance of deep learning models. Two main approaches for learning with noisy labels are global noise estimation and data filtering. Global noise estimation approximates the noise across the entire dataset using a noise transition matrix, but it can unnecessarily adjust correct labels, leaving room for local improvements. Data filtering, on the other hand, discards potentially noisy samples but risks losing valuable data. Our method identifies potentially noisy samples based on their loss distribution. We then apply a selection process to separate noisy and clean samples and learn a noise transition matrix to correct the loss for noisy samples while leaving the clean data unaffected, thereby improving the training process. Our approach ensures robust learning and enhanced model performance by preserving valuable information from noisy samples and refining the correction process. We applied our method to standard image datasets (MNIST, CIFAR-10, and CIFAR-100) and a biological scRNA-seq cell-type annotation dataset. We observed a significant improvement in model accuracy and robustness compared to traditional methods.",
+    "authors": [
+     "Yuval Grinberg",
+     "Nimrod Harel",
+     "Jacob Goldberger",
+     "Ofir Lindenbaum"
+    ],
+    "url": "http://arxiv.org/abs/2505.13342v1",
+    "arxiv": "2505.13342v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2102.02400v4",
+    "doi": null,
+    "title": "Provably End-to-end Label-Noise Learning without Anchor Points",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In label-noise learning, the transition matrix plays a key role in building statistically consistent classifiers. Existing consistent estimators for the transition matrix have been developed by exploiting anchor points. However, the anchor-point assumption is not always satisfied in real scenarios. In this paper, we propose an end-to-end framework for solving label-noise learning without anchor points, in which we simultaneously optimize two objectives: the cross entropy loss between the noisy label and the predicted probability by the neural network, and the volume of the simplex formed by the columns of the transition matrix. Our proposed framework can identify the transition matrix if the clean class-posterior probabilities are sufficiently scattered. This is by far the mildest assumption under which the transition matrix is provably identifiable and the learned classifier is statistically consistent. Experimental results on benchmark datasets demonstrate the effectiveness and robustness of the proposed method.",
+    "authors": [
+     "Xuefeng Li",
+     "Tongliang Liu",
+     "Bo Han",
+     "Gang Niu",
+     "Masashi Sugiyama"
+    ],
+    "url": "http://arxiv.org/abs/2102.02400v4",
+    "arxiv": "2102.02400v4"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2006.07805v3",
+    "doi": null,
+    "title": "Dual T: Reducing Estimation Error for Transition Matrix in Label-noise Learning",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The transition matrix, denoting the transition relationship from clean labels to noisy labels, is essential to build statistically consistent classifiers in label-noise learning. Existing methods for estimating the transition matrix rely heavily on estimating the noisy class posterior. However, the estimation error for noisy class posterior could be large due to the randomness of label noise, which would lead the transition matrix to be poorly estimated. Therefore, in this paper, we aim to solve this problem by exploiting the divide-and-conquer paradigm. Specifically, we introduce an intermediate class to avoid directly estimating the noisy class posterior. By this intermediate class, the original transition matrix can then be factorized into the product of two easy-to-estimate transition matrices. We term the proposed method the dual-T estimator. Both theoretical analyses and empirical results illustrate the effectiveness of the dual-T estimator for estimating transition matrices, leading to better classification performances.",
+    "authors": [
+     "Yu Yao",
+     "Tongliang Liu",
+     "Bo Han",
+     "Mingming Gong",
+     "Jiankang Deng",
+     "Gang Niu",
+     "Masashi Sugiyama"
+    ],
+    "url": "http://arxiv.org/abs/2006.07805v3",
+    "arxiv": "2006.07805v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2603.13894v1",
+    "doi": null,
+    "title": "Robust Self-Training with Closed-loop Label Correction for Learning from Noisy Labels",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Training deep neural networks with noisy labels remains a significant challenge, often leading to degraded performance. Existing methods for handling label noise typically rely on either transition matrix, noise detection, or meta-learning techniques, but they often exhibit low utilization efficiency of noisy samples and incur high computational costs. In this paper, we propose a self-training label correction framework using decoupled bilevel optimization, where a classifier and neural correction function co-evolve. Leveraging a small clean dataset, our method employs noisy posterior simulation and intermediate features to transfer ground-truth knowledge, forming a closed-loop feedback system that prevents error amplification. Theoretical guarantees underpin the stability of our approach, and extensive experiments on benchmark datasets like CIFAR and Clothing1M confirm state-of-the-art performance with reduced training time, highlighting its practical applicability for learning from noisy labels.",
+    "authors": [
+     "Zhanhui Lin",
+     "Yanlin Liu",
+     "Sanping Zhou"
+    ],
+    "url": "http://arxiv.org/abs/2603.13894v1",
+    "arxiv": "2603.13894v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2309.12706v1",
+    "doi": null,
+    "title": "Multi-Label Noise Transition Matrix Estimation with Label Correlations: Theory and Algorithm",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Noisy multi-label learning has garnered increasing attention due to the challenges posed by collecting large-scale accurate labels, making noisy labels a more practical alternative. Motivated by noisy multi-class learning, the introduction of transition matrices can help model multi-label noise and enable the development of statistically consistent algorithms for noisy multi-label learning. However, estimating multi-label noise transition matrices remains a challenging task, as most existing estimators in noisy multi-class learning rely on anchor points and accurate fitting of noisy class posteriors, which is hard to satisfy in noisy multi-label learning. In this paper, we address this problem by first investigating the identifiability of class-dependent transition matrices in noisy multi-label learning. Building upon the identifiability results, we propose a novel estimator that leverages label correlations without the need for anchor points or precise fitting of noisy class posteriors. Specifically, we first estimate the occurrence probability of two noisy labels to capture noisy label correlations. Subsequently, we employ sample selection techniques to extract information implying clean label correlations, which are then used to estimate the occurrence probability of one noisy label when a certain clean label appears. By exploiting the mismatches in label correlations implied by these occurrence probabilities, we demonstrate that the transition matrix becomes identifiable and can be acquired by solving a bilinear decomposition problem. Theoretically, we establish an estimation error bound for our multi-label transition matrix estimator and derive a generalization error bound for our statistically consistent algorithm. Empirically, we validate the effectiveness of our estimator in estimating multi-label noise transition matrices, leading to excellent classification performance.",
+    "authors": [
+     "Shikun Li",
+     "Xiaobo Xia",
+     "Hansong Zhang",
+     "Shiming Ge",
+     "Tongliang Liu"
+    ],
+    "url": "http://arxiv.org/abs/2309.12706v1",
+    "arxiv": "2309.12706v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1906.00189v2",
+    "doi": null,
+    "title": "Are Anchor Points Really Indispensable in Label-Noise Learning?",
+    "year": "2019",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In label-noise learning, \\textit{noise transition matrix}, denoting the probabilities that clean labels flip into noisy labels, plays a central role in building \\textit{statistically consistent classifiers}. Existing theories have shown that the transition matrix can be learned by exploiting \\textit{anchor points} (i.e., data points that belong to a specific class almost surely). However, when there are no anchor points, the transition matrix will be poorly learned, and those current consistent classifiers will significantly degenerate. In this paper, without employing anchor points, we propose a \\textit{transition-revision} ($T$-Revision) method to effectively learn transition matrices, leading to better classifiers. Specifically, to learn a transition matrix, we first initialize it by exploiting data points that are similar to anchor points, having high \\textit{noisy class posterior probabilities}. Then, we modify the initialized matrix by adding a \\textit{slack variable}, which can be learned and validated together with the classifier by using noisy data. Empirical results on benchmark-simulated and real-world label-noise datasets demonstrate that without using exact anchor points, the proposed method is superior to the state-of-the-art label-noise learning methods.",
+    "authors": [
+     "Xiaobo Xia",
+     "Tongliang Liu",
+     "Nannan Wang",
+     "Bo Han",
+     "Chen Gong",
+     "Gang Niu",
+     "Masashi Sugiyama"
+    ],
+    "url": "http://arxiv.org/abs/1906.00189v2",
+    "arxiv": "1906.00189v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2211.15279v3",
+    "doi": null,
+    "title": "Establishment of Neural Networks Robust to Label Noise",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Label noise is a significant obstacle in deep learning model training. It can have a considerable impact on the performance of image classification models, particularly deep neural networks, which are especially susceptible because they have a strong propensity to memorise noisy labels. In this paper, we have examined the fundamental concept underlying related label noise approaches. A transition matrix estimator has been created, and its effectiveness against the actual transition matrix has been demonstrated. In addition, we examined the label noise robustness of two convolutional neural network classifiers with LeNet and AlexNet designs. The two FashionMINIST datasets have revealed the robustness of both models. We are not efficiently able to demonstrate the influence of the transition matrix noise correction on robustness enhancements due to our inability to correctly tune the complex convolutional neural network model due to time and computing resource constraints. There is a need for additional effort to fine-tune the neural network model and explore the precision of the estimated transition model in future research.",
+    "authors": [
+     "Pengwei Yang",
+     "Chongyangzi Teng",
+     "Jack George Mangos"
+    ],
+    "url": "http://arxiv.org/abs/2211.15279v3",
+    "arxiv": "2211.15279v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2405.05714v2",
+    "doi": null,
+    "title": "Estimating Noisy Class Posterior with Part-level Labels for Noisy Label Learning",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In noisy label learning, estimating noisy class posteriors plays a fundamental role for developing consistent classifiers, as it forms the basis for estimating clean class posteriors and the transition matrix. Existing methods typically learn noisy class posteriors by training a classification model with noisy labels. However, when labels are incorrect, these models may be misled to overemphasize the feature parts that do not reflect the instance characteristics, resulting in significant errors in estimating noisy class posteriors. To address this issue, this paper proposes to augment the supervised information with part-level labels, encouraging the model to focus on and integrate richer information from various parts. Specifically, our method first partitions features into distinct parts by cropping instances, yielding part-level labels associated with these various parts. Subsequently, we introduce a novel single-to-multiple transition matrix to model the relationship between the noisy and part-level labels, which incorporates part-level labels into a classifier-consistent framework. Utilizing this framework with part-level labels, we can learn the noisy class posteriors more precisely by guiding the model to integrate information from various parts, ultimately improving the classification performance. Our method is theoretically sound, while experiments show that it is empirically effective in synthetic and real-world noisy benchmarks.",
+    "authors": [
+     "Rui Zhao",
+     "Bin Shi",
+     "Jianfei Ruan",
+     "Tianze Pan",
+     "Bo Dong"
+    ],
+    "url": "http://arxiv.org/abs/2405.05714v2",
+    "arxiv": "2405.05714v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2212.08380v2",
+    "doi": null,
+    "title": "Instance-dependent Label Distribution Estimation for Learning with Label Noise",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Noise transition matrix (NTM) estimation is a promising approach for learning with label noise. It can infer clean posterior probabilities, known as Label Distribution (LD), based on noisy ones and reduce the impact of noisy labels. However, this estimation is challenging, since the ground truth labels are not always available. Most existing methods estimate a global NTM using either correctly labeled samples (anchor points) or detected reliable samples (pseudo anchor points). These methods heavily rely on the existence of anchor points or the quality of pseudo ones, and the global NTM can hardly provide accurate label transition information for each sample, since the label noise in real applications is mostly instance-dependent. To address these challenges, we propose an Instance-dependent Label Distribution Estimation (ILDE) method to learn from noisy labels for image classification. The method's workflow has three major steps. First, we estimate each sample's noisy posterior probability, supervised by noisy labels. Second, since mislabeling probability closely correlates with inter-class correlation, we compute the inter-class correlation matrix to estimate the NTM, bypassing the need for (pseudo) anchor points. Moreover, for a precise approximation of the instance-dependent NTM, we calculate the inter-class correlation matrix using only mini-batch samples rather than the entire training dataset. Third, we transform the noisy posterior probability into instance-dependent LD by multiplying it with the estimated NTM, using the resulting LD for enhanced supervision to prevent DCNNs from memorizing noisy labels. The proposed ILDE method has been evaluated against several state-of-the-art methods on two synthetic and three real-world noisy datasets. Our results indicate that the proposed ILDE method outperforms all competing methods, no matter whether the noise is synthetic or real noise.",
+    "authors": [
+     "Zehui Liao",
+     "Shishuai Hu",
+     "Yutong Xie",
+     "Yong Xia"
+    ],
+    "url": "http://arxiv.org/abs/2212.08380v2",
+    "arxiv": "2212.08380v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2607.16293v1",
+    "doi": null,
+    "title": "SLT: Robust Quantum Neural Networks for Noisy-Label Medical Image Classification via Supermartingale-based Label Transition",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Noisy-label learning in small-scale medical image classification is challenging and hinders the superiority of deep neural networks. Recent studies suggest that quantum neural networks (QNNs) have shown potential in limited-data regimes, yet their use for noisy-label learning remains under-explored. A key obstacle is QNNs' intrinsic \"natural smoothness\", which may regularize training but also obscure high-confidence samples needed for noise-transition estimation. We propose Supermartingale-based Label Transition (SLT), an anchor-free loss correction framework for robust QNN-based medical image classification under noisy labels. SLT models entropy reduction in predictive distributions as a supermartingale and uses its monotonic behavior to identify stable transition-matrix refinement steps. This enables dynamic transition updates while reducing noise-driven oscillations during QNN training. We further provide a convergence analysis showing that the proposed transition-refinement process reaches a steady state. Experiments on multiple public small-scale medical image datasets demonstrate that SLT consistently improves QNN-based classification and stably outperforms classic noise-label learning baselines under synthetic and real-world label noise.",
+    "authors": [
+     "Jun Zhuang",
+     "Mohammad Al Hasan",
+     "Yiyu Shi",
+     "Chaowen Guan"
+    ],
+    "url": "http://arxiv.org/abs/2607.16293v1",
+    "arxiv": "2607.16293v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2106.15146v1",
+    "doi": null,
+    "title": "Learning from Multiple Annotators by Incorporating Instance Features",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Learning from multiple annotators aims to induce a high-quality classifier from training instances, where each of them is associated with a set of possibly noisy labels provided by multiple annotators under the influence of their varying abilities and own biases. In modeling the probability transition process from latent true labels to observed labels, most existing methods adopt class-level confusion matrices of annotators that observed labels do not depend on the instance features, just determined by the true labels. It may limit the performance that the classifier can achieve. In this work, we propose the noise transition matrix, which incorporates the influence of instance features on annotators' performance based on confusion matrices. Furthermore, we propose a simple yet effective learning framework, which consists of a classifier module and a noise transition matrix module in a unified neural network architecture. Experimental results demonstrate the superiority of our method in comparison with state-of-the-art methods.",
+    "authors": [
+     "Jingzheng Li",
+     "Hailong Sun",
+     "Jiyi Li",
+     "Zhijun Chen",
+     "Renshuai Tao",
+     "Yufei Ge"
+    ],
+    "url": "http://arxiv.org/abs/2106.15146v1",
+    "arxiv": "2106.15146v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2308.01184v4",
+    "doi": null,
+    "title": "Bridging Generative and Discriminative Noisy-Label Learning via Direction-Agnostic EM Formulation",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Although noisy-label learning is often approached with discriminative methods for simplicity and speed, generative modeling offers a principled alternative by capturing the joint mechanism that produces features, clean labels, and corrupted observations. However, prior work typically (i) introduces extra latent variables and heavy image generators that bias training toward reconstruction, (ii) fixes a single data-generating direction (\\(Y\\rightarrow\\!X\\) or \\(X\\rightarrow\\!Y\\)), limiting adaptability, and (iii) assumes a uniform prior over clean labels, ignoring instance-level uncertainty. We propose a single-stage, EM-style framework for generative noisy-label learning that is \\emph{direction-agnostic} and avoids explicit image synthesis. First, we derive a single Expectation-Maximization (EM) objective whose E-step specializes to either causal orientation without changing the overall optimization. Second, we replace the intractable \\(p(X\\mid Y)\\) with a dataset-normalized discriminative proxy computed using a discriminative classifier on the finite training set, retaining the structural benefits of generative modeling at much lower cost. Third, we introduce \\emph{Partial-Label Supervision} (PLS), an instance-specific prior over clean labels that balances coverage and uncertainty, improving data-dependent regularization. Across standard vision and natural language processing (NLP) noisy-label benchmarks, our method achieves state-of-the-art accuracy, lower transition-matrix estimation error, and substantially less training compute than current generative and discriminative baselines. Code: https://github.com/lfb-1/EMNL",
+    "authors": [
+     "Fengbei Liu",
+     "Chong Wang",
+     "Yuanhong Chen",
+     "Yuyuan Liu",
+     "Gustavo Carneiro"
+    ],
+    "url": "http://arxiv.org/abs/2308.01184v4",
+    "arxiv": "2308.01184v4"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2304.00498v1",
+    "doi": null,
+    "title": "Adversary-Aware Partial label learning with Label distillation",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "To ensure that the data collected from human subjects is entrusted with a secret, rival labels are introduced to conceal the information provided by the participants on purpose. The corresponding learning task can be formulated as a noisy partial-label learning problem. However, conventional partial-label learning (PLL) methods are still vulnerable to the high ratio of noisy partial labels, especially in a large labelling space. To learn a more robust model, we present Adversary-Aware Partial Label Learning and introduce the $\\textit{rival}$, a set of noisy labels, to the collection of candidate labels for each instance. By introducing the rival label, the predictive distribution of PLL is factorised such that a handy predictive label is achieved with less uncertainty coming from the transition matrix, assuming the rival generation process is known. Nonetheless, the predictive accuracy is still insufficient to produce an sufficiently accurate positive sample set to leverage the clustering effect of the contrastive loss function. Moreover, the inclusion of rivals also brings an inconsistency issue for the classifier and risk function due to the intractability of the transition matrix. Consequently, an adversarial teacher within momentum (ATM) disambiguation algorithm is proposed to cope with the situation, allowing us to obtain a provably consistent classifier and risk function. In addition, our method has shown high resiliency to the choice of the label noise transition matrix. Extensive experiments demonstrate that our method achieves promising results on the CIFAR10, CIFAR100 and CUB200 datasets.",
+    "authors": [
+     "Cheng Chen",
+     "Yueming Lyu",
+     "Ivor W. Tsang"
+    ],
+    "url": "http://arxiv.org/abs/2304.00498v1",
+    "arxiv": "2304.00498v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2002.06508v1",
+    "doi": null,
+    "title": "Multi-Class Classification from Noisy-Similarity-Labeled Data",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "A similarity label indicates whether two instances belong to the same class while a class label shows the class of the instance. Without class labels, a multi-class classifier could be learned from similarity-labeled pairwise data by meta classification learning. However, since the similarity label is less informative than the class label, it is more likely to be noisy. Deep neural networks can easily remember noisy data, leading to overfitting in classification. In this paper, we propose a method for learning from only noisy-similarity-labeled data. Specifically, to model the noise, we employ a noise transition matrix to bridge the class-posterior probability between clean and noisy data. We further estimate the transition matrix from only noisy data and build a novel learning system to learn a classifier which can assign noise-free class labels for instances. Moreover, we theoretically justify how our proposed method generalizes for learning classifiers. Experimental results demonstrate the superiority of the proposed method over the state-of-the-art method on benchmark-simulated and real-world noisy-label datasets.",
+    "authors": [
+     "Songhua Wu",
+     "Xiaobo Xia",
+     "Tongliang Liu",
+     "Bo Han",
+     "Mingming Gong",
+     "Nannan Wang",
+     "Haifeng Liu",
+     "Gang Niu"
+    ],
+    "url": "http://arxiv.org/abs/2002.06508v1",
+    "arxiv": "2002.06508v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2311.16580v1",
+    "doi": null,
+    "title": "Clean Label Disentangling for Medical Image Segmentation with Noisy Labels",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Current methods focusing on medical image segmentation suffer from incorrect annotations, which is known as the noisy label issue. Most medical image segmentation with noisy labels methods utilize either noise transition matrix, noise-robust loss functions or pseudo-labeling methods, while none of the current research focuses on clean label disentanglement. We argue that the main reason is that the severe class-imbalanced issue will lead to the inaccuracy of the selected ``clean'' labels, thus influencing the robustness of the model against the noises. In this work, we come up with a simple but efficient class-balanced sampling strategy to tackle the class-imbalanced problem, which enables our newly proposed clean label disentangling framework to successfully select clean labels from the given label sets and encourages the model to learn from the correct annotations. However, such a method will filter out too many annotations which may also contain useful information. Therefore, we further extend our clean label disentangling framework to a new noisy feature-aided clean label disentangling framework, which takes the full annotations into utilization to learn more semantics. Extensive experiments have validated the effectiveness of our methods, where our methods achieve new state-of-the-art performance. Our code is available at https://github.com/xiaoyao3302/2BDenoise.",
+    "authors": [
+     "Zicheng Wang",
+     "Zhen Zhao",
+     "Erjian Guo",
+     "Luping Zhou"
+    ],
+    "url": "http://arxiv.org/abs/2311.16580v1",
+    "arxiv": "2311.16580v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2004.13786v1",
+    "doi": null,
+    "title": "A Practical Framework for Relation Extraction with Noisy Labels Based on Doubly Transitional Loss",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Either human annotation or rule based automatic labeling is an effective method to augment data for relation extraction. However, the inevitable wrong labeling problem for example by distant supervision may deteriorate the performance of many existing methods. To address this issue, we introduce a practical end-to-end deep learning framework, including a standard feature extractor and a novel noisy classifier with our proposed doubly transitional mechanism. One transition is basically parameterized by a non-linear transformation between hidden layers that implicitly represents the conversion between the true and noisy labels, and it can be readily optimized together with other model parameters. Another is an explicit probability transition matrix that captures the direct conversion between labels but needs to be derived from an EM algorithm. We conduct experiments on the NYT dataset and SemEval 2018 Task 7. The empirical results show comparable or better performance over state-of-the-art methods.",
+    "authors": [
+     "Shanchan Wu",
+     "Kai Fan"
+    ],
+    "url": "http://arxiv.org/abs/2004.13786v1",
+    "arxiv": "2004.13786v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2103.13569v1",
+    "doi": null,
+    "title": "Approximating Instance-Dependent Noise via Instance-Confidence Embedding",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Label noise in multiclass classification is a major obstacle to the deployment of learning systems. However, unlike the widely used class-conditional noise (CCN) assumption that the noisy label is independent of the input feature given the true label, label noise in real-world datasets can be aleatory and heavily dependent on individual instances. In this work, we investigate the instance-dependent noise (IDN) model and propose an efficient approximation of IDN to capture the instance-specific label corruption. Concretely, noting the fact that most columns of the IDN transition matrix have only limited influence on the class-posterior estimation, we propose a variational approximation that uses a single-scalar confidence parameter. To cope with the situation where the mapping from the instance to its confidence value could vary significantly for two adjacent instances, we suggest using instance embedding that assigns a trainable parameter to each instance. The resulting instance-confidence embedding (ICE) method not only performs well under label noise but also can effectively detect ambiguous or mislabeled instances. We validate its utility on various image and text classification tasks.",
+    "authors": [
+     "Yivan Zhang",
+     "Masashi Sugiyama"
+    ],
+    "url": "http://arxiv.org/abs/2103.13569v1",
+    "arxiv": "2103.13569v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2611.40390v1",
+    "doi": null,
+    "title": "A Second Opinion for Every Label: Federated Learning under Client-Specific Label Noise",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In federated learning with noisy labels, clients differ in class composition and labeling errors, so the same prediction and observed label can warrant different trust across clients. Existing methods typically assess label reliability using models trained on the labels they judge, but these in-sample signals can reflect memorization rather than correctness. We propose Federated Second Opinion (FedSO), which combines out-of-fold predictions with each client's labeling signature to estimate the posterior probability that an observed label is correct. The signature pairs the client's class prior and noise transition matrix to infer trust from a prediction by Bayes' rule. Because the signature scales the predictive odds, the prediction source decides what this inference does, restoring trust in ambiguous but clean labels on out-of-fold predictions while reinforcing memorized errors on in-sample ones. Cross-fitted federated teachers provide these second opinions without training on the labels they score. Each client infers frozen trust weights through its fitted signature, and a federated student trains on all original labels with these weights. On a synthetic noise spectrum from concentrated to dispersed flips (CIFAR-10/100, intracranial hemorrhage CT) and on real-world noise (CIFAR-10N/100N), FedSO outperforms the strongest of fifteen baselines by 2.8 to 6.2 points and stays ahead from 10 to 100 clients.",
+    "authors": [
+     "Jiankang Peng",
+     "Bixiao Zeng",
+     "Yiqiang Chen",
+     "Xiaoke Deng",
+     "Hanlin Gu",
+     "Xu Guo",
+     "Yingwei Zhang",
+     "Yang Gu"
+    ],
+    "url": "http://arxiv.org/abs/2611.40390v1",
+    "arxiv": "2611.40390v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2103.03414v1",
+    "doi": null,
+    "title": "Unified Robust Training for Graph NeuralNetworks against Label Noise",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Graph neural networks (GNNs) have achieved state-of-the-art performance for node classification on graphs. The vast majority of existing works assume that genuine node labels are always provided for training. However, there has been very little research effort on how to improve the robustness of GNNs in the presence of label noise. Learning with label noise has been primarily studied in the context of image classification, but these techniques cannot be directly applied to graph-structured data, due to two major challenges -- label sparsity and label dependency -- faced by learning on graphs. In this paper, we propose a new framework, UnionNET, for learning with noisy labels on graphs under a semi-supervised setting. Our approach provides a unified solution for robustly training GNNs and performing label correction simultaneously. The key idea is to perform label aggregation to estimate node-level class probability distributions, which are used to guide sample reweighting and label correction. Compared with existing works, UnionNET has two appealing advantages. First, it requires no extra clean supervision, or explicit estimation of the noise transition matrix. Second, a unified learning framework is proposed to robustly train GNNs in an end-to-end manner. Experimental results show that our proposed approach: (1) is effective in improving model robustness against different types and levels of label noise; (2) yields significant improvements over state-of-the-art baselines.",
+    "authors": [
+     "Yayong Li",
+     "Jie yin",
+     "Ling Chen"
+    ],
+    "url": "http://arxiv.org/abs/2103.03414v1",
+    "arxiv": "2103.03414v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1909.03388v2",
+    "doi": null,
+    "title": "L_DMI: An Information-theoretic Noise-robust Loss Function",
+    "year": "2019",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Accurately annotating large scale dataset is notoriously expensive both in time and in money. Although acquiring low-quality-annotated dataset can be much cheaper, it often badly damages the performance of trained models when using such dataset without particular treatment. Various methods have been proposed for learning with noisy labels. However, most methods only handle limited kinds of noise patterns, require auxiliary information or steps (e.g. , knowing or estimating the noise transition matrix), or lack theoretical justification. In this paper, we propose a novel information-theoretic loss function, $\\mathcal{L}_{DMI}$, for training deep neural networks robust to label noise. The core of $\\mathcal{L}_{DMI}$ is a generalized version of mutual information, termed Determinant based Mutual Information (DMI), which is not only information-monotone but also relatively invariant. \\emph{To the best of our knowledge, $\\mathcal{L}_{DMI}$ is the first loss function that is provably robust to instance-independent label noise, regardless of noise pattern, and it can be applied to any existing classification neural networks straightforwardly without any auxiliary information}. In addition to theoretical justification, we also empirically show that using $\\mathcal{L}_{DMI}$ outperforms all other counterparts in the classification task on both image dataset and natural language dataset include Fashion-MNIST, CIFAR-10, Dogs vs. Cats, MR with a variety of synthesized noise patterns and noise amounts, as well as a real-world dataset Clothing1M. Codes are available at https://github.com/Newbeeer/L_DMI .",
+    "authors": [
+     "Yilun Xu",
+     "Peng Cao",
+     "Yuqing Kong",
+     "Yizhou Wang"
+    ],
+    "url": "http://arxiv.org/abs/1909.03388v2",
+    "arxiv": "1909.03388v2"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2202.02016v3",
+   "doi": null,
+   "title": "Identifiability of Label Noise Transition Matrix",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The noise transition matrix plays a central role in the problem of learning with noisy labels. Among many other reasons, a large number of existing solutions rely on access to it. Identifying and estimating the transition matrix without ground truth labels is a critical and challenging task. When label noise transition depends on each instance, the problem of identifying the instance-dependent noise transition matrix becomes substantially more challenging. Despite recent works proposing solutions for learning from instance-dependent noisy labels, the field lacks a unified understanding of when such a problem remains identifiable. The goal of this paper is to characterize the identifiability of the label noise transition matrix. Building on Kruskal's identifiability results, we are able to show the necessity of multiple noisy labels in identifying the noise transition matrix for the generic case at the instance level. We further instantiate the results to explain the successes of the state-of-the-art solutions and how additional assumptions alleviated the requirement of multiple noisy labels. Our result also reveals that disentangled features are helpful in the above identification task and we provide empirical evidence.",
+   "authors": [
+    "Yang Liu",
+    "Hao Cheng",
+    "Kun Zhang"
+   ],
+   "url": "http://arxiv.org/abs/2202.02016v3",
+   "arxiv": "2202.02016v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2003.11904v1",
+   "doi": null,
+   "title": "Matrix Smoothing: A Regularization for DNN with Transition Matrix under Noisy Labels",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Training deep neural networks (DNNs) in the presence of noisy labels is an important and challenging task. Probabilistic modeling, which consists of a classifier and a transition matrix, depicts the transformation from true labels to noisy labels and is a promising approach. However, recent probabilistic methods directly apply transition matrix to DNN, neglect DNN's susceptibility to overfitting, and achieve unsatisfactory performance, especially under the uniform noise. In this paper, inspired by label smoothing, we proposed a novel method, in which a smoothed transition matrix is used for updating DNN, to restrict the overfitting of DNN in probabilistic modeling. Our method is termed Matrix Smoothing. We also empirically demonstrate that our method not only improves the robustness of probabilistic modeling significantly, but also even obtains a better estimation of the transition matrix.",
+   "authors": [
+    "Xianbin Lv",
+    "Dongxian Wu",
+    "Shu-Tao Xia"
+   ],
+   "url": "http://arxiv.org/abs/2003.11904v1",
+   "arxiv": "2003.11904v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2312.10324v3",
+   "doi": null,
+   "title": "Federated Learning with Instance-Dependent Noisy Label",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Federated learning (FL) with noisy labels poses a significant challenge. Existing methods designed for handling noisy labels in centralized learning tend to lose their effectiveness in the FL setting, mainly due to the small dataset size and the heterogeneity of client data. While some attempts have been made to tackle FL with noisy labels, they primarily focused on scenarios involving class-conditional noise. In this paper, we study the more challenging and practical issue of instance-dependent noise (IDN) in FL. We introduce a novel algorithm called FedBeat (Federated Learning with Bayesian Ensemble-Assisted Transition Matrix Estimation). FedBeat aims to build a global statistically consistent classifier using the IDN transition matrix (IDNTM), which encompasses three synergistic steps: (1) A federated data extraction step that constructs a weak global model and extracts high-confidence data using a Bayesian model ensemble method. (2) A federated transition matrix estimation step in which clients collaboratively train an IDNTM estimation network based on the extracted data. (3) A federated classifier correction step that enhances the global model's performance by training it using a loss function tailored for noisy labels, leveraging the IDNTM. Experiments conducted on CIFAR-10 and SVHN verify that the proposed method significantly outperforms state-of-the-art methods.",
+   "authors": [
+    "Lei Wang",
+    "Jieming Bian",
+    "Jie Xu"
+   ],
+   "url": "http://arxiv.org/abs/2312.10324v3",
+   "arxiv": "2312.10324v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2102.05291v2",
+   "doi": null,
+   "title": "Clusterability as an Alternative to Anchor Points When Learning with Noisy Labels",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The label noise transition matrix, characterizing the probabilities of a training instance being wrongly annotated, is crucial to designing popular solutions to learning with noisy labels. Existing works heavily rely on finding \"anchor points\" or their approximates, defined as instances belonging to a particular class almost surely. Nonetheless, finding anchor points remains a non-trivial task, and the estimation accuracy is also often throttled by the number of available anchor points. In this paper, we propose an alternative option to the above task. Our main contribution is the discovery of an efficient estimation procedure based on a clusterability condition. We prove that with clusterable representations of features, using up to third-order consensuses of noisy labels among neighbor representations is sufficient to estimate a unique transition matrix. Compared with methods using anchor points, our approach uses substantially more instances and benefits from a much better sample complexity. We demonstrate the estimation accuracy and advantages of our estimates using both synthetic noisy labels (on CIFAR-10/100) and real human-level noisy labels (on Clothing1M and our self-collected human-annotated CIFAR-10). Our code and human-level noisy CIFAR-10 labels are available at https://github.com/UCSC-REAL/HOC.",
+   "authors": [
+    "Zhaowei Zhu",
+    "Yiwen Song",
+    "Yang Liu"
+   ],
+   "url": "http://arxiv.org/abs/2102.05291v2",
+   "arxiv": "2102.05291v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2202.01273v2",
+   "doi": null,
+   "title": "Beyond Images: Label Noise Transition Matrix Estimation for Tasks with Lower-Quality Features",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The label noise transition matrix, denoting the transition probabilities from clean labels to noisy labels, is crucial for designing statistically robust solutions. Existing estimators for noise transition matrices, e.g., using either anchor points or clusterability, focus on computer vision tasks that are relatively easier to obtain high-quality representations. We observe that tasks with lower-quality features fail to meet the anchor-point or clusterability condition, due to the coexistence of both uninformative and informative representations. To handle this issue, we propose a generic and practical information-theoretic approach to down-weight the less informative parts of the lower-quality features. This improvement is crucial to identifying and estimating the label noise transition matrix. The salient technical challenge is to compute the relevant information-theoretical metrics using only noisy labels instead of clean ones. We prove that the celebrated $f$-mutual information measure can often preserve the order when calculated using noisy labels. We then build our transition matrix estimator using this distilled version of features. The necessity and effectiveness of the proposed method are also demonstrated by evaluating the estimation error on a varied set of tabular data and text classification tasks with lower-quality features. Code is available at github.com/UCSC-REAL/BeyondImages.",
+   "authors": [
+    "Zhaowei Zhu",
+    "Jialu Wang",
+    "Yang Liu"
+   ],
+   "url": "http://arxiv.org/abs/2202.01273v2",
+   "arxiv": "2202.01273v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2205.00690v3",
+   "doi": null,
+   "title": "From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Noisy labels are inevitable yet problematic in machine learning society. It ruins the generalization of a classifier by making the classifier over-fitted to noisy labels. Existing methods on noisy label have focused on modifying the classifier during the training procedure. It has two potential problems. First, these methods are not applicable to a pre-trained classifier without further access to training. Second, it is not easy to train a classifier and regularize all negative effects from noisy labels, simultaneously. We suggest a new branch of method, Noisy Prediction Calibration (NPC) in learning with noisy labels. Through the introduction and estimation of a new type of transition matrix via generative model, NPC corrects the noisy prediction from the pre-trained classifier to the true label as a post-processing scheme. We prove that NPC theoretically aligns with the transition matrix based methods. Yet, NPC empirically provides more accurate pathway to estimate true label, even without involvement in classifier learning. Also, NPC is applicable to any classifier trained with noisy label methods, if training instances and its predictions are available. Our method, NPC, boosts the classification performances of all baseline models on both synthetic and real-world datasets. The implemented code is available at https://github.com/BaeHeeSun/NPC.",
+   "authors": [
+    "HeeSun Bae",
+    "Seungjae Shin",
+    "Byeonghu Na",
+    "JoonHo Jang",
+    "Kyungwoo Song",
+    "Il-Chul Moon"
+   ],
+   "url": "http://arxiv.org/abs/2205.00690v3",
+   "arxiv": "2205.00690v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2111.14932v2",
+   "doi": null,
+   "title": "Learning with Noisy Labels by Efficient Transition Matrix Estimation to Combat Label Miscorrection",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Recent studies on learning with noisy labels have shown remarkable performance by exploiting a small clean dataset. In particular, model agnostic meta-learning-based label correction methods further improve performance by correcting noisy labels on the fly. However, there is no safeguard on the label miscorrection, resulting in unavoidable performance degradation. Moreover, every training step requires at least three back-propagations, significantly slowing down the training speed. To mitigate these issues, we propose a robust and efficient method that learns a label transition matrix on the fly. Employing the transition matrix makes the classifier skeptical about all the corrected samples, which alleviates the miscorrection issue. We also introduce a two-head architecture to efficiently estimate the label transition matrix every iteration within a single back-propagation, so that the estimated matrix closely follows the shifting noise distribution induced by label correction. Extensive experiments demonstrate that our approach shows the best performance in training efficiency while having comparable or better accuracy than existing methods.",
+   "authors": [
+    "Seong Min Kye",
+    "Kwanghee Choi",
+    "Joonyoung Yi",
+    "Buru Chang"
+   ],
+   "url": "http://arxiv.org/abs/2111.14932v2",
+   "arxiv": "2111.14932v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2403.02690v1",
+   "doi": null,
+   "title": "Dirichlet-based Per-Sample Weighting by Transition Matrix for Noisy Label Learning",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "For learning with noisy labels, the transition matrix, which explicitly models the relation between noisy label distribution and clean label distribution, has been utilized to achieve the statistical consistency of either the classifier or the risk. Previous researches have focused more on how to estimate this transition matrix well, rather than how to utilize it. We propose good utilization of the transition matrix is crucial and suggest a new utilization method based on resampling, coined RENT. Specifically, we first demonstrate current utilizations can have potential limitations for implementation. As an extension to Reweighting, we suggest the Dirichlet distribution-based per-sample Weight Sampling (DWS) framework, and compare reweighting and resampling under DWS framework. With the analyses from DWS, we propose RENT, a REsampling method with Noise Transition matrix. Empirically, RENT consistently outperforms existing transition matrix utilization methods, which includes reweighting, on various benchmark datasets. Our code is available at \\url{https://github.com/BaeHeeSun/RENT}.",
+   "authors": [
+    "HeeSun Bae",
+    "Seungjae Shin",
+    "Byeonghu Na",
+    "Il-Chul Moon"
+   ],
+   "url": "http://arxiv.org/abs/2403.02690v1",
+   "arxiv": "2403.02690v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2603.12997v1",
+   "doi": null,
+   "title": "Deconstructing the Failure of Ideal Noise Correction: A Three-Pillar Diagnosis",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Statistically consistent methods based on the noise transition matrix ($T$) offer a theoretically grounded solution to Learning with Noisy Labels (LNL), with guarantees of convergence to the optimal clean-data classifier. In practice, however, these methods are often outperformed by empirical approaches such as sample selection, and this gap is usually attributed to the difficulty of accurately estimating $T$. The common assumption is that, given a perfect $T$, noise-correction methods would recover their theoretical advantage. In this work, we put this longstanding hypothesis to a decisive test. We conduct experiments under idealized conditions, providing correction methods with a perfect, oracle transition matrix. Even under these ideal conditions, we observe that these methods still suffer from performance collapse during training. This compellingly demonstrates that the failure is not fundamentally a $T$-estimation problem, but stems from a more deeply rooted flaw. To explain this behaviour, we provide a unified analysis that links three levels: macroscopic convergence states, microscopic optimisation dynamics, and information-theoretic limits on what can be learned from noisy labels. Together, these results give a formal account of why ideal noise correction fails and offer concrete guidance for designing more reliable methods for learning with noisy labels.",
+   "authors": [
+    "Chen Feng",
+    "Zhuo Zhi",
+    "Zhao Huang",
+    "Jiawei Ge",
+    "Ling Xiao",
+    "Nicu Sebe",
+    "Georgios Tzimiropoulos",
+    "Ioannis Patras"
+   ],
+   "url": "http://arxiv.org/abs/2603.12997v1",
+   "arxiv": "2603.12997v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2305.06247v2",
+   "doi": null,
+   "title": "Rethinking the Value of Labels for Instance-Dependent Label Noise Learning",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Label noise widely exists in large-scale datasets and significantly degenerates the performances of deep learning algorithms. Due to the non-identifiability of the instance-dependent noise transition matrix, most existing algorithms address the problem by assuming the noisy label generation process to be independent of the instance features. Unfortunately, noisy labels in real-world applications often depend on both the true label and the features. In this work, we tackle instance-dependent label noise with a novel deep generative model that avoids explicitly modeling the noise transition matrix. Our algorithm leverages casual representation learning and simultaneously identifies the high-level content and style latent factors from the data. By exploiting the supervision information of noisy labels with structural causal models, our empirical evaluations on a wide range of synthetic and real-world instance-dependent label noise datasets demonstrate that the proposed algorithm significantly outperforms the state-of-the-art counterparts.",
+   "authors": [
+    "Hanwen Deng",
+    "Weijia Zhang",
+    "Min-Ling Zhang"
+   ],
+   "url": "http://arxiv.org/abs/2305.06247v2",
+   "arxiv": "2305.06247v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1805.08193v2",
+   "doi": null,
+   "title": "Masking: A New Perspective of Noisy Supervision",
+   "year": "2018",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "It is important to learn various types of classifiers given training data with noisy labels. Noisy labels, in the most popular noise model hitherto, are corrupted from ground-truth labels by an unknown noise transition matrix. Thus, by estimating this matrix, classifiers can escape from overfitting those noisy labels. However, such estimation is practically difficult, due to either the indirect nature of two-step approaches, or not big enough data to afford end-to-end approaches. In this paper, we propose a human-assisted approach called Masking that conveys human cognition of invalid class transitions and naturally speculates the structure of the noise transition matrix. To this end, we derive a structure-aware probabilistic model incorporating a structure prior, and solve the challenges from structure extraction and structure alignment. Thanks to Masking, we only estimate unmasked noise transition probabilities and the burden of estimation is tremendously reduced. We conduct extensive experiments on CIFAR-10 and CIFAR-100 with three noise structures as well as the industrial-level Clothing1M with agnostic noise structure, and the results show that Masking can improve the robustness of classifiers significantly.",
+   "authors": [
+    "Bo Han",
+    "Jiangchao Yao",
+    "Gang Niu",
+    "Mingyuan Zhou",
+    "Ivor Tsang",
+    "Ya Zhang",
+    "Masashi Sugiyama"
+   ],
+   "url": "http://arxiv.org/abs/1805.08193v2",
+   "arxiv": "1805.08193v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2412.13516v4",
+   "doi": null,
+   "title": "Learning Causal Transition Matrix for Instance-dependent Label Noise",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Noisy labels are both inevitable and problematic in machine learning methods, as they negatively impact models' generalization ability by causing overfitting. In the context of learning with noise, the transition matrix plays a crucial role in the design of statistically consistent algorithms. However, the transition matrix is often considered unidentifiable. One strand of methods typically addresses this problem by assuming that the transition matrix is instance-independent; that is, the probability of mislabeling a particular instance is not influenced by its characteristics or attributes. This assumption is clearly invalid in complex real-world scenarios. To better understand the transition relationship and relax this assumption, we propose to study the data generation process of noisy labels from a causal perspective. We discover that an unobservable latent variable can affect either the instance itself, the label annotation procedure, or both, which complicates the identification of the transition matrix. To address various scenarios, we have unified these observations within a new causal graph. In this graph, the input instance is divided into a noise-resistant component and a noise-sensitive component based on whether they are affected by the latent variable. These two components contribute to identifying the ``causal transition matrix'', which approximates the true transition matrix with theoretical guarantee. In line with this, we have designed a novel training framework that explicitly models this causal relationship and, as a result, achieves a more accurate model for inferring the clean label.",
+   "authors": [
+    "Jiahui Li",
+    "Tai-Wei Chang",
+    "Kun Kuang",
+    "Ximing Li",
+    "Long Chen",
+    "Jun Zhou"
+   ],
+   "url": "http://arxiv.org/abs/2412.13516v4",
+   "arxiv": "2412.13516v4"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2110.08866v2",
+   "doi": null,
+   "title": "Alleviating Noisy-label Effects in Image Classification via Probability Transition Matrix",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Deep-learning-based image classification frameworks often suffer from the noisy label problem caused by the inter-observer variation. Recent studies employed learning-to-learn paradigms (e.g., Co-teaching and JoCoR) to filter the samples with noisy labels from the training set. However, most of them use a simple cross-entropy loss as the criterion for noisy label identification. The hard samples, which are beneficial for classifier learning, are often mistakenly treated as noises in such a setting since both the hard samples and ones with noisy labels lead to a relatively larger loss value than the easy cases. In this paper, we propose a plugin module, namely noise ignoring block (NIB), consisting of a probability transition matrix and an inter-class correlation (IC) loss, to separate the hard samples from the mislabeled ones, and further boost the accuracy of image classification network trained with noisy labels. Concretely, our IC loss is calculated as Kullback-Leibler divergence between the network prediction and the accumulative soft label generated by the probability transition matrix. Such that, with the lower value of IC loss, the hard cases can be easily distinguished from mislabeled cases. Extensive experiments are conducted on natural and medical image datasets (CIFAR-10 and ISIC 2019). The experimental results show that our NIB module consistently improves the performances of the state-of-the-art robust training methods.",
+   "authors": [
+    "Ziqi Zhang",
+    "Yuexiang Li",
+    "Hongxin Wei",
+    "Kai Ma",
+    "Tao Xu",
+    "Yefeng Zheng"
+   ],
+   "url": "http://arxiv.org/abs/2110.08866v2",
+   "arxiv": "2110.08866v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2012.00932v1",
+   "doi": null,
+   "title": "Extended T: Learning with Mixed Closed-set and Open-set Noisy Labels",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The label noise transition matrix $T$, reflecting the probabilities that true labels flip into noisy ones, is of vital importance to model label noise and design statistically consistent classifiers. The traditional transition matrix is limited to model closed-set label noise, where noisy training data has true class labels within the noisy label set. It is unfitted to employ such a transition matrix to model open-set label noise, where some true class labels are outside the noisy label set. Thus when considering a more realistic situation, i.e., both closed-set and open-set label noise occurs, existing methods will undesirably give biased solutions. Besides, the traditional transition matrix is limited to model instance-independent label noise, which may not perform well in practice. In this paper, we focus on learning under the mixed closed-set and open-set label noise. We address the aforementioned issues by extending the traditional transition matrix to be able to model mixed label noise, and further to the cluster-dependent transition matrix to better approximate the instance-dependent label noise in real-world applications. We term the proposed transition matrix as the cluster-dependent extended transition matrix. An unbiased estimator (i.e., extended $T$-estimator) has been designed to estimate the cluster-dependent extended transition matrix by only exploiting the noisy data. Comprehensive synthetic and real experiments validate that our method can better model the mixed label noise, following its more robust performance than the prior state-of-the-art label-noise learning methods.",
+   "authors": [
+    "Xiaobo Xia",
+    "Tongliang Liu",
+    "Bo Han",
+    "Nannan Wang",
+    "Jiankang Deng",
+    "Jiatong Li",
+    "Yinian Mao"
+   ],
+   "url": "http://arxiv.org/abs/2012.00932v1",
+   "arxiv": "2012.00932v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2105.13001v3",
+   "doi": null,
+   "title": "Estimating Instance-dependent Bayes-label Transition Matrix using a Deep Neural Network",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In label-noise learning, estimating the transition matrix is a hot topic as the matrix plays an important role in building statistically consistent classifiers. Traditionally, the transition from clean labels to noisy labels (i.e., clean-label transition matrix (CLTM)) has been widely exploited to learn a clean label classifier by employing the noisy data. Motivated by that classifiers mostly output Bayes optimal labels for prediction, in this paper, we study to directly model the transition from Bayes optimal labels to noisy labels (i.e., Bayes-label transition matrix (BLTM)) and learn a classifier to predict Bayes optimal labels. Note that given only noisy data, it is ill-posed to estimate either the CLTM or the BLTM. But favorably, Bayes optimal labels have less uncertainty compared with the clean labels, i.e., the class posteriors of Bayes optimal labels are one-hot vectors while those of clean labels are not. This enables two advantages to estimate the BLTM, i.e., (a) a set of examples with theoretically guaranteed Bayes optimal labels can be collected out of noisy data; (b) the feasible solution space is much smaller. By exploiting the advantages, we estimate the BLTM parametrically by employing a deep neural network, leading to better generalization and superior classification performance.",
+   "authors": [
+    "Shuo Yang",
+    "Erkun Yang",
+    "Bo Han",
+    "Yang Liu",
+    "Min Xu",
+    "Gang Niu",
+    "Tongliang Liu"
+   ],
+   "url": "http://arxiv.org/abs/2105.13001v3",
+   "arxiv": "2105.13001v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2201.12739v1",
+   "doi": null,
+   "title": "Do We Need to Penalize Variance of Losses for Learning with Label Noise?",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Algorithms which minimize the averaged loss have been widely designed for dealing with noisy labels. Intuitively, when there is a finite training sample, penalizing the variance of losses will improve the stability and generalization of the algorithms. Interestingly, we found that the variance should be increased for the problem of learning with noisy labels. Specifically, increasing the variance will boost the memorization effects and reduce the harmfulness of incorrect labels. By exploiting the label noise transition matrix, regularizers can be easily designed to reduce the variance of losses and be plugged in many existing algorithms. Empirically, the proposed method by increasing the variance of losses significantly improves the generalization ability of baselines on both synthetic and real-world datasets.",
+   "authors": [
+    "Yexiong Lin",
+    "Yu Yao",
+    "Yuxuan Du",
+    "Jun Yu",
+    "Bo Han",
+    "Mingming Gong",
+    "Tongliang Liu"
+   ],
+   "url": "http://arxiv.org/abs/2201.12739v1",
+   "arxiv": "2201.12739v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2405.12969v3",
+   "doi": "10.1007/s11704-026-51604-z",
+   "title": "EchoAlign: Bridging Generative and Discriminative Learning under Noisy Labels",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Noisy labels severely hinder the accuracy and generalization of machine learning models, especially when ambiguous instance features make reliable annotation difficult. Existing approaches, including transition-matrix-based label correction, struggle to capture complex relationships between instances and noisy labels, limiting their effectiveness in such settings. We present EchoAlign, a framework that bridges generative and discriminative learning under noisy labels. Instead of correcting labels, EchoAlign treats noisy labels as supervision targets and modifies the corresponding instances to align with them. The framework has two components: EchoMod uses controllable generative models to adjust instance features while preserving key instance-level structural cues, such as shape and edges, and avoiding excessive distortion; EchoSelect mitigates distribution shifts by retaining a reliable subset of original instances, guided by feature similarity between original and modified samples. This generative-discriminative interplay enables robust learning in highly noisy settings. Experiments on three benchmark datasets show that EchoAlign outperforms state-of-the-art methods in most evaluated settings. Under 30% instance-dependent noise, EchoSelect retains nearly twice as many correctly labeled samples as competing approaches while maintaining 99% selection accuracy, demonstrating the robustness and effectiveness of EchoAlign.",
+   "authors": [
+    "Yuxiang Zheng",
+    "Zhongyi Han",
+    "Yilong Yin"
+   ],
+   "url": "http://arxiv.org/abs/2405.12969v3",
+   "arxiv": "2405.12969v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2505.13342v1",
+   "doi": "10.24132/CSRN.2025-19",
+   "title": "Detect and Correct: A Selective Noise Correction Method for Learning with Noisy Labels",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Falsely annotated samples, also known as noisy labels, can significantly harm the performance of deep learning models. Two main approaches for learning with noisy labels are global noise estimation and data filtering. Global noise estimation approximates the noise across the entire dataset using a noise transition matrix, but it can unnecessarily adjust correct labels, leaving room for local improvements. Data filtering, on the other hand, discards potentially noisy samples but risks losing valuable data. Our method identifies potentially noisy samples based on their loss distribution. We then apply a selection process to separate noisy and clean samples and learn a noise transition matrix to correct the loss for noisy samples while leaving the clean data unaffected, thereby improving the training process. Our approach ensures robust learning and enhanced model performance by preserving valuable information from noisy samples and refining the correction process. We applied our method to standard image datasets (MNIST, CIFAR-10, and CIFAR-100) and a biological scRNA-seq cell-type annotation dataset. We observed a significant improvement in model accuracy and robustness compared to traditional methods.",
+   "authors": [
+    "Yuval Grinberg",
+    "Nimrod Harel",
+    "Jacob Goldberger",
+    "Ofir Lindenbaum"
+   ],
+   "url": "http://arxiv.org/abs/2505.13342v1",
+   "arxiv": "2505.13342v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2102.02400v4",
+   "doi": null,
+   "title": "Provably End-to-end Label-Noise Learning without Anchor Points",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In label-noise learning, the transition matrix plays a key role in building statistically consistent classifiers. Existing consistent estimators for the transition matrix have been developed by exploiting anchor points. However, the anchor-point assumption is not always satisfied in real scenarios. In this paper, we propose an end-to-end framework for solving label-noise learning without anchor points, in which we simultaneously optimize two objectives: the cross entropy loss between the noisy label and the predicted probability by the neural network, and the volume of the simplex formed by the columns of the transition matrix. Our proposed framework can identify the transition matrix if the clean class-posterior probabilities are sufficiently scattered. This is by far the mildest assumption under which the transition matrix is provably identifiable and the learned classifier is statistically consistent. Experimental results on benchmark datasets demonstrate the effectiveness and robustness of the proposed method.",
+   "authors": [
+    "Xuefeng Li",
+    "Tongliang Liu",
+    "Bo Han",
+    "Gang Niu",
+    "Masashi Sugiyama"
+   ],
+   "url": "http://arxiv.org/abs/2102.02400v4",
+   "arxiv": "2102.02400v4"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2006.07805v3",
+   "doi": null,
+   "title": "Dual T: Reducing Estimation Error for Transition Matrix in Label-noise Learning",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The transition matrix, denoting the transition relationship from clean labels to noisy labels, is essential to build statistically consistent classifiers in label-noise learning. Existing methods for estimating the transition matrix rely heavily on estimating the noisy class posterior. However, the estimation error for noisy class posterior could be large due to the randomness of label noise, which would lead the transition matrix to be poorly estimated. Therefore, in this paper, we aim to solve this problem by exploiting the divide-and-conquer paradigm. Specifically, we introduce an intermediate class to avoid directly estimating the noisy class posterior. By this intermediate class, the original transition matrix can then be factorized into the product of two easy-to-estimate transition matrices. We term the proposed method the dual-T estimator. Both theoretical analyses and empirical results illustrate the effectiveness of the dual-T estimator for estimating transition matrices, leading to better classification performances.",
+   "authors": [
+    "Yu Yao",
+    "Tongliang Liu",
+    "Bo Han",
+    "Mingming Gong",
+    "Jiankang Deng",
+    "Gang Niu",
+    "Masashi Sugiyama"
+   ],
+   "url": "http://arxiv.org/abs/2006.07805v3",
+   "arxiv": "2006.07805v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2603.13894v1",
+   "doi": null,
+   "title": "Robust Self-Training with Closed-loop Label Correction for Learning from Noisy Labels",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Training deep neural networks with noisy labels remains a significant challenge, often leading to degraded performance. Existing methods for handling label noise typically rely on either transition matrix, noise detection, or meta-learning techniques, but they often exhibit low utilization efficiency of noisy samples and incur high computational costs. In this paper, we propose a self-training label correction framework using decoupled bilevel optimization, where a classifier and neural correction function co-evolve. Leveraging a small clean dataset, our method employs noisy posterior simulation and intermediate features to transfer ground-truth knowledge, forming a closed-loop feedback system that prevents error amplification. Theoretical guarantees underpin the stability of our approach, and extensive experiments on benchmark datasets like CIFAR and Clothing1M confirm state-of-the-art performance with reduced training time, highlighting its practical applicability for learning from noisy labels.",
+   "authors": [
+    "Zhanhui Lin",
+    "Yanlin Liu",
+    "Sanping Zhou"
+   ],
+   "url": "http://arxiv.org/abs/2603.13894v1",
+   "arxiv": "2603.13894v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2309.12706v1",
+   "doi": null,
+   "title": "Multi-Label Noise Transition Matrix Estimation with Label Correlations: Theory and Algorithm",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Noisy multi-label learning has garnered increasing attention due to the challenges posed by collecting large-scale accurate labels, making noisy labels a more practical alternative. Motivated by noisy multi-class learning, the introduction of transition matrices can help model multi-label noise and enable the development of statistically consistent algorithms for noisy multi-label learning. However, estimating multi-label noise transition matrices remains a challenging task, as most existing estimators in noisy multi-class learning rely on anchor points and accurate fitting of noisy class posteriors, which is hard to satisfy in noisy multi-label learning. In this paper, we address this problem by first investigating the identifiability of class-dependent transition matrices in noisy multi-label learning. Building upon the identifiability results, we propose a novel estimator that leverages label correlations without the need for anchor points or precise fitting of noisy class posteriors. Specifically, we first estimate the occurrence probability of two noisy labels to capture noisy label correlations. Subsequently, we employ sample selection techniques to extract information implying clean label correlations, which are then used to estimate the occurrence probability of one noisy label when a certain clean label appears. By exploiting the mismatches in label correlations implied by these occurrence probabilities, we demonstrate that the transition matrix becomes identifiable and can be acquired by solving a bilinear decomposition problem. Theoretically, we establish an estimation error bound for our multi-label transition matrix estimator and derive a generalization error bound for our statistically consistent algorithm. Empirically, we validate the effectiveness of our estimator in estimating multi-label noise transition matrices, leading to excellent classification performance.",
+   "authors": [
+    "Shikun Li",
+    "Xiaobo Xia",
+    "Hansong Zhang",
+    "Shiming Ge",
+    "Tongliang Liu"
+   ],
+   "url": "http://arxiv.org/abs/2309.12706v1",
+   "arxiv": "2309.12706v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1906.00189v2",
+   "doi": null,
+   "title": "Are Anchor Points Really Indispensable in Label-Noise Learning?",
+   "year": "2019",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In label-noise learning, \\textit{noise transition matrix}, denoting the probabilities that clean labels flip into noisy labels, plays a central role in building \\textit{statistically consistent classifiers}. Existing theories have shown that the transition matrix can be learned by exploiting \\textit{anchor points} (i.e., data points that belong to a specific class almost surely). However, when there are no anchor points, the transition matrix will be poorly learned, and those current consistent classifiers will significantly degenerate. In this paper, without employing anchor points, we propose a \\textit{transition-revision} ($T$-Revision) method to effectively learn transition matrices, leading to better classifiers. Specifically, to learn a transition matrix, we first initialize it by exploiting data points that are similar to anchor points, having high \\textit{noisy class posterior probabilities}. Then, we modify the initialized matrix by adding a \\textit{slack variable}, which can be learned and validated together with the classifier by using noisy data. Empirical results on benchmark-simulated and real-world label-noise datasets demonstrate that without using exact anchor points, the proposed method is superior to the state-of-the-art label-noise learning methods.",
+   "authors": [
+    "Xiaobo Xia",
+    "Tongliang Liu",
+    "Nannan Wang",
+    "Bo Han",
+    "Chen Gong",
+    "Gang Niu",
+    "Masashi Sugiyama"
+   ],
+   "url": "http://arxiv.org/abs/1906.00189v2",
+   "arxiv": "1906.00189v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2211.15279v3",
+   "doi": null,
+   "title": "Establishment of Neural Networks Robust to Label Noise",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Label noise is a significant obstacle in deep learning model training. It can have a considerable impact on the performance of image classification models, particularly deep neural networks, which are especially susceptible because they have a strong propensity to memorise noisy labels. In this paper, we have examined the fundamental concept underlying related label noise approaches. A transition matrix estimator has been created, and its effectiveness against the actual transition matrix has been demonstrated. In addition, we examined the label noise robustness of two convolutional neural network classifiers with LeNet and AlexNet designs. The two FashionMINIST datasets have revealed the robustness of both models. We are not efficiently able to demonstrate the influence of the transition matrix noise correction on robustness enhancements due to our inability to correctly tune the complex convolutional neural network model due to time and computing resource constraints. There is a need for additional effort to fine-tune the neural network model and explore the precision of the estimated transition model in future research.",
+   "authors": [
+    "Pengwei Yang",
+    "Chongyangzi Teng",
+    "Jack George Mangos"
+   ],
+   "url": "http://arxiv.org/abs/2211.15279v3",
+   "arxiv": "2211.15279v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2405.05714v2",
+   "doi": null,
+   "title": "Estimating Noisy Class Posterior with Part-level Labels for Noisy Label Learning",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In noisy label learning, estimating noisy class posteriors plays a fundamental role for developing consistent classifiers, as it forms the basis for estimating clean class posteriors and the transition matrix. Existing methods typically learn noisy class posteriors by training a classification model with noisy labels. However, when labels are incorrect, these models may be misled to overemphasize the feature parts that do not reflect the instance characteristics, resulting in significant errors in estimating noisy class posteriors. To address this issue, this paper proposes to augment the supervised information with part-level labels, encouraging the model to focus on and integrate richer information from various parts. Specifically, our method first partitions features into distinct parts by cropping instances, yielding part-level labels associated with these various parts. Subsequently, we introduce a novel single-to-multiple transition matrix to model the relationship between the noisy and part-level labels, which incorporates part-level labels into a classifier-consistent framework. Utilizing this framework with part-level labels, we can learn the noisy class posteriors more precisely by guiding the model to integrate information from various parts, ultimately improving the classification performance. Our method is theoretically sound, while experiments show that it is empirically effective in synthetic and real-world noisy benchmarks.",
+   "authors": [
+    "Rui Zhao",
+    "Bin Shi",
+    "Jianfei Ruan",
+    "Tianze Pan",
+    "Bo Dong"
+   ],
+   "url": "http://arxiv.org/abs/2405.05714v2",
+   "arxiv": "2405.05714v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2212.08380v2",
+   "doi": null,
+   "title": "Instance-dependent Label Distribution Estimation for Learning with Label Noise",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Noise transition matrix (NTM) estimation is a promising approach for learning with label noise. It can infer clean posterior probabilities, known as Label Distribution (LD), based on noisy ones and reduce the impact of noisy labels. However, this estimation is challenging, since the ground truth labels are not always available. Most existing methods estimate a global NTM using either correctly labeled samples (anchor points) or detected reliable samples (pseudo anchor points). These methods heavily rely on the existence of anchor points or the quality of pseudo ones, and the global NTM can hardly provide accurate label transition information for each sample, since the label noise in real applications is mostly instance-dependent. To address these challenges, we propose an Instance-dependent Label Distribution Estimation (ILDE) method to learn from noisy labels for image classification. The method's workflow has three major steps. First, we estimate each sample's noisy posterior probability, supervised by noisy labels. Second, since mislabeling probability closely correlates with inter-class correlation, we compute the inter-class correlation matrix to estimate the NTM, bypassing the need for (pseudo) anchor points. Moreover, for a precise approximation of the instance-dependent NTM, we calculate the inter-class correlation matrix using only mini-batch samples rather than the entire training dataset. Third, we transform the noisy posterior probability into instance-dependent LD by multiplying it with the estimated NTM, using the resulting LD for enhanced supervision to prevent DCNNs from memorizing noisy labels. The proposed ILDE method has been evaluated against several state-of-the-art methods on two synthetic and three real-world noisy datasets. Our results indicate that the proposed ILDE method outperforms all competing methods, no matter whether the noise is synthetic or real noise.",
+   "authors": [
+    "Zehui Liao",
+    "Shishuai Hu",
+    "Yutong Xie",
+    "Yong Xia"
+   ],
+   "url": "http://arxiv.org/abs/2212.08380v2",
+   "arxiv": "2212.08380v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2607.16293v1",
+   "doi": null,
+   "title": "SLT: Robust Quantum Neural Networks for Noisy-Label Medical Image Classification via Supermartingale-based Label Transition",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Noisy-label learning in small-scale medical image classification is challenging and hinders the superiority of deep neural networks. Recent studies suggest that quantum neural networks (QNNs) have shown potential in limited-data regimes, yet their use for noisy-label learning remains under-explored. A key obstacle is QNNs' intrinsic \"natural smoothness\", which may regularize training but also obscure high-confidence samples needed for noise-transition estimation. We propose Supermartingale-based Label Transition (SLT), an anchor-free loss correction framework for robust QNN-based medical image classification under noisy labels. SLT models entropy reduction in predictive distributions as a supermartingale and uses its monotonic behavior to identify stable transition-matrix refinement steps. This enables dynamic transition updates while reducing noise-driven oscillations during QNN training. We further provide a convergence analysis showing that the proposed transition-refinement process reaches a steady state. Experiments on multiple public small-scale medical image datasets demonstrate that SLT consistently improves QNN-based classification and stably outperforms classic noise-label learning baselines under synthetic and real-world label noise.",
+   "authors": [
+    "Jun Zhuang",
+    "Mohammad Al Hasan",
+    "Yiyu Shi",
+    "Chaowen Guan"
+   ],
+   "url": "http://arxiv.org/abs/2607.16293v1",
+   "arxiv": "2607.16293v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2106.15146v1",
+   "doi": null,
+   "title": "Learning from Multiple Annotators by Incorporating Instance Features",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Learning from multiple annotators aims to induce a high-quality classifier from training instances, where each of them is associated with a set of possibly noisy labels provided by multiple annotators under the influence of their varying abilities and own biases. In modeling the probability transition process from latent true labels to observed labels, most existing methods adopt class-level confusion matrices of annotators that observed labels do not depend on the instance features, just determined by the true labels. It may limit the performance that the classifier can achieve. In this work, we propose the noise transition matrix, which incorporates the influence of instance features on annotators' performance based on confusion matrices. Furthermore, we propose a simple yet effective learning framework, which consists of a classifier module and a noise transition matrix module in a unified neural network architecture. Experimental results demonstrate the superiority of our method in comparison with state-of-the-art methods.",
+   "authors": [
+    "Jingzheng Li",
+    "Hailong Sun",
+    "Jiyi Li",
+    "Zhijun Chen",
+    "Renshuai Tao",
+    "Yufei Ge"
+   ],
+   "url": "http://arxiv.org/abs/2106.15146v1",
+   "arxiv": "2106.15146v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2308.01184v4",
+   "doi": null,
+   "title": "Bridging Generative and Discriminative Noisy-Label Learning via Direction-Agnostic EM Formulation",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Although noisy-label learning is often approached with discriminative methods for simplicity and speed, generative modeling offers a principled alternative by capturing the joint mechanism that produces features, clean labels, and corrupted observations. However, prior work typically (i) introduces extra latent variables and heavy image generators that bias training toward reconstruction, (ii) fixes a single data-generating direction (\\(Y\\rightarrow\\!X\\) or \\(X\\rightarrow\\!Y\\)), limiting adaptability, and (iii) assumes a uniform prior over clean labels, ignoring instance-level uncertainty. We propose a single-stage, EM-style framework for generative noisy-label learning that is \\emph{direction-agnostic} and avoids explicit image synthesis. First, we derive a single Expectation-Maximization (EM) objective whose E-step specializes to either causal orientation without changing the overall optimization. Second, we replace the intractable \\(p(X\\mid Y)\\) with a dataset-normalized discriminative proxy computed using a discriminative classifier on the finite training set, retaining the structural benefits of generative modeling at much lower cost. Third, we introduce \\emph{Partial-Label Supervision} (PLS), an instance-specific prior over clean labels that balances coverage and uncertainty, improving data-dependent regularization. Across standard vision and natural language processing (NLP) noisy-label benchmarks, our method achieves state-of-the-art accuracy, lower transition-matrix estimation error, and substantially less training compute than current generative and discriminative baselines. Code: https://github.com/lfb-1/EMNL",
+   "authors": [
+    "Fengbei Liu",
+    "Chong Wang",
+    "Yuanhong Chen",
+    "Yuyuan Liu",
+    "Gustavo Carneiro"
+   ],
+   "url": "http://arxiv.org/abs/2308.01184v4",
+   "arxiv": "2308.01184v4"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2304.00498v1",
+   "doi": null,
+   "title": "Adversary-Aware Partial label learning with Label distillation",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "To ensure that the data collected from human subjects is entrusted with a secret, rival labels are introduced to conceal the information provided by the participants on purpose. The corresponding learning task can be formulated as a noisy partial-label learning problem. However, conventional partial-label learning (PLL) methods are still vulnerable to the high ratio of noisy partial labels, especially in a large labelling space. To learn a more robust model, we present Adversary-Aware Partial Label Learning and introduce the $\\textit{rival}$, a set of noisy labels, to the collection of candidate labels for each instance. By introducing the rival label, the predictive distribution of PLL is factorised such that a handy predictive label is achieved with less uncertainty coming from the transition matrix, assuming the rival generation process is known. Nonetheless, the predictive accuracy is still insufficient to produce an sufficiently accurate positive sample set to leverage the clustering effect of the contrastive loss function. Moreover, the inclusion of rivals also brings an inconsistency issue for the classifier and risk function due to the intractability of the transition matrix. Consequently, an adversarial teacher within momentum (ATM) disambiguation algorithm is proposed to cope with the situation, allowing us to obtain a provably consistent classifier and risk function. In addition, our method has shown high resiliency to the choice of the label noise transition matrix. Extensive experiments demonstrate that our method achieves promising results on the CIFAR10, CIFAR100 and CUB200 datasets.",
+   "authors": [
+    "Cheng Chen",
+    "Yueming Lyu",
+    "Ivor W. Tsang"
+   ],
+   "url": "http://arxiv.org/abs/2304.00498v1",
+   "arxiv": "2304.00498v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2002.06508v1",
+   "doi": null,
+   "title": "Multi-Class Classification from Noisy-Similarity-Labeled Data",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "A similarity label indicates whether two instances belong to the same class while a class label shows the class of the instance. Without class labels, a multi-class classifier could be learned from similarity-labeled pairwise data by meta classification learning. However, since the similarity label is less informative than the class label, it is more likely to be noisy. Deep neural networks can easily remember noisy data, leading to overfitting in classification. In this paper, we propose a method for learning from only noisy-similarity-labeled data. Specifically, to model the noise, we employ a noise transition matrix to bridge the class-posterior probability between clean and noisy data. We further estimate the transition matrix from only noisy data and build a novel learning system to learn a classifier which can assign noise-free class labels for instances. Moreover, we theoretically justify how our proposed method generalizes for learning classifiers. Experimental results demonstrate the superiority of the proposed method over the state-of-the-art method on benchmark-simulated and real-world noisy-label datasets.",
+   "authors": [
+    "Songhua Wu",
+    "Xiaobo Xia",
+    "Tongliang Liu",
+    "Bo Han",
+    "Mingming Gong",
+    "Nannan Wang",
+    "Haifeng Liu",
+    "Gang Niu"
+   ],
+   "url": "http://arxiv.org/abs/2002.06508v1",
+   "arxiv": "2002.06508v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2311.16580v1",
+   "doi": null,
+   "title": "Clean Label Disentangling for Medical Image Segmentation with Noisy Labels",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Current methods focusing on medical image segmentation suffer from incorrect annotations, which is known as the noisy label issue. Most medical image segmentation with noisy labels methods utilize either noise transition matrix, noise-robust loss functions or pseudo-labeling methods, while none of the current research focuses on clean label disentanglement. We argue that the main reason is that the severe class-imbalanced issue will lead to the inaccuracy of the selected ``clean'' labels, thus influencing the robustness of the model against the noises. In this work, we come up with a simple but efficient class-balanced sampling strategy to tackle the class-imbalanced problem, which enables our newly proposed clean label disentangling framework to successfully select clean labels from the given label sets and encourages the model to learn from the correct annotations. However, such a method will filter out too many annotations which may also contain useful information. Therefore, we further extend our clean label disentangling framework to a new noisy feature-aided clean label disentangling framework, which takes the full annotations into utilization to learn more semantics. Extensive experiments have validated the effectiveness of our methods, where our methods achieve new state-of-the-art performance. Our code is available at https://github.com/xiaoyao3302/2BDenoise.",
+   "authors": [
+    "Zicheng Wang",
+    "Zhen Zhao",
+    "Erjian Guo",
+    "Luping Zhou"
+   ],
+   "url": "http://arxiv.org/abs/2311.16580v1",
+   "arxiv": "2311.16580v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2004.13786v1",
+   "doi": null,
+   "title": "A Practical Framework for Relation Extraction with Noisy Labels Based on Doubly Transitional Loss",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Either human annotation or rule based automatic labeling is an effective method to augment data for relation extraction. However, the inevitable wrong labeling problem for example by distant supervision may deteriorate the performance of many existing methods. To address this issue, we introduce a practical end-to-end deep learning framework, including a standard feature extractor and a novel noisy classifier with our proposed doubly transitional mechanism. One transition is basically parameterized by a non-linear transformation between hidden layers that implicitly represents the conversion between the true and noisy labels, and it can be readily optimized together with other model parameters. Another is an explicit probability transition matrix that captures the direct conversion between labels but needs to be derived from an EM algorithm. We conduct experiments on the NYT dataset and SemEval 2018 Task 7. The empirical results show comparable or better performance over state-of-the-art methods.",
+   "authors": [
+    "Shanchan Wu",
+    "Kai Fan"
+   ],
+   "url": "http://arxiv.org/abs/2004.13786v1",
+   "arxiv": "2004.13786v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2103.13569v1",
+   "doi": null,
+   "title": "Approximating Instance-Dependent Noise via Instance-Confidence Embedding",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Label noise in multiclass classification is a major obstacle to the deployment of learning systems. However, unlike the widely used class-conditional noise (CCN) assumption that the noisy label is independent of the input feature given the true label, label noise in real-world datasets can be aleatory and heavily dependent on individual instances. In this work, we investigate the instance-dependent noise (IDN) model and propose an efficient approximation of IDN to capture the instance-specific label corruption. Concretely, noting the fact that most columns of the IDN transition matrix have only limited influence on the class-posterior estimation, we propose a variational approximation that uses a single-scalar confidence parameter. To cope with the situation where the mapping from the instance to its confidence value could vary significantly for two adjacent instances, we suggest using instance embedding that assigns a trainable parameter to each instance. The resulting instance-confidence embedding (ICE) method not only performs well under label noise but also can effectively detect ambiguous or mislabeled instances. We validate its utility on various image and text classification tasks.",
+   "authors": [
+    "Yivan Zhang",
+    "Masashi Sugiyama"
+   ],
+   "url": "http://arxiv.org/abs/2103.13569v1",
+   "arxiv": "2103.13569v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2611.40390v1",
+   "doi": null,
+   "title": "A Second Opinion for Every Label: Federated Learning under Client-Specific Label Noise",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In federated learning with noisy labels, clients differ in class composition and labeling errors, so the same prediction and observed label can warrant different trust across clients. Existing methods typically assess label reliability using models trained on the labels they judge, but these in-sample signals can reflect memorization rather than correctness. We propose Federated Second Opinion (FedSO), which combines out-of-fold predictions with each client's labeling signature to estimate the posterior probability that an observed label is correct. The signature pairs the client's class prior and noise transition matrix to infer trust from a prediction by Bayes' rule. Because the signature scales the predictive odds, the prediction source decides what this inference does, restoring trust in ambiguous but clean labels on out-of-fold predictions while reinforcing memorized errors on in-sample ones. Cross-fitted federated teachers provide these second opinions without training on the labels they score. Each client infers frozen trust weights through its fitted signature, and a federated student trains on all original labels with these weights. On a synthetic noise spectrum from concentrated to dispersed flips (CIFAR-10/100, intracranial hemorrhage CT) and on real-world noise (CIFAR-10N/100N), FedSO outperforms the strongest of fifteen baselines by 2.8 to 6.2 points and stays ahead from 10 to 100 clients.",
+   "authors": [
+    "Jiankang Peng",
+    "Bixiao Zeng",
+    "Yiqiang Chen",
+    "Xiaoke Deng",
+    "Hanlin Gu",
+    "Xu Guo",
+    "Yingwei Zhang",
+    "Yang Gu"
+   ],
+   "url": "http://arxiv.org/abs/2611.40390v1",
+   "arxiv": "2611.40390v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2103.03414v1",
+   "doi": null,
+   "title": "Unified Robust Training for Graph NeuralNetworks against Label Noise",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Graph neural networks (GNNs) have achieved state-of-the-art performance for node classification on graphs. The vast majority of existing works assume that genuine node labels are always provided for training. However, there has been very little research effort on how to improve the robustness of GNNs in the presence of label noise. Learning with label noise has been primarily studied in the context of image classification, but these techniques cannot be directly applied to graph-structured data, due to two major challenges -- label sparsity and label dependency -- faced by learning on graphs. In this paper, we propose a new framework, UnionNET, for learning with noisy labels on graphs under a semi-supervised setting. Our approach provides a unified solution for robustly training GNNs and performing label correction simultaneously. The key idea is to perform label aggregation to estimate node-level class probability distributions, which are used to guide sample reweighting and label correction. Compared with existing works, UnionNET has two appealing advantages. First, it requires no extra clean supervision, or explicit estimation of the noise transition matrix. Second, a unified learning framework is proposed to robustly train GNNs in an end-to-end manner. Experimental results show that our proposed approach: (1) is effective in improving model robustness against different types and levels of label noise; (2) yields significant improvements over state-of-the-art baselines.",
+   "authors": [
+    "Yayong Li",
+    "Jie yin",
+    "Ling Chen"
+   ],
+   "url": "http://arxiv.org/abs/2103.03414v1",
+   "arxiv": "2103.03414v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1909.03388v2",
+   "doi": null,
+   "title": "L_DMI: An Information-theoretic Noise-robust Loss Function",
+   "year": "2019",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Accurately annotating large scale dataset is notoriously expensive both in time and in money. Although acquiring low-quality-annotated dataset can be much cheaper, it often badly damages the performance of trained models when using such dataset without particular treatment. Various methods have been proposed for learning with noisy labels. However, most methods only handle limited kinds of noise patterns, require auxiliary information or steps (e.g. , knowing or estimating the noise transition matrix), or lack theoretical justification. In this paper, we propose a novel information-theoretic loss function, $\\mathcal{L}_{DMI}$, for training deep neural networks robust to label noise. The core of $\\mathcal{L}_{DMI}$ is a generalized version of mutual information, termed Determinant based Mutual Information (DMI), which is not only information-monotone but also relatively invariant. \\emph{To the best of our knowledge, $\\mathcal{L}_{DMI}$ is the first loss function that is provably robust to instance-independent label noise, regardless of noise pattern, and it can be applied to any existing classification neural networks straightforwardly without any auxiliary information}. In addition to theoretical justification, we also empirically show that using $\\mathcal{L}_{DMI}$ outperforms all other counterparts in the classification task on both image dataset and natural language dataset include Fashion-MNIST, CIFAR-10, Dogs vs. Cats, MR with a variety of synthesized noise patterns and noise amounts, as well as a real-world dataset Clothing1M. Codes are available at https://github.com/Newbeeer/L_DMI .",
+   "authors": [
+    "Yilun Xu",
+    "Peng Cao",
+    "Yuqing Kong",
+    "Yizhou Wang"
+   ],
+   "url": "http://arxiv.org/abs/1909.03388v2",
+   "arxiv": "1909.03388v2"
+  }
+ ]
+}

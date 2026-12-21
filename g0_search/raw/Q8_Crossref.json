@@ -1,0 +1,1247 @@
+{
+ "query": "label noise tabular data model selection benchmark",
+ "meta": {
+  "url": "https://api.crossref.org/works?query.bibliographic=label+noise+tabular+data+model+selection+benchmark&rows=40&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cis-referenced-by-count%2Cabstract%2Cauthor",
+  "count": 7024320,
+  "items": [
+   {
+    "source": "Crossref",
+    "id": "10.1101/2023.10.17.23297136",
+    "doi": "https://doi.org/10.1101/2023.10.17.23297136",
+    "title": "Addressing Label Noise for Electronic Health Records: Insights from Computer Vision for Tabular Data",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "Abstract \n                 The analysis of extensive electronic health records (EHR) datasets often calls for automated solutions, with machine learning (ML) techniques, including deep learning (DL), taking a lead role. One common task involves categorizing EHR data into predefined groups. However, the vulnerability of EHRs to noise and errors stemming from data collection processes, as well as potential human labeling errors, poses a significant risk. This risk is particularly prominent during the training of DL models, where the possibility of overfitting to noisy labels can have serious repercussions in healthcare. Despite the well-documented existence of label noise in EHR data, few studies have tackled this challenge within the EHR domain. Our work addresses this gap by adapting computer vision (CV) algorithms to mitigate the impact of label noise in DL models trained on EHR data. Notably, it remains uncertain whether CV methods, when applied to the EHR domain, will prove effective, given the substantial divergence between the two domains. We present empirical evidence demonstrating that these methods, whether used individually or in combination, can substantially enhance model performance when applied to EHR data, especially in the presence of noisy/incorrect labels. We validate our methods and underscore their practical utility in real-world EHR data, specifically in the context of COVID-19 diagnosis. Our study highlights the effectiveness of CV methods in the EHR domain, making a valuable contribution to the advancement of healthcare analytics and research.",
+    "authors": [
+     "Jenny Yang",
+     "Hagen Triendl",
+     "Andrew A. S. Soltan",
+     "Mangal Prakash",
+     "David A. Clifton"
+    ],
+    "url": "https://doi.org/10.1101/2023.10.17.23297136"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s10994-024-06629-5",
+    "doi": "https://doi.org/10.1007/s10994-024-06629-5",
+    "title": "An empirical study on impact of label noise on synthetic tabular data generation",
+    "year": 2025,
+    "venue": "Machine Learning",
+    "cited_by": 5,
+    "abstract": "Abstract \n           Synthetic data has been actively used for various machine learning-based tasks due to its benefits such as massive reproducibility and privacy enhancement compared to using the original data. The quality of the generated synthetic dataset crucially depends on the quality of the original data, and the latter is often corrupted by label noise. While there have been studies on feature noise, how label noise affects synthetic data generation is under-explored. In this paper, we evaluate the impact of the noisy label on synthetic data generation with a focus on tabular data. One challenge is how to evaluate the quality of synthetic data under label noise. To this end, we design comprehensive experiments to measure the impact of label noise on synthetic data generation in different aspects: synthetic data quality, data utility, and convergence for training synthesizers and machine learning models for downstream tasks. The empirical results cover wide aspects of synthetic data generation under label noise and they show quality and utility degrades with higher noise levels while there is no significant effect on the synthesizer convergence observed.",
+    "authors": [
+     "Jeonghoon Kim",
+     "Chao Huang",
+     "Xin Liu"
+    ],
+    "url": "https://doi.org/10.1007/s10994-024-06629-5"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52202/085713-3178",
+    "doi": "https://doi.org/10.52202/085713-3178",
+    "title": "Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings",
+    "year": 2025,
+    "venue": "Advances in Neural Information Processing Systems 38",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Erel Naor",
+     "Ofir Lindenbaum"
+    ],
+    "url": "https://doi.org/10.52202/085713-3178"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.20944/preprints202611.1174.v2",
+    "doi": "https://doi.org/10.20944/preprints202611.1174.v2",
+    "title": "Synthetic Tabular Data for Financial Machine Learning: A Privacy–Utility Benchmark",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Synthetic tabular data is often proposed as a way to develop and share financial machine-learning models without exposing customer records, yet published comparisons rarely test utility, fidelity, privacy, robustness and fairness together, with repeated runs and on real data. We benchmark six generators (a class-conditional Gaussian copula, kNN interpolation, a differentially private naive-Bayes synthesizer at two privacy budgets, CTGAN and TVAE) on two public datasets: credit-card default (24,000 records) and card fraud (284,807 records, split chronologically). Each configuration was run with five seeds and evaluated on train-on-synthetic, test-on-real utility, fidelity, two membership-inference attacks, augmentation, robustness to perturbation and subgroup error gaps, using Holm-adjusted paired tests and equivalence tests. Models trained on synthetic data lost 0.005–0.069 AUC relative to models trained on real data. kNN interpolation came closest to real-data utility but was the only generator that leaked membership (attack AUC 0.70 and 0.76), consistent with a short proof that its records lie close to training records; all other generators were at chance. CTGAN was worse than a simple Gaussian copula (−0.049 and −0.017 AUC) and closed only part of the gap with more training records and epochs. Synthetic augmentation never improved average precision. The differentially private synthesizer’s utility plateaued at budgets of about 5 and above and fell sharply below ε = 1. Synthetic data therefore suits development and controlled sharing, not replacement of real data, and ranking generators by utility alone would put the leakiest one first. Code and all per-run results are released.",
+    "authors": [
+     "Sakthi Sankara Balaji Sathyamurthy"
+    ],
+    "url": "https://doi.org/10.20944/preprints202611.1174.v2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7211120",
+    "doi": "https://doi.org/10.2139/ssrn.7211120",
+    "title": "The Cost of Complexity: A Benchmark of Linear and Tree-Ensemble Models on Structured Tabular Data",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Tree ensembles are the default choice for tabular data. Random Forests and Gradient Boosting Machines routinely outrank linear baselines on leaderboards, and that has hardened into a prior: more trees, more depth, more accuracy. We tested that prior against two structured datasets, Ames Housing (regression) and German Credit Risk (classification), benchmarking Ridge, Lasso, and Logistic Regression against Random Forest and XGBoost. The results do not support the prior. On the classification task, Logistic Regression posted a test ROC-AUC of 0.809 against XGBoost’s 0.772; the ensemble lost. On the regression task, Gradient Boosting beat Ridge by 0.86% in R2 , cutting MAE by $1,742 while burning through several orders of magnitude more training time to get there. We also quantify the “Explainability Gap”: linear coefficients give signed, directly auditable weights; raw tree ensembles give none without a post-hoc layer (SHAP, LIME) bolted on afterward. For structured data with strong linear topology, ensemble complexity is a tax, not an upgrade.",
+    "authors": [
+     "Rao Abdul"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7211120"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s10278-026-02205-6",
+    "doi": "https://doi.org/10.1007/s10278-026-02205-6",
+    "title": "Federated Medical Image Segmentation under Real-World Label Noise: A Benchmark Suite for Noisy Label Learning Method Selection",
+    "year": 2026,
+    "venue": "Journal of Imaging Informatics in Medicine",
+    "cited_by": 0,
+    "abstract": "Abstract \n                   \n                    While federated learning (FL) enables collaborative medical image segmentation without centralizing sensitive data, real-world deployment is frequently complicated by cross-site label imperfections such as contour disagreement, missing or additional structures, and confused labels. Federated noisy label learning (FNLL) aims to mitigate these effects, yet remains underused in practice as existing evidence is largely based on synthetic noise, simplified settings, and limited real-world noisy evaluation. We address this gap by introducing a benchmark suite that combines diverse real-world noisy datasets, deployment-relevant client-noise scenarios, and label-noise-targeted evaluation to support systematic FNLL assessment and informed method selection. The suite combines curated real-world noisy medical image segmentation datasets from diverse sources with a comprehensive federated segmentation framework including various client-noise scenarios and noise-targeted evaluation. To demonstrate its capabilities, we compare representative FNLL methods across approaches, including noise-aware aggregation, robust personalization, label correction, and sample selection. In-depth data analysis shows that real-world segmentation label noise occurs both in isolation and in combination of characterized noise types. The benchmark shows that\n                     FedSelect \n                    performs strongest within noise-targeted evaluation, underlines\n                     FedAvg \n                    as a competitive baseline, and provides a practically informed decision guide for FNLL method selection based on label-noise type, client-noise scenario, and technical-cost considerations. The presented suite provides a realistic and discriminative basis for FNLL evaluation in medical image segmentation and establishes a reusable foundation for fair benchmarking, dataset-specific label-noise characterization, and future method development under realistic federated settings. Code is available at\n                     https://github.com/MIC-DKFZ/FedSegNoiseBench \n                    .",
+    "authors": [
+     "Markus Bujotzek",
+     "Dimitrios Bounias",
+     "Stefan Denner",
+     "Ralf Floca",
+     "Maximilian Fischer",
+     "Peter Neher",
+     "Klaus Maier-Hein"
+    ],
+    "url": "https://doi.org/10.1007/s10278-026-02205-6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.6788849",
+    "doi": "https://doi.org/10.2139/ssrn.6788849",
+    "title": "CPGN: Robust Semi-Supervised Multi-Label Learning for Sparse, Noisy Tabular Data",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Semi-supervised multi-label learning (SSMLL) remains highly challenging when applied to tabular data that is label-sparse, heavily noisy, and exhibits extreme class imbalance. To address these issues, we propose CPGN, a robust end-to-end framework that jointly leverages feature-space guidance and label-space correction to mitigate the effects of limited and corrupted supervision. CPGN consists of two complementary components: (1) a curriculum prototype manager that dynamically maintains and progressively refines positive and negative class prototypes in the feature space using both labeled and unlabeled samples under a curriculum learning strategy, thereby enhancing robustness to label noise; and (2) a graph neural network-based label correction module that refines model predictions by modeling semantic dependencies among labels. This module implicitly incorporates reliable label correlation structures inferred from high-confidence labeled instances, while suppressing statistically unreliable associations caused by extreme imbalance. By jointly exploiting feature consistency, prototype-guided representation learning, and structured label semantics, CPGN achieves robust learning under scarce and noisy supervision. Extensive experiments demonstrate that CPGN significantly outperforms state-of-the-art methods across multiple real-world semi-supervised multi-label tabular datasets characterized by sparsity, imbalance, and noise.",
+    "authors": [
+     "Yanhua Chen",
+     "Dazhi Wang",
+     "Min Huang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.6788849"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/bigdata55660.2022.10020842",
+    "doi": "https://doi.org/10.1109/bigdata55660.2022.10020842",
+    "title": "Model-free feature selection to facilitate automatic discovery of divergent subgroups in tabular data",
+    "year": 2022,
+    "venue": "2022 IEEE International Conference on Big Data (Big Data)",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Girmaw Abebe Tadesse",
+     "William Ogallo",
+     "Celia Cintas",
+     "Skyler Speakman"
+    ],
+    "url": "https://doi.org/10.1109/bigdata55660.2022.10020842"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.20944/preprints202605.1430.v1",
+    "doi": "https://doi.org/10.20944/preprints202605.1430.v1",
+    "title": "Cognitive Computing with Small Language Models: A Reproducible End-to-End Benchmark for Automated Data Science on Tabular Data",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Automated data science (AutoDS) workflows demand significant human expertise across exploratory data analysis (EDA), feature engineering, and model selection. While large language models (LLMs) have demonstrated strong capabilities in supporting these stages, their computational cost, latency, and data-egress exposure limit deployment in resource-constrained, latency-sensitive, or privacy-regulated environments — precisely the constraints that frame much of BDCC's cognitive-computing agenda (Liotsiou, Picca, &amp;amp; Boididou, 2025). The recent emergence of capable Small Language Models (SLMs) — 100M–7B parameter models such as TinyLlama (Zhang et al., 2024), Phi-2/Phi-3 (Microsoft Research, 2023; 2024), Mistral 7B (Jiang et al., 2023), Gemma/Gemma 2 (Google DeepMind, 2024a; 2024b), Qwen2 (Yang et al., 2024), OLMo (Groeneveld et al., 2024), and the Falcon series (Almazrouei et al., 2023), enabled in practice by aggressive distillation and quantization (Maslej-Krešňáková et al., 2025) — has been positioned by multiple 2024–2026 surveys (Lu et al., 2024; Wang et al., 2024; Belcak &amp;amp; Heinrich, 2025; Zhao et al., 2025; SIGKDD SLM survey, 2025) as a sustainable substrate for agentic and on-device cognitive computing. Whether this capability transfers reliably to end-to-end AutoDS pipelines, however, remains an open empirical question.This paper presents the first structured, multi-task evaluation of SLM performance across the three canonical AutoDS stages on five tabular benchmark datasets (PVA Donation, Adult Income, Breast Cancer Wisconsin, Credit Default, Heart Disease). SLMs are compared against (i) trained human-expert analysts and (ii) state-of-practice rule-based profiling tools across three dimensions of EDA quality (correctness, usefulness, novelty) and downstream classification performance across three classifier families (Logistic Regression, Random Forest, Gradient Boosting) under 5-fold stratified cross-validation. SLMs achieve EDA correctness of 3.70 ± 0.14 on a 1–5 scale (77.8% of human-expert performance, exceeding the pre-registered 70% threshold), moderate feature-engineering gains on structurally clear datasets (+0.53% accuracy on Adult Income, Cohen's d ≈ 0.71; +0.46% on Heart Disease, d ≈ 0.55), and 100% model-recommendation accuracy — matching human analysts and substantially exceeding rule-based tools (40%). Feature-importance analysis shows SLM-suggested features account for 39.9% of total Random Forest importance while constituting only 30.8% of feature count, indicating above-proportional informativeness. These results position SLMs as effective first-pass AutoDS tools within atiered SLM–LLM deployment pattern (Chen et al., 2023; Madaan et al., 2024; Qiao et al., 2024) — a deployment model directly responsive to the reliability and governance concerns highlighted in recent BDCC work on inference engines and AI data governance. Code, datasets, and all experimental artifacts are released at https://github.com/rbpdlf/slm-auto-ds.",
+    "authors": [
+     "Ramesh B. Paramkusham"
+    ],
+    "url": "https://doi.org/10.20944/preprints202605.1430.v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7272227",
+    "doi": "https://doi.org/10.2139/ssrn.7272227",
+    "title": "CPGN: Robust Semi-Supervised Multi-Label Learning for Sparse, Noisy Tabular Data",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Semi-supervised multi-label learning (SSMLL) remains highly challenging when applied to tabular data that is label-sparse, heavily noisy, and exhibits extreme class imbalance. To address these issues, we propose Confidence-filtered Prototype Graph Network (CPGN), a robust end-to-end framework that jointly leverages feature-space guidance and label-space correction. CPGN consists of two complementary components: (1) a prototype manager that dynamically maintains paired positive and negative class prototypes using momentum-based updates with confidence screening, enhancing robustness to label noise and sparsity; and (2) a group-wise GNN-based label correction module that constructs a normalized Label Semantic Association Matrix (LSAM) from co-occurrence statistics, partitions labels into positively correlated groups, and performs message passing within each group to refine predictions while suppressing spurious correlations. An EM-style optimization loop alternates between generating dual-channel pseudo-labels and jointly updating the feature encoder, prototypes, and LSAM statistics. Experiments across six real-world benchmarks show that CPGN achieves competitive overall performance against mainstream state-of-the-art approaches across diverse label ratios and noise configurations, while ablation and statistical analyses validate the individual efficacy of each embedded module.",
+    "authors": [
+     "Yanhua Chen",
+     "Dazhi Wang",
+     "Min Huang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7272227"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s10618-026-01279-8",
+    "doi": "https://doi.org/10.1007/s10618-026-01279-8",
+    "title": "Feature selection for partial multi-label learning via noise removal and dynamic label correlation",
+    "year": 2026,
+    "venue": "Data Mining and Knowledge Discovery",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Zhenzhen Sun",
+     "Shuhao Shan",
+     "Jinghua Liu",
+     "Hongbo Zhang",
+     "Jin Gou",
+     "Yuanlong Yu"
+    ],
+    "url": "https://doi.org/10.1007/s10618-026-01279-8"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/data10090149",
+    "doi": "https://doi.org/10.3390/data10090149",
+    "title": "The Tabular Accessibility Dataset: A Benchmark for LLM-Based Web Accessibility Auditing",
+    "year": 2025,
+    "venue": "Data",
+    "cited_by": 6,
+    "abstract": "This dataset was developed to support research at the intersection of web accessibility and Artificial Intelligence, with a focus on evaluating how Large Language Models (LLMs) can detect and remediate accessibility issues in source code. It consists of code examples written in PHP, Angular, React, and Vue.js, organized into accessible and non-accessible versions of tabular components. A substantial portion of the dataset was collected from student-developed Vue components, implemented using both the Options and Composition APIs. The dataset is structured to enable both a static analysis of source code and a dynamic analysis of rendered outputs, supporting a range of accessibility research tasks. All files are in plain text and adhere to the FAIR principles, with open licensing (CC BY 4.0) and long-term hosting via Zenodo. This resource is intended for researchers and practitioners working on LLM-based accessibility validation, inclusive software engineering, and AI-assisted frontend development.",
+    "authors": [
+     "Manuel Andruccioli",
+     "Barry Bassi",
+     "Giovanni Delnevo",
+     "Paola Salomoni"
+    ],
+    "url": "https://doi.org/10.3390/data10090149"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21203/rs.3.rs-10940907/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10940907/v1",
+    "title": "Measuring Model Durability under Progressive Tabular Distribution Shift:Absolute Performance, Operational Failure, and Label- Free Monitoring",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Abstract \n                 Performance measured on a fixed test set gives little information about how long a classifier remains useful after deployment conditions change. We evaluated logistic regression, random forest, XGBoost, and a multilayer perceptron on eight public tabular datasets using five outer partitions, three blocked model/shift-path replications, eight progressive shift mechanisms, and eleven severity levels. The synthetic benchmark comprised 480 fitted predictors and 42,240 shifted evaluations; two Folktables tasks provided a descriptive natural geographic-shift assessment. Absolute area under the balanced-accuracy curve and eligibility-gated operational survival were primary endpoints, while relative retention was secondary. Clean balanced accuracy was positively associated with absolute durability after dataset-cluster adjustment (Spearman ρ = 0.822, 95% cluster-bootstrap interval 0.366–0.978; Holm-adjusted blocked-permutation p = 0.0004). Relative retention showed the opposite association (ρ=−0.680), demonstrating a normalization effect when weak clean baselines have little performance to lose. Random forest had the largest mean absolute area, but no pairwise model comparison survived multiplicity correction. In deployment-realistic monitoring without nominal severity, DoC had the lowest mean error when complete datasets were withheld, whereas the random-forest regressor had the lowest mean error when shift families were withheld. ATC-MaxConf and ATC-NegEntropy had the lowest observed error on the two evaluated ACS tasks; this two-task result is descriptive. These findings support reporting absolute performance, application-defined failure, relative degradation, uncertainty, and natural-domain evidence as distinct quantities.",
+    "authors": [
+     "Aras Masood Ismael"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-10940907/v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/bigdata59044.2023.10386669",
+    "doi": "https://doi.org/10.1109/bigdata59044.2023.10386669",
+    "title": "Tabular Data to Image Generation: Benchmark Data, Approaches, and Evaluation",
+    "year": 2023,
+    "venue": "2023 IEEE International Conference on Big Data (BigData)",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Alex Tang",
+     "Gromit Chan",
+     "Ryan A. Rossi",
+     "Chang Xiao",
+     "Eunyee Koh"
+    ],
+    "url": "https://doi.org/10.1109/bigdata59044.2023.10386669"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1186/s12911-024-02581-5",
+    "doi": "https://doi.org/10.1186/s12911-024-02581-5",
+    "title": "Addressing label noise for electronic health records: insights from computer vision for tabular data",
+    "year": 2024,
+    "venue": "BMC Medical Informatics and Decision Making",
+    "cited_by": 13,
+    "abstract": "Abstract \n                   The analysis of extensive electronic health records (EHR) datasets often calls for automated solutions, with machine learning (ML) techniques, including deep learning (DL), taking a lead role. One common task involves categorizing EHR data into predefined groups. However, the vulnerability of EHRs to noise and errors stemming from data collection processes, as well as potential human labeling errors, poses a significant risk. This risk is particularly prominent during the training of DL models, where the possibility of overfitting to noisy labels can have serious repercussions in healthcare. Despite the well-documented existence of label noise in EHR data, few studies have tackled this challenge within the EHR domain. Our work addresses this gap by adapting computer vision (CV) algorithms to mitigate the impact of label noise in DL models trained on EHR data. Notably, it remains uncertain whether CV methods, when applied to the EHR domain, will prove effective, given the substantial divergence between the two domains. We present empirical evidence demonstrating that these methods, whether used individually or in combination, can substantially enhance model performance when applied to EHR data, especially in the presence of noisy/incorrect labels. We validate our methods and underscore their practical utility in real-world EHR data, specifically in the context of COVID-19 diagnosis. Our study highlights the effectiveness of CV methods in the EHR domain, making a valuable contribution to the advancement of healthcare analytics and research.",
+    "authors": [
+     "Jenny Yang",
+     "Hagen Triendl",
+     "Andrew A. S. Soltan",
+     "Mangal Prakash",
+     "David A. Clifton"
+    ],
+    "url": "https://doi.org/10.1186/s12911-024-02581-5"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52202/079017-4326",
+    "doi": "https://doi.org/10.52202/079017-4326",
+    "title": "IncomeSCM: From tabular data set to time-series simulator and causal estimation benchmark",
+    "year": 2024,
+    "venue": "Advances in Neural Information Processing Systems 37",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Fredrik Johansson"
+    ],
+    "url": "https://doi.org/10.52202/079017-4326"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1108/dta-07-2026-0914",
+    "doi": "https://doi.org/10.1108/dta-07-2026-0914",
+    "title": "Auditing offline model selection under selective labels: an exact-budget benchmark",
+    "year": 2026,
+    "venue": "Data Technologies and Applications",
+    "cited_by": 0,
+    "abstract": "Purpose \n                     A reward is recorded only for cases already opened, so a fixed-length shortlist can look better because it was aimed at easier cases. When does that happen, and what can the logging design certify while the other rewards are missing? \n                   \n                   \n                     Design/methodology/approach \n                     Expected loss is controlled by the ratio of reward-weighted mean inspection rates. Four datasets, a 2,000-configuration canonical stress test, a separate 1,200-attempt diagnostic archive and one frozen simulation are used. \n                   \n                   \n                     Findings \n                     The design certificate applies in 25 of 2,000 configurations. With an incumbent rule and random audit, naive selection exceeds 10% regret in 28.7% of configurations; inverse-propensity selection cuts this rate to 9.8%. After the rule change, the same estimator is worse (10.4% versus 8.0%). The screening score is unsuccessful (ROC-AUC 0.592 against 0.758 for a count on the diagnostic archive). \n                   \n                   \n                     Research limitations/implications \n                     Four datasets; every logger is simulated; the reported shares apply to this grid alone; propensities are assumed known. \n                   \n                   \n                     Practical implications \n                     Record the propensity. Certify the unweighted comparison only when rates are nearly equal and enough positives have been seen. Otherwise retain the unweighted pick unless the inverse-propensity pick is clearly preferred, and decline the decision when positives are sparse. \n                   \n                   \n                     Originality/value \n                     A bound on the systematic regret of naive exact-budget ranking that is attainable, a design certificate that is valid yet seldom useable and evidence on when inverse-propensity correction helps or harms.",
+    "authors": [
+     "Sushanta Paul"
+    ],
+    "url": "https://doi.org/10.1108/dta-07-2026-0914"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1145/3627673.3680032",
+    "doi": "https://doi.org/10.1145/3627673.3680032",
+    "title": "LLP-Bench: A Large Scale Tabular Benchmark for Learning from Label Proportions",
+    "year": 2024,
+    "venue": "Proceedings of the 33rd ACM International Conference on Information and Knowledge Management",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Anand Brahmbhatt",
+     "Mohith Pokala",
+     "Rishi Saket",
+     "Aravindan Raghuveer"
+    ],
+    "url": "https://doi.org/10.1145/3627673.3680032"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1145/3711896.3737376",
+    "doi": "https://doi.org/10.1145/3711896.3737376",
+    "title": "Delving into Instance-Dependent Label Noise in Graph Data: A Comprehensive Study and Benchmark",
+    "year": 2025,
+    "venue": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Suyeon Kim",
+     "SeongKu Kang",
+     "Dongwoo Kim",
+     "Jungseul Ok",
+     "Hwanjo Yu"
+    ],
+    "url": "https://doi.org/10.1145/3711896.3737376"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.csda.2013.05.001",
+    "doi": "https://doi.org/10.1016/j.csda.2013.05.001",
+    "title": "Estimating mutual information for feature selection in the presence of label noise",
+    "year": 2014,
+    "venue": "Computational Statistics &amp; Data Analysis",
+    "cited_by": 26,
+    "abstract": "",
+    "authors": [
+     "Benoît Frénay",
+     "Gauthier Doquire",
+     "Michel Verleysen"
+    ],
+    "url": "https://doi.org/10.1016/j.csda.2013.05.001"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/icdds59137.2023.10434763",
+    "doi": "https://doi.org/10.1109/icdds59137.2023.10434763",
+    "title": "Multi-Label Tabular Synthetic Data Generation for Bundle Recommendation Problem",
+    "year": 2023,
+    "venue": "2023 IEEE 2nd International Conference on Data, Decision and Systems (ICDDS)",
+    "cited_by": 7,
+    "abstract": "",
+    "authors": [
+     "Aakash Swami",
+     "Tirumala V"
+    ],
+    "url": "https://doi.org/10.1109/icdds59137.2023.10434763"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/access.2023.3329139",
+    "doi": "https://doi.org/10.1109/access.2023.3329139",
+    "title": "A Tabular Variational Auto Encoder-Based Hybrid Model for Imbalanced Data Classification With Feature Selection",
+    "year": 2023,
+    "venue": "IEEE Access",
+    "cited_by": 10,
+    "abstract": "",
+    "authors": [
+     "Asha Abraham",
+     "Habeeb Shaik Mohideen",
+     "R. Kayalvizhi"
+    ],
+    "url": "https://doi.org/10.1109/access.2023.3329139"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4676432",
+    "doi": "https://doi.org/10.2139/ssrn.4676432",
+    "title": "Combating Label Noise by Uncertainty-Aware Neighborhood Sample Selection",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Yiliang Zhang",
+     "Yang Lu",
+     "Hanzi Wang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4676432"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52202/075280-1466",
+    "doi": "https://doi.org/10.52202/075280-1466",
+    "title": "Reimagining Synthetic Tabular Data Generation through Data-Centric AI: A Comprehensive Benchmark",
+    "year": 2023,
+    "venue": "Advances in Neural Information Processing Systems 36",
+    "cited_by": 8,
+    "abstract": "",
+    "authors": [
+     "Lasse Hansen",
+     "Nabeel Seedat",
+     "Mihaela Van Der Schaar",
+     "Andrija Petrovic"
+    ],
+    "url": "https://doi.org/10.52202/075280-1466"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1117/12.598442",
+    "doi": "https://doi.org/10.1117/12.598442",
+    "title": "Effect of data selection and noise on goodness of OPC model fit",
+    "year": 2005,
+    "venue": "Optical Microlithography XVIII",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "Ralph E. Schlief"
+    ],
+    "url": "https://doi.org/10.1117/12.598442"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1093/acprof:oso/9780195146189.003.0012",
+    "doi": "https://doi.org/10.1093/acprof:oso/9780195146189.003.0012",
+    "title": "Log-Linear Model (Poisson Model Applied to Tabular Data)",
+    "year": 2001,
+    "venue": "Epidemiologic Analysis",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Steve Selvin"
+    ],
+    "url": "https://doi.org/10.1093/acprof:oso/9780195146189.003.0012"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.4324/9781003259701",
+    "doi": "https://doi.org/10.4324/9781003259701",
+    "title": "Analyzing Tabular Data",
+    "year": 2022,
+    "venue": "",
+    "cited_by": 5,
+    "abstract": "",
+    "authors": [
+     "Nigel Gilbert"
+    ],
+    "url": "https://doi.org/10.4324/9781003259701"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/electronics15163597",
+    "doi": "https://doi.org/10.3390/electronics15163597",
+    "title": "Revisiting Differentially Private Federated Learning for Tabular Data: A Matched-Accounting Benchmark of Boosting Versus DP-SGD",
+    "year": 2026,
+    "venue": "Electronics",
+    "cited_by": 0,
+    "abstract": "Gradient-boosted trees outperform neural networks on tabular data without privacy, often taken to imply that differentially private federated learning should be based on boosting. We revisit this implication under matched accounting—a single privacy-loss distribution accountant, cross-checked against Rényi accounting—and symmetric, per-budget tuning, and find limited support for this expectation. On the Diabetes 130-US-Hospitals and BRFSS datasets across ε ∈ {0.5, 1, 2, 4, 8} over 20 seeds, differentially private federated boosting, a differentially private stochastic gradient descent (DP-SGD) network, and DP-SGD logistic regression achieve similar performance; no model class is consistently superior. On the real corpora, the most frugal model wins at the tightest budget—logistic regression is best at ε = 0.5 (0.589 and 0.811 AUC)—while the network leads slightly at looser budgets; boosting remains competitive but does not lead. On the synthetic task, boosting leads at tight budgets and the network at looser ones. The comparison is asymmetrically tuning-sensitive: fixing the boosting round count can produce an apparent neural advantage, whereas the network is robust to its step count. Off-path privatization and sequential noise accumulation explain the behavior; boosting’s main advantage is not accuracy but communication, achieving one to three orders of magnitude fewer values per client.",
+    "authors": [
+     "Ahmed Saeed Alzahrani"
+    ],
+    "url": "https://doi.org/10.3390/electronics15163597"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.239482",
+    "doi": "https://doi.org/10.2139/ssrn.239482",
+    "title": "On a Model of Portfolio Selection with Benchmark",
+    "year": 2000,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Evidently, the theoretical foundation of behavioral portfolio selection fundamentally differs from the concept of rational portfolio selection under uncertainty. Behavioral portfolio selection with respect to some given benchmark portfolio violates classical axioms of rationality. The paper proposes a unified behavioral model of portfolio selection, which incorporates both, rational portfolio selection as well as benchmarking, and derives its analytical solution. In the model, the manager's utility function is based on regret theory and has two instead of one objective variable. The corresponding EVC-criterion helps to clarify controversial issues in portfolio selection and allows for testable implications.",
+    "authors": [
+     "Niklas F. Wagner"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.239482"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.5220/0012568600003654",
+    "doi": "https://doi.org/10.5220/0012568600003654",
+    "title": "XPCA Gen: Extended PCA Based Tabular Data Generation Model",
+    "year": 2024,
+    "venue": "Proceedings of the 13th International Conference on Pattern Recognition Applications and Methods",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Sreekala Padinjarekkara",
+     "Jessica Alecci",
+     "Mirela Popa"
+    ],
+    "url": "https://doi.org/10.5220/0012568600003654"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.32604/cmes.2026.082841",
+    "doi": "https://doi.org/10.32604/cmes.2026.082841",
+    "title": "Quantitative Profiling of Tabular Biomedical Benchmark Datasets: A Meta-Learning Perspective for Algorithm Selection",
+    "year": 2026,
+    "venue": "Computer Modeling in Engineering &amp; Sciences",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Yiyan Zhang",
+     "Yi Xin",
+     "Qin Li"
+    ],
+    "url": "https://doi.org/10.32604/cmes.2026.082841"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3233/ida-215980",
+    "doi": "https://doi.org/10.3233/ida-215980",
+    "title": "Label noise detection under the noise at random model with ensemble filters",
+    "year": 2022,
+    "venue": "Intelligent Data Analysis",
+    "cited_by": 3,
+    "abstract": "Label noise detection has been widely studied in Machine Learning because of its importance in improving training data quality. Satisfactory noise detection has been achieved by adopting ensembles of classifiers. In this approach, an instance is assigned as mislabeled if a high proportion of members in the pool misclassifies it. Previous authors have empirically evaluated this approach; nevertheless, they mostly assumed that label noise is generated completely at random in a dataset. This is a strong assumption since other types of label noise are feasible in practice and can influence noise detection results. This work investigates the performance of ensemble noise detection under two different noise models: the Noisy at Random (NAR), in which the probability of label noise depends on the instance class, in comparison to the Noisy Completely at Random model, in which the probability of label noise is entirely independent. In this setting, we investigate the effect of class distribution on noise detection performance since it changes the total noise level observed in a dataset under the NAR assumption. Further, an evaluation of the ensemble vote threshold is conducted to contrast with the most common approaches in the literature. In many performed experiments, choosing a noise generation model over another can lead to different results when considering aspects such as class imbalance and noise level ratio among different classes.",
+    "authors": [
+     "Kecia G. Moura",
+     "Ricardo B.C. Prudêncio",
+     "George D.C. Cavalcanti"
+    ],
+    "url": "https://doi.org/10.3233/ida-215980"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.20944/preprints202611.1174.v1",
+    "doi": "https://doi.org/10.20944/preprints202611.1174.v1",
+    "title": "Privacy, Utility and Robustness of Synthetic Tabular Data for Financial Machine Learning: A Multi-Seed Benchmark with Formal Privacy Analysis",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Financial institutions want to share and develop models on synthetic tabular data, but published comparisons rarely test utility, fidelity, privacy, robustness and fairness together, with repeated runs and on real data. This study benchmarks six generators (a class-conditional Gaussian copula, kNN interpolation, a differentially private naive-Bayes synthesizer at two budgets, CTGAN and TVAE) on two public datasets: credit-card default (24,000 records) and card fraud (284,807 records, split chronologically). Each configuration was run with five seeds and evaluated by train-on-synthetic, test-on-real utility, fidelity, two membership-inference attacks, augmentation, perturbation robustness and subgroup error gaps, with Holm-adjusted paired tests and equivalence tests. Models trained on synthetic data lost 0.005–0.069 AUC against real-data models. kNN interpolation was closest to real-data utility but was the only generator that leaked membership (attack AUC 0.70 and 0.76), as a short proof of its distance bound anticipates; all others were at chance. CTGAN was worse than the copula (−0.049 and −0.017 AUC) and improved only with more training records and epochs, without reaching it. Synthetic augmentation never improved average precision. The private synthesizer plateaued for budgets of about 5 and above and degraded sharply below ε = 1. Code, data pointers and all per-run results are released.",
+    "authors": [
+     "Sakthi Sankara Balaji Sathyamurthy"
+    ],
+    "url": "https://doi.org/10.20944/preprints202611.1174.v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.32614/cran.package.tabpfn",
+    "doi": "https://doi.org/10.32614/cran.package.tabpfn",
+    "title": "tabpfn: Prior-Data Fitted Network Foundational Model for Tabular Data",
+    "year": 2026,
+    "venue": "CRAN: Contributed Packages",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Max Kuhn",
+     "Edgar Ruiz"
+    ],
+    "url": "https://doi.org/10.32614/cran.package.tabpfn"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7493138",
+    "doi": "https://doi.org/10.2139/ssrn.7493138",
+    "title": "Enhancing Tabular Model Reliability Through Domain Adaptation Under Changing Data Distributions",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Machine learning systems built on tabular data are frequently evaluated under the assumption that training and deployment observations originate from approximately the same distribution. In operational environments, however, this assumption is fragile. Customer populations change, economic conditions evolve, measurement systems are redesigned, institutional practices differ across locations, and the relationship between predictors and outcomes can itself change. These forms of distribution shift can substantially reduce predictive reliability even when conventional validation indicates strong performance. This study examines how domain adaptation can be used to improve the reliability of tabular machine learning systems when deployment data differ from training data. Drawing on domain adaptation theory, covariate-shift methods, correlation alignment, concept-drift research, and recent work on test-time adaptation for tabular data, the study develops a controlled experimental framework involving source and target domains under covariate and concept shifts. Three strategies are examined: conventional source-domain training, importance-weighted adaptation, and covariance-based correlation alignment. Results from the controlled experiments indicate that adaptation is not uniformly beneficial. Importance weighting produced modest improvements under moderate covariate shift but provided little protection under concept shift, while correlation alignment occasionally reduced conventional accuracy despite improving class-balanced performance in one setting. The findings suggest that reliability should not be equated with distributional similarity alone. Instead, robust tabular deployment requires explicit shift diagnosis, adaptation methods matched to the type of shift, continuous monitoring, and safeguards against negative transfer. Domain adaptation is therefore best understood as a component of a broader reliability framework rather than a universal corrective mechanism.&amp;nbsp;",
+    "authors": [
+     "Christopher Maxwell"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7493138"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tnnls.2026.3704362/mm1",
+    "doi": "https://doi.org/10.1109/tnnls.2026.3704362/mm1",
+    "title": "Granular Ball-Based Noise-Resistant Fuzzy Multineighborhood Feature Selection via Label Enhancement and Feature Graph_supp1-3704362.docx",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Weiping Ding"
+    ],
+    "url": "https://doi.org/10.1109/tnnls.2026.3704362/mm1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/math14244544",
+    "doi": "https://doi.org/10.3390/math14244544",
+    "title": "Synthetic Stress Tests for Tabular Model Selection: Benefits and Limits",
+    "year": 2026,
+    "venue": "Mathematics",
+    "cited_by": 0,
+    "abstract": "Synthetic stress tests change data to help choose prediction models for tabular tasks, but their value in naturally different populations remains uncertain. We evaluate an additive procedure that starts with each model’s validation error and adds estimated effects of missing values, noise, and changes in class proportions. It selects the model with the lowest average predicted error across combinations it does not test directly. On 15 datasets selected without considering model performance, it reduced mean error on artificially changed evaluation data by 0.856 percentage points versus selection using unmodified validation data (95% confidence interval [0.386, 1.367]). However, observed mean recall across classes was lower. An advantage over always choosing categorical boosting (CatBoost) was not established. After examining these results, we tested the target combinations directly on validation data and selected the model with the lowest average measured error. This produced lower observed error than additive selection on separate, artificially changed evaluation data. Selection using unmodified validation data yielded lower income-prediction error across states in the United States than additive selection. For hospital readmission, it nearly matched the lowest observed error. The lowest-error classifiers missed every recorded 30-day readmission. Improvements under artificial changes alone do not establish better model choices for naturally different populations.",
+    "authors": [
+     "Ahmad J. Tayeb"
+    ],
+    "url": "https://doi.org/10.3390/math14244544"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1021/acs.jproteome.2c00513.s004",
+    "doi": "https://doi.org/10.1021/acs.jproteome.2c00513.s004",
+    "title": "MS-DAP Platform for Downstream Data Analysis of Label-Free Proteomics Uncovers Optimal Workflows in Benchmark Data Sets and Increased Sensitivity in Analysis of Alzheimers Biomarker Data",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1021/acs.jproteome.2c00513.s004"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1021/acs.jproteome.2c00513.s005",
+    "doi": "https://doi.org/10.1021/acs.jproteome.2c00513.s005",
+    "title": "MS-DAP Platform for Downstream Data Analysis of Label-Free Proteomics Uncovers Optimal Workflows in Benchmark Data Sets and Increased Sensitivity in Analysis of Alzheimers Biomarker Data",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1021/acs.jproteome.2c00513.s005"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52202/085713-5726",
+    "doi": "https://doi.org/10.52202/085713-5726",
+    "title": "TabSTAR: A Tabular Foundation Model for Tabular Data with Text Fields",
+    "year": 2025,
+    "venue": "Advances in Neural Information Processing Systems 38",
+    "cited_by": 4,
+    "abstract": "",
+    "authors": [
+     "Alan Arazi",
+     "Eilam Shapira",
+     "Roi Reichart"
+    ],
+    "url": "https://doi.org/10.52202/085713-5726"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "Crossref",
+   "id": "10.1101/2023.10.17.23297136",
+   "doi": "https://doi.org/10.1101/2023.10.17.23297136",
+   "title": "Addressing Label Noise for Electronic Health Records: Insights from Computer Vision for Tabular Data",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "Abstract \n                 The analysis of extensive electronic health records (EHR) datasets often calls for automated solutions, with machine learning (ML) techniques, including deep learning (DL), taking a lead role. One common task involves categorizing EHR data into predefined groups. However, the vulnerability of EHRs to noise and errors stemming from data collection processes, as well as potential human labeling errors, poses a significant risk. This risk is particularly prominent during the training of DL models, where the possibility of overfitting to noisy labels can have serious repercussions in healthcare. Despite the well-documented existence of label noise in EHR data, few studies have tackled this challenge within the EHR domain. Our work addresses this gap by adapting computer vision (CV) algorithms to mitigate the impact of label noise in DL models trained on EHR data. Notably, it remains uncertain whether CV methods, when applied to the EHR domain, will prove effective, given the substantial divergence between the two domains. We present empirical evidence demonstrating that these methods, whether used individually or in combination, can substantially enhance model performance when applied to EHR data, especially in the presence of noisy/incorrect labels. We validate our methods and underscore their practical utility in real-world EHR data, specifically in the context of COVID-19 diagnosis. Our study highlights the effectiveness of CV methods in the EHR domain, making a valuable contribution to the advancement of healthcare analytics and research.",
+   "authors": [
+    "Jenny Yang",
+    "Hagen Triendl",
+    "Andrew A. S. Soltan",
+    "Mangal Prakash",
+    "David A. Clifton"
+   ],
+   "url": "https://doi.org/10.1101/2023.10.17.23297136"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s10994-024-06629-5",
+   "doi": "https://doi.org/10.1007/s10994-024-06629-5",
+   "title": "An empirical study on impact of label noise on synthetic tabular data generation",
+   "year": 2025,
+   "venue": "Machine Learning",
+   "cited_by": 5,
+   "abstract": "Abstract \n           Synthetic data has been actively used for various machine learning-based tasks due to its benefits such as massive reproducibility and privacy enhancement compared to using the original data. The quality of the generated synthetic dataset crucially depends on the quality of the original data, and the latter is often corrupted by label noise. While there have been studies on feature noise, how label noise affects synthetic data generation is under-explored. In this paper, we evaluate the impact of the noisy label on synthetic data generation with a focus on tabular data. One challenge is how to evaluate the quality of synthetic data under label noise. To this end, we design comprehensive experiments to measure the impact of label noise on synthetic data generation in different aspects: synthetic data quality, data utility, and convergence for training synthesizers and machine learning models for downstream tasks. The empirical results cover wide aspects of synthetic data generation under label noise and they show quality and utility degrades with higher noise levels while there is no significant effect on the synthesizer convergence observed.",
+   "authors": [
+    "Jeonghoon Kim",
+    "Chao Huang",
+    "Xin Liu"
+   ],
+   "url": "https://doi.org/10.1007/s10994-024-06629-5"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52202/085713-3178",
+   "doi": "https://doi.org/10.52202/085713-3178",
+   "title": "Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings",
+   "year": 2025,
+   "venue": "Advances in Neural Information Processing Systems 38",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Erel Naor",
+    "Ofir Lindenbaum"
+   ],
+   "url": "https://doi.org/10.52202/085713-3178"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.20944/preprints202611.1174.v2",
+   "doi": "https://doi.org/10.20944/preprints202611.1174.v2",
+   "title": "Synthetic Tabular Data for Financial Machine Learning: A Privacy–Utility Benchmark",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Synthetic tabular data is often proposed as a way to develop and share financial machine-learning models without exposing customer records, yet published comparisons rarely test utility, fidelity, privacy, robustness and fairness together, with repeated runs and on real data. We benchmark six generators (a class-conditional Gaussian copula, kNN interpolation, a differentially private naive-Bayes synthesizer at two privacy budgets, CTGAN and TVAE) on two public datasets: credit-card default (24,000 records) and card fraud (284,807 records, split chronologically). Each configuration was run with five seeds and evaluated on train-on-synthetic, test-on-real utility, fidelity, two membership-inference attacks, augmentation, robustness to perturbation and subgroup error gaps, using Holm-adjusted paired tests and equivalence tests. Models trained on synthetic data lost 0.005–0.069 AUC relative to models trained on real data. kNN interpolation came closest to real-data utility but was the only generator that leaked membership (attack AUC 0.70 and 0.76), consistent with a short proof that its records lie close to training records; all other generators were at chance. CTGAN was worse than a simple Gaussian copula (−0.049 and −0.017 AUC) and closed only part of the gap with more training records and epochs. Synthetic augmentation never improved average precision. The differentially private synthesizer’s utility plateaued at budgets of about 5 and above and fell sharply below ε = 1. Synthetic data therefore suits development and controlled sharing, not replacement of real data, and ranking generators by utility alone would put the leakiest one first. Code and all per-run results are released.",
+   "authors": [
+    "Sakthi Sankara Balaji Sathyamurthy"
+   ],
+   "url": "https://doi.org/10.20944/preprints202611.1174.v2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7211120",
+   "doi": "https://doi.org/10.2139/ssrn.7211120",
+   "title": "The Cost of Complexity: A Benchmark of Linear and Tree-Ensemble Models on Structured Tabular Data",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Tree ensembles are the default choice for tabular data. Random Forests and Gradient Boosting Machines routinely outrank linear baselines on leaderboards, and that has hardened into a prior: more trees, more depth, more accuracy. We tested that prior against two structured datasets, Ames Housing (regression) and German Credit Risk (classification), benchmarking Ridge, Lasso, and Logistic Regression against Random Forest and XGBoost. The results do not support the prior. On the classification task, Logistic Regression posted a test ROC-AUC of 0.809 against XGBoost’s 0.772; the ensemble lost. On the regression task, Gradient Boosting beat Ridge by 0.86% in R2 , cutting MAE by $1,742 while burning through several orders of magnitude more training time to get there. We also quantify the “Explainability Gap”: linear coefficients give signed, directly auditable weights; raw tree ensembles give none without a post-hoc layer (SHAP, LIME) bolted on afterward. For structured data with strong linear topology, ensemble complexity is a tax, not an upgrade.",
+   "authors": [
+    "Rao Abdul"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7211120"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s10278-026-02205-6",
+   "doi": "https://doi.org/10.1007/s10278-026-02205-6",
+   "title": "Federated Medical Image Segmentation under Real-World Label Noise: A Benchmark Suite for Noisy Label Learning Method Selection",
+   "year": 2026,
+   "venue": "Journal of Imaging Informatics in Medicine",
+   "cited_by": 0,
+   "abstract": "Abstract \n                   \n                    While federated learning (FL) enables collaborative medical image segmentation without centralizing sensitive data, real-world deployment is frequently complicated by cross-site label imperfections such as contour disagreement, missing or additional structures, and confused labels. Federated noisy label learning (FNLL) aims to mitigate these effects, yet remains underused in practice as existing evidence is largely based on synthetic noise, simplified settings, and limited real-world noisy evaluation. We address this gap by introducing a benchmark suite that combines diverse real-world noisy datasets, deployment-relevant client-noise scenarios, and label-noise-targeted evaluation to support systematic FNLL assessment and informed method selection. The suite combines curated real-world noisy medical image segmentation datasets from diverse sources with a comprehensive federated segmentation framework including various client-noise scenarios and noise-targeted evaluation. To demonstrate its capabilities, we compare representative FNLL methods across approaches, including noise-aware aggregation, robust personalization, label correction, and sample selection. In-depth data analysis shows that real-world segmentation label noise occurs both in isolation and in combination of characterized noise types. The benchmark shows that\n                     FedSelect \n                    performs strongest within noise-targeted evaluation, underlines\n                     FedAvg \n                    as a competitive baseline, and provides a practically informed decision guide for FNLL method selection based on label-noise type, client-noise scenario, and technical-cost considerations. The presented suite provides a realistic and discriminative basis for FNLL evaluation in medical image segmentation and establishes a reusable foundation for fair benchmarking, dataset-specific label-noise characterization, and future method development under realistic federated settings. Code is available at\n                     https://github.com/MIC-DKFZ/FedSegNoiseBench \n                    .",
+   "authors": [
+    "Markus Bujotzek",
+    "Dimitrios Bounias",
+    "Stefan Denner",
+    "Ralf Floca",
+    "Maximilian Fischer",
+    "Peter Neher",
+    "Klaus Maier-Hein"
+   ],
+   "url": "https://doi.org/10.1007/s10278-026-02205-6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.6788849",
+   "doi": "https://doi.org/10.2139/ssrn.6788849",
+   "title": "CPGN: Robust Semi-Supervised Multi-Label Learning for Sparse, Noisy Tabular Data",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Semi-supervised multi-label learning (SSMLL) remains highly challenging when applied to tabular data that is label-sparse, heavily noisy, and exhibits extreme class imbalance. To address these issues, we propose CPGN, a robust end-to-end framework that jointly leverages feature-space guidance and label-space correction to mitigate the effects of limited and corrupted supervision. CPGN consists of two complementary components: (1) a curriculum prototype manager that dynamically maintains and progressively refines positive and negative class prototypes in the feature space using both labeled and unlabeled samples under a curriculum learning strategy, thereby enhancing robustness to label noise; and (2) a graph neural network-based label correction module that refines model predictions by modeling semantic dependencies among labels. This module implicitly incorporates reliable label correlation structures inferred from high-confidence labeled instances, while suppressing statistically unreliable associations caused by extreme imbalance. By jointly exploiting feature consistency, prototype-guided representation learning, and structured label semantics, CPGN achieves robust learning under scarce and noisy supervision. Extensive experiments demonstrate that CPGN significantly outperforms state-of-the-art methods across multiple real-world semi-supervised multi-label tabular datasets characterized by sparsity, imbalance, and noise.",
+   "authors": [
+    "Yanhua Chen",
+    "Dazhi Wang",
+    "Min Huang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.6788849"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/bigdata55660.2022.10020842",
+   "doi": "https://doi.org/10.1109/bigdata55660.2022.10020842",
+   "title": "Model-free feature selection to facilitate automatic discovery of divergent subgroups in tabular data",
+   "year": 2022,
+   "venue": "2022 IEEE International Conference on Big Data (Big Data)",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Girmaw Abebe Tadesse",
+    "William Ogallo",
+    "Celia Cintas",
+    "Skyler Speakman"
+   ],
+   "url": "https://doi.org/10.1109/bigdata55660.2022.10020842"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.20944/preprints202605.1430.v1",
+   "doi": "https://doi.org/10.20944/preprints202605.1430.v1",
+   "title": "Cognitive Computing with Small Language Models: A Reproducible End-to-End Benchmark for Automated Data Science on Tabular Data",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Automated data science (AutoDS) workflows demand significant human expertise across exploratory data analysis (EDA), feature engineering, and model selection. While large language models (LLMs) have demonstrated strong capabilities in supporting these stages, their computational cost, latency, and data-egress exposure limit deployment in resource-constrained, latency-sensitive, or privacy-regulated environments — precisely the constraints that frame much of BDCC's cognitive-computing agenda (Liotsiou, Picca, &amp;amp; Boididou, 2025). The recent emergence of capable Small Language Models (SLMs) — 100M–7B parameter models such as TinyLlama (Zhang et al., 2024), Phi-2/Phi-3 (Microsoft Research, 2023; 2024), Mistral 7B (Jiang et al., 2023), Gemma/Gemma 2 (Google DeepMind, 2024a; 2024b), Qwen2 (Yang et al., 2024), OLMo (Groeneveld et al., 2024), and the Falcon series (Almazrouei et al., 2023), enabled in practice by aggressive distillation and quantization (Maslej-Krešňáková et al., 2025) — has been positioned by multiple 2024–2026 surveys (Lu et al., 2024; Wang et al., 2024; Belcak &amp;amp; Heinrich, 2025; Zhao et al., 2025; SIGKDD SLM survey, 2025) as a sustainable substrate for agentic and on-device cognitive computing. Whether this capability transfers reliably to end-to-end AutoDS pipelines, however, remains an open empirical question.This paper presents the first structured, multi-task evaluation of SLM performance across the three canonical AutoDS stages on five tabular benchmark datasets (PVA Donation, Adult Income, Breast Cancer Wisconsin, Credit Default, Heart Disease). SLMs are compared against (i) trained human-expert analysts and (ii) state-of-practice rule-based profiling tools across three dimensions of EDA quality (correctness, usefulness, novelty) and downstream classification performance across three classifier families (Logistic Regression, Random Forest, Gradient Boosting) under 5-fold stratified cross-validation. SLMs achieve EDA correctness of 3.70 ± 0.14 on a 1–5 scale (77.8% of human-expert performance, exceeding the pre-registered 70% threshold), moderate feature-engineering gains on structurally clear datasets (+0.53% accuracy on Adult Income, Cohen's d ≈ 0.71; +0.46% on Heart Disease, d ≈ 0.55), and 100% model-recommendation accuracy — matching human analysts and substantially exceeding rule-based tools (40%). Feature-importance analysis shows SLM-suggested features account for 39.9% of total Random Forest importance while constituting only 30.8% of feature count, indicating above-proportional informativeness. These results position SLMs as effective first-pass AutoDS tools within atiered SLM–LLM deployment pattern (Chen et al., 2023; Madaan et al., 2024; Qiao et al., 2024) — a deployment model directly responsive to the reliability and governance concerns highlighted in recent BDCC work on inference engines and AI data governance. Code, datasets, and all experimental artifacts are released at https://github.com/rbpdlf/slm-auto-ds.",
+   "authors": [
+    "Ramesh B. Paramkusham"
+   ],
+   "url": "https://doi.org/10.20944/preprints202605.1430.v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7272227",
+   "doi": "https://doi.org/10.2139/ssrn.7272227",
+   "title": "CPGN: Robust Semi-Supervised Multi-Label Learning for Sparse, Noisy Tabular Data",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Semi-supervised multi-label learning (SSMLL) remains highly challenging when applied to tabular data that is label-sparse, heavily noisy, and exhibits extreme class imbalance. To address these issues, we propose Confidence-filtered Prototype Graph Network (CPGN), a robust end-to-end framework that jointly leverages feature-space guidance and label-space correction. CPGN consists of two complementary components: (1) a prototype manager that dynamically maintains paired positive and negative class prototypes using momentum-based updates with confidence screening, enhancing robustness to label noise and sparsity; and (2) a group-wise GNN-based label correction module that constructs a normalized Label Semantic Association Matrix (LSAM) from co-occurrence statistics, partitions labels into positively correlated groups, and performs message passing within each group to refine predictions while suppressing spurious correlations. An EM-style optimization loop alternates between generating dual-channel pseudo-labels and jointly updating the feature encoder, prototypes, and LSAM statistics. Experiments across six real-world benchmarks show that CPGN achieves competitive overall performance against mainstream state-of-the-art approaches across diverse label ratios and noise configurations, while ablation and statistical analyses validate the individual efficacy of each embedded module.",
+   "authors": [
+    "Yanhua Chen",
+    "Dazhi Wang",
+    "Min Huang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7272227"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s10618-026-01279-8",
+   "doi": "https://doi.org/10.1007/s10618-026-01279-8",
+   "title": "Feature selection for partial multi-label learning via noise removal and dynamic label correlation",
+   "year": 2026,
+   "venue": "Data Mining and Knowledge Discovery",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Zhenzhen Sun",
+    "Shuhao Shan",
+    "Jinghua Liu",
+    "Hongbo Zhang",
+    "Jin Gou",
+    "Yuanlong Yu"
+   ],
+   "url": "https://doi.org/10.1007/s10618-026-01279-8"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/data10090149",
+   "doi": "https://doi.org/10.3390/data10090149",
+   "title": "The Tabular Accessibility Dataset: A Benchmark for LLM-Based Web Accessibility Auditing",
+   "year": 2025,
+   "venue": "Data",
+   "cited_by": 6,
+   "abstract": "This dataset was developed to support research at the intersection of web accessibility and Artificial Intelligence, with a focus on evaluating how Large Language Models (LLMs) can detect and remediate accessibility issues in source code. It consists of code examples written in PHP, Angular, React, and Vue.js, organized into accessible and non-accessible versions of tabular components. A substantial portion of the dataset was collected from student-developed Vue components, implemented using both the Options and Composition APIs. The dataset is structured to enable both a static analysis of source code and a dynamic analysis of rendered outputs, supporting a range of accessibility research tasks. All files are in plain text and adhere to the FAIR principles, with open licensing (CC BY 4.0) and long-term hosting via Zenodo. This resource is intended for researchers and practitioners working on LLM-based accessibility validation, inclusive software engineering, and AI-assisted frontend development.",
+   "authors": [
+    "Manuel Andruccioli",
+    "Barry Bassi",
+    "Giovanni Delnevo",
+    "Paola Salomoni"
+   ],
+   "url": "https://doi.org/10.3390/data10090149"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21203/rs.3.rs-10940907/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-10940907/v1",
+   "title": "Measuring Model Durability under Progressive Tabular Distribution Shift:Absolute Performance, Operational Failure, and Label- Free Monitoring",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Abstract \n                 Performance measured on a fixed test set gives little information about how long a classifier remains useful after deployment conditions change. We evaluated logistic regression, random forest, XGBoost, and a multilayer perceptron on eight public tabular datasets using five outer partitions, three blocked model/shift-path replications, eight progressive shift mechanisms, and eleven severity levels. The synthetic benchmark comprised 480 fitted predictors and 42,240 shifted evaluations; two Folktables tasks provided a descriptive natural geographic-shift assessment. Absolute area under the balanced-accuracy curve and eligibility-gated operational survival were primary endpoints, while relative retention was secondary. Clean balanced accuracy was positively associated with absolute durability after dataset-cluster adjustment (Spearman ρ = 0.822, 95% cluster-bootstrap interval 0.366–0.978; Holm-adjusted blocked-permutation p = 0.0004). Relative retention showed the opposite association (ρ=−0.680), demonstrating a normalization effect when weak clean baselines have little performance to lose. Random forest had the largest mean absolute area, but no pairwise model comparison survived multiplicity correction. In deployment-realistic monitoring without nominal severity, DoC had the lowest mean error when complete datasets were withheld, whereas the random-forest regressor had the lowest mean error when shift families were withheld. ATC-MaxConf and ATC-NegEntropy had the lowest observed error on the two evaluated ACS tasks; this two-task result is descriptive. These findings support reporting absolute performance, application-defined failure, relative degradation, uncertainty, and natural-domain evidence as distinct quantities.",
+   "authors": [
+    "Aras Masood Ismael"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-10940907/v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/bigdata59044.2023.10386669",
+   "doi": "https://doi.org/10.1109/bigdata59044.2023.10386669",
+   "title": "Tabular Data to Image Generation: Benchmark Data, Approaches, and Evaluation",
+   "year": 2023,
+   "venue": "2023 IEEE International Conference on Big Data (BigData)",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Alex Tang",
+    "Gromit Chan",
+    "Ryan A. Rossi",
+    "Chang Xiao",
+    "Eunyee Koh"
+   ],
+   "url": "https://doi.org/10.1109/bigdata59044.2023.10386669"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1186/s12911-024-02581-5",
+   "doi": "https://doi.org/10.1186/s12911-024-02581-5",
+   "title": "Addressing label noise for electronic health records: insights from computer vision for tabular data",
+   "year": 2024,
+   "venue": "BMC Medical Informatics and Decision Making",
+   "cited_by": 13,
+   "abstract": "Abstract \n                   The analysis of extensive electronic health records (EHR) datasets often calls for automated solutions, with machine learning (ML) techniques, including deep learning (DL), taking a lead role. One common task involves categorizing EHR data into predefined groups. However, the vulnerability of EHRs to noise and errors stemming from data collection processes, as well as potential human labeling errors, poses a significant risk. This risk is particularly prominent during the training of DL models, where the possibility of overfitting to noisy labels can have serious repercussions in healthcare. Despite the well-documented existence of label noise in EHR data, few studies have tackled this challenge within the EHR domain. Our work addresses this gap by adapting computer vision (CV) algorithms to mitigate the impact of label noise in DL models trained on EHR data. Notably, it remains uncertain whether CV methods, when applied to the EHR domain, will prove effective, given the substantial divergence between the two domains. We present empirical evidence demonstrating that these methods, whether used individually or in combination, can substantially enhance model performance when applied to EHR data, especially in the presence of noisy/incorrect labels. We validate our methods and underscore their practical utility in real-world EHR data, specifically in the context of COVID-19 diagnosis. Our study highlights the effectiveness of CV methods in the EHR domain, making a valuable contribution to the advancement of healthcare analytics and research.",
+   "authors": [
+    "Jenny Yang",
+    "Hagen Triendl",
+    "Andrew A. S. Soltan",
+    "Mangal Prakash",
+    "David A. Clifton"
+   ],
+   "url": "https://doi.org/10.1186/s12911-024-02581-5"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52202/079017-4326",
+   "doi": "https://doi.org/10.52202/079017-4326",
+   "title": "IncomeSCM: From tabular data set to time-series simulator and causal estimation benchmark",
+   "year": 2024,
+   "venue": "Advances in Neural Information Processing Systems 37",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Fredrik Johansson"
+   ],
+   "url": "https://doi.org/10.52202/079017-4326"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1108/dta-07-2026-0914",
+   "doi": "https://doi.org/10.1108/dta-07-2026-0914",
+   "title": "Auditing offline model selection under selective labels: an exact-budget benchmark",
+   "year": 2026,
+   "venue": "Data Technologies and Applications",
+   "cited_by": 0,
+   "abstract": "Purpose \n                     A reward is recorded only for cases already opened, so a fixed-length shortlist can look better because it was aimed at easier cases. When does that happen, and what can the logging design certify while the other rewards are missing? \n                   \n                   \n                     Design/methodology/approach \n                     Expected loss is controlled by the ratio of reward-weighted mean inspection rates. Four datasets, a 2,000-configuration canonical stress test, a separate 1,200-attempt diagnostic archive and one frozen simulation are used. \n                   \n                   \n                     Findings \n                     The design certificate applies in 25 of 2,000 configurations. With an incumbent rule and random audit, naive selection exceeds 10% regret in 28.7% of configurations; inverse-propensity selection cuts this rate to 9.8%. After the rule change, the same estimator is worse (10.4% versus 8.0%). The screening score is unsuccessful (ROC-AUC 0.592 against 0.758 for a count on the diagnostic archive). \n                   \n                   \n                     Research limitations/implications \n                     Four datasets; every logger is simulated; the reported shares apply to this grid alone; propensities are assumed known. \n                   \n                   \n                     Practical implications \n                     Record the propensity. Certify the unweighted comparison only when rates are nearly equal and enough positives have been seen. Otherwise retain the unweighted pick unless the inverse-propensity pick is clearly preferred, and decline the decision when positives are sparse. \n                   \n                   \n                     Originality/value \n                     A bound on the systematic regret of naive exact-budget ranking that is attainable, a design certificate that is valid yet seldom useable and evidence on when inverse-propensity correction helps or harms.",
+   "authors": [
+    "Sushanta Paul"
+   ],
+   "url": "https://doi.org/10.1108/dta-07-2026-0914"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1145/3627673.3680032",
+   "doi": "https://doi.org/10.1145/3627673.3680032",
+   "title": "LLP-Bench: A Large Scale Tabular Benchmark for Learning from Label Proportions",
+   "year": 2024,
+   "venue": "Proceedings of the 33rd ACM International Conference on Information and Knowledge Management",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Anand Brahmbhatt",
+    "Mohith Pokala",
+    "Rishi Saket",
+    "Aravindan Raghuveer"
+   ],
+   "url": "https://doi.org/10.1145/3627673.3680032"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1145/3711896.3737376",
+   "doi": "https://doi.org/10.1145/3711896.3737376",
+   "title": "Delving into Instance-Dependent Label Noise in Graph Data: A Comprehensive Study and Benchmark",
+   "year": 2025,
+   "venue": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Suyeon Kim",
+    "SeongKu Kang",
+    "Dongwoo Kim",
+    "Jungseul Ok",
+    "Hwanjo Yu"
+   ],
+   "url": "https://doi.org/10.1145/3711896.3737376"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.csda.2013.05.001",
+   "doi": "https://doi.org/10.1016/j.csda.2013.05.001",
+   "title": "Estimating mutual information for feature selection in the presence of label noise",
+   "year": 2014,
+   "venue": "Computational Statistics &amp; Data Analysis",
+   "cited_by": 26,
+   "abstract": "",
+   "authors": [
+    "Benoît Frénay",
+    "Gauthier Doquire",
+    "Michel Verleysen"
+   ],
+   "url": "https://doi.org/10.1016/j.csda.2013.05.001"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/icdds59137.2023.10434763",
+   "doi": "https://doi.org/10.1109/icdds59137.2023.10434763",
+   "title": "Multi-Label Tabular Synthetic Data Generation for Bundle Recommendation Problem",
+   "year": 2023,
+   "venue": "2023 IEEE 2nd International Conference on Data, Decision and Systems (ICDDS)",
+   "cited_by": 7,
+   "abstract": "",
+   "authors": [
+    "Aakash Swami",
+    "Tirumala V"
+   ],
+   "url": "https://doi.org/10.1109/icdds59137.2023.10434763"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/access.2023.3329139",
+   "doi": "https://doi.org/10.1109/access.2023.3329139",
+   "title": "A Tabular Variational Auto Encoder-Based Hybrid Model for Imbalanced Data Classification With Feature Selection",
+   "year": 2023,
+   "venue": "IEEE Access",
+   "cited_by": 10,
+   "abstract": "",
+   "authors": [
+    "Asha Abraham",
+    "Habeeb Shaik Mohideen",
+    "R. Kayalvizhi"
+   ],
+   "url": "https://doi.org/10.1109/access.2023.3329139"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4676432",
+   "doi": "https://doi.org/10.2139/ssrn.4676432",
+   "title": "Combating Label Noise by Uncertainty-Aware Neighborhood Sample Selection",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Yiliang Zhang",
+    "Yang Lu",
+    "Hanzi Wang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4676432"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52202/075280-1466",
+   "doi": "https://doi.org/10.52202/075280-1466",
+   "title": "Reimagining Synthetic Tabular Data Generation through Data-Centric AI: A Comprehensive Benchmark",
+   "year": 2023,
+   "venue": "Advances in Neural Information Processing Systems 36",
+   "cited_by": 8,
+   "abstract": "",
+   "authors": [
+    "Lasse Hansen",
+    "Nabeel Seedat",
+    "Mihaela Van Der Schaar",
+    "Andrija Petrovic"
+   ],
+   "url": "https://doi.org/10.52202/075280-1466"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1117/12.598442",
+   "doi": "https://doi.org/10.1117/12.598442",
+   "title": "Effect of data selection and noise on goodness of OPC model fit",
+   "year": 2005,
+   "venue": "Optical Microlithography XVIII",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "Ralph E. Schlief"
+   ],
+   "url": "https://doi.org/10.1117/12.598442"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1093/acprof:oso/9780195146189.003.0012",
+   "doi": "https://doi.org/10.1093/acprof:oso/9780195146189.003.0012",
+   "title": "Log-Linear Model (Poisson Model Applied to Tabular Data)",
+   "year": 2001,
+   "venue": "Epidemiologic Analysis",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Steve Selvin"
+   ],
+   "url": "https://doi.org/10.1093/acprof:oso/9780195146189.003.0012"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.4324/9781003259701",
+   "doi": "https://doi.org/10.4324/9781003259701",
+   "title": "Analyzing Tabular Data",
+   "year": 2022,
+   "venue": "",
+   "cited_by": 5,
+   "abstract": "",
+   "authors": [
+    "Nigel Gilbert"
+   ],
+   "url": "https://doi.org/10.4324/9781003259701"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/electronics15163597",
+   "doi": "https://doi.org/10.3390/electronics15163597",
+   "title": "Revisiting Differentially Private Federated Learning for Tabular Data: A Matched-Accounting Benchmark of Boosting Versus DP-SGD",
+   "year": 2026,
+   "venue": "Electronics",
+   "cited_by": 0,
+   "abstract": "Gradient-boosted trees outperform neural networks on tabular data without privacy, often taken to imply that differentially private federated learning should be based on boosting. We revisit this implication under matched accounting—a single privacy-loss distribution accountant, cross-checked against Rényi accounting—and symmetric, per-budget tuning, and find limited support for this expectation. On the Diabetes 130-US-Hospitals and BRFSS datasets across ε ∈ {0.5, 1, 2, 4, 8} over 20 seeds, differentially private federated boosting, a differentially private stochastic gradient descent (DP-SGD) network, and DP-SGD logistic regression achieve similar performance; no model class is consistently superior. On the real corpora, the most frugal model wins at the tightest budget—logistic regression is best at ε = 0.5 (0.589 and 0.811 AUC)—while the network leads slightly at looser budgets; boosting remains competitive but does not lead. On the synthetic task, boosting leads at tight budgets and the network at looser ones. The comparison is asymmetrically tuning-sensitive: fixing the boosting round count can produce an apparent neural advantage, whereas the network is robust to its step count. Off-path privatization and sequential noise accumulation explain the behavior; boosting’s main advantage is not accuracy but communication, achieving one to three orders of magnitude fewer values per client.",
+   "authors": [
+    "Ahmed Saeed Alzahrani"
+   ],
+   "url": "https://doi.org/10.3390/electronics15163597"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.239482",
+   "doi": "https://doi.org/10.2139/ssrn.239482",
+   "title": "On a Model of Portfolio Selection with Benchmark",
+   "year": 2000,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Evidently, the theoretical foundation of behavioral portfolio selection fundamentally differs from the concept of rational portfolio selection under uncertainty. Behavioral portfolio selection with respect to some given benchmark portfolio violates classical axioms of rationality. The paper proposes a unified behavioral model of portfolio selection, which incorporates both, rational portfolio selection as well as benchmarking, and derives its analytical solution. In the model, the manager's utility function is based on regret theory and has two instead of one objective variable. The corresponding EVC-criterion helps to clarify controversial issues in portfolio selection and allows for testable implications.",
+   "authors": [
+    "Niklas F. Wagner"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.239482"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.5220/0012568600003654",
+   "doi": "https://doi.org/10.5220/0012568600003654",
+   "title": "XPCA Gen: Extended PCA Based Tabular Data Generation Model",
+   "year": 2024,
+   "venue": "Proceedings of the 13th International Conference on Pattern Recognition Applications and Methods",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Sreekala Padinjarekkara",
+    "Jessica Alecci",
+    "Mirela Popa"
+   ],
+   "url": "https://doi.org/10.5220/0012568600003654"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.32604/cmes.2026.082841",
+   "doi": "https://doi.org/10.32604/cmes.2026.082841",
+   "title": "Quantitative Profiling of Tabular Biomedical Benchmark Datasets: A Meta-Learning Perspective for Algorithm Selection",
+   "year": 2026,
+   "venue": "Computer Modeling in Engineering &amp; Sciences",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Yiyan Zhang",
+    "Yi Xin",
+    "Qin Li"
+   ],
+   "url": "https://doi.org/10.32604/cmes.2026.082841"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3233/ida-215980",
+   "doi": "https://doi.org/10.3233/ida-215980",
+   "title": "Label noise detection under the noise at random model with ensemble filters",
+   "year": 2022,
+   "venue": "Intelligent Data Analysis",
+   "cited_by": 3,
+   "abstract": "Label noise detection has been widely studied in Machine Learning because of its importance in improving training data quality. Satisfactory noise detection has been achieved by adopting ensembles of classifiers. In this approach, an instance is assigned as mislabeled if a high proportion of members in the pool misclassifies it. Previous authors have empirically evaluated this approach; nevertheless, they mostly assumed that label noise is generated completely at random in a dataset. This is a strong assumption since other types of label noise are feasible in practice and can influence noise detection results. This work investigates the performance of ensemble noise detection under two different noise models: the Noisy at Random (NAR), in which the probability of label noise depends on the instance class, in comparison to the Noisy Completely at Random model, in which the probability of label noise is entirely independent. In this setting, we investigate the effect of class distribution on noise detection performance since it changes the total noise level observed in a dataset under the NAR assumption. Further, an evaluation of the ensemble vote threshold is conducted to contrast with the most common approaches in the literature. In many performed experiments, choosing a noise generation model over another can lead to different results when considering aspects such as class imbalance and noise level ratio among different classes.",
+   "authors": [
+    "Kecia G. Moura",
+    "Ricardo B.C. Prudêncio",
+    "George D.C. Cavalcanti"
+   ],
+   "url": "https://doi.org/10.3233/ida-215980"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.20944/preprints202611.1174.v1",
+   "doi": "https://doi.org/10.20944/preprints202611.1174.v1",
+   "title": "Privacy, Utility and Robustness of Synthetic Tabular Data for Financial Machine Learning: A Multi-Seed Benchmark with Formal Privacy Analysis",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Financial institutions want to share and develop models on synthetic tabular data, but published comparisons rarely test utility, fidelity, privacy, robustness and fairness together, with repeated runs and on real data. This study benchmarks six generators (a class-conditional Gaussian copula, kNN interpolation, a differentially private naive-Bayes synthesizer at two budgets, CTGAN and TVAE) on two public datasets: credit-card default (24,000 records) and card fraud (284,807 records, split chronologically). Each configuration was run with five seeds and evaluated by train-on-synthetic, test-on-real utility, fidelity, two membership-inference attacks, augmentation, perturbation robustness and subgroup error gaps, with Holm-adjusted paired tests and equivalence tests. Models trained on synthetic data lost 0.005–0.069 AUC against real-data models. kNN interpolation was closest to real-data utility but was the only generator that leaked membership (attack AUC 0.70 and 0.76), as a short proof of its distance bound anticipates; all others were at chance. CTGAN was worse than the copula (−0.049 and −0.017 AUC) and improved only with more training records and epochs, without reaching it. Synthetic augmentation never improved average precision. The private synthesizer plateaued for budgets of about 5 and above and degraded sharply below ε = 1. Code, data pointers and all per-run results are released.",
+   "authors": [
+    "Sakthi Sankara Balaji Sathyamurthy"
+   ],
+   "url": "https://doi.org/10.20944/preprints202611.1174.v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.32614/cran.package.tabpfn",
+   "doi": "https://doi.org/10.32614/cran.package.tabpfn",
+   "title": "tabpfn: Prior-Data Fitted Network Foundational Model for Tabular Data",
+   "year": 2026,
+   "venue": "CRAN: Contributed Packages",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Max Kuhn",
+    "Edgar Ruiz"
+   ],
+   "url": "https://doi.org/10.32614/cran.package.tabpfn"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7493138",
+   "doi": "https://doi.org/10.2139/ssrn.7493138",
+   "title": "Enhancing Tabular Model Reliability Through Domain Adaptation Under Changing Data Distributions",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Machine learning systems built on tabular data are frequently evaluated under the assumption that training and deployment observations originate from approximately the same distribution. In operational environments, however, this assumption is fragile. Customer populations change, economic conditions evolve, measurement systems are redesigned, institutional practices differ across locations, and the relationship between predictors and outcomes can itself change. These forms of distribution shift can substantially reduce predictive reliability even when conventional validation indicates strong performance. This study examines how domain adaptation can be used to improve the reliability of tabular machine learning systems when deployment data differ from training data. Drawing on domain adaptation theory, covariate-shift methods, correlation alignment, concept-drift research, and recent work on test-time adaptation for tabular data, the study develops a controlled experimental framework involving source and target domains under covariate and concept shifts. Three strategies are examined: conventional source-domain training, importance-weighted adaptation, and covariance-based correlation alignment. Results from the controlled experiments indicate that adaptation is not uniformly beneficial. Importance weighting produced modest improvements under moderate covariate shift but provided little protection under concept shift, while correlation alignment occasionally reduced conventional accuracy despite improving class-balanced performance in one setting. The findings suggest that reliability should not be equated with distributional similarity alone. Instead, robust tabular deployment requires explicit shift diagnosis, adaptation methods matched to the type of shift, continuous monitoring, and safeguards against negative transfer. Domain adaptation is therefore best understood as a component of a broader reliability framework rather than a universal corrective mechanism.&amp;nbsp;",
+   "authors": [
+    "Christopher Maxwell"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7493138"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tnnls.2026.3704362/mm1",
+   "doi": "https://doi.org/10.1109/tnnls.2026.3704362/mm1",
+   "title": "Granular Ball-Based Noise-Resistant Fuzzy Multineighborhood Feature Selection via Label Enhancement and Feature Graph_supp1-3704362.docx",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Weiping Ding"
+   ],
+   "url": "https://doi.org/10.1109/tnnls.2026.3704362/mm1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/math14244544",
+   "doi": "https://doi.org/10.3390/math14244544",
+   "title": "Synthetic Stress Tests for Tabular Model Selection: Benefits and Limits",
+   "year": 2026,
+   "venue": "Mathematics",
+   "cited_by": 0,
+   "abstract": "Synthetic stress tests change data to help choose prediction models for tabular tasks, but their value in naturally different populations remains uncertain. We evaluate an additive procedure that starts with each model’s validation error and adds estimated effects of missing values, noise, and changes in class proportions. It selects the model with the lowest average predicted error across combinations it does not test directly. On 15 datasets selected without considering model performance, it reduced mean error on artificially changed evaluation data by 0.856 percentage points versus selection using unmodified validation data (95% confidence interval [0.386, 1.367]). However, observed mean recall across classes was lower. An advantage over always choosing categorical boosting (CatBoost) was not established. After examining these results, we tested the target combinations directly on validation data and selected the model with the lowest average measured error. This produced lower observed error than additive selection on separate, artificially changed evaluation data. Selection using unmodified validation data yielded lower income-prediction error across states in the United States than additive selection. For hospital readmission, it nearly matched the lowest observed error. The lowest-error classifiers missed every recorded 30-day readmission. Improvements under artificial changes alone do not establish better model choices for naturally different populations.",
+   "authors": [
+    "Ahmad J. Tayeb"
+   ],
+   "url": "https://doi.org/10.3390/math14244544"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1021/acs.jproteome.2c00513.s004",
+   "doi": "https://doi.org/10.1021/acs.jproteome.2c00513.s004",
+   "title": "MS-DAP Platform for Downstream Data Analysis of Label-Free Proteomics Uncovers Optimal Workflows in Benchmark Data Sets and Increased Sensitivity in Analysis of Alzheimers Biomarker Data",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1021/acs.jproteome.2c00513.s004"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1021/acs.jproteome.2c00513.s005",
+   "doi": "https://doi.org/10.1021/acs.jproteome.2c00513.s005",
+   "title": "MS-DAP Platform for Downstream Data Analysis of Label-Free Proteomics Uncovers Optimal Workflows in Benchmark Data Sets and Increased Sensitivity in Analysis of Alzheimers Biomarker Data",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1021/acs.jproteome.2c00513.s005"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52202/085713-5726",
+   "doi": "https://doi.org/10.52202/085713-5726",
+   "title": "TabSTAR: A Tabular Foundation Model for Tabular Data with Text Fields",
+   "year": 2025,
+   "venue": "Advances in Neural Information Processing Systems 38",
+   "cited_by": 4,
+   "abstract": "",
+   "authors": [
+    "Alan Arazi",
+    "Eilam Shapira",
+    "Roi Reichart"
+   ],
+   "url": "https://doi.org/10.52202/085713-5726"
+  }
+ ]
+}

@@ -1,0 +1,1301 @@
+{
+ "query": "clean validation set noisy labels model selection",
+ "meta": {
+  "url": "https://api.crossref.org/works?query.bibliographic=clean+validation+set+noisy+labels+model+selection&rows=40&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cis-referenced-by-count%2Cabstract%2Cauthor",
+  "count": 4327194,
+  "items": [
+   {
+    "source": "Crossref",
+    "id": "10.1109/ijcnn60899.2024.10651351",
+    "doi": "https://doi.org/10.1109/ijcnn60899.2024.10651351",
+    "title": "Learning with Noisy Labels: A Novel Meta Label Corrector without Clean Validation Data",
+    "year": 2024,
+    "venue": "2024 International Joint Conference on Neural Networks (IJCNN)",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Kai Jiang",
+     "Bin Cao",
+     "Yuqi Liu",
+     "Jing Fan"
+    ],
+    "url": "https://doi.org/10.1109/ijcnn60899.2024.10651351"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21203/rs.3.rs-4858999/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-4858999/v1",
+    "title": "Learning with noisy labels via clean-aware sharpness-aware minimization",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Abstract \n         Noise label learning has attracted considerable attention owing to its ability to leverage large amounts of inexpensive and imprecise data. Sharpness-aware minimization (SAM) has shown effective improvements in the generalization performance in the presence of noisy labels by introducing adversarial weight perturbations in the model parameter space. However, our experimental observations have shown that the SAM generalization bottleneck primarily stems from the difficulty of finding the correct adversarial perturbation amidst the noisy data. To address this problem, a theoretical analysis of the mismatch in the direction of the parameter perturbation between noise and clean samples during the training process was conducted. Based on these analyses, a clean-aware sharpness-aware minimization algorithm known as CA-SAM is proposed. CA-SAM dynamically divides the training data into possible likely clean and noisy datasets based on the historical model output and uses likely clean samples to determine the direction of the parameter perturbation. By searching for flat minima in the loss landscape, the objective was to restrict the gradient perturbation direction of noisy samples to align them while preserving the clean samples. By conducting comprehensive experiments and scrutinizing benchmark datasets containing diverse noise patterns and levels, it is demonstrated that our CA-SAM outperforms certain innovative approaches by a substantial margin.",
+    "authors": [
+     "Bin Huang",
+     "Ping Zhang",
+     "Ying Xie",
+     "chaoyang xu"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-4858999/v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/engproc2026124019",
+    "doi": "https://doi.org/10.3390/engproc2026124019",
+    "title": "A Forest Mapping Model for Algeria Using Noisy Labels and Few Clean Data",
+    "year": 2026,
+    "venue": "The 6th International Electronic Conference on Applied Sciences",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Lilia Ammar Khodja",
+     "Meziane Iftene",
+     "Mohammed El Amin Larabi"
+    ],
+    "url": "https://doi.org/10.3390/engproc2026124019"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tpami.2023.3338268/mm1",
+    "doi": "https://doi.org/10.1109/tpami.2023.3338268/mm1",
+    "title": "Knockoffs-SPR: Clean Sample Selection in Learning With Noisy Labels_supp1-3338268.pdf",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Yikai Wang"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2023.3338268/mm1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tpami.2023.3338268",
+    "doi": "https://doi.org/10.1109/tpami.2023.3338268",
+    "title": "Knockoffs-SPR: Clean Sample Selection in Learning With Noisy Labels",
+    "year": 2024,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 18,
+    "abstract": "",
+    "authors": [
+     "Yikai Wang",
+     "Yanwei Fu",
+     "Xinwei Sun"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2023.3338268"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1038/s41598-025-85679-8",
+    "doi": "https://doi.org/10.1038/s41598-025-85679-8",
+    "title": "Learning with noisy labels via clean aware sharpness aware minimization",
+    "year": 2025,
+    "venue": "Scientific Reports",
+    "cited_by": 7,
+    "abstract": "",
+    "authors": [
+     "Bin Huang",
+     "Ying Xie",
+     "Chaoyang Xu"
+    ],
+    "url": "https://doi.org/10.1038/s41598-025-85679-8"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4683589",
+    "doi": "https://doi.org/10.2139/ssrn.4683589",
+    "title": "Anne: Adaptive Nearest Neighbors and Eigenvector-Based Sample Selection for Robust Learning with Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Filipe Cordeiro",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4683589"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s11263-024-02187-4",
+    "doi": "https://doi.org/10.1007/s11263-024-02187-4",
+    "title": "SplitNet: Learnable Clean-Noisy Label Splitting for Learning with Noisy Labels",
+    "year": 2024,
+    "venue": "International Journal of Computer Vision",
+    "cited_by": 17,
+    "abstract": "Abstract \n                   Annotating the dataset with high-quality labels is crucial for deep networks’ performance, but in real-world scenarios, the labels are often contaminated by noise. To address this, some methods were recently proposed to automatically split clean and noisy labels among training data, and learn a semi-supervised learner in a Learning with Noisy Labels (LNL) framework. However, they leverage a handcrafted module for clean-noisy label splitting, which induces a confirmation bias in the semi-supervised learning phase and limits the performance. In this paper, for the first time, we present a learnable module for clean-noisy label splitting, dubbed SplitNet, and a novel LNL framework which complementarily trains the SplitNet and main network for the LNL task. We also propose to use a dynamic threshold based on split confidence by SplitNet to optimize the semi-supervised learner better. To enhance SplitNet training, we further present a risk hedging method. Our proposed method performs at a state-of-the-art level, especially in high noise ratio settings on various LNL benchmarks.",
+    "authors": [
+     "Daehwan Kim",
+     "Kwangrok Ryoo",
+     "Hansang Cho",
+     "Seungryong Kim"
+    ],
+    "url": "https://doi.org/10.1007/s11263-024-02187-4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4782767",
+    "doi": "https://doi.org/10.2139/ssrn.4782767",
+    "title": "Psscl: A Progressive Sample Selection Framework with Contrastive Loss Designed for Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Yi Zhu",
+     "Filipe Cordeiro",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4782767"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4903866",
+    "doi": "https://doi.org/10.2139/ssrn.4903866",
+    "title": "Psscl: A Progressive Sample Selection Framework with Contrastive Loss Designed for Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Yi Zhu",
+     "Filipe Cordeiro",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4903866"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s11263-025-02367-w",
+    "doi": "https://doi.org/10.1007/s11263-025-02367-w",
+    "title": "Correction: SplitNet: Learnable Clean-Noisy Label Splitting for Learning with Noisy Labels",
+    "year": 2025,
+    "venue": "International Journal of Computer Vision",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Daehwan Kim",
+     "Kwangrok Ryoo",
+     "Hansang Cho",
+     "Seungryong Kim"
+    ],
+    "url": "https://doi.org/10.1007/s11263-025-02367-w"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/wacv56688.2023.00531",
+    "doi": "https://doi.org/10.1109/wacv56688.2023.00531",
+    "title": "Bootstrapping the Relationship Between Images and Their Clean and Noisy Labels",
+    "year": 2023,
+    "venue": "2023 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+    "cited_by": 12,
+    "abstract": "",
+    "authors": [
+     "Brandon Smart",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1109/wacv56688.2023.00531"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/icip40778.2020.9190652",
+    "doi": "https://doi.org/10.1109/icip40778.2020.9190652",
+    "title": "Unknown Class Label Cleaning For Learning With Open-Set Noisy Labels",
+    "year": 2020,
+    "venue": "2020 IEEE International Conference on Image Processing (ICIP)",
+    "cited_by": 8,
+    "abstract": "",
+    "authors": [
+     "Qing Yu",
+     "Kiyoharu Aizawa"
+    ],
+    "url": "https://doi.org/10.1109/icip40778.2020.9190652"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.knosys.2026.116922",
+    "doi": "https://doi.org/10.1016/j.knosys.2026.116922",
+    "title": "TempoCL: Temporal semi-supervised contrastive learning under open-set and closed-set noisy labels",
+    "year": 2026,
+    "venue": "Knowledge-Based Systems",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Jiarong Liu",
+     "Kaixiang Yang",
+     "Shuanghua Yang",
+     "Yujue Zhou"
+    ],
+    "url": "https://doi.org/10.1016/j.knosys.2026.116922"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21437/interspeech.2026-11",
+    "doi": "https://doi.org/10.21437/interspeech.2026-11",
+    "title": "Temporal Ensembling Threshold and Neighbor-Aware Label Mixup for Speaker Verification with Open-Set Noisy Labels",
+    "year": 2026,
+    "venue": "Interspeech 2026",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Zhihua Fang",
+     "Shumei Tao",
+     "Liang He"
+    ],
+    "url": "https://doi.org/10.21437/interspeech.2026-11"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/wacv48630.2021.00365",
+    "doi": "https://doi.org/10.1109/wacv48630.2021.00365",
+    "title": "EvidentialMix: Learning with Combined Open-set and Closed-set Noisy Labels",
+    "year": 2021,
+    "venue": "2021 IEEE Winter Conference on Applications of Computer Vision (WACV)",
+    "cited_by": 37,
+    "abstract": "",
+    "authors": [
+     "Ragav Sachdeva",
+     "Filipe R. Cordeiro",
+     "Vasileios Belagiannis",
+     "Ian Reid",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1109/wacv48630.2021.00365"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.asoc.2024.112138",
+    "doi": "https://doi.org/10.1016/j.asoc.2024.112138",
+    "title": "Learning trustworthy model from noisy labels based on rough set for surface defect detection",
+    "year": 2024,
+    "venue": "Applied Soft Computing",
+    "cited_by": 17,
+    "abstract": "",
+    "authors": [
+     "Tongzhi Niu",
+     "Zhenrong Wang",
+     "Weifeng Li",
+     "Kai Li",
+     "Yuwei Li",
+     "Guiyin Xu",
+     "Bin Li"
+    ],
+    "url": "https://doi.org/10.1016/j.asoc.2024.112138"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/ijcnn54540.2023.10191077",
+    "doi": "https://doi.org/10.1109/ijcnn54540.2023.10191077",
+    "title": "Solving Continual Learning with Noisy Labels by Sample Selection and Replay",
+    "year": 2023,
+    "venue": "2023 International Joint Conference on Neural Networks (IJCNN)",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Yiwei Luo",
+     "Min Jiang"
+    ],
+    "url": "https://doi.org/10.1109/ijcnn54540.2023.10191077"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4990549",
+    "doi": "https://doi.org/10.2139/ssrn.4990549",
+    "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance Dependent Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Arpit Garg",
+     "Cuong Nguyen",
+     "Rafael Felix",
+     "Thanh-Toan Do",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4990549"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5018092",
+    "doi": "https://doi.org/10.2139/ssrn.5018092",
+    "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance Dependent Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Arpit Garg",
+     "Cuong Nguyen",
+     "Rafael Felix",
+     "Thanh-Toan Do",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5018092"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/access.2026.3689993",
+    "doi": "https://doi.org/10.1109/access.2026.3689993",
+    "title": "COIN: Dual-Filter Consensus for Open-Set Recognition, Class Imbalance, and Noisy Labels",
+    "year": 2026,
+    "venue": "IEEE Access",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Sanghoon Kim",
+     "Seoung Bum Kim"
+    ],
+    "url": "https://doi.org/10.1109/access.2026.3689993"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.54014/fkzt-kjxg",
+    "doi": "https://doi.org/10.54014/fkzt-kjxg",
+    "title": "Learning from hierarchical and noisy labels",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "",
+     "Wenting Qi"
+    ],
+    "url": "https://doi.org/10.54014/fkzt-kjxg"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4873632",
+    "doi": "https://doi.org/10.2139/ssrn.4873632",
+    "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance-Dependent Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Arpit Garg",
+     "Cuong Nguyen",
+     "Rafael Felix",
+     "Thanh-Toan Do",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4873632"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2026.113595",
+    "doi": "https://doi.org/10.1016/j.patcog.2026.113595",
+    "title": "DS3: Dual-space sample selection for speaker representation learning with noisy labels",
+    "year": 2026,
+    "venue": "Pattern Recognition",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Zhihua Fang",
+     "Liang He"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2026.113595"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.22215/etd/2020-14143",
+    "doi": "https://doi.org/10.22215/etd/2020-14143",
+    "title": "Text Classification with Noisy Class Labels",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Andrea Pagotto"
+    ],
+    "url": "https://doi.org/10.22215/etd/2020-14143"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2026.113965",
+    "doi": "https://doi.org/10.1016/j.patcog.2026.113965",
+    "title": "Dual-module collaborative learning for open-set recognition with noisy labels",
+    "year": 2026,
+    "venue": "Pattern Recognition",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Haoyang Liu",
+     "Yaojin Lin",
+     "Peipei Li",
+     "Xuegang Hu"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2026.113965"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00013-7",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7",
+    "title": "Noisy-label learning techniques",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/c2022-0-01210-1",
+    "doi": "https://doi.org/10.1016/c2022-0-01210-1",
+    "title": "Machine Learning with Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/c2022-0-01210-1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/cvpr54509.2026.02989",
+    "doi": "https://doi.org/10.1109/cvpr54509.2026.02989",
+    "title": "Debiased Sample Selection for Learning with Noisy Labels",
+    "year": 2026,
+    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Weiran Pan",
+     "Wei Wei",
+     "Wenfeng Xie"
+    ],
+    "url": "https://doi.org/10.1109/cvpr54509.2026.02989"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00011-3",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00011-3",
+    "title": "Noisy-label problems and datasets",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00011-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4654403",
+    "doi": "https://doi.org/10.2139/ssrn.4654403",
+    "title": "An Improved Sample Selection Framework for Learning with Noisy Labels",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Yi Zhu",
+     "Ming Yang",
+     "Ge Jin",
+     "Yingwen Zhu",
+     "Yanjun Lu",
+     "Yu Zou",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4654403"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.17833/fig-4",
+    "doi": "https://doi.org/10.7717/peerj.17833/fig-4",
+    "title": "Figure 4: Validation of the prognostic model in the validation set.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.17833/fig-4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4639753",
+    "doi": "https://doi.org/10.2139/ssrn.4639753",
+    "title": "An Improved Sample Selection Framework for Learning with Noisy Labels",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Yi Zhu",
+     "Ming Yang",
+     "Ge Jin",
+     "Yingwen Zhu",
+     "Yanjun Lu",
+     "Yu Zou",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4639753"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/bioengineering12070743",
+    "doi": "https://doi.org/10.3390/bioengineering12070743",
+    "title": "Dual-Stage Clean-Sample Selection for Incremental Noisy Label Learning",
+    "year": 2025,
+    "venue": "Bioengineering",
+    "cited_by": 1,
+    "abstract": "Class-incremental learning (CIL) in deep neural networks is affected by catastrophic forgetting (CF), where acquiring knowledge of new classes leads to the significant degradation of previously learned representations. This challenge is particularly severe in medical image analysis, where costly, expertise-dependent annotations frequently contain pervasive and hard-to-detect noisy labels that substantially compromise model performance. While existing approaches have predominantly addressed CF and noisy labels as separate problems, their combined effects remain largely unexplored. To address this critical gap, this paper presents a dual-stage clean-sample selection method for Incremental Noisy Label Learning (DSCNL). Our approach comprises two key components: (1) a dual-stage clean-sample selection module that identifies and leverages high-confidence samples to guide the learning of reliable representations while mitigating noise propagation during training, and (2) an experience soft-replay strategy for memory rehearsal to improve the model’s robustness and generalization in the presence of historical noisy labels. This integrated framework effectively suppresses the adverse influence of noisy labels while simultaneously alleviating catastrophic forgetting. Extensive evaluations on public medical image datasets demonstrate that DSCNL consistently outperforms state-of-the-art CIL methods across diverse classification tasks. The proposed method boosts the average accuracy by 55% and 31% compared with baseline methods on datasets with different noise levels, and achieves an average noise reduction rate of 73% under original noise conditions, highlighting its effectiveness and applicability in real-world medical imaging scenarios.",
+    "authors": [
+     "Jianyang Li",
+     "Xin Ma",
+     "Yonghong Shi"
+    ],
+    "url": "https://doi.org/10.3390/bioengineering12070743"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s40747-024-01360-z",
+    "doi": "https://doi.org/10.1007/s40747-024-01360-z",
+    "title": "Separating hard clean samples from noisy samples with samples’ learning risk for DNN when learning with noisy labels",
+    "year": 2024,
+    "venue": "Complex &amp; Intelligent Systems",
+    "cited_by": 7,
+    "abstract": "Abstract \n                   \n                     L \n                    earning with\n                     N \n                    oisy\n                     L \n                    abels (LNL) methods aim to improve the accuracy of\n                     D \n                    eep\n                     N \n                    eural\n                     N \n                    etworks (DNNs) when the training set contains samples with noisy or incorrect labels, and have become popular in recent years. Existing popular LNL methods frequently regard samples with high learning difficulty (high-loss and low prediction probability) as noisy samples; however, irregular feature patterns from hard clean samples can also cause high learning difficulty, which can lead to the misclassification of hard clean samples as noisy samples. To address this insufficiency, we propose the\n                     S \n                    amples’\n                     L \n                    earning\n                     R \n                    isk-based\n                     L \n                    earning with\n                     N \n                    oisy\n                     L \n                    abels (SLRLNL) method. Specifically, we propose to separate noisy samples from hard clean samples using samples’ learning risk, which represents samples’ influence on DNN’s accuracy . We show that samples’ learning risk is comprehensively determined by samples’ learning difficulty as well as samples’ feature similarity to other samples, and thus, compared to existing LNL methods that solely rely on the learning difficulty, our method can better separate hard clean samples from noisy samples, since the former frequently possess irregular feature patterns. Moreover, to extract more useful information from samples with irregular feature patterns (i.e., hard samples), we further propose the\n                     R \n                    elabeling-based\n                     L \n                    abel\n                     A \n                    ugmentation (RLA) process to prevent the memorization of hard noisy samples and better learn the hard clean samples, thus enhancing the learning for hard samples. Empirical studies show that samples’ learning risk can identify noisy samples more accurately, and the RLA process can enhance the learning for hard samples. To evaluate the effectiveness of our method, we compare it with popular existing LNL methods on CIFAR-10, CIFAR-100, Animal-10N, Clothing1M, and Docred. The experimental results indicate that our method outperforms other existing methods. The source code for SLRLNL can be found at\n                     https://github.com/yangbo1973/SLRLNL \n                    .",
+    "authors": [
+     "Lihui Deng",
+     "Bo Yang",
+     "Zhongfeng Kang",
+     "Jiajin Wu",
+     "Shaosong Li",
+     "Yanping Xiang"
+    ],
+    "url": "https://doi.org/10.1007/s40747-024-01360-z"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00006-x",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00006-x",
+    "title": "Biography",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00006-x"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s10994-023-06478-8",
+    "doi": "https://doi.org/10.1007/s10994-023-06478-8",
+    "title": "No regret sample selection with noisy labels",
+    "year": 2024,
+    "venue": "Machine Learning",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Heon Song",
+     "Nariaki Mitsuo",
+     "Seiichi Uchida",
+     "Daiki Suehiro"
+    ],
+    "url": "https://doi.org/10.1007/s10994-023-06478-8"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00004-6",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00004-6",
+    "title": "Dedication",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00004-6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4613201",
+    "doi": "https://doi.org/10.2139/ssrn.4613201",
+    "title": "Learning with Noisy Labels Using Collaborative Sample Selection and Contrastive Semi-Supervised Learning",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Qing Miao",
+     "Xiaohe Wu",
+     "Chao Xu",
+     "Yanli Ji",
+     "Wangmeng Zuo",
+     "Yiwen Guo",
+     "Zhaopeng Meng"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4613201"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00012-5",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00012-5",
+    "title": "Theoretical aspects of noisy-label learning",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00012-5"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "Crossref",
+   "id": "10.1109/ijcnn60899.2024.10651351",
+   "doi": "https://doi.org/10.1109/ijcnn60899.2024.10651351",
+   "title": "Learning with Noisy Labels: A Novel Meta Label Corrector without Clean Validation Data",
+   "year": 2024,
+   "venue": "2024 International Joint Conference on Neural Networks (IJCNN)",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Kai Jiang",
+    "Bin Cao",
+    "Yuqi Liu",
+    "Jing Fan"
+   ],
+   "url": "https://doi.org/10.1109/ijcnn60899.2024.10651351"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21203/rs.3.rs-4858999/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-4858999/v1",
+   "title": "Learning with noisy labels via clean-aware sharpness-aware minimization",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Abstract \n         Noise label learning has attracted considerable attention owing to its ability to leverage large amounts of inexpensive and imprecise data. Sharpness-aware minimization (SAM) has shown effective improvements in the generalization performance in the presence of noisy labels by introducing adversarial weight perturbations in the model parameter space. However, our experimental observations have shown that the SAM generalization bottleneck primarily stems from the difficulty of finding the correct adversarial perturbation amidst the noisy data. To address this problem, a theoretical analysis of the mismatch in the direction of the parameter perturbation between noise and clean samples during the training process was conducted. Based on these analyses, a clean-aware sharpness-aware minimization algorithm known as CA-SAM is proposed. CA-SAM dynamically divides the training data into possible likely clean and noisy datasets based on the historical model output and uses likely clean samples to determine the direction of the parameter perturbation. By searching for flat minima in the loss landscape, the objective was to restrict the gradient perturbation direction of noisy samples to align them while preserving the clean samples. By conducting comprehensive experiments and scrutinizing benchmark datasets containing diverse noise patterns and levels, it is demonstrated that our CA-SAM outperforms certain innovative approaches by a substantial margin.",
+   "authors": [
+    "Bin Huang",
+    "Ping Zhang",
+    "Ying Xie",
+    "chaoyang xu"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-4858999/v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/engproc2026124019",
+   "doi": "https://doi.org/10.3390/engproc2026124019",
+   "title": "A Forest Mapping Model for Algeria Using Noisy Labels and Few Clean Data",
+   "year": 2026,
+   "venue": "The 6th International Electronic Conference on Applied Sciences",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Lilia Ammar Khodja",
+    "Meziane Iftene",
+    "Mohammed El Amin Larabi"
+   ],
+   "url": "https://doi.org/10.3390/engproc2026124019"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tpami.2023.3338268/mm1",
+   "doi": "https://doi.org/10.1109/tpami.2023.3338268/mm1",
+   "title": "Knockoffs-SPR: Clean Sample Selection in Learning With Noisy Labels_supp1-3338268.pdf",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Yikai Wang"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2023.3338268/mm1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tpami.2023.3338268",
+   "doi": "https://doi.org/10.1109/tpami.2023.3338268",
+   "title": "Knockoffs-SPR: Clean Sample Selection in Learning With Noisy Labels",
+   "year": 2024,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 18,
+   "abstract": "",
+   "authors": [
+    "Yikai Wang",
+    "Yanwei Fu",
+    "Xinwei Sun"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2023.3338268"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1038/s41598-025-85679-8",
+   "doi": "https://doi.org/10.1038/s41598-025-85679-8",
+   "title": "Learning with noisy labels via clean aware sharpness aware minimization",
+   "year": 2025,
+   "venue": "Scientific Reports",
+   "cited_by": 7,
+   "abstract": "",
+   "authors": [
+    "Bin Huang",
+    "Ying Xie",
+    "Chaoyang Xu"
+   ],
+   "url": "https://doi.org/10.1038/s41598-025-85679-8"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4683589",
+   "doi": "https://doi.org/10.2139/ssrn.4683589",
+   "title": "Anne: Adaptive Nearest Neighbors and Eigenvector-Based Sample Selection for Robust Learning with Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Filipe Cordeiro",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4683589"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s11263-024-02187-4",
+   "doi": "https://doi.org/10.1007/s11263-024-02187-4",
+   "title": "SplitNet: Learnable Clean-Noisy Label Splitting for Learning with Noisy Labels",
+   "year": 2024,
+   "venue": "International Journal of Computer Vision",
+   "cited_by": 17,
+   "abstract": "Abstract \n                   Annotating the dataset with high-quality labels is crucial for deep networks’ performance, but in real-world scenarios, the labels are often contaminated by noise. To address this, some methods were recently proposed to automatically split clean and noisy labels among training data, and learn a semi-supervised learner in a Learning with Noisy Labels (LNL) framework. However, they leverage a handcrafted module for clean-noisy label splitting, which induces a confirmation bias in the semi-supervised learning phase and limits the performance. In this paper, for the first time, we present a learnable module for clean-noisy label splitting, dubbed SplitNet, and a novel LNL framework which complementarily trains the SplitNet and main network for the LNL task. We also propose to use a dynamic threshold based on split confidence by SplitNet to optimize the semi-supervised learner better. To enhance SplitNet training, we further present a risk hedging method. Our proposed method performs at a state-of-the-art level, especially in high noise ratio settings on various LNL benchmarks.",
+   "authors": [
+    "Daehwan Kim",
+    "Kwangrok Ryoo",
+    "Hansang Cho",
+    "Seungryong Kim"
+   ],
+   "url": "https://doi.org/10.1007/s11263-024-02187-4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4782767",
+   "doi": "https://doi.org/10.2139/ssrn.4782767",
+   "title": "Psscl: A Progressive Sample Selection Framework with Contrastive Loss Designed for Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Yi Zhu",
+    "Filipe Cordeiro",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4782767"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4903866",
+   "doi": "https://doi.org/10.2139/ssrn.4903866",
+   "title": "Psscl: A Progressive Sample Selection Framework with Contrastive Loss Designed for Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Yi Zhu",
+    "Filipe Cordeiro",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4903866"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s11263-025-02367-w",
+   "doi": "https://doi.org/10.1007/s11263-025-02367-w",
+   "title": "Correction: SplitNet: Learnable Clean-Noisy Label Splitting for Learning with Noisy Labels",
+   "year": 2025,
+   "venue": "International Journal of Computer Vision",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Daehwan Kim",
+    "Kwangrok Ryoo",
+    "Hansang Cho",
+    "Seungryong Kim"
+   ],
+   "url": "https://doi.org/10.1007/s11263-025-02367-w"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/wacv56688.2023.00531",
+   "doi": "https://doi.org/10.1109/wacv56688.2023.00531",
+   "title": "Bootstrapping the Relationship Between Images and Their Clean and Noisy Labels",
+   "year": 2023,
+   "venue": "2023 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+   "cited_by": 12,
+   "abstract": "",
+   "authors": [
+    "Brandon Smart",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1109/wacv56688.2023.00531"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/icip40778.2020.9190652",
+   "doi": "https://doi.org/10.1109/icip40778.2020.9190652",
+   "title": "Unknown Class Label Cleaning For Learning With Open-Set Noisy Labels",
+   "year": 2020,
+   "venue": "2020 IEEE International Conference on Image Processing (ICIP)",
+   "cited_by": 8,
+   "abstract": "",
+   "authors": [
+    "Qing Yu",
+    "Kiyoharu Aizawa"
+   ],
+   "url": "https://doi.org/10.1109/icip40778.2020.9190652"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.knosys.2026.116922",
+   "doi": "https://doi.org/10.1016/j.knosys.2026.116922",
+   "title": "TempoCL: Temporal semi-supervised contrastive learning under open-set and closed-set noisy labels",
+   "year": 2026,
+   "venue": "Knowledge-Based Systems",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Jiarong Liu",
+    "Kaixiang Yang",
+    "Shuanghua Yang",
+    "Yujue Zhou"
+   ],
+   "url": "https://doi.org/10.1016/j.knosys.2026.116922"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21437/interspeech.2026-11",
+   "doi": "https://doi.org/10.21437/interspeech.2026-11",
+   "title": "Temporal Ensembling Threshold and Neighbor-Aware Label Mixup for Speaker Verification with Open-Set Noisy Labels",
+   "year": 2026,
+   "venue": "Interspeech 2026",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Zhihua Fang",
+    "Shumei Tao",
+    "Liang He"
+   ],
+   "url": "https://doi.org/10.21437/interspeech.2026-11"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/wacv48630.2021.00365",
+   "doi": "https://doi.org/10.1109/wacv48630.2021.00365",
+   "title": "EvidentialMix: Learning with Combined Open-set and Closed-set Noisy Labels",
+   "year": 2021,
+   "venue": "2021 IEEE Winter Conference on Applications of Computer Vision (WACV)",
+   "cited_by": 37,
+   "abstract": "",
+   "authors": [
+    "Ragav Sachdeva",
+    "Filipe R. Cordeiro",
+    "Vasileios Belagiannis",
+    "Ian Reid",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1109/wacv48630.2021.00365"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.asoc.2024.112138",
+   "doi": "https://doi.org/10.1016/j.asoc.2024.112138",
+   "title": "Learning trustworthy model from noisy labels based on rough set for surface defect detection",
+   "year": 2024,
+   "venue": "Applied Soft Computing",
+   "cited_by": 17,
+   "abstract": "",
+   "authors": [
+    "Tongzhi Niu",
+    "Zhenrong Wang",
+    "Weifeng Li",
+    "Kai Li",
+    "Yuwei Li",
+    "Guiyin Xu",
+    "Bin Li"
+   ],
+   "url": "https://doi.org/10.1016/j.asoc.2024.112138"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/ijcnn54540.2023.10191077",
+   "doi": "https://doi.org/10.1109/ijcnn54540.2023.10191077",
+   "title": "Solving Continual Learning with Noisy Labels by Sample Selection and Replay",
+   "year": 2023,
+   "venue": "2023 International Joint Conference on Neural Networks (IJCNN)",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Yiwei Luo",
+    "Min Jiang"
+   ],
+   "url": "https://doi.org/10.1109/ijcnn54540.2023.10191077"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4990549",
+   "doi": "https://doi.org/10.2139/ssrn.4990549",
+   "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance Dependent Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Arpit Garg",
+    "Cuong Nguyen",
+    "Rafael Felix",
+    "Thanh-Toan Do",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4990549"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5018092",
+   "doi": "https://doi.org/10.2139/ssrn.5018092",
+   "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance Dependent Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Arpit Garg",
+    "Cuong Nguyen",
+    "Rafael Felix",
+    "Thanh-Toan Do",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5018092"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/access.2026.3689993",
+   "doi": "https://doi.org/10.1109/access.2026.3689993",
+   "title": "COIN: Dual-Filter Consensus for Open-Set Recognition, Class Imbalance, and Noisy Labels",
+   "year": 2026,
+   "venue": "IEEE Access",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Sanghoon Kim",
+    "Seoung Bum Kim"
+   ],
+   "url": "https://doi.org/10.1109/access.2026.3689993"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.54014/fkzt-kjxg",
+   "doi": "https://doi.org/10.54014/fkzt-kjxg",
+   "title": "Learning from hierarchical and noisy labels",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "",
+    "Wenting Qi"
+   ],
+   "url": "https://doi.org/10.54014/fkzt-kjxg"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4873632",
+   "doi": "https://doi.org/10.2139/ssrn.4873632",
+   "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance-Dependent Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Arpit Garg",
+    "Cuong Nguyen",
+    "Rafael Felix",
+    "Thanh-Toan Do",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4873632"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2026.113595",
+   "doi": "https://doi.org/10.1016/j.patcog.2026.113595",
+   "title": "DS3: Dual-space sample selection for speaker representation learning with noisy labels",
+   "year": 2026,
+   "venue": "Pattern Recognition",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Zhihua Fang",
+    "Liang He"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2026.113595"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.22215/etd/2020-14143",
+   "doi": "https://doi.org/10.22215/etd/2020-14143",
+   "title": "Text Classification with Noisy Class Labels",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Andrea Pagotto"
+   ],
+   "url": "https://doi.org/10.22215/etd/2020-14143"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2026.113965",
+   "doi": "https://doi.org/10.1016/j.patcog.2026.113965",
+   "title": "Dual-module collaborative learning for open-set recognition with noisy labels",
+   "year": 2026,
+   "venue": "Pattern Recognition",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Haoyang Liu",
+    "Yaojin Lin",
+    "Peipei Li",
+    "Xuegang Hu"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2026.113965"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00013-7",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7",
+   "title": "Noisy-label learning techniques",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/c2022-0-01210-1",
+   "doi": "https://doi.org/10.1016/c2022-0-01210-1",
+   "title": "Machine Learning with Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/c2022-0-01210-1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/cvpr54509.2026.02989",
+   "doi": "https://doi.org/10.1109/cvpr54509.2026.02989",
+   "title": "Debiased Sample Selection for Learning with Noisy Labels",
+   "year": 2026,
+   "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Weiran Pan",
+    "Wei Wei",
+    "Wenfeng Xie"
+   ],
+   "url": "https://doi.org/10.1109/cvpr54509.2026.02989"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00011-3",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00011-3",
+   "title": "Noisy-label problems and datasets",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00011-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4654403",
+   "doi": "https://doi.org/10.2139/ssrn.4654403",
+   "title": "An Improved Sample Selection Framework for Learning with Noisy Labels",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Yi Zhu",
+    "Ming Yang",
+    "Ge Jin",
+    "Yingwen Zhu",
+    "Yanjun Lu",
+    "Yu Zou",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4654403"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.17833/fig-4",
+   "doi": "https://doi.org/10.7717/peerj.17833/fig-4",
+   "title": "Figure 4: Validation of the prognostic model in the validation set.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.17833/fig-4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4639753",
+   "doi": "https://doi.org/10.2139/ssrn.4639753",
+   "title": "An Improved Sample Selection Framework for Learning with Noisy Labels",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Yi Zhu",
+    "Ming Yang",
+    "Ge Jin",
+    "Yingwen Zhu",
+    "Yanjun Lu",
+    "Yu Zou",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4639753"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/bioengineering12070743",
+   "doi": "https://doi.org/10.3390/bioengineering12070743",
+   "title": "Dual-Stage Clean-Sample Selection for Incremental Noisy Label Learning",
+   "year": 2025,
+   "venue": "Bioengineering",
+   "cited_by": 1,
+   "abstract": "Class-incremental learning (CIL) in deep neural networks is affected by catastrophic forgetting (CF), where acquiring knowledge of new classes leads to the significant degradation of previously learned representations. This challenge is particularly severe in medical image analysis, where costly, expertise-dependent annotations frequently contain pervasive and hard-to-detect noisy labels that substantially compromise model performance. While existing approaches have predominantly addressed CF and noisy labels as separate problems, their combined effects remain largely unexplored. To address this critical gap, this paper presents a dual-stage clean-sample selection method for Incremental Noisy Label Learning (DSCNL). Our approach comprises two key components: (1) a dual-stage clean-sample selection module that identifies and leverages high-confidence samples to guide the learning of reliable representations while mitigating noise propagation during training, and (2) an experience soft-replay strategy for memory rehearsal to improve the model’s robustness and generalization in the presence of historical noisy labels. This integrated framework effectively suppresses the adverse influence of noisy labels while simultaneously alleviating catastrophic forgetting. Extensive evaluations on public medical image datasets demonstrate that DSCNL consistently outperforms state-of-the-art CIL methods across diverse classification tasks. The proposed method boosts the average accuracy by 55% and 31% compared with baseline methods on datasets with different noise levels, and achieves an average noise reduction rate of 73% under original noise conditions, highlighting its effectiveness and applicability in real-world medical imaging scenarios.",
+   "authors": [
+    "Jianyang Li",
+    "Xin Ma",
+    "Yonghong Shi"
+   ],
+   "url": "https://doi.org/10.3390/bioengineering12070743"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s40747-024-01360-z",
+   "doi": "https://doi.org/10.1007/s40747-024-01360-z",
+   "title": "Separating hard clean samples from noisy samples with samples’ learning risk for DNN when learning with noisy labels",
+   "year": 2024,
+   "venue": "Complex &amp; Intelligent Systems",
+   "cited_by": 7,
+   "abstract": "Abstract \n                   \n                     L \n                    earning with\n                     N \n                    oisy\n                     L \n                    abels (LNL) methods aim to improve the accuracy of\n                     D \n                    eep\n                     N \n                    eural\n                     N \n                    etworks (DNNs) when the training set contains samples with noisy or incorrect labels, and have become popular in recent years. Existing popular LNL methods frequently regard samples with high learning difficulty (high-loss and low prediction probability) as noisy samples; however, irregular feature patterns from hard clean samples can also cause high learning difficulty, which can lead to the misclassification of hard clean samples as noisy samples. To address this insufficiency, we propose the\n                     S \n                    amples’\n                     L \n                    earning\n                     R \n                    isk-based\n                     L \n                    earning with\n                     N \n                    oisy\n                     L \n                    abels (SLRLNL) method. Specifically, we propose to separate noisy samples from hard clean samples using samples’ learning risk, which represents samples’ influence on DNN’s accuracy . We show that samples’ learning risk is comprehensively determined by samples’ learning difficulty as well as samples’ feature similarity to other samples, and thus, compared to existing LNL methods that solely rely on the learning difficulty, our method can better separate hard clean samples from noisy samples, since the former frequently possess irregular feature patterns. Moreover, to extract more useful information from samples with irregular feature patterns (i.e., hard samples), we further propose the\n                     R \n                    elabeling-based\n                     L \n                    abel\n                     A \n                    ugmentation (RLA) process to prevent the memorization of hard noisy samples and better learn the hard clean samples, thus enhancing the learning for hard samples. Empirical studies show that samples’ learning risk can identify noisy samples more accurately, and the RLA process can enhance the learning for hard samples. To evaluate the effectiveness of our method, we compare it with popular existing LNL methods on CIFAR-10, CIFAR-100, Animal-10N, Clothing1M, and Docred. The experimental results indicate that our method outperforms other existing methods. The source code for SLRLNL can be found at\n                     https://github.com/yangbo1973/SLRLNL \n                    .",
+   "authors": [
+    "Lihui Deng",
+    "Bo Yang",
+    "Zhongfeng Kang",
+    "Jiajin Wu",
+    "Shaosong Li",
+    "Yanping Xiang"
+   ],
+   "url": "https://doi.org/10.1007/s40747-024-01360-z"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00006-x",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00006-x",
+   "title": "Biography",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00006-x"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s10994-023-06478-8",
+   "doi": "https://doi.org/10.1007/s10994-023-06478-8",
+   "title": "No regret sample selection with noisy labels",
+   "year": 2024,
+   "venue": "Machine Learning",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Heon Song",
+    "Nariaki Mitsuo",
+    "Seiichi Uchida",
+    "Daiki Suehiro"
+   ],
+   "url": "https://doi.org/10.1007/s10994-023-06478-8"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00004-6",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00004-6",
+   "title": "Dedication",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00004-6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4613201",
+   "doi": "https://doi.org/10.2139/ssrn.4613201",
+   "title": "Learning with Noisy Labels Using Collaborative Sample Selection and Contrastive Semi-Supervised Learning",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Qing Miao",
+    "Xiaohe Wu",
+    "Chao Xu",
+    "Yanli Ji",
+    "Wangmeng Zuo",
+    "Yiwen Guo",
+    "Zhaopeng Meng"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4613201"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00012-5",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00012-5",
+   "title": "Theoretical aspects of noisy-label learning",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00012-5"
+  }
+ ]
+}

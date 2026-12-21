@@ -1,0 +1,537 @@
+{
+ "query": "\"noisy validation\" AND (\"model selection\" OR \"hyperparameter\" OR \"early stopping\")",
+ "meta": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22noisy+validation%22+AND+%28%22model+selection%22+OR+%22hyperparameter%22+OR+%22early+stopping%22%29&format=json&pageSize=25&resultType=core",
+  "count": 15,
+  "items": [
+   {
+    "source": "EuropePMC",
+    "id": "43088834",
+    "doi": "10.3390/diagnostics16223753",
+    "title": "Explainable Transfer Learning for Brain Tumor MRI Classification: Leakage-Aware Evaluation, Grey Wolf Optimizer-Based Hyperparameter Tuning, and Quantitative Attribution Analysis.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": " Background/Objectives:  Accurate MRI-based brain tumor classification requires leakage-free performance estimates and inspectable decisions. We compared pretrained convolutional neural networks (CNNs), evaluated Grey Wolf Optimizer (GWO)-based hyperparameter tuning against alternative search strategies, and quantified Grad-CAM explanations.  Methods:  Seven ImageNet-pretrained CNNs were compared with duplicate-aware 10-fold cross-validation on 5966 images of a public four-class dataset; 1057 images were held out. GWO tuning of VGG16 was compared with five other search strategies at an equal budget. Ablation, cost-sensitive training, external validation (BDNeuro-MRI), and Grad-CAM analyses of all test images were performed.  Results:  VGG16 had the highest cross-validation accuracy under the original protocol (96.73 ± 1.24%) but not under full fine-tuning. GWO-VGG16 reached 98.68% hold-out accuracy (95% CI 97.92-99.34%). Because 39.7% of test images had a duplicate in the development data, accuracy was also assessed on 637 duplicate-free test images (98.27%; 95% CI 96.93-99.03%) and on 1888 non-overlapping external images (87.29%; 95% CI 85.75-88.77%). GWO was not superior to alternative search strategies. Grad-CAM maps showed little border attention and were model-dependent, but lesion localization remained unverified.  Conclusions:  High internal accuracy did not fully transfer to external data; without patient-level validation and expert annotations, the framework remains a research-stage tool, not a validated diagnostic system.",
+    "authors": [
+     "Akdam N",
+     "Eryesil Y",
+     "Koklu M"
+    ],
+    "url": "https://doi.org/10.3390/diagnostics16223753"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "43029886",
+    "doi": "10.3390/s26217090",
+    "title": "Mitigating Representation-Dependent Degradation in Acoustic Signal-Based Fault Diagnosis of BLDC Motors via Classifier-Independent Waveform Restoration.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Industrial noise can degrade acoustic fault diagnosis differently across input representations. This study evaluated whether classifier-independent waveform restoration could reduce this disparity in BLDC motor diagnosis. A Wave-U-Net denoiser was trained without classifier losses or outputs and applied before generating time-domain waveform and STFT magnitude inputs for six CNN, LSTM, and CNN-LSTM classifiers, which remained unchanged. The dataset comprised 13,790 one-second acoustic segments recorded from a single BLDC motor under normal operating conditions and bearing, eccentricity, and electrical fault conditions. Industrial noise environments were simulated by mixing the recorded motor signals with external noise recordings from the MIMII dataset. At 0 dB, restoration increased mean classification accuracy from 69.27% to 97.37% and reduced the mean performance gap between the two input representations from 48.61 to 1.01 percentage points. Improvements were also observed at evaluated SNRs below the training range and under noise types excluded from denoiser training. Grad-CAM and feature-space analyses indicated that restoration shifted decision patterns and class-wise feature structures toward those observed without added industrial noise. These findings support waveform restoration as a common preprocessing approach for reducing representation-dependent degradation under the evaluated conditions.",
+    "authors": [
+     "Yoo SM",
+     "Lee HG",
+     "Hao WK",
+     "Lee IS"
+    ],
+    "url": "https://doi.org/10.3390/s26217090"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "41844747",
+    "doi": "10.1038/s41598-026-44009-2",
+    "title": "Stabilizing updates in differentially private stochastic gradient descent with buffered rejection.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Differentially private stochastic gradient descent is a standard algorithm for training deep models on sensitive data, but under tight privacy budgets it must add large noise to every step, which slows convergence and reduces accuracy. Selective update methods for differential private stochastic gradient descent reject updates that fail a noisy validation test and save privacy cost, but each decision still relies on a single noisy signal and remains unstable. We propose a differential private training algorithm that combines a buffered rejection mechanism with a phased parameter decay strategy for stochastic gradient descent. In each iteration, the proposed algorithm maintains two candidate updates, evaluates their privately perturbed loss improvements, and applies a local preferential choice. This buffered comparison spends privacy budget on directions that are more likely to be beneficial. The phased decay strategy tracks validation accuracy and gradually adjusts the noise multipliers, learning rate, and rejection threshold to match the current training stage. Experiments on MNIST, Fashion-MNIST, CIFAR-10, and IMDb with identical privacy budgets show that the proposed algorithm consistently improves test accuracy over the standard differential private stochastic gradient descent and the selective update based differential private stochastic gradient descent, typically by 0.5–2 percentage points, and converges faster at the same privacy level. Membership inference evaluations report area under the ROC curve values close to 0.5, indicating that these gains do not weaken empirical privacy.",
+    "authors": [
+     "Deng S",
+     "Zhang K",
+     "Zhang W",
+     "Jiang H",
+     "Tsai PW"
+    ],
+    "url": "https://doi.org/10.1038/s41598-026-44009-2"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "41554906",
+    "doi": "10.1038/s41598-026-35119-y",
+    "title": "Compact deep learning models for colon histopathology focusing performance and generalization challenges.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Colorectal cancer is a leading cause of cancer-related mortality, and accurate analysis of histopathological images is critical for early diagnosis and improved patient outcomes. This study proposes and systematically evaluates four purpose-built lightweight convolutional neural network (CNN) variants (Lite-V0, Lite-V1, Lite-V2, and Lite-V4) for binary classification of colon histopathology images into Colon_Adenocarcinoma and Colon_Benign_Tissue. Experiments were conducted on a balanced dataset (24,000 images) with fixed train/validation/test splits and comprehensive evaluation using accuracy and macro-F1, supported by confusion matrices and ROC/precision–recall analyses. Among all variants, Lite-V2 achieved the best validation performance (macro-F1 ≈ 0.999), while remaining highly compact (1.53 MB; 127,682 parameters), indicating a favorable accuracy–efficiency trade-off for deployment-oriented diagnostic support. On the independent test set, however, Lite-V2 exhibited a marked generalization drop, achieving approximately 50% accuracy and macro-F1 = 0.33, suggesting a domain-shift effect between validation and test samples. These findings demonstrate that lightweight CNNs can achieve near-perfect internal validation performance for colon histopathology classification, but robust cross-domain generalization remains essential; future work will focus on domain adaptation and stain-robust training strategies to improve reliability on unseen clinical data.",
+    "authors": [
+     "Hanif F",
+     "Raza A",
+     "Mohammed HA"
+    ],
+    "url": "https://doi.org/10.1038/s41598-026-35119-y"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "43105447",
+    "doi": "10.3389/fpls.2026.1993878",
+    "title": "Smart agriculture: deep transfer learning frameworks for high-accuracy cotton crop disease classification.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "In recent years, the agricultural industry has seen significant progress in precision and accuracy, due to the remarkable improvement and development of new artificial intelligence (AI), machine learning (ML), and deep learning algorithms especially for monitoring the crop health in cotton industry. However, previous research has some limitations in terms of generalizability and computational cost. These challenges have been addressed by considering the top ten deep learning frameworks such as VGG16, VGG19, InceptionV3, Xception, ResNet50, MobileNetV2, ResNet101, ResNet152, ShuffleNetV2 and EfficientNetB0 leveraging transfer learning for high-accuracy classification of cotton leaf health conditions. Utilizing the field-based SAR-CLD-2024 dataset comprising 9,137 standardized images across seven distinct leaf condition categories. In this research, we systematically examines the tradeoffs between static architectural complexity, dynamic training convergence, and generalization performance. Experimental results demonstrate that structural design and optimization strategies significantly affect diagnostic effectiveness, even within a highly imbalanced real-world test environment. Among the models tested, EfficientNetB0 achieved the highest mean accuracy of 91.29%, while ResNet50 and ResNet101 achieved strong mean accuracies of 90.48% and 89.55%, respectively. Conversely, VGG19 yielded the lowest overall accuracy of 57.63%, indicating a clear tradeoff between architectural simplicity and representation capacity for multi-class agricultural tasks. Furthermore, confusion matrix and qualitative analyses highlight that early stopping was essential for mitigating overfitting in deeper networks. While features such as herbicide damage and leaf variegation were readily captured, complicated color and textural overlays correlated with higher misclassification vulnerability in shallower models compared to deeper residual architectures. Overall, this work provides valuable insights for developing edge-oriented smart agriculture diagnostic systems withlow resource consumption.",
+    "authors": [
+     "Abro QU",
+     "Xiang J",
+     "Muhammad W",
+     "Memon ML",
+     "Kumar A",
+     "Laghari AA"
+    ],
+    "url": "https://doi.org/10.3389/fpls.2026.1993878"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42986889",
+    "doi": "10.1371/journal.pone.0343910",
+    "title": "Summer seasonal precipitation prediction in the middle and lower reaches of the Yangtze River using neural network approaches.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Accurate prediction of summer precipitation is essential for agricultural planning and flood prevention. However, precipitation is strongly nonlinear. In the middle and lower reaches of the Yangtze River (MLYR), many interacting factors and large interannual variability make conventional forecasting methods unreliable. This study proposes neural network approaches to address this challenge. We select independent predictors from 130 circulation indices of the National Climate Center (NCC) and from the ERA5 monthly dataset, including sea surface temperature (SST), 500 hPa geopotential height, and land surface variables. Predictors are chosen through correlation, partial correlation, and autocorrelation analyses. They are then processed with detrended fluctuation analysis (DFA), standardization, and normalization. Four models are trained: a back propagation (BP) network, a gated recurrent unit (GRU) network, a coupled BP-GRU network, and a particle swarm optimization (PSO)-optimized coupled BP-GRU network. A strict chronological split is used (training: 1980-2000; validation: 2001-2010; testing: 2011-2024). Results are reported as the mean ± standard deviation over ten independent runs. The PSO-optimized coupled network performs best (test MSE = 0.0177 ± 0.0106; spatial correlation r = 0.44). It outperforms the standalone GRU (MSE = 0.0207 ± 0.0003), the coupled BP-GRU (MSE = 0.0357 ± 0.0175), and the standalone BP model (MSE = 0.0447 ± 0.0212). It is also the only network to beat the climatological baseline (MSE = 0.0181). The GRU is the most stable across runs but reproduces spatial patterns poorly. Overall, combining recurrent architectures with physical predictors through evolutionary optimization improves seasonal prediction. However, all models show limited skill (R2 near zero), reflecting the difficulty of this task. The approach offers a reference for flood-season forecasting in the MLYR, with potential use in agriculture and flood prevention.",
+    "authors": [
+     "Ren X",
+     "Li L"
+    ],
+    "url": "https://doi.org/10.1371/journal.pone.0343910"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "41565908",
+    "doi": "10.1038/s41598-026-36501-6",
+    "title": "Integrating physics and machine learning for unified seismic forward modeling and reservoir property inversion.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "In petroleum exploration and production, accurate reservoir characterization and seismic modeling depend on linking macroscale seismic data with microscale reservoir properties. Prior research has predominantly concentrated on forward modeling or inversion processes in isolation. As a result, a comprehensive multiscale framework that seamlessly integrates both approaches remains absent. In this study, to address this gap, a machine learning (ML)-based petrophysical inversion method was developed. This method was integrated into a unified multiscale workflow by combining rock physics modeling, seismic modeling, and seismic inversion techniques. This study was based on synthetic data. Initially, predefined reservoir petrophysical parameters were used as inputs to rock physics equations to forward model elastic parameters. Following this, seismic forward modeling was performed to generate seismic amplitude-versus-offset (AVO) data. Subsequently, seismic AVO inversion was carried out to recover elastic parameters from the AVO data, which were then converted into reservoir petrophysical parameters using ML techniques. As a result, forward modeling revealed that porosity (𝜙) significantly affects seismic AVO responses, whereas clay volume (C) and water saturation (Sw) had minimal impact. Conversely, seismic AVO inversion, constrained by wavelet effects and input uncertainties, produced a filtered and biased representation of elastic parameters. This compromised the accuracy of subsequent ML-based petrophysical inversion, particularly for Sw in oil reservoirs and C in gas reservoirs. Consequently, 𝜙 inversions demonstrated high reliability, whereas Sw and C predictions showed greater uncertainty. Therefore, by integrating petrophysics with ML, the proposed methodology effectively bridges micro-properties with macro-seismic signals, offering a precise and unified multiscale approach for quantitative seismic modeling and reservoir characterization. Furthermore, the present study capitalizes on rock-physics-generated data, providing ground truth and enabling rigorous, multiscale uncertainty analysis beyond the capabilities of isolated methods. Additionally, it can be seamlessly applied to real-field data. Finally, a comparative discussion between ML-based and physics-based methodologies was performed, leading to the recommendation of implementing explainable artificial intelligence (XAI) for improved interpretability and prediction performance.",
+    "authors": [
+     "Zayier Y",
+     "Yalikun Y",
+     "Cheng Y",
+     "Yang D"
+    ],
+    "url": "https://doi.org/10.1038/s41598-026-36501-6"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42356885",
+    "doi": "10.3390/s26123912",
+    "title": "Active Verification for Missing-Annotation-Aware Tiny Surface Defect Detection in Resistors.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "In the resistor images used in this study, many defective regions are weak coating-like marks rather than obvious scratches or pits. Their appearance is close to the epoxy background, and some visible defects were missing from the original annotation files. If these labels are used directly, the detector treats the missed defects as background samples during training. We therefore corrected the supervision before changing the feature constraint. An early YOLO26s model was first used to nominate low-overlap boxes, and these candidates were then checked manually. Only confirmed defects were merged into the labels. After this step, a scale-gated prototype consistency term was added during training to reduce the model's bias toward the dominant tiny-defect group. On the fixed corrected benchmark, mAP50 improved from 28.14% to 63.20%, and Recall increased from 18.42% to 62.20%. In the end-to-end deployment view, where the raw and cleaned validation sets answer different practical questions, mAP50 changed from 43.66% to 63.15%, and Recall changed from 30.01% to 62.24%. For normal-size defects, Recall increased from 26.09% to 56.52%. A prototype-only transfer study on the public MVTec AD benchmark further evaluates whether the feature constraint generalizes when the label-repair stage is not applicable to clean public annotations. Since the prototype term is removed after training, the deployed detector remains the original YOLO26s model without an additional inference branch.",
+    "authors": [
+     "Zhang C",
+     "Yu M",
+     "Dong W",
+     "Zhan J",
+     "Yu S",
+     "Ma J",
+     "Xie M"
+    ],
+    "url": "https://doi.org/10.3390/s26123912"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "40455037",
+    "doi": "10.1167/tvst.14.6.3",
+    "title": "Robust Uncertainty-Informed Glaucoma Classification Under Data Shift.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 4,
+    "abstract": " Purpose Standard deep learning (DL) models often suffer significant performance degradation on out-of-distribution (OOD) data, where test data differs from training data, a common challenge in medical imaging due to real-world variations. Methods We propose a unified self-censorship framework as an alternative to the standard DL models for glaucoma classification using deep evidential uncertainty quantification. Our approach detects OOD samples at both the dataset and image levels. Dataset-level self-censorship enables users to accept or reject predictions for an entire new dataset based on model uncertainty, whereas image-level self-censorship refrains from making predictions on individual OOD images rather than risking incorrect classifications. We validated our approach across diverse datasets. Results Our dataset-level self-censorship method outperforms the standard DL model in OOD detection, achieving an average 11.93% higher area under the curve (AUC) across 14 OOD datasets. Similarly, our image-level self-censorship model improves glaucoma classification accuracy by an average of 17.22% across 4 external glaucoma datasets against baselines while censoring 28.25% more data. Conclusions Our approach addresses the challenge of generalization in standard DL models for glaucoma classification across diverse datasets by selectively withholding predictions when the model is uncertain. This method reduces misclassification errors compared to state-of-the-art baselines, particularly for OOD cases. Translational relevance This study introduces a tunable framework that explores the trade-off between prediction accuracy and data retention in glaucoma prediction. By managing uncertainty in model outputs, the approach lays a foundation for future decision support tools aimed at improving the reliability of automated glaucoma diagnosis.",
+    "authors": [
+     "Rashidisabet H",
+     "Chan RVP",
+     "Leiderman YI",
+     "Vajaranant TS",
+     "Yi D"
+    ],
+    "url": "https://doi.org/10.1167/tvst.14.6.3"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "40247648",
+    "doi": "10.1080/10408363.2025.2488842",
+    "title": "Rigorous validation of machine learning in laboratory medicine: guidance toward quality improvement.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 4,
+    "abstract": "The application of artificial intelligence (AI) in laboratory medicine will revolutionize predictive modeling using clinical laboratory information. Machine learning (ML), a sub-discipline of AI, involves fitting algorithms to datasets and is broadly used for data-driven predictive modeling in various disciplines. The majority of ML studies reported in systematic reviews lack key aspects of quality assurance. In clinical laboratory medicine, it is important to consider how differences in analytical methodologies, assay calibration, harmonization, pre-analytical errors, interferences, and physiological factors affecting measured analyte concentrations may also affect the downstream robustness and reliability of ML models. In this article, we address the need for quality improvement and proper validation of ML classification models, with the goal of bringing attention to key concepts pertinent to researchers, manuscript reviewers, and journal editors within the field of pathology and laboratory medicine. Several existing predictive modeling guidelines and recommendations can be readily adapted to the development of ML models in laboratory medicine. We summarize a basic overview of ML and key points from current guidelines including advantages and pitfalls of applied ML. In addition, we draw a parallel between validation of clinical assays and ML models in the context of current regulatory frameworks. The importance of classification performance metrics, model explainability, and data quality along with recommendations for strengthening journal submission requirements are also discussed. Although the focus of this article is on the application of ML in laboratory medicine, many of these concepts extend into other areas of medicine and biomedical science as well.",
+    "authors": [
+     "Miller HA",
+     "Valdes R"
+    ],
+    "url": "https://doi.org/10.1080/10408363.2025.2488842"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42323404",
+    "doi": "10.1038/s41598-026-56606-2",
+    "title": "Interface access control graph neural network method for flexible automation production of mine ventilation duct.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Interface authorization in flexible automated mine ventilation duct production lines is difficult because heterogeneous users and services access safety-critical resources under time-varying cyber-physical risk that static RBAC/ACL rules cannot capture. This study presents HGRAD, a heterogeneous-graph risk-adaptive access control framework for industrial cyber-physical systems. HGRAD models each access event as a dynamic graph with four node types: user nodes encode operator identity, role, and history; interface nodes represent exposed PLC/MES/service access points and protocol/load states; resource nodes denote commands, records, or work-order objects with different sensitivities; and physics-informed risk nodes provide conservative structural-risk proxies for critical resources. A Temporal-HGT encoder and relation-specific hierarchical attention capture temporal context, structural semantics, and abnormal-path salience, while an intervention-inspired log-based filter, adversarial perturbation, Shapley audit weighting, and MC-Dropout uncertainty estimation support adaptive authorization rather than fixed-threshold decisions. In the TON_IoT benchmark mapping, the physics-informed node is derived only from benchmark-log proxy signals, including access intensity, operation criticality, freshness, and resource criticality; it is not generated by real mine ventilation sensors, plant-side finite-element outputs, or field digital-twin measurements. HGRAD achieves the strongest validation and held-out benchmark performance among compared baselines. The results are therefore benchmark-level proof of concept for access-control design, not evidence of completed industrial deployment or field-validated mine-safety performance.",
+    "authors": [
+     "Zhang H",
+     "Qian J",
+     "Shun W",
+     "JianLin J",
+     "Ma X"
+    ],
+    "url": "https://doi.org/10.1038/s41598-026-56606-2"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "35246539",
+    "doi": "10.1038/s41467-022-28818-3",
+    "title": "Active label cleaning for improved dataset quality under resource constraints.",
+    "year": "2022",
+    "venue": null,
+    "cited_by": 44,
+    "abstract": "Imperfections in data annotation, known as label noise, are detrimental to the training of machine learning models and have a confounding effect on the assessment of model performance. Nevertheless, employing experts to remove label noise by fully re-annotating large datasets is infeasible in resource-constrained settings, such as healthcare. This work advocates for a data-driven approach to prioritising samples for re-annotation-which we term \"active label cleaning\". We propose to rank instances according to estimated label correctness and labelling difficulty of each sample, and introduce a simulation framework to evaluate relabelling efficacy. Our experiments on natural images and on a specifically-devised medical imaging benchmark show that cleaning noisy labels mitigates their negative impact on model training, evaluation, and selection. Crucially, the proposed approach enables correcting labels up to 4 × more effectively than typical random selection in realistic conditions, making better use of experts' valuable time for improving dataset quality.",
+    "authors": [
+     "Bernhardt M",
+     "Castro DC",
+     "Tanno R",
+     "Schwaighofer A",
+     "Tezcan KC",
+     "Monteiro M",
+     "Bannur S",
+     "Lungren MP"
+    ],
+    "url": "https://doi.org/10.1038/s41467-022-28818-3"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "40075829",
+    "doi": "10.3390/diagnostics15050582",
+    "title": "Enhanced Multi-Class Breast Cancer Classification from Whole-Slide Histopathology Images Using a Proposed Deep Learning Model.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 3,
+    "abstract": " Background/Objectives:  Breast cancer is among the most frequently diagnosed cancers and leading cause of mortality worldwide. The accurate classification of breast cancer from the histology photographs is very important for the diagnosis and effective treatment planning.  Methods : In this article, we propose a DenseNet121-based deep learning model for breast cancer detection and multi-class classification. The experiments were performed using whole-slide histopathology images collected from the BreakHis dataset.  Results : The proposed method attained state-of-the-art performance with a 98.50% accuracy and an AUC of 0.98 for the binary classification. In multi-class classification, it obtained competitive results with 92.50% accuracy and an AUC of 0.94.  Conclusions : The proposed model outperforms state-of-the-art methods in distinguishing between benign and malignant tumors as well as in classifying specific malignancy subtypes. This study highlights the potential of deep learning in breast cancer diagnosis and establishes the foundation for developing advanced diagnostic tools.",
+    "authors": [
+     "Rafiq A",
+     "Jaffar A",
+     "Latif G",
+     "Masood S",
+     "Abdelhamid SE"
+    ],
+    "url": "https://doi.org/10.3390/diagnostics15050582"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "41383578",
+    "doi": "10.1002/fsn3.71311",
+    "title": "EffResViT-SE FusionNet: A Hybrid Deep Learning Framework for Accurate Classification of Coffee Leaf Diseases.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 1,
+    "abstract": "Coffee is a vital agricultural commodity that sustains millions of farmers worldwide, yet its cultivation is increasingly threatened by devastating leaf diseases such as Leaf Rust, Phoma, Cercospora, and Leaf Miner. These diseases reduce photosynthetic efficiency, cause defoliation, and ultimately lower crop yield and quality. Traditional diagnostic methods, including visual inspection and laboratory-based tests such as PCR and ELISA, are often time-consuming, costly, and require expert intervention, making them impractical for large-scale use. To address these challenges, we propose EffResViT-SE FusionNet, a novel hybrid deep learning framework that integrates EfficientNetB3 and ResNet50 enhanced with Squeeze-and-Excitation (SE) blocks for adaptive local feature recalibration, along with a Vision Transformer (ViT) for modeling global contextual dependencies. This fusion design effectively combines CNN-based local feature extraction with transformer-based long-range attention in a unified architecture. The model was trained on a large-scale dataset comprising 58,555 coffee leaf images distributed across five classes: Healthy (18,984), Miner (16,983), Leaf Rust (8336), Cercospora (7681), and Phoma (6571). The dataset was split into 70%, 15%, and 15% testing. Key hyperparameters included the Adam optimizer, a learning rate of 0.001, a batch size of 32, and 80 training epochs, ensuring stable convergence. Experimental results demonstrate the superior capability of the proposed model, achieving an overall classification accuracy of 99%, with precision, recall, and F1-scores all ranging between 98% and 99% across all classes. Comparative analysis confirmed notable improvements over baseline models: ResNet50 (94% accuracy), EfficientNetB3 (95% accuracy), and standalone ViT (97% accuracy). Furthermore, ablation studies validated the critical role of SE blocks and feature fusion with the transformer in achieving optimal performance. These outcomes highlight EffResViT-SE FusionNet as a powerful, precise, and scalable solution for early detection and classification of coffee leaf diseases, supporting timely interventions and promoting sustainable agriculture.",
+    "authors": [
+     "Mehta B",
+     "Bharany S",
+     "Elkamchouchi DH",
+     "Rehman AU",
+     "Singh R",
+     "Adem SH"
+    ],
+    "url": "https://doi.org/10.1002/fsn3.71311"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "33415178",
+    "doi": "10.1117/1.jmi.7.6.064006",
+    "title": "Robustness of brain tumor segmentation.",
+    "year": "2020",
+    "venue": null,
+    "cited_by": 5,
+    "abstract": " Purpose:  The segmentation of brain tumors is one of the most active areas of medical image analysis. While current methods perform superhuman on benchmark data sets, their applicability in daily clinical practice has not been evaluated. In this work, we investigate the generalization behavior of deep neural networks in this scenario.  Approach:  We evaluate the performance of three state-of-the-art methods, a basic U-Net architecture, and a cascadic Mumford-Shah approach. We also propose two simple modifications (which do not change the topology) to improve generalization performance.  Results:  In these experiments, we show that a well-trained U-network shows the best generalization behavior and is sufficient to solve this segmentation problem. We illustrate why extensions of this model in a realistic scenario can be not only pointless but even harmful.  Conclusions:  We conclude from these experiments that the generalization performance of deep neural networks is severely limited in medical image analysis especially in the area of brain tumor segmentation. In our opinion, current topologies are optimized for the actual benchmark data set but are not directly applicable in daily clinical practice.",
+    "authors": [
+     "Müller S",
+     "Weickert J",
+     "Graf N"
+    ],
+    "url": "https://doi.org/10.1117/1.jmi.7.6.064006"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "EuropePMC",
+   "id": "43088834",
+   "doi": "10.3390/diagnostics16223753",
+   "title": "Explainable Transfer Learning for Brain Tumor MRI Classification: Leakage-Aware Evaluation, Grey Wolf Optimizer-Based Hyperparameter Tuning, and Quantitative Attribution Analysis.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": " Background/Objectives:  Accurate MRI-based brain tumor classification requires leakage-free performance estimates and inspectable decisions. We compared pretrained convolutional neural networks (CNNs), evaluated Grey Wolf Optimizer (GWO)-based hyperparameter tuning against alternative search strategies, and quantified Grad-CAM explanations.  Methods:  Seven ImageNet-pretrained CNNs were compared with duplicate-aware 10-fold cross-validation on 5966 images of a public four-class dataset; 1057 images were held out. GWO tuning of VGG16 was compared with five other search strategies at an equal budget. Ablation, cost-sensitive training, external validation (BDNeuro-MRI), and Grad-CAM analyses of all test images were performed.  Results:  VGG16 had the highest cross-validation accuracy under the original protocol (96.73 ± 1.24%) but not under full fine-tuning. GWO-VGG16 reached 98.68% hold-out accuracy (95% CI 97.92-99.34%). Because 39.7% of test images had a duplicate in the development data, accuracy was also assessed on 637 duplicate-free test images (98.27%; 95% CI 96.93-99.03%) and on 1888 non-overlapping external images (87.29%; 95% CI 85.75-88.77%). GWO was not superior to alternative search strategies. Grad-CAM maps showed little border attention and were model-dependent, but lesion localization remained unverified.  Conclusions:  High internal accuracy did not fully transfer to external data; without patient-level validation and expert annotations, the framework remains a research-stage tool, not a validated diagnostic system.",
+   "authors": [
+    "Akdam N",
+    "Eryesil Y",
+    "Koklu M"
+   ],
+   "url": "https://doi.org/10.3390/diagnostics16223753"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "43029886",
+   "doi": "10.3390/s26217090",
+   "title": "Mitigating Representation-Dependent Degradation in Acoustic Signal-Based Fault Diagnosis of BLDC Motors via Classifier-Independent Waveform Restoration.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Industrial noise can degrade acoustic fault diagnosis differently across input representations. This study evaluated whether classifier-independent waveform restoration could reduce this disparity in BLDC motor diagnosis. A Wave-U-Net denoiser was trained without classifier losses or outputs and applied before generating time-domain waveform and STFT magnitude inputs for six CNN, LSTM, and CNN-LSTM classifiers, which remained unchanged. The dataset comprised 13,790 one-second acoustic segments recorded from a single BLDC motor under normal operating conditions and bearing, eccentricity, and electrical fault conditions. Industrial noise environments were simulated by mixing the recorded motor signals with external noise recordings from the MIMII dataset. At 0 dB, restoration increased mean classification accuracy from 69.27% to 97.37% and reduced the mean performance gap between the two input representations from 48.61 to 1.01 percentage points. Improvements were also observed at evaluated SNRs below the training range and under noise types excluded from denoiser training. Grad-CAM and feature-space analyses indicated that restoration shifted decision patterns and class-wise feature structures toward those observed without added industrial noise. These findings support waveform restoration as a common preprocessing approach for reducing representation-dependent degradation under the evaluated conditions.",
+   "authors": [
+    "Yoo SM",
+    "Lee HG",
+    "Hao WK",
+    "Lee IS"
+   ],
+   "url": "https://doi.org/10.3390/s26217090"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "41844747",
+   "doi": "10.1038/s41598-026-44009-2",
+   "title": "Stabilizing updates in differentially private stochastic gradient descent with buffered rejection.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Differentially private stochastic gradient descent is a standard algorithm for training deep models on sensitive data, but under tight privacy budgets it must add large noise to every step, which slows convergence and reduces accuracy. Selective update methods for differential private stochastic gradient descent reject updates that fail a noisy validation test and save privacy cost, but each decision still relies on a single noisy signal and remains unstable. We propose a differential private training algorithm that combines a buffered rejection mechanism with a phased parameter decay strategy for stochastic gradient descent. In each iteration, the proposed algorithm maintains two candidate updates, evaluates their privately perturbed loss improvements, and applies a local preferential choice. This buffered comparison spends privacy budget on directions that are more likely to be beneficial. The phased decay strategy tracks validation accuracy and gradually adjusts the noise multipliers, learning rate, and rejection threshold to match the current training stage. Experiments on MNIST, Fashion-MNIST, CIFAR-10, and IMDb with identical privacy budgets show that the proposed algorithm consistently improves test accuracy over the standard differential private stochastic gradient descent and the selective update based differential private stochastic gradient descent, typically by 0.5–2 percentage points, and converges faster at the same privacy level. Membership inference evaluations report area under the ROC curve values close to 0.5, indicating that these gains do not weaken empirical privacy.",
+   "authors": [
+    "Deng S",
+    "Zhang K",
+    "Zhang W",
+    "Jiang H",
+    "Tsai PW"
+   ],
+   "url": "https://doi.org/10.1038/s41598-026-44009-2"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "41554906",
+   "doi": "10.1038/s41598-026-35119-y",
+   "title": "Compact deep learning models for colon histopathology focusing performance and generalization challenges.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Colorectal cancer is a leading cause of cancer-related mortality, and accurate analysis of histopathological images is critical for early diagnosis and improved patient outcomes. This study proposes and systematically evaluates four purpose-built lightweight convolutional neural network (CNN) variants (Lite-V0, Lite-V1, Lite-V2, and Lite-V4) for binary classification of colon histopathology images into Colon_Adenocarcinoma and Colon_Benign_Tissue. Experiments were conducted on a balanced dataset (24,000 images) with fixed train/validation/test splits and comprehensive evaluation using accuracy and macro-F1, supported by confusion matrices and ROC/precision–recall analyses. Among all variants, Lite-V2 achieved the best validation performance (macro-F1 ≈ 0.999), while remaining highly compact (1.53 MB; 127,682 parameters), indicating a favorable accuracy–efficiency trade-off for deployment-oriented diagnostic support. On the independent test set, however, Lite-V2 exhibited a marked generalization drop, achieving approximately 50% accuracy and macro-F1 = 0.33, suggesting a domain-shift effect between validation and test samples. These findings demonstrate that lightweight CNNs can achieve near-perfect internal validation performance for colon histopathology classification, but robust cross-domain generalization remains essential; future work will focus on domain adaptation and stain-robust training strategies to improve reliability on unseen clinical data.",
+   "authors": [
+    "Hanif F",
+    "Raza A",
+    "Mohammed HA"
+   ],
+   "url": "https://doi.org/10.1038/s41598-026-35119-y"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "43105447",
+   "doi": "10.3389/fpls.2026.1993878",
+   "title": "Smart agriculture: deep transfer learning frameworks for high-accuracy cotton crop disease classification.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "In recent years, the agricultural industry has seen significant progress in precision and accuracy, due to the remarkable improvement and development of new artificial intelligence (AI), machine learning (ML), and deep learning algorithms especially for monitoring the crop health in cotton industry. However, previous research has some limitations in terms of generalizability and computational cost. These challenges have been addressed by considering the top ten deep learning frameworks such as VGG16, VGG19, InceptionV3, Xception, ResNet50, MobileNetV2, ResNet101, ResNet152, ShuffleNetV2 and EfficientNetB0 leveraging transfer learning for high-accuracy classification of cotton leaf health conditions. Utilizing the field-based SAR-CLD-2024 dataset comprising 9,137 standardized images across seven distinct leaf condition categories. In this research, we systematically examines the tradeoffs between static architectural complexity, dynamic training convergence, and generalization performance. Experimental results demonstrate that structural design and optimization strategies significantly affect diagnostic effectiveness, even within a highly imbalanced real-world test environment. Among the models tested, EfficientNetB0 achieved the highest mean accuracy of 91.29%, while ResNet50 and ResNet101 achieved strong mean accuracies of 90.48% and 89.55%, respectively. Conversely, VGG19 yielded the lowest overall accuracy of 57.63%, indicating a clear tradeoff between architectural simplicity and representation capacity for multi-class agricultural tasks. Furthermore, confusion matrix and qualitative analyses highlight that early stopping was essential for mitigating overfitting in deeper networks. While features such as herbicide damage and leaf variegation were readily captured, complicated color and textural overlays correlated with higher misclassification vulnerability in shallower models compared to deeper residual architectures. Overall, this work provides valuable insights for developing edge-oriented smart agriculture diagnostic systems withlow resource consumption.",
+   "authors": [
+    "Abro QU",
+    "Xiang J",
+    "Muhammad W",
+    "Memon ML",
+    "Kumar A",
+    "Laghari AA"
+   ],
+   "url": "https://doi.org/10.3389/fpls.2026.1993878"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42986889",
+   "doi": "10.1371/journal.pone.0343910",
+   "title": "Summer seasonal precipitation prediction in the middle and lower reaches of the Yangtze River using neural network approaches.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Accurate prediction of summer precipitation is essential for agricultural planning and flood prevention. However, precipitation is strongly nonlinear. In the middle and lower reaches of the Yangtze River (MLYR), many interacting factors and large interannual variability make conventional forecasting methods unreliable. This study proposes neural network approaches to address this challenge. We select independent predictors from 130 circulation indices of the National Climate Center (NCC) and from the ERA5 monthly dataset, including sea surface temperature (SST), 500 hPa geopotential height, and land surface variables. Predictors are chosen through correlation, partial correlation, and autocorrelation analyses. They are then processed with detrended fluctuation analysis (DFA), standardization, and normalization. Four models are trained: a back propagation (BP) network, a gated recurrent unit (GRU) network, a coupled BP-GRU network, and a particle swarm optimization (PSO)-optimized coupled BP-GRU network. A strict chronological split is used (training: 1980-2000; validation: 2001-2010; testing: 2011-2024). Results are reported as the mean ± standard deviation over ten independent runs. The PSO-optimized coupled network performs best (test MSE = 0.0177 ± 0.0106; spatial correlation r = 0.44). It outperforms the standalone GRU (MSE = 0.0207 ± 0.0003), the coupled BP-GRU (MSE = 0.0357 ± 0.0175), and the standalone BP model (MSE = 0.0447 ± 0.0212). It is also the only network to beat the climatological baseline (MSE = 0.0181). The GRU is the most stable across runs but reproduces spatial patterns poorly. Overall, combining recurrent architectures with physical predictors through evolutionary optimization improves seasonal prediction. However, all models show limited skill (R2 near zero), reflecting the difficulty of this task. The approach offers a reference for flood-season forecasting in the MLYR, with potential use in agriculture and flood prevention.",
+   "authors": [
+    "Ren X",
+    "Li L"
+   ],
+   "url": "https://doi.org/10.1371/journal.pone.0343910"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "41565908",
+   "doi": "10.1038/s41598-026-36501-6",
+   "title": "Integrating physics and machine learning for unified seismic forward modeling and reservoir property inversion.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "In petroleum exploration and production, accurate reservoir characterization and seismic modeling depend on linking macroscale seismic data with microscale reservoir properties. Prior research has predominantly concentrated on forward modeling or inversion processes in isolation. As a result, a comprehensive multiscale framework that seamlessly integrates both approaches remains absent. In this study, to address this gap, a machine learning (ML)-based petrophysical inversion method was developed. This method was integrated into a unified multiscale workflow by combining rock physics modeling, seismic modeling, and seismic inversion techniques. This study was based on synthetic data. Initially, predefined reservoir petrophysical parameters were used as inputs to rock physics equations to forward model elastic parameters. Following this, seismic forward modeling was performed to generate seismic amplitude-versus-offset (AVO) data. Subsequently, seismic AVO inversion was carried out to recover elastic parameters from the AVO data, which were then converted into reservoir petrophysical parameters using ML techniques. As a result, forward modeling revealed that porosity (𝜙) significantly affects seismic AVO responses, whereas clay volume (C) and water saturation (Sw) had minimal impact. Conversely, seismic AVO inversion, constrained by wavelet effects and input uncertainties, produced a filtered and biased representation of elastic parameters. This compromised the accuracy of subsequent ML-based petrophysical inversion, particularly for Sw in oil reservoirs and C in gas reservoirs. Consequently, 𝜙 inversions demonstrated high reliability, whereas Sw and C predictions showed greater uncertainty. Therefore, by integrating petrophysics with ML, the proposed methodology effectively bridges micro-properties with macro-seismic signals, offering a precise and unified multiscale approach for quantitative seismic modeling and reservoir characterization. Furthermore, the present study capitalizes on rock-physics-generated data, providing ground truth and enabling rigorous, multiscale uncertainty analysis beyond the capabilities of isolated methods. Additionally, it can be seamlessly applied to real-field data. Finally, a comparative discussion between ML-based and physics-based methodologies was performed, leading to the recommendation of implementing explainable artificial intelligence (XAI) for improved interpretability and prediction performance.",
+   "authors": [
+    "Zayier Y",
+    "Yalikun Y",
+    "Cheng Y",
+    "Yang D"
+   ],
+   "url": "https://doi.org/10.1038/s41598-026-36501-6"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42356885",
+   "doi": "10.3390/s26123912",
+   "title": "Active Verification for Missing-Annotation-Aware Tiny Surface Defect Detection in Resistors.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "In the resistor images used in this study, many defective regions are weak coating-like marks rather than obvious scratches or pits. Their appearance is close to the epoxy background, and some visible defects were missing from the original annotation files. If these labels are used directly, the detector treats the missed defects as background samples during training. We therefore corrected the supervision before changing the feature constraint. An early YOLO26s model was first used to nominate low-overlap boxes, and these candidates were then checked manually. Only confirmed defects were merged into the labels. After this step, a scale-gated prototype consistency term was added during training to reduce the model's bias toward the dominant tiny-defect group. On the fixed corrected benchmark, mAP50 improved from 28.14% to 63.20%, and Recall increased from 18.42% to 62.20%. In the end-to-end deployment view, where the raw and cleaned validation sets answer different practical questions, mAP50 changed from 43.66% to 63.15%, and Recall changed from 30.01% to 62.24%. For normal-size defects, Recall increased from 26.09% to 56.52%. A prototype-only transfer study on the public MVTec AD benchmark further evaluates whether the feature constraint generalizes when the label-repair stage is not applicable to clean public annotations. Since the prototype term is removed after training, the deployed detector remains the original YOLO26s model without an additional inference branch.",
+   "authors": [
+    "Zhang C",
+    "Yu M",
+    "Dong W",
+    "Zhan J",
+    "Yu S",
+    "Ma J",
+    "Xie M"
+   ],
+   "url": "https://doi.org/10.3390/s26123912"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "40455037",
+   "doi": "10.1167/tvst.14.6.3",
+   "title": "Robust Uncertainty-Informed Glaucoma Classification Under Data Shift.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 4,
+   "abstract": " Purpose Standard deep learning (DL) models often suffer significant performance degradation on out-of-distribution (OOD) data, where test data differs from training data, a common challenge in medical imaging due to real-world variations. Methods We propose a unified self-censorship framework as an alternative to the standard DL models for glaucoma classification using deep evidential uncertainty quantification. Our approach detects OOD samples at both the dataset and image levels. Dataset-level self-censorship enables users to accept or reject predictions for an entire new dataset based on model uncertainty, whereas image-level self-censorship refrains from making predictions on individual OOD images rather than risking incorrect classifications. We validated our approach across diverse datasets. Results Our dataset-level self-censorship method outperforms the standard DL model in OOD detection, achieving an average 11.93% higher area under the curve (AUC) across 14 OOD datasets. Similarly, our image-level self-censorship model improves glaucoma classification accuracy by an average of 17.22% across 4 external glaucoma datasets against baselines while censoring 28.25% more data. Conclusions Our approach addresses the challenge of generalization in standard DL models for glaucoma classification across diverse datasets by selectively withholding predictions when the model is uncertain. This method reduces misclassification errors compared to state-of-the-art baselines, particularly for OOD cases. Translational relevance This study introduces a tunable framework that explores the trade-off between prediction accuracy and data retention in glaucoma prediction. By managing uncertainty in model outputs, the approach lays a foundation for future decision support tools aimed at improving the reliability of automated glaucoma diagnosis.",
+   "authors": [
+    "Rashidisabet H",
+    "Chan RVP",
+    "Leiderman YI",
+    "Vajaranant TS",
+    "Yi D"
+   ],
+   "url": "https://doi.org/10.1167/tvst.14.6.3"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "40247648",
+   "doi": "10.1080/10408363.2025.2488842",
+   "title": "Rigorous validation of machine learning in laboratory medicine: guidance toward quality improvement.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 4,
+   "abstract": "The application of artificial intelligence (AI) in laboratory medicine will revolutionize predictive modeling using clinical laboratory information. Machine learning (ML), a sub-discipline of AI, involves fitting algorithms to datasets and is broadly used for data-driven predictive modeling in various disciplines. The majority of ML studies reported in systematic reviews lack key aspects of quality assurance. In clinical laboratory medicine, it is important to consider how differences in analytical methodologies, assay calibration, harmonization, pre-analytical errors, interferences, and physiological factors affecting measured analyte concentrations may also affect the downstream robustness and reliability of ML models. In this article, we address the need for quality improvement and proper validation of ML classification models, with the goal of bringing attention to key concepts pertinent to researchers, manuscript reviewers, and journal editors within the field of pathology and laboratory medicine. Several existing predictive modeling guidelines and recommendations can be readily adapted to the development of ML models in laboratory medicine. We summarize a basic overview of ML and key points from current guidelines including advantages and pitfalls of applied ML. In addition, we draw a parallel between validation of clinical assays and ML models in the context of current regulatory frameworks. The importance of classification performance metrics, model explainability, and data quality along with recommendations for strengthening journal submission requirements are also discussed. Although the focus of this article is on the application of ML in laboratory medicine, many of these concepts extend into other areas of medicine and biomedical science as well.",
+   "authors": [
+    "Miller HA",
+    "Valdes R"
+   ],
+   "url": "https://doi.org/10.1080/10408363.2025.2488842"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42323404",
+   "doi": "10.1038/s41598-026-56606-2",
+   "title": "Interface access control graph neural network method for flexible automation production of mine ventilation duct.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Interface authorization in flexible automated mine ventilation duct production lines is difficult because heterogeneous users and services access safety-critical resources under time-varying cyber-physical risk that static RBAC/ACL rules cannot capture. This study presents HGRAD, a heterogeneous-graph risk-adaptive access control framework for industrial cyber-physical systems. HGRAD models each access event as a dynamic graph with four node types: user nodes encode operator identity, role, and history; interface nodes represent exposed PLC/MES/service access points and protocol/load states; resource nodes denote commands, records, or work-order objects with different sensitivities; and physics-informed risk nodes provide conservative structural-risk proxies for critical resources. A Temporal-HGT encoder and relation-specific hierarchical attention capture temporal context, structural semantics, and abnormal-path salience, while an intervention-inspired log-based filter, adversarial perturbation, Shapley audit weighting, and MC-Dropout uncertainty estimation support adaptive authorization rather than fixed-threshold decisions. In the TON_IoT benchmark mapping, the physics-informed node is derived only from benchmark-log proxy signals, including access intensity, operation criticality, freshness, and resource criticality; it is not generated by real mine ventilation sensors, plant-side finite-element outputs, or field digital-twin measurements. HGRAD achieves the strongest validation and held-out benchmark performance among compared baselines. The results are therefore benchmark-level proof of concept for access-control design, not evidence of completed industrial deployment or field-validated mine-safety performance.",
+   "authors": [
+    "Zhang H",
+    "Qian J",
+    "Shun W",
+    "JianLin J",
+    "Ma X"
+   ],
+   "url": "https://doi.org/10.1038/s41598-026-56606-2"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "35246539",
+   "doi": "10.1038/s41467-022-28818-3",
+   "title": "Active label cleaning for improved dataset quality under resource constraints.",
+   "year": "2022",
+   "venue": null,
+   "cited_by": 44,
+   "abstract": "Imperfections in data annotation, known as label noise, are detrimental to the training of machine learning models and have a confounding effect on the assessment of model performance. Nevertheless, employing experts to remove label noise by fully re-annotating large datasets is infeasible in resource-constrained settings, such as healthcare. This work advocates for a data-driven approach to prioritising samples for re-annotation-which we term \"active label cleaning\". We propose to rank instances according to estimated label correctness and labelling difficulty of each sample, and introduce a simulation framework to evaluate relabelling efficacy. Our experiments on natural images and on a specifically-devised medical imaging benchmark show that cleaning noisy labels mitigates their negative impact on model training, evaluation, and selection. Crucially, the proposed approach enables correcting labels up to 4 × more effectively than typical random selection in realistic conditions, making better use of experts' valuable time for improving dataset quality.",
+   "authors": [
+    "Bernhardt M",
+    "Castro DC",
+    "Tanno R",
+    "Schwaighofer A",
+    "Tezcan KC",
+    "Monteiro M",
+    "Bannur S",
+    "Lungren MP"
+   ],
+   "url": "https://doi.org/10.1038/s41467-022-28818-3"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "40075829",
+   "doi": "10.3390/diagnostics15050582",
+   "title": "Enhanced Multi-Class Breast Cancer Classification from Whole-Slide Histopathology Images Using a Proposed Deep Learning Model.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 3,
+   "abstract": " Background/Objectives:  Breast cancer is among the most frequently diagnosed cancers and leading cause of mortality worldwide. The accurate classification of breast cancer from the histology photographs is very important for the diagnosis and effective treatment planning.  Methods : In this article, we propose a DenseNet121-based deep learning model for breast cancer detection and multi-class classification. The experiments were performed using whole-slide histopathology images collected from the BreakHis dataset.  Results : The proposed method attained state-of-the-art performance with a 98.50% accuracy and an AUC of 0.98 for the binary classification. In multi-class classification, it obtained competitive results with 92.50% accuracy and an AUC of 0.94.  Conclusions : The proposed model outperforms state-of-the-art methods in distinguishing between benign and malignant tumors as well as in classifying specific malignancy subtypes. This study highlights the potential of deep learning in breast cancer diagnosis and establishes the foundation for developing advanced diagnostic tools.",
+   "authors": [
+    "Rafiq A",
+    "Jaffar A",
+    "Latif G",
+    "Masood S",
+    "Abdelhamid SE"
+   ],
+   "url": "https://doi.org/10.3390/diagnostics15050582"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "41383578",
+   "doi": "10.1002/fsn3.71311",
+   "title": "EffResViT-SE FusionNet: A Hybrid Deep Learning Framework for Accurate Classification of Coffee Leaf Diseases.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 1,
+   "abstract": "Coffee is a vital agricultural commodity that sustains millions of farmers worldwide, yet its cultivation is increasingly threatened by devastating leaf diseases such as Leaf Rust, Phoma, Cercospora, and Leaf Miner. These diseases reduce photosynthetic efficiency, cause defoliation, and ultimately lower crop yield and quality. Traditional diagnostic methods, including visual inspection and laboratory-based tests such as PCR and ELISA, are often time-consuming, costly, and require expert intervention, making them impractical for large-scale use. To address these challenges, we propose EffResViT-SE FusionNet, a novel hybrid deep learning framework that integrates EfficientNetB3 and ResNet50 enhanced with Squeeze-and-Excitation (SE) blocks for adaptive local feature recalibration, along with a Vision Transformer (ViT) for modeling global contextual dependencies. This fusion design effectively combines CNN-based local feature extraction with transformer-based long-range attention in a unified architecture. The model was trained on a large-scale dataset comprising 58,555 coffee leaf images distributed across five classes: Healthy (18,984), Miner (16,983), Leaf Rust (8336), Cercospora (7681), and Phoma (6571). The dataset was split into 70%, 15%, and 15% testing. Key hyperparameters included the Adam optimizer, a learning rate of 0.001, a batch size of 32, and 80 training epochs, ensuring stable convergence. Experimental results demonstrate the superior capability of the proposed model, achieving an overall classification accuracy of 99%, with precision, recall, and F1-scores all ranging between 98% and 99% across all classes. Comparative analysis confirmed notable improvements over baseline models: ResNet50 (94% accuracy), EfficientNetB3 (95% accuracy), and standalone ViT (97% accuracy). Furthermore, ablation studies validated the critical role of SE blocks and feature fusion with the transformer in achieving optimal performance. These outcomes highlight EffResViT-SE FusionNet as a powerful, precise, and scalable solution for early detection and classification of coffee leaf diseases, supporting timely interventions and promoting sustainable agriculture.",
+   "authors": [
+    "Mehta B",
+    "Bharany S",
+    "Elkamchouchi DH",
+    "Rehman AU",
+    "Singh R",
+    "Adem SH"
+   ],
+   "url": "https://doi.org/10.1002/fsn3.71311"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "33415178",
+   "doi": "10.1117/1.jmi.7.6.064006",
+   "title": "Robustness of brain tumor segmentation.",
+   "year": "2020",
+   "venue": null,
+   "cited_by": 5,
+   "abstract": " Purpose:  The segmentation of brain tumors is one of the most active areas of medical image analysis. While current methods perform superhuman on benchmark data sets, their applicability in daily clinical practice has not been evaluated. In this work, we investigate the generalization behavior of deep neural networks in this scenario.  Approach:  We evaluate the performance of three state-of-the-art methods, a basic U-Net architecture, and a cascadic Mumford-Shah approach. We also propose two simple modifications (which do not change the topology) to improve generalization performance.  Results:  In these experiments, we show that a well-trained U-network shows the best generalization behavior and is sufficient to solve this segmentation problem. We illustrate why extensions of this model in a realistic scenario can be not only pointless but even harmful.  Conclusions:  We conclude from these experiments that the generalization performance of deep neural networks is severely limited in medical image analysis especially in the area of brain tumor segmentation. In our opinion, current topologies are optimized for the actual benchmark data set but are not directly applicable in daily clinical practice.",
+   "authors": [
+    "Müller S",
+    "Weickert J",
+    "Graf N"
+   ],
+   "url": "https://doi.org/10.1117/1.jmi.7.6.064006"
+  }
+ ]
+}

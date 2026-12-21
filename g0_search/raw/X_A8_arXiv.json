@@ -1,0 +1,719 @@
+{
+ "query": "abs:\"noisy labels\" AND abs:\"validation set\"",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22noisy+labels%22+AND+abs%3A%22validation+set%22&start=0&max_results=60&sortBy=relevance",
+  "count": 19,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2208.08132v4",
+    "doi": null,
+    "title": "Maximising the Utility of Validation Sets for Imbalanced Noisy-label Meta-learning",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Meta-learning is an effective method to handle imbalanced and noisy-label learning, but it depends on a validation set containing randomly selected, manually labelled and balanced distributed samples. The random selection and manual labelling and balancing of this validation set is not only sub-optimal for meta-learning, but it also scales poorly with the number of classes. Hence, recent meta-learning papers have proposed ad-hoc heuristics to automatically build and label this validation set, but these heuristics are still sub-optimal for meta-learning. In this paper, we analyse the meta-learning algorithm and propose new criteria to characterise the utility of the validation set, based on: 1) the informativeness of the validation set; 2) the class distribution balance of the set; and 3) the correctness of the labels of the set. Furthermore, we propose a new imbalanced noisy-label meta-learning (INOLML) algorithm that automatically builds a validation set by maximising its utility using the criteria above. Our method shows significant improvements over previous meta-learning approaches and sets the new state-of-the-art on several benchmarks.",
+    "authors": [
+     "Dung Anh Hoang",
+     "Cuong Nguyen",
+     "Belagiannis Vasileios",
+     "Thanh-Toan Do",
+     "Gustavo Carneiro"
+    ],
+    "url": "http://arxiv.org/abs/2208.08132v4",
+    "arxiv": "2208.08132v4"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1811.08117v4",
+    "doi": null,
+    "title": "Limited Gradient Descent: Learning With Noisy Labels",
+    "year": "2018",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Label noise may affect the generalization of classifiers, and the effective learning of main patterns from samples with noisy labels is an important challenge. Recent studies have shown that deep neural networks tend to prioritize the learning of simple patterns over the memorization of noise patterns. This suggests a possible method to search for the best generalization that learns the main pattern until the noise begins to be memorized. Traditional approaches often employ a clean validation set to find the best stop timing of learning, i.e., early stopping. However, the generalization performance of such methods relies on the quality of validation sets. Further, in practice, a clean validation set is sometimes difficult to obtain. To solve this problem, we propose a method that can estimate the optimal stopping timing without a clean validation set, called limited gradient descent. We modified the labels of a few samples in a noisy dataset to obtain false labels and to create a reverse pattern. By monitoring the learning progress of the noisy and reverse samples, we can determine the stop timing of learning. In this paper, we also theoretically provide some necessary conditions on learning with noisy labels. Experimental results on CIFAR-10 and CIFAR-100 datasets demonstrate that our approach has a comparable generalization performance to methods relying on a clean validation set. Thus, on the noisy Clothing-1M dataset, our approach surpasses methods that rely on a clean validation set.",
+    "authors": [
+     "Yi Sun",
+     "Yan Tian",
+     "Yiping Xu",
+     "Jianxiang Li"
+    ],
+    "url": "http://arxiv.org/abs/1811.08117v4",
+    "arxiv": "1811.08117v4"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2012.04193v1",
+    "doi": null,
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng-Ann Heng"
+    ],
+    "url": "http://arxiv.org/abs/2012.04193v1",
+    "arxiv": "2012.04193v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2409.06830v1",
+    "doi": null,
+    "title": "Noisy Early Stopping for Noisy Labels",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Training neural network classifiers on datasets contaminated with noisy labels significantly increases the risk of overfitting. Thus, effectively implementing Early Stopping in noisy label environments is crucial. Under ideal circumstances, Early Stopping utilises a validation set uncorrupted by label noise to effectively monitor generalisation during training. However, obtaining a noise-free validation dataset can be costly and challenging to obtain. This study establishes that, in many typical learning environments, a noise-free validation set is not necessary for effective Early Stopping. Instead, near-optimal results can be achieved by monitoring accuracy on a noisy dataset - drawn from the same distribution as the noisy training set. Referred to as `Noisy Early Stopping' (NES), this method simplifies and reduces the cost of implementing Early Stopping. We provide theoretical insights into the conditions under which this method is effective and empirically demonstrate its robust performance across standard benchmarks using common loss functions.",
+    "authors": [
+     "William Toner",
+     "Amos Storkey"
+    ],
+    "url": "http://arxiv.org/abs/2409.06830v1",
+    "arxiv": "2409.06830v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2405.02648v2",
+    "doi": null,
+    "title": "A Conformal Prediction Score that is Robust to Label Noise",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Conformal Prediction (CP) quantifies network uncertainty by building a small prediction set with a pre-defined probability that the correct class is within this set. In this study we tackle the problem of CP calibration based on a validation set with noisy labels. We introduce a conformal score that is robust to label noise. The noise-free conformal score is estimated using the noisy labeled data and the noise level. In the test phase the noise-free score is used to form the prediction set. We applied the proposed algorithm to several standard medical imaging classification datasets. We show that our method outperforms current methods by a large margin, in terms of the average size of the prediction set, while maintaining the required coverage.",
+    "authors": [
+     "Coby Penso",
+     "Jacob Goldberger"
+    ],
+    "url": "http://arxiv.org/abs/2405.02648v2",
+    "arxiv": "2405.02648v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2501.12749v2",
+    "doi": null,
+    "title": "Conformal Prediction of Classifiers with Many Classes based on Noisy Labels",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Conformal Prediction (CP) controls the prediction uncertainty of classification systems by producing a small prediction set, ensuring a predetermined probability that the true class lies within this set. This is commonly done by defining a score, based on the model predictions, and setting a threshold on this score using a validation set. In this study, we address the problem of CP calibration when we only have access to a calibration set with noisy labels. We show how we can estimate the noise-free conformal threshold based on the noisy labeled data. We derive a finite sample coverage guarantee for uniform noise that remains effective even in tasks with a large number of classes. We dub our approach Noise-Aware Conformal Prediction (NACP). We illustrate the performance of the proposed results on several standard image classification datasets with a large number of classes.",
+    "authors": [
+     "Coby Penso",
+     "Jacob Goldberger",
+     "Ethan Fetaya"
+    ],
+    "url": "http://arxiv.org/abs/2501.12749v2",
+    "arxiv": "2501.12749v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2106.04188v2",
+    "doi": null,
+    "title": "Stability and Generalization of Bilevel Programming in Hyperparameter Optimization",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The (gradient-based) bilevel programming framework is widely used in hyperparameter optimization and has achieved excellent performance empirically. Previous theoretical work mainly focuses on its optimization properties, while leaving the analysis on generalization largely open. This paper attempts to address the issue by presenting an expectation bound w.r.t. the validation set based on uniform stability. Our results can explain some mysterious behaviours of the bilevel programming in practice, for instance, overfitting to the validation set. We also present an expectation bound for the classical cross-validation algorithm. Our results suggest that gradient-based algorithms can be better than cross-validation under certain conditions in a theoretical perspective. Furthermore, we prove that regularization terms in both the outer and inner levels can relieve the overfitting problem in gradient-based algorithms. In experiments on feature learning and data reweighting for noisy labels, we corroborate our theoretical findings.",
+    "authors": [
+     "Fan Bao",
+     "Guoqiang Wu",
+     "Chongxuan Li",
+     "Jun Zhu",
+     "Bo Zhang"
+    ],
+    "url": "http://arxiv.org/abs/2106.04188v2",
+    "arxiv": "2106.04188v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2109.12063v1",
+    "doi": null,
+    "title": "Reduced-Lead ECG Classifier Model Trained with DivideMix and Model Ensemble",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Automatic diagnosis of multiple cardiac abnormalities from reduced-lead electrocardiogram (ECG) data is challenging. One of the reasons for this is the difficulty of defining labels from standard 12-lead data. Reduced-lead ECG data usually do not have identical characteristics of cardiac abnormalities because of the noisy label problem. Thus, there is an inconsistency in the annotated labels between the reduced-lead and 12-lead ECG data. To solve this, we propose deep neural network (DNN)-based ECG classifier models that incorporate DivideMix and stochastic weight averaging (SWA). DivideMix was used to refine the noisy label by using two separate models. Besides DivideMix, we used a model ensemble technique, SWA, which also focuses on the noisy label problem, to enhance the effect of the models generated by DivideMix. Our classifiers (ami_kagoshima) received scores of 0.49, 0.47, 0.48, 0.47, and 0.47 (ranked 9th, 10th, 10th, 11th, and 10th, respectively, out of 39 teams) for the 12-lead, 6-lead, 4-lead, 3-lead, and 2-lead versions, respectively, of the hidden test set with the challenge evaluation metric. We obtained the scores of 0.701, 0.686, 0.693, 0.693, and 0.685 on the 10-fold cross validation, and 0.623, 0.593, 0.606, 0.612, and 0.601 on the hidden validation set for each lead combination.",
+    "authors": [
+     "Hiroshi Seki",
+     "Takashi Nakano",
+     "Koshiro Ikeda",
+     "Shinji Hirooka",
+     "Takaaki Kawasaki",
+     "Mitsutomo Yamada",
+     "Shumpei Saito",
+     "Toshitaka Yamakawa"
+    ],
+    "url": "http://arxiv.org/abs/2109.12063v1",
+    "arxiv": "2109.12063v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2502.16104v1",
+    "doi": null,
+    "title": "Set a Thief to Catch a Thief: Combating Label Noise through Noisy Meta Learning",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Learning from noisy labels (LNL) aims to train high-performance deep models using noisy datasets. Meta learning based label correction methods have demonstrated remarkable performance in LNL by designing various meta label rectification tasks. However, extra clean validation set is a prerequisite for these methods to perform label correction, requiring extra labor and greatly limiting their practicality. To tackle this issue, we propose a novel noisy meta label correction framework STCT, which counterintuitively uses noisy data to correct label noise, borrowing the spirit in the saying ``Set a Thief to Catch a Thief''. The core idea of STCT is to leverage noisy data which is i.i.d. with the training data as a validation set to evaluate model performance and perform label correction in a meta learning framework, eliminating the need for extra clean data. By decoupling the complex bi-level optimization in meta learning into representation learning and label correction, STCT is solved through an alternating training strategy between noisy meta correction and semi-supervised representation learning. Extensive experiments on synthetic and real-world datasets demonstrate the outstanding performance of STCT, particularly in high noise rate scenarios. STCT achieves 96.9% label correction and 95.2% classification performance on CIFAR-10 with 80% symmetric noise, significantly surpassing the current state-of-the-art.",
+    "authors": [
+     "Hanxuan Wang",
+     "Na Lu",
+     "Xueying Zhao",
+     "Yuxuan Yan",
+     "Kaipeng Ma",
+     "Kwoh Chee Keong",
+     "Gustavo Carneiro"
+    ],
+    "url": "http://arxiv.org/abs/2502.16104v1",
+    "arxiv": "2502.16104v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2107.14230v2",
+    "doi": null,
+    "title": "Learning with Noisy Labels for Robust Point Cloud Segmentation",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Point cloud segmentation is a fundamental task in 3D. Despite recent progress on point cloud segmentation with the power of deep networks, current deep learning methods based on the clean label assumptions may fail with noisy labels. Yet, object class labels are often mislabeled in real-world point cloud datasets. In this work, we take the lead in solving this issue by proposing a novel Point Noise-Adaptive Learning (PNAL) framework. Compared to existing noise-robust methods on image tasks, our PNAL is noise-rate blind, to cope with the spatially variant noise rate problem specific to point clouds. Specifically, we propose a novel point-wise confidence selection to obtain reliable labels based on the historical predictions of each point. A novel cluster-wise label correction is proposed with a voting strategy to generate the best possible label taking the neighbor point correlations into consideration. We conduct extensive experiments to demonstrate the effectiveness of PNAL on both synthetic and real-world noisy datasets. In particular, even with $60\\%$ symmetric noisy labels, our proposed method produces much better results than its baseline counterpart without PNAL and is comparable to the ideal upper bound trained on a completely clean dataset. Moreover, we fully re-labeled the validation set of a popular but noisy real-world scene dataset ScanNetV2 to make it clean, for rigorous experiment and future research. Our code and data are available at \\url{https://shuquanye.com/PNAL_website/}.",
+    "authors": [
+     "Shuquan Ye",
+     "Dongdong Chen",
+     "Songfang Han",
+     "Jing Liao"
+    ],
+    "url": "http://arxiv.org/abs/2107.14230v2",
+    "arxiv": "2107.14230v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2012.13435v2",
+    "doi": "10.1109/CSCI51800.2020.00084",
+    "title": "Identifying Training Stop Point with Noisy Labeled Data",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Training deep neural networks (DNNs) with noisy labels is a challenging problem due to over-parameterization. DNNs tend to essentially fit on clean samples at a higher rate in the initial stages, and later fit on the noisy samples at a relatively lower rate. Thus, with a noisy dataset, the test accuracy increases initially and drops in the later stages. To find an early stopping point at the maximum obtainable test accuracy (MOTA), recent studies assume either that i) a clean validation set is available or ii) the noise ratio is known, or, both. However, often a clean validation set is unavailable, and the noise estimation can be inaccurate. To overcome these issues, we provide a novel training solution, free of these conditions. We analyze the rate of change of the training accuracy for different noise ratios under different conditions to identify a training stop region. We further develop a heuristic algorithm based on a small-learning assumption to find a training stop point (TSP) at or close to MOTA. To the best of our knowledge, our method is the first to rely solely on the \\textit{training behavior}, while utilizing the entire training set, to automatically find a TSP. We validated the robustness of our algorithm (AutoTSP) through several experiments on CIFAR-10, CIFAR-100, and a real-world noisy dataset for different noise ratios, noise types, and architectures.",
+    "authors": [
+     "Sree Ram Kamabattula",
+     "Venkat Devarajan",
+     "Babak Namazi",
+     "Ganesh Sankaranarayanan"
+    ],
+    "url": "http://arxiv.org/abs/2012.13435v2",
+    "arxiv": "2012.13435v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2208.09529v1",
+    "doi": null,
+    "title": "Intersection of Parallels as an Early Stopping Criterion",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "A common way to avoid overfitting in supervised learning is early stopping, where a held-out set is used for iterative evaluation during training to find a sweet spot in the number of training steps that gives maximum generalization. However, such a method requires a disjoint validation set, thus part of the labeled data from the training set is usually left out for this purpose, which is not ideal when training data is scarce. Furthermore, when the training labels are noisy, the performance of the model over a validation set may not be an accurate proxy for generalization. In this paper, we propose a method to spot an early stopping point in the training iterations without the need for a validation set. We first show that in the overparameterized regime the randomly initialized weights of a linear model converge to the same direction during training. Using this result, we propose to train two parallel instances of a linear model, initialized with different random seeds, and use their intersection as a signal to detect overfitting. In order to detect intersection, we use the cosine distance between the weights of the parallel models during training iterations. Noticing that the final layer of a NN is a linear map of pre-last layer activations to output logits, we build on our criterion for linear models and propose an extension to multi-layer networks, using the new notion of counterfactual weights. We conduct experiments on two areas that early stopping has noticeable impact on preventing overfitting of a NN: (i) learning from noisy labels; and (ii) learning to rank in IR. Our experiments on four widely used datasets confirm the effectiveness of our method for generalization. For a wide range of learning rates, our method, called Cosine-Distance Criterion (CDC), leads to better generalization on average than all the methods that we compare against in almost all of the tested cases.",
+    "authors": [
+     "Ali Vardasbi",
+     "Maarten de Rijke",
+     "Mostafa Dehghani"
+    ],
+    "url": "http://arxiv.org/abs/2208.09529v1",
+    "arxiv": "2208.09529v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2206.05558v1",
+    "doi": "10.1145/3534678.3539328",
+    "title": "Communication-Efficient Robust Federated Learning with Noisy Labels",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Federated learning (FL) is a promising privacy-preserving machine learning paradigm over distributed located data. In FL, the data is kept locally by each user. This protects the user privacy, but also makes the server difficult to verify data quality, especially if the data are correctly labeled. Training with corrupted labels is harmful to the federated learning task; however, little attention has been paid to FL in the case of label noise. In this paper, we focus on this problem and propose a learning-based reweighting approach to mitigate the effect of noisy labels in FL. More precisely, we tuned a weight for each training sample such that the learned model has optimal generalization performance over a validation set. More formally, the process can be formulated as a Federated Bilevel Optimization problem. Bilevel optimization problem is a type of optimization problem with two levels of entangled problems. The non-distributed bilevel problems have witnessed notable progress recently with new efficient algorithms. However, solving bilevel optimization problems under the Federated Learning setting is under-investigated. We identify that the high communication cost in hypergradient evaluation is the major bottleneck. So we propose \\textit{Comm-FedBiO} to solve the general Federated Bilevel Optimization problems; more specifically, we propose two communication-efficient subroutines to estimate the hypergradient. Convergence analysis of the proposed algorithms is also provided. Finally, we apply the proposed algorithms to solve the noisy label problem. Our approach has shown superior performance on several real-world datasets compared to various baselines.",
+    "authors": [
+     "Junyi Li",
+     "Jian Pei",
+     "Heng Huang"
+    ],
+    "url": "http://arxiv.org/abs/2206.05558v1",
+    "arxiv": "2206.05558v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2103.13646v2",
+    "doi": "10.1109/WACV51458.2022.00046",
+    "title": "Contrast to Divide: Self-Supervised Pre-Training for Learning with Noisy Labels",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The success of learning with noisy labels (LNL) methods relies heavily on the success of a warm-up stage where standard supervised training is performed using the full (noisy) training set. In this paper, we identify a \"warm-up obstacle\": the inability of standard warm-up stages to train high quality feature extractors and avert memorization of noisy labels. We propose \"Contrast to Divide\" (C2D), a simple framework that solves this problem by pre-training the feature extractor in a self-supervised fashion. Using self-supervised pre-training boosts the performance of existing LNL approaches by drastically reducing the warm-up stage's susceptibility to noise level, shortening its duration, and improving extracted feature quality. C2D works out of the box with existing methods and demonstrates markedly improved performance, especially in the high noise regime, where we get a boost of more than 27% for CIFAR-100 with 90% noise over the previous state of the art. In real-life noise settings, C2D trained on mini-WebVision outperforms previous works both in WebVision and ImageNet validation sets by 3% top-1 accuracy. We perform an in-depth analysis of the framework, including investigating the performance of different pre-training approaches and estimating the effective upper bound of the LNL performance with semi-supervised learning. Code for reproducing our experiments is available at https://github.com/ContrastToDivide/C2D",
+    "authors": [
+     "Evgenii Zheltonozhskii",
+     "Chaim Baskin",
+     "Avi Mendelson",
+     "Alex M. Bronstein",
+     "Or Litany"
+    ],
+    "url": "http://arxiv.org/abs/2103.13646v2",
+    "arxiv": "2103.13646v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2007.04649v2",
+    "doi": null,
+    "title": "Learning to Reweight with Deep Interactions",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Recently, the concept of teaching has been introduced into machine learning, in which a teacher model is used to guide the training of a student model (which will be used in real tasks) through data selection, loss function design, etc. Learning to reweight, which is a specific kind of teaching that reweights training data using a teacher model, receives much attention due to its simplicity and effectiveness. In existing learning to reweight works, the teacher model only utilizes shallow/surface information such as training iteration number and loss/accuracy of the student model from training/validation sets, but ignores the internal states of the student model, which limits the potential of learning to reweight. In this work, we propose an improved data reweighting algorithm, in which the student model provides its internal states to the teacher model, and the teacher model returns adaptive weights of training samples to enhance the training of the student model. The teacher model is jointly trained with the student model using meta gradients propagated from a validation set. Experiments on image classification with clean/noisy labels and neural machine translation empirically demonstrate that our algorithm makes significant improvement over previous methods.",
+    "authors": [
+     "Yang Fan",
+     "Yingce Xia",
+     "Lijun Wu",
+     "Shufang Xie",
+     "Weiqing Liu",
+     "Jiang Bian",
+     "Tao Qin",
+     "Xiang-Yang Li"
+    ],
+    "url": "http://arxiv.org/abs/2007.04649v2",
+    "arxiv": "2007.04649v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2205.07290v2",
+    "doi": null,
+    "title": "Meta Self-Refinement for Robust Learning with Weak Supervision",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Training deep neural networks (DNNs) under weak supervision has attracted increasing research attention as it can significantly reduce the annotation cost. However, labels from weak supervision can be noisy, and the high capacity of DNNs enables them to easily overfit the label noise, resulting in poor generalization. Recent methods leverage self-training to build noise-resistant models, in which a teacher trained under weak supervision is used to provide highly confident labels for teaching the students. Nevertheless, the teacher derived from such frameworks may have fitted a substantial amount of noise and therefore produce incorrect pseudo-labels with high confidence, leading to severe error propagation. In this work, we propose Meta Self-Refinement (MSR), a noise-resistant learning framework, to effectively combat label noise from weak supervision. Instead of relying on a fixed teacher trained with noisy labels, we encourage the teacher to refine its pseudo-labels. At each training step, MSR performs a meta gradient descent on the current mini-batch to maximize the student performance on a clean validation set. Extensive experimentation on eight NLP benchmarks demonstrates that MSR is robust against label noise in all settings and outperforms state-of-the-art methods by up to 11.4% in accuracy and 9.26% in F1 score.",
+    "authors": [
+     "Dawei Zhu",
+     "Xiaoyu Shen",
+     "Michael A. Hedderich",
+     "Dietrich Klakow"
+    ],
+    "url": "http://arxiv.org/abs/2205.07290v2",
+    "arxiv": "2205.07290v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1810.11586v3",
+    "doi": null,
+    "title": "Attended Temperature Scaling: A Practical Approach for Calibrating Deep Neural Networks",
+    "year": "2018",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Recently, Deep Neural Networks (DNNs) have been achieving impressive results on wide range of tasks. However, they suffer from being well-calibrated. In decision-making applications, such as autonomous driving or medical diagnosing, the confidence of deep networks plays an important role to bring the trust and reliability to the system. To calibrate the deep networks' confidence, many probabilistic and measure-based approaches are proposed. Temperature Scaling (TS) is a state-of-the-art among measure-based calibration methods which has low time and memory complexity as well as effectiveness. In this paper, we study TS and show it does not work properly when the validation set that TS uses for calibration has small size or contains noisy-labeled samples. TS also cannot calibrate highly accurate networks as well as non-highly accurate ones. Accordingly, we propose Attended Temperature Scaling (ATS) which preserves the advantages of TS while improves calibration in aforementioned challenging situations. We provide theoretical justifications for ATS and assess its effectiveness on wide range of deep models and datasets. We also compare the calibration results of TS and ATS on skin lesion detection application as a practical problem where well-calibrated system can play important role in making a decision.",
+    "authors": [
+     "Azadeh Sadat Mozafari",
+     "Hugo Siqueira Gomes",
+     "Wilson Leão",
+     "Steeven Janny",
+     "Christian Gagné"
+    ],
+    "url": "http://arxiv.org/abs/1810.11586v3",
+    "arxiv": "1810.11586v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2608.13783v1",
+    "doi": null,
+    "title": "Doomed to Re-Annotate, Forever: The ImageNet Story",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Top-1 accuracy on ImageNet-1k remains the most commonly reported metric in visual recognition. Quality issues with the dataset have been repeatedly reported, yet the original 2012 noisy labels are still predominantly used. The paper presents a comprehensive effort, which goes well beyond prior correction attempts, towards obtaining accurate and complete ImageNet-1k validation set annotations. The result, ReImageNet, includes multilabel correction, object localization, revised class definitions, and semantic attributes (text-recognition, rendition, reflection, crowd, dominant). The reannotation reveals that approximately 12% of the original ImageNet-1k labels are incorrect, 33.3% of images are multilabel and 3.8% contain no object from an ImageNet-1k class. With the new labels, top-1 accuracy increases by up to 1.2% for supervised models and by 5-6% for MLLMs. We argue that annotation at ImageNet scale cannot realistically be completed in one pass, as errors and definitional issues are discovered only through annotating, and we build our pipeline around repeated refinement and error checking. We observed that human and LLM collaboration with appropriate tooling represents the current quality ceiling for annotation at this scale. ImageNet-1k issues propagate into its derivative test sets, indicating that the problem is structural rather than specific to any single benchmark. All annotations, class definitions, guidelines, and analysis code have been publicly released. Project page: https://vrg.fel.cvut.cz/reimagenet Annotations: https://huggingface.co/datasets/vrg-prague/ReImageNet Code: https://github.com/klarajanouskova/ImageNet",
+    "authors": [
+     "Illia Volkov",
+     "Nikita Kisel",
+     "Tetiana Mishkina",
+     "Klara Janouskova",
+     "Jiri Matas"
+    ],
+    "url": "http://arxiv.org/abs/2608.13783v1",
+    "arxiv": "2608.13783v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2010.05864v1",
+    "doi": "10.1145/3394171.3413952",
+    "title": "Webly Supervised Image Classification with Metadata: Automatic Noisy Label Correction via Visual-Semantic Graph",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Webly supervised learning becomes attractive recently for its efficiency in data expansion without expensive human labeling. However, adopting search queries or hashtags as web labels of images for training brings massive noise that degrades the performance of DNNs. Especially, due to the semantic confusion of query words, the images retrieved by one query may contain tremendous images belonging to other concepts. For example, searching `tiger cat' on Flickr will return a dominating number of tiger images rather than the cat images. These realistic noisy samples usually have clear visual semantic clusters in the visual space that mislead DNNs from learning accurate semantic labels. To correct real-world noisy labels, expensive human annotations seem indispensable. Fortunately, we find that metadata can provide extra knowledge to discover clean web labels in a labor-free fashion, making it feasible to automatically provide correct semantic guidance among the massive label-noisy web data. In this paper, we propose an automatic label corrector VSGraph-LC based on the visual-semantic graph. VSGraph-LC starts from anchor selection referring to the semantic similarity between metadata and correct label concepts, and then propagates correct labels from anchors on a visual graph using graph neural network (GNN). Experiments on realistic webly supervised learning datasets Webvision-1000 and NUS-81-Web show the effectiveness and robustness of VSGraph-LC. Moreover, VSGraph-LC reveals its advantage on the open-set validation set.",
+    "authors": [
+     "Jingkang Yang",
+     "Weirong Chen",
+     "Litong Feng",
+     "Xiaopeng Yan",
+     "Huabin Zheng",
+     "Wayne Zhang"
+    ],
+    "url": "http://arxiv.org/abs/2010.05864v1",
+    "arxiv": "2010.05864v1"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2208.08132v4",
+   "doi": null,
+   "title": "Maximising the Utility of Validation Sets for Imbalanced Noisy-label Meta-learning",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Meta-learning is an effective method to handle imbalanced and noisy-label learning, but it depends on a validation set containing randomly selected, manually labelled and balanced distributed samples. The random selection and manual labelling and balancing of this validation set is not only sub-optimal for meta-learning, but it also scales poorly with the number of classes. Hence, recent meta-learning papers have proposed ad-hoc heuristics to automatically build and label this validation set, but these heuristics are still sub-optimal for meta-learning. In this paper, we analyse the meta-learning algorithm and propose new criteria to characterise the utility of the validation set, based on: 1) the informativeness of the validation set; 2) the class distribution balance of the set; and 3) the correctness of the labels of the set. Furthermore, we propose a new imbalanced noisy-label meta-learning (INOLML) algorithm that automatically builds a validation set by maximising its utility using the criteria above. Our method shows significant improvements over previous meta-learning approaches and sets the new state-of-the-art on several benchmarks.",
+   "authors": [
+    "Dung Anh Hoang",
+    "Cuong Nguyen",
+    "Belagiannis Vasileios",
+    "Thanh-Toan Do",
+    "Gustavo Carneiro"
+   ],
+   "url": "http://arxiv.org/abs/2208.08132v4",
+   "arxiv": "2208.08132v4"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1811.08117v4",
+   "doi": null,
+   "title": "Limited Gradient Descent: Learning With Noisy Labels",
+   "year": "2018",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Label noise may affect the generalization of classifiers, and the effective learning of main patterns from samples with noisy labels is an important challenge. Recent studies have shown that deep neural networks tend to prioritize the learning of simple patterns over the memorization of noise patterns. This suggests a possible method to search for the best generalization that learns the main pattern until the noise begins to be memorized. Traditional approaches often employ a clean validation set to find the best stop timing of learning, i.e., early stopping. However, the generalization performance of such methods relies on the quality of validation sets. Further, in practice, a clean validation set is sometimes difficult to obtain. To solve this problem, we propose a method that can estimate the optimal stopping timing without a clean validation set, called limited gradient descent. We modified the labels of a few samples in a noisy dataset to obtain false labels and to create a reverse pattern. By monitoring the learning progress of the noisy and reverse samples, we can determine the stop timing of learning. In this paper, we also theoretically provide some necessary conditions on learning with noisy labels. Experimental results on CIFAR-10 and CIFAR-100 datasets demonstrate that our approach has a comparable generalization performance to methods relying on a clean validation set. Thus, on the noisy Clothing-1M dataset, our approach surpasses methods that rely on a clean validation set.",
+   "authors": [
+    "Yi Sun",
+    "Yan Tian",
+    "Yiping Xu",
+    "Jianxiang Li"
+   ],
+   "url": "http://arxiv.org/abs/1811.08117v4",
+   "arxiv": "1811.08117v4"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2012.04193v1",
+   "doi": null,
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng-Ann Heng"
+   ],
+   "url": "http://arxiv.org/abs/2012.04193v1",
+   "arxiv": "2012.04193v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2409.06830v1",
+   "doi": null,
+   "title": "Noisy Early Stopping for Noisy Labels",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Training neural network classifiers on datasets contaminated with noisy labels significantly increases the risk of overfitting. Thus, effectively implementing Early Stopping in noisy label environments is crucial. Under ideal circumstances, Early Stopping utilises a validation set uncorrupted by label noise to effectively monitor generalisation during training. However, obtaining a noise-free validation dataset can be costly and challenging to obtain. This study establishes that, in many typical learning environments, a noise-free validation set is not necessary for effective Early Stopping. Instead, near-optimal results can be achieved by monitoring accuracy on a noisy dataset - drawn from the same distribution as the noisy training set. Referred to as `Noisy Early Stopping' (NES), this method simplifies and reduces the cost of implementing Early Stopping. We provide theoretical insights into the conditions under which this method is effective and empirically demonstrate its robust performance across standard benchmarks using common loss functions.",
+   "authors": [
+    "William Toner",
+    "Amos Storkey"
+   ],
+   "url": "http://arxiv.org/abs/2409.06830v1",
+   "arxiv": "2409.06830v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2405.02648v2",
+   "doi": null,
+   "title": "A Conformal Prediction Score that is Robust to Label Noise",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Conformal Prediction (CP) quantifies network uncertainty by building a small prediction set with a pre-defined probability that the correct class is within this set. In this study we tackle the problem of CP calibration based on a validation set with noisy labels. We introduce a conformal score that is robust to label noise. The noise-free conformal score is estimated using the noisy labeled data and the noise level. In the test phase the noise-free score is used to form the prediction set. We applied the proposed algorithm to several standard medical imaging classification datasets. We show that our method outperforms current methods by a large margin, in terms of the average size of the prediction set, while maintaining the required coverage.",
+   "authors": [
+    "Coby Penso",
+    "Jacob Goldberger"
+   ],
+   "url": "http://arxiv.org/abs/2405.02648v2",
+   "arxiv": "2405.02648v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2501.12749v2",
+   "doi": null,
+   "title": "Conformal Prediction of Classifiers with Many Classes based on Noisy Labels",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Conformal Prediction (CP) controls the prediction uncertainty of classification systems by producing a small prediction set, ensuring a predetermined probability that the true class lies within this set. This is commonly done by defining a score, based on the model predictions, and setting a threshold on this score using a validation set. In this study, we address the problem of CP calibration when we only have access to a calibration set with noisy labels. We show how we can estimate the noise-free conformal threshold based on the noisy labeled data. We derive a finite sample coverage guarantee for uniform noise that remains effective even in tasks with a large number of classes. We dub our approach Noise-Aware Conformal Prediction (NACP). We illustrate the performance of the proposed results on several standard image classification datasets with a large number of classes.",
+   "authors": [
+    "Coby Penso",
+    "Jacob Goldberger",
+    "Ethan Fetaya"
+   ],
+   "url": "http://arxiv.org/abs/2501.12749v2",
+   "arxiv": "2501.12749v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2106.04188v2",
+   "doi": null,
+   "title": "Stability and Generalization of Bilevel Programming in Hyperparameter Optimization",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The (gradient-based) bilevel programming framework is widely used in hyperparameter optimization and has achieved excellent performance empirically. Previous theoretical work mainly focuses on its optimization properties, while leaving the analysis on generalization largely open. This paper attempts to address the issue by presenting an expectation bound w.r.t. the validation set based on uniform stability. Our results can explain some mysterious behaviours of the bilevel programming in practice, for instance, overfitting to the validation set. We also present an expectation bound for the classical cross-validation algorithm. Our results suggest that gradient-based algorithms can be better than cross-validation under certain conditions in a theoretical perspective. Furthermore, we prove that regularization terms in both the outer and inner levels can relieve the overfitting problem in gradient-based algorithms. In experiments on feature learning and data reweighting for noisy labels, we corroborate our theoretical findings.",
+   "authors": [
+    "Fan Bao",
+    "Guoqiang Wu",
+    "Chongxuan Li",
+    "Jun Zhu",
+    "Bo Zhang"
+   ],
+   "url": "http://arxiv.org/abs/2106.04188v2",
+   "arxiv": "2106.04188v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2109.12063v1",
+   "doi": null,
+   "title": "Reduced-Lead ECG Classifier Model Trained with DivideMix and Model Ensemble",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Automatic diagnosis of multiple cardiac abnormalities from reduced-lead electrocardiogram (ECG) data is challenging. One of the reasons for this is the difficulty of defining labels from standard 12-lead data. Reduced-lead ECG data usually do not have identical characteristics of cardiac abnormalities because of the noisy label problem. Thus, there is an inconsistency in the annotated labels between the reduced-lead and 12-lead ECG data. To solve this, we propose deep neural network (DNN)-based ECG classifier models that incorporate DivideMix and stochastic weight averaging (SWA). DivideMix was used to refine the noisy label by using two separate models. Besides DivideMix, we used a model ensemble technique, SWA, which also focuses on the noisy label problem, to enhance the effect of the models generated by DivideMix. Our classifiers (ami_kagoshima) received scores of 0.49, 0.47, 0.48, 0.47, and 0.47 (ranked 9th, 10th, 10th, 11th, and 10th, respectively, out of 39 teams) for the 12-lead, 6-lead, 4-lead, 3-lead, and 2-lead versions, respectively, of the hidden test set with the challenge evaluation metric. We obtained the scores of 0.701, 0.686, 0.693, 0.693, and 0.685 on the 10-fold cross validation, and 0.623, 0.593, 0.606, 0.612, and 0.601 on the hidden validation set for each lead combination.",
+   "authors": [
+    "Hiroshi Seki",
+    "Takashi Nakano",
+    "Koshiro Ikeda",
+    "Shinji Hirooka",
+    "Takaaki Kawasaki",
+    "Mitsutomo Yamada",
+    "Shumpei Saito",
+    "Toshitaka Yamakawa"
+   ],
+   "url": "http://arxiv.org/abs/2109.12063v1",
+   "arxiv": "2109.12063v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2502.16104v1",
+   "doi": null,
+   "title": "Set a Thief to Catch a Thief: Combating Label Noise through Noisy Meta Learning",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Learning from noisy labels (LNL) aims to train high-performance deep models using noisy datasets. Meta learning based label correction methods have demonstrated remarkable performance in LNL by designing various meta label rectification tasks. However, extra clean validation set is a prerequisite for these methods to perform label correction, requiring extra labor and greatly limiting their practicality. To tackle this issue, we propose a novel noisy meta label correction framework STCT, which counterintuitively uses noisy data to correct label noise, borrowing the spirit in the saying ``Set a Thief to Catch a Thief''. The core idea of STCT is to leverage noisy data which is i.i.d. with the training data as a validation set to evaluate model performance and perform label correction in a meta learning framework, eliminating the need for extra clean data. By decoupling the complex bi-level optimization in meta learning into representation learning and label correction, STCT is solved through an alternating training strategy between noisy meta correction and semi-supervised representation learning. Extensive experiments on synthetic and real-world datasets demonstrate the outstanding performance of STCT, particularly in high noise rate scenarios. STCT achieves 96.9% label correction and 95.2% classification performance on CIFAR-10 with 80% symmetric noise, significantly surpassing the current state-of-the-art.",
+   "authors": [
+    "Hanxuan Wang",
+    "Na Lu",
+    "Xueying Zhao",
+    "Yuxuan Yan",
+    "Kaipeng Ma",
+    "Kwoh Chee Keong",
+    "Gustavo Carneiro"
+   ],
+   "url": "http://arxiv.org/abs/2502.16104v1",
+   "arxiv": "2502.16104v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2107.14230v2",
+   "doi": null,
+   "title": "Learning with Noisy Labels for Robust Point Cloud Segmentation",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Point cloud segmentation is a fundamental task in 3D. Despite recent progress on point cloud segmentation with the power of deep networks, current deep learning methods based on the clean label assumptions may fail with noisy labels. Yet, object class labels are often mislabeled in real-world point cloud datasets. In this work, we take the lead in solving this issue by proposing a novel Point Noise-Adaptive Learning (PNAL) framework. Compared to existing noise-robust methods on image tasks, our PNAL is noise-rate blind, to cope with the spatially variant noise rate problem specific to point clouds. Specifically, we propose a novel point-wise confidence selection to obtain reliable labels based on the historical predictions of each point. A novel cluster-wise label correction is proposed with a voting strategy to generate the best possible label taking the neighbor point correlations into consideration. We conduct extensive experiments to demonstrate the effectiveness of PNAL on both synthetic and real-world noisy datasets. In particular, even with $60\\%$ symmetric noisy labels, our proposed method produces much better results than its baseline counterpart without PNAL and is comparable to the ideal upper bound trained on a completely clean dataset. Moreover, we fully re-labeled the validation set of a popular but noisy real-world scene dataset ScanNetV2 to make it clean, for rigorous experiment and future research. Our code and data are available at \\url{https://shuquanye.com/PNAL_website/}.",
+   "authors": [
+    "Shuquan Ye",
+    "Dongdong Chen",
+    "Songfang Han",
+    "Jing Liao"
+   ],
+   "url": "http://arxiv.org/abs/2107.14230v2",
+   "arxiv": "2107.14230v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2012.13435v2",
+   "doi": "10.1109/CSCI51800.2020.00084",
+   "title": "Identifying Training Stop Point with Noisy Labeled Data",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Training deep neural networks (DNNs) with noisy labels is a challenging problem due to over-parameterization. DNNs tend to essentially fit on clean samples at a higher rate in the initial stages, and later fit on the noisy samples at a relatively lower rate. Thus, with a noisy dataset, the test accuracy increases initially and drops in the later stages. To find an early stopping point at the maximum obtainable test accuracy (MOTA), recent studies assume either that i) a clean validation set is available or ii) the noise ratio is known, or, both. However, often a clean validation set is unavailable, and the noise estimation can be inaccurate. To overcome these issues, we provide a novel training solution, free of these conditions. We analyze the rate of change of the training accuracy for different noise ratios under different conditions to identify a training stop region. We further develop a heuristic algorithm based on a small-learning assumption to find a training stop point (TSP) at or close to MOTA. To the best of our knowledge, our method is the first to rely solely on the \\textit{training behavior}, while utilizing the entire training set, to automatically find a TSP. We validated the robustness of our algorithm (AutoTSP) through several experiments on CIFAR-10, CIFAR-100, and a real-world noisy dataset for different noise ratios, noise types, and architectures.",
+   "authors": [
+    "Sree Ram Kamabattula",
+    "Venkat Devarajan",
+    "Babak Namazi",
+    "Ganesh Sankaranarayanan"
+   ],
+   "url": "http://arxiv.org/abs/2012.13435v2",
+   "arxiv": "2012.13435v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2208.09529v1",
+   "doi": null,
+   "title": "Intersection of Parallels as an Early Stopping Criterion",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "A common way to avoid overfitting in supervised learning is early stopping, where a held-out set is used for iterative evaluation during training to find a sweet spot in the number of training steps that gives maximum generalization. However, such a method requires a disjoint validation set, thus part of the labeled data from the training set is usually left out for this purpose, which is not ideal when training data is scarce. Furthermore, when the training labels are noisy, the performance of the model over a validation set may not be an accurate proxy for generalization. In this paper, we propose a method to spot an early stopping point in the training iterations without the need for a validation set. We first show that in the overparameterized regime the randomly initialized weights of a linear model converge to the same direction during training. Using this result, we propose to train two parallel instances of a linear model, initialized with different random seeds, and use their intersection as a signal to detect overfitting. In order to detect intersection, we use the cosine distance between the weights of the parallel models during training iterations. Noticing that the final layer of a NN is a linear map of pre-last layer activations to output logits, we build on our criterion for linear models and propose an extension to multi-layer networks, using the new notion of counterfactual weights. We conduct experiments on two areas that early stopping has noticeable impact on preventing overfitting of a NN: (i) learning from noisy labels; and (ii) learning to rank in IR. Our experiments on four widely used datasets confirm the effectiveness of our method for generalization. For a wide range of learning rates, our method, called Cosine-Distance Criterion (CDC), leads to better generalization on average than all the methods that we compare against in almost all of the tested cases.",
+   "authors": [
+    "Ali Vardasbi",
+    "Maarten de Rijke",
+    "Mostafa Dehghani"
+   ],
+   "url": "http://arxiv.org/abs/2208.09529v1",
+   "arxiv": "2208.09529v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2206.05558v1",
+   "doi": "10.1145/3534678.3539328",
+   "title": "Communication-Efficient Robust Federated Learning with Noisy Labels",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Federated learning (FL) is a promising privacy-preserving machine learning paradigm over distributed located data. In FL, the data is kept locally by each user. This protects the user privacy, but also makes the server difficult to verify data quality, especially if the data are correctly labeled. Training with corrupted labels is harmful to the federated learning task; however, little attention has been paid to FL in the case of label noise. In this paper, we focus on this problem and propose a learning-based reweighting approach to mitigate the effect of noisy labels in FL. More precisely, we tuned a weight for each training sample such that the learned model has optimal generalization performance over a validation set. More formally, the process can be formulated as a Federated Bilevel Optimization problem. Bilevel optimization problem is a type of optimization problem with two levels of entangled problems. The non-distributed bilevel problems have witnessed notable progress recently with new efficient algorithms. However, solving bilevel optimization problems under the Federated Learning setting is under-investigated. We identify that the high communication cost in hypergradient evaluation is the major bottleneck. So we propose \\textit{Comm-FedBiO} to solve the general Federated Bilevel Optimization problems; more specifically, we propose two communication-efficient subroutines to estimate the hypergradient. Convergence analysis of the proposed algorithms is also provided. Finally, we apply the proposed algorithms to solve the noisy label problem. Our approach has shown superior performance on several real-world datasets compared to various baselines.",
+   "authors": [
+    "Junyi Li",
+    "Jian Pei",
+    "Heng Huang"
+   ],
+   "url": "http://arxiv.org/abs/2206.05558v1",
+   "arxiv": "2206.05558v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2103.13646v2",
+   "doi": "10.1109/WACV51458.2022.00046",
+   "title": "Contrast to Divide: Self-Supervised Pre-Training for Learning with Noisy Labels",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The success of learning with noisy labels (LNL) methods relies heavily on the success of a warm-up stage where standard supervised training is performed using the full (noisy) training set. In this paper, we identify a \"warm-up obstacle\": the inability of standard warm-up stages to train high quality feature extractors and avert memorization of noisy labels. We propose \"Contrast to Divide\" (C2D), a simple framework that solves this problem by pre-training the feature extractor in a self-supervised fashion. Using self-supervised pre-training boosts the performance of existing LNL approaches by drastically reducing the warm-up stage's susceptibility to noise level, shortening its duration, and improving extracted feature quality. C2D works out of the box with existing methods and demonstrates markedly improved performance, especially in the high noise regime, where we get a boost of more than 27% for CIFAR-100 with 90% noise over the previous state of the art. In real-life noise settings, C2D trained on mini-WebVision outperforms previous works both in WebVision and ImageNet validation sets by 3% top-1 accuracy. We perform an in-depth analysis of the framework, including investigating the performance of different pre-training approaches and estimating the effective upper bound of the LNL performance with semi-supervised learning. Code for reproducing our experiments is available at https://github.com/ContrastToDivide/C2D",
+   "authors": [
+    "Evgenii Zheltonozhskii",
+    "Chaim Baskin",
+    "Avi Mendelson",
+    "Alex M. Bronstein",
+    "Or Litany"
+   ],
+   "url": "http://arxiv.org/abs/2103.13646v2",
+   "arxiv": "2103.13646v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2007.04649v2",
+   "doi": null,
+   "title": "Learning to Reweight with Deep Interactions",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Recently, the concept of teaching has been introduced into machine learning, in which a teacher model is used to guide the training of a student model (which will be used in real tasks) through data selection, loss function design, etc. Learning to reweight, which is a specific kind of teaching that reweights training data using a teacher model, receives much attention due to its simplicity and effectiveness. In existing learning to reweight works, the teacher model only utilizes shallow/surface information such as training iteration number and loss/accuracy of the student model from training/validation sets, but ignores the internal states of the student model, which limits the potential of learning to reweight. In this work, we propose an improved data reweighting algorithm, in which the student model provides its internal states to the teacher model, and the teacher model returns adaptive weights of training samples to enhance the training of the student model. The teacher model is jointly trained with the student model using meta gradients propagated from a validation set. Experiments on image classification with clean/noisy labels and neural machine translation empirically demonstrate that our algorithm makes significant improvement over previous methods.",
+   "authors": [
+    "Yang Fan",
+    "Yingce Xia",
+    "Lijun Wu",
+    "Shufang Xie",
+    "Weiqing Liu",
+    "Jiang Bian",
+    "Tao Qin",
+    "Xiang-Yang Li"
+   ],
+   "url": "http://arxiv.org/abs/2007.04649v2",
+   "arxiv": "2007.04649v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2205.07290v2",
+   "doi": null,
+   "title": "Meta Self-Refinement for Robust Learning with Weak Supervision",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Training deep neural networks (DNNs) under weak supervision has attracted increasing research attention as it can significantly reduce the annotation cost. However, labels from weak supervision can be noisy, and the high capacity of DNNs enables them to easily overfit the label noise, resulting in poor generalization. Recent methods leverage self-training to build noise-resistant models, in which a teacher trained under weak supervision is used to provide highly confident labels for teaching the students. Nevertheless, the teacher derived from such frameworks may have fitted a substantial amount of noise and therefore produce incorrect pseudo-labels with high confidence, leading to severe error propagation. In this work, we propose Meta Self-Refinement (MSR), a noise-resistant learning framework, to effectively combat label noise from weak supervision. Instead of relying on a fixed teacher trained with noisy labels, we encourage the teacher to refine its pseudo-labels. At each training step, MSR performs a meta gradient descent on the current mini-batch to maximize the student performance on a clean validation set. Extensive experimentation on eight NLP benchmarks demonstrates that MSR is robust against label noise in all settings and outperforms state-of-the-art methods by up to 11.4% in accuracy and 9.26% in F1 score.",
+   "authors": [
+    "Dawei Zhu",
+    "Xiaoyu Shen",
+    "Michael A. Hedderich",
+    "Dietrich Klakow"
+   ],
+   "url": "http://arxiv.org/abs/2205.07290v2",
+   "arxiv": "2205.07290v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1810.11586v3",
+   "doi": null,
+   "title": "Attended Temperature Scaling: A Practical Approach for Calibrating Deep Neural Networks",
+   "year": "2018",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Recently, Deep Neural Networks (DNNs) have been achieving impressive results on wide range of tasks. However, they suffer from being well-calibrated. In decision-making applications, such as autonomous driving or medical diagnosing, the confidence of deep networks plays an important role to bring the trust and reliability to the system. To calibrate the deep networks' confidence, many probabilistic and measure-based approaches are proposed. Temperature Scaling (TS) is a state-of-the-art among measure-based calibration methods which has low time and memory complexity as well as effectiveness. In this paper, we study TS and show it does not work properly when the validation set that TS uses for calibration has small size or contains noisy-labeled samples. TS also cannot calibrate highly accurate networks as well as non-highly accurate ones. Accordingly, we propose Attended Temperature Scaling (ATS) which preserves the advantages of TS while improves calibration in aforementioned challenging situations. We provide theoretical justifications for ATS and assess its effectiveness on wide range of deep models and datasets. We also compare the calibration results of TS and ATS on skin lesion detection application as a practical problem where well-calibrated system can play important role in making a decision.",
+   "authors": [
+    "Azadeh Sadat Mozafari",
+    "Hugo Siqueira Gomes",
+    "Wilson Leão",
+    "Steeven Janny",
+    "Christian Gagné"
+   ],
+   "url": "http://arxiv.org/abs/1810.11586v3",
+   "arxiv": "1810.11586v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2608.13783v1",
+   "doi": null,
+   "title": "Doomed to Re-Annotate, Forever: The ImageNet Story",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Top-1 accuracy on ImageNet-1k remains the most commonly reported metric in visual recognition. Quality issues with the dataset have been repeatedly reported, yet the original 2012 noisy labels are still predominantly used. The paper presents a comprehensive effort, which goes well beyond prior correction attempts, towards obtaining accurate and complete ImageNet-1k validation set annotations. The result, ReImageNet, includes multilabel correction, object localization, revised class definitions, and semantic attributes (text-recognition, rendition, reflection, crowd, dominant). The reannotation reveals that approximately 12% of the original ImageNet-1k labels are incorrect, 33.3% of images are multilabel and 3.8% contain no object from an ImageNet-1k class. With the new labels, top-1 accuracy increases by up to 1.2% for supervised models and by 5-6% for MLLMs. We argue that annotation at ImageNet scale cannot realistically be completed in one pass, as errors and definitional issues are discovered only through annotating, and we build our pipeline around repeated refinement and error checking. We observed that human and LLM collaboration with appropriate tooling represents the current quality ceiling for annotation at this scale. ImageNet-1k issues propagate into its derivative test sets, indicating that the problem is structural rather than specific to any single benchmark. All annotations, class definitions, guidelines, and analysis code have been publicly released. Project page: https://vrg.fel.cvut.cz/reimagenet Annotations: https://huggingface.co/datasets/vrg-prague/ReImageNet Code: https://github.com/klarajanouskova/ImageNet",
+   "authors": [
+    "Illia Volkov",
+    "Nikita Kisel",
+    "Tetiana Mishkina",
+    "Klara Janouskova",
+    "Jiri Matas"
+   ],
+   "url": "http://arxiv.org/abs/2608.13783v1",
+   "arxiv": "2608.13783v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2010.05864v1",
+   "doi": "10.1145/3394171.3413952",
+   "title": "Webly Supervised Image Classification with Metadata: Automatic Noisy Label Correction via Visual-Semantic Graph",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Webly supervised learning becomes attractive recently for its efficiency in data expansion without expensive human labeling. However, adopting search queries or hashtags as web labels of images for training brings massive noise that degrades the performance of DNNs. Especially, due to the semantic confusion of query words, the images retrieved by one query may contain tremendous images belonging to other concepts. For example, searching `tiger cat' on Flickr will return a dominating number of tiger images rather than the cat images. These realistic noisy samples usually have clear visual semantic clusters in the visual space that mislead DNNs from learning accurate semantic labels. To correct real-world noisy labels, expensive human annotations seem indispensable. Fortunately, we find that metadata can provide extra knowledge to discover clean web labels in a labor-free fashion, making it feasible to automatically provide correct semantic guidance among the massive label-noisy web data. In this paper, we propose an automatic label corrector VSGraph-LC based on the visual-semantic graph. VSGraph-LC starts from anchor selection referring to the semantic similarity between metadata and correct label concepts, and then propagates correct labels from anchors on a visual graph using graph neural network (GNN). Experiments on realistic webly supervised learning datasets Webvision-1000 and NUS-81-Web show the effectiveness and robustness of VSGraph-LC. Moreover, VSGraph-LC reveals its advantage on the open-set validation set.",
+   "authors": [
+    "Jingkang Yang",
+    "Weirong Chen",
+    "Litong Feng",
+    "Xiaopeng Yan",
+    "Huabin Zheng",
+    "Wayne Zhang"
+   ],
+   "url": "http://arxiv.org/abs/2010.05864v1",
+   "arxiv": "2010.05864v1"
+  }
+ ]
+}

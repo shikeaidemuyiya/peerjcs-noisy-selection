@@ -1,0 +1,821 @@
+{
+ "query": "\"noisy validation\"",
+ "meta": {
+  "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22noisy+validation%22&per-page=100&mailto=peerjcs.audit%40example.org&sort=cited_by_count%3Adesc",
+  "count": 24,
+  "items": [
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2131230954",
+    "doi": "https://doi.org/10.1186/1752-0509-6-120",
+    "title": "Likelihood based observability analysis and confidence intervals for predictions of dynamic models",
+    "year": 2012,
+    "venue": "BMC Systems Biology",
+    "cited_by": 181,
+    "abstract": "BACKGROUND: Predicting a system's behavior based on a mathematical model is a primary task in Systems Biology. If the model parameters are estimated from experimental data, the parameter uncertainty has to be translated into confidence intervals for model predictions. For dynamic models of biochemical networks, the nonlinearity in combination with the large number of parameters hampers the calculation of prediction confidence intervals and renders classical approaches as hardly feasible. RESULTS: In this article reliable confidence intervals are calculated based on the prediction profile likelihood. Such prediction confidence intervals of the dynamic states can be utilized for a data-based observability analysis. The method is also applicable if there are non-identifiable parameters yielding to some insufficiently specified model predictions that can be interpreted as non-observability. Moreover, a validation profile likelihood is introduced that should be applied when noisy validation experiments are to be interpreted. CONCLUSIONS: The presented methodology allows the propagation of uncertainty from experimental to model predictions. Although presented in the context of ordinary differential equations, the concept is general and also applicable to other types of models. Matlab code which can be used as a template to implement the method is provided at http://www.fdmold.uni-freiburg.de/∼ckreutz/PPL.",
+    "authors": [
+     "Clemens Kreutz",
+     "Andreas Raue",
+     "Jens Timmer"
+    ],
+    "url": "https://doi.org/10.1186/1752-0509-6-120"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3173733742",
+    "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 48,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng‐Ann Heng"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7164892613",
+    "doi": "https://doi.org/10.1016/j.ress.2026.113029",
+    "title": "Pipeline Posterior Scoring Module for out-of-distribution detection via attachable uncertainty quantification",
+    "year": 2026,
+    "venue": "Reliability Engineering & System Safety",
+    "cited_by": 28,
+    "abstract": "Intelligent monitoring models effectively support pipeline structural health monitoring, yet closed-world training causes overconfident predictions on untrained samples, threatening structural safety and necessitating out-of-distribution detection. Existing uncertainty quantification methods require retraining or intervention in frozen production systems, limiting practical applicability. This paper proposes the Pipeline Posterior Scoring Module (PPSM), an attachable component designed specifically for deep neural network-based leak detection models, endowing them with out-of-distribution risk identification capability without modifying their parameters. PPSM fuses multi-level features spanning signal textures to fault semantics via self-attention, outputs Dirichlet parameters for Bayesian uncertainty quantification, and realigns the training objective from accuracy maximization toward risk perception under frozen-parameter deployment constraints, combined with a noisy validation strategy to select model configurations most sensitive to out-of-distribution samples. Experiments on ResNet101, VGG19, and MobileNetV2 across real out-of-distribution and synthetic fault scenarios showed that PPSM achieves AUROC exceeding 0.88 with missed alarm rates below 0.15 in the vast majority of configurations, consistently outperforming all comparison methods. With 263K parameters and 5ms inference time, PPSM provides an efficient architecture-agnostic solution for reliability enhancement in resource-constrained industrial pipeline systems.",
+    "authors": [
+     "Yu-Chen Lu",
+     "Yuxuan Zhang",
+     "Y Zhang",
+     "Dun Li",
+     "Sebastian Bader"
+    ],
+    "url": "https://doi.org/10.1016/j.ress.2026.113029"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4381233031",
+    "doi": "https://doi.org/10.1109/tcsvt.2023.3286546",
+    "title": "LCNME: Label Correction Using Network Prediction Based on Memorization Effects for Cross-Modal Retrieval With Noisy Labels",
+    "year": 2023,
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "cited_by": 23,
+    "abstract": "Cross-modal retrieval with noisy labels has attracted much attention. This state-of-the-art method trains a network to increase weights for clean labels in the loss. However, we have found that the network is eventually overfitted to the remaining noisy labels as training progresses. Motivated by this finding, this paper proposes a method called Label Correction using Network prediction based on Memorization Effects (LCNME) to correct noisy labels. This is unlike the state-of-the-art method, which leaves noisy labels on training. We assume that noisy labels are irrelevant to data features and realize label correction using predicted labels (obtained by network prediction) instead of given labels. However, because of memorization effects (the property whereby the network first learns clean labeled data then learns noisy labeled data), predicted labels are contaminated by noisy labels from the certain epoch called the change epoch. Although the change epoch is unknown in advance, we find that it can be identified by observing the loss of the noisy validation set. Using the change epoch, predicted labels can be generated without being affected by noisy labels. Extensive experiments show that LCNME accurately corrects noisy labels and achieves better cross-modal retrieval than existing methods.",
+    "authors": [
+     "Daiki Okamura",
+     "Ryosuke Harakawa",
+     "Masahiro Iwahashi"
+    ],
+    "url": "https://doi.org/10.1109/tcsvt.2023.3286546"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4385836342",
+    "doi": "https://doi.org/10.1186/s12911-023-02257-6",
+    "title": "Building a trustworthy AI differential diagnosis application for Crohn’s disease and intestinal tuberculosis",
+    "year": 2023,
+    "venue": "BMC Medical Informatics and Decision Making",
+    "cited_by": 22,
+    "abstract": "BACKGROUND: Differentiating between Crohn's disease (CD) and intestinal tuberculosis (ITB) with endoscopy is challenging. We aim to perform more accurate endoscopic diagnosis between CD and ITB by building a trustworthy AI differential diagnosis application. METHODS: A total of 1271 electronic health record (EHR) patients who had undergone colonoscopies at Peking Union Medical College Hospital (PUMCH) and were clinically diagnosed with CD (n = 875) or ITB (n = 396) were used in this study. We build a workflow to make diagnoses with EHRs and mine differential diagnosis features; this involves finetuning the pretrained language models, distilling them into a light and efficient TextCNN model, interpreting the neural network and selecting differential attribution features, and then adopting manual feature checking and carrying out debias training. RESULTS: The accuracy of debiased TextCNN on differential diagnosis between CD and ITB is 0.83 (CR F1: 0.87, ITB F1: 0.77), which is the best among the baselines. On the noisy validation set, its accuracy was 0.70 (CR F1: 0.87, ITB: 0.69), which was significantly higher than that of models without debias. We also find that the debiased model more easily mines the diagnostically significant features. The debiased TextCNN unearthed 39 diagnostic features in the form of phrases, 17 of which were key diagnostic features recognized by the guidelines. CONCLUSION: We build a trustworthy AI differential diagnosis application for differentiating between CD and ITB focusing on accuracy, interpretability and robustness. The classifiers perform well, and the features which had statistical significance were in agreement with clinical guidelines.",
+    "authors": [
+     "Keming Lu",
+     "Yuanren Tong",
+     "Si Yu",
+     "Yucong Lin",
+     "Yingyun Yang",
+     "Hui Xu",
+     "Yue Li",
+     "Sheng Yu"
+    ],
+    "url": "https://doi.org/10.1186/s12911-023-02257-6"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3006052202",
+    "doi": "https://doi.org/10.3389/fdata.2020.00002",
+    "title": "On Robustness of Neural Architecture Search Under Label Noise",
+    "year": 2020,
+    "venue": "Frontiers in Big Data",
+    "cited_by": 14,
+    "abstract": "Neural architecture search (NAS), which aims at automatically seeking proper neural architectures given a specific task, has attracted extensive attention recently in supervised learning applications. In most real-world situations, the class labels provided in the training data would be noisy due to many reasons, such as subjective judgments, inadequate information, and random human errors. Existing work has demonstrated the adverse effects of label noise on the learning of weights of neural networks. These effects could become more critical in NAS since the architectures are not only trained with noisy labels but are also compared based on their performances on noisy validation sets. In this paper, we systematically explore the robustness of NAS under label noise. We show that label noise in the training and/or validation data can lead to various degrees of performance variations. Through empirical experiments, using robust loss functions can mitigate the performance degradation under symmetric label noise as well as under a simple model of class conditional label noise. We also provide a theoretical justification for this. Both empirical and theoretical results provide a strong argument in favor of employing the robust loss function in NAS under high-level noise.",
+    "authors": [
+     "Yiwei Chen",
+     "Qingquan Song",
+     "Xi Liu",
+     "P. Seshadri Sastry",
+     "Xia Hu"
+    ],
+    "url": "https://doi.org/10.3389/fdata.2020.00002"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7214961830",
+    "doi": "https://doi.org/10.48550/arxiv.2609.36043",
+    "title": "SAGE: A Statistical Acceptance Gate for Self-Evolving Agents",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 11,
+    "abstract": "Large Language Model (LLM)-based agents increasingly self-evolve by editing a persistent skill document that encodes their workflow, tool-use rules, and decision logic. This loop has two steps, an optimizer that proposes a candidate edit and a gate that accepts or rejects it. Prior work has concentrated on the optimizer, while the gate still follows a naive rule that keeps any edit which improves an aggregate validation score. We show that this rule fails in two ways. First, it admits permanent regressions, since an edit can raise the average while breaking items the skill already solves. Second, it is vulnerable to the Optimizer's Curse, since the best observed score on a finite and noisy validation set is upward biased. To solve the above two limitations, we propose a statistical acceptance gate for self-evolving agents (SAGE). Compared with previous work, SAGE has two contributions. First, SAGE proposes a per-item paired comparison that evaluates the current skill and the edited skill on identical validation items, which exposes regressions that an aggregate score hides and penalizes them asymmetrically. Second, SAGE also employs a one-sided paired test that commits an edit only when its wins are statistically reliable against its losses, and it abstains otherwise. SAGE is a conservative refinement of the standard gate that recovers the baseline exactly at a boundary setting. It commits only a subset of the baseline's edits, filtering out those whose gains are unreliable or purchased by breaking already-solved items. Across five benchmarks and four backbone LLMs under an equal-budget protocol, SAGE lowers the regression rate in 19 of 20 settings and matches the baseline in the remaining one, for example from 36.5% to 0% on LiveMath and from 42.8% to 0% on OfficeQA with DeepSeek-V4. SAGE also attains the highest final score in all 20 settings, raising LiveMath from 34.15 to 48.78.",
+    "authors": [
+     "Yihao Wang",
+     "Linhan Xia",
+     "Rui Liu",
+     "Zhaofeng Zhang",
+     "Hongyu Wu",
+     "Yang Yang",
+     "Jinglu He",
+     "Yu Guo"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2609.36043"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4406260910",
+    "doi": "https://doi.org/10.1109/bibm62325.2024.10822818",
+    "title": "Reinforcement Learning for Enhancing Classifier Performance",
+    "year": 2024,
+    "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+    "cited_by": 2,
+    "abstract": "Classifier performance enhancement remains a key research area in machine learning, particularly given the scarcity and high cost of labeled data. This study addresses the challenge of improving classifier performance using a novel reinforcement learning (RL) approach. Specifically, our proposed method uses RL to enhance classifier performance by representing the state as a data sample, the action as the standard deviation of Gaussian noise added to the data sample, and the reward as a composite of three components: 1) validation set, 2) noisy validation set, and 3) adversarial validation set. Through six commonly used convolution neural networks (CNNs), our Rl-based approach demonstrates higher performance metrics using breast cancer, COVID-19, and eye disease datasets. In particular, compared to these CNNs, the test accuracy for these classifications improved by 10%∼20% using RL. The implementation code is available at https://github.com/AIPMLab/Graduation-2024/tree/main/oujinajie.",
+    "authors": [
+     "Ahmad Chaddad",
+     "Yuchen Jiang",
+     "Junchao Ou"
+    ],
+    "url": "https://doi.org/10.1109/bibm62325.2024.10822818"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4401751433",
+    "doi": "https://doi.org/10.1109/isbi56570.2024.10635160",
+    "title": "A Joint Training and Confidence Calibration Procedure That is Robust to Label Noise",
+    "year": 2024,
+    "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+    "cited_by": 1,
+    "abstract": "Manually annotated medical imaging data tend to have unreliable labels due to the complexity of the medical data and the considerable variability across experts. Noisy data can pose a significant challenge when it comes to learning the model’s parameters and calibrating its predictive confidence. This study presents a joint training and confidence calibration procedure that is robust to label noise. The method is based on estimating the noise level as part of a noise-robust training procedure. The estimated noise level is then used to modify the computed network accuracy on the noisy validation set which is required by the calibration procedure. We demonstrate that, despite the unreliable labels, we can still achieve calibration results similar to those obtained by a procedure using data with noise-free labels.",
+    "authors": [
+     "Coby Penso",
+     "Jacob Goldberger"
+    ],
+    "url": "https://doi.org/10.1109/isbi56570.2024.10635160"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7225647937",
+    "doi": "https://doi.org/10.3390/ai7110465",
+    "title": "A Guarded Trainable Exponent Operator: Structure-Matched Extrapolation, Loss Targets, and Numerical Boundaries",
+    "year": 2026,
+    "venue": "AI",
+    "cited_by": 0,
+    "abstract": "Positive power products have established roots in product-unit networks, neural arithmetic modules, and log-linear regression, where log transformation yields a quadratic objective with a unique ordinary least squares (OLS) solution and a compact, interpretable elasticity. Reliable use remains limited by three gaps: how exponent constraints interact with target structure to affect out-of-distribution prediction, how loss targets change the estimand and the interpretation of magnitude-weighted WAPE versus mean absolute relative error, and how numerical guards—input floor ε and cap L—and precision alter bias and finiteness without guaranteeing correctness. We conduct a reproducible audit of a guarded operator, ŷ = exp(clip(Σ q_j log max(x_j, ε) + b, ±L)), against analytic log-OLS using identical observations: 10,368 primary fits across four power families and 24 seeds; 2520 matched-budget fits with noisy-validation checkpointing including a finite Müntz–Szász network and raw/log-input multilayer perceptrons; and 2016 guard and mixture diagnostics with factorial ε, L, and precision paths. Independent exponents improve OOD prediction when the shared constraint is violated (WAPE ~0.09 versus ~0.79–0.96 for shared), whereas the correctly matched shared constraint reduces WAPE from 0.0920 to 0.0605, demonstrating constraint matching rather than universal superiority. Analytic log-OLS attains WAPE 0.0666 versus 0.3443 for same-family Adam, revealing optimization effects. Flooring informative near-zero inputs induces severe bias (WAPE 0.044 at ε = 1 × 10−12 versus 9.71 at 1 × 10−8) despite finite outputs, and a 0.1 anchor-weight non-power mixture exceeds an illustrative 0.10 tolerance. Results support guarded single-product use in which a positive power relation is scientifically plausible and range/precision are validated while delineating boundaries where multi-term bases are preferable.",
+    "authors": [
+     "Jen-Hsiang Chang",
+     "Der‐Shan Sun",
+     "Hsin‐Hou Chang"
+    ],
+    "url": "https://doi.org/10.3390/ai7110465"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7225339543",
+    "doi": "https://doi.org/10.17605/osf.io/wz4k2",
+    "title": "Testing Autoresearch in Earth Science: Potential Benefits, Failure Modes, and Required Safeguards in Tropical Cyclone Rapid Intensification",
+    "year": 2026,
+    "venue": "Open Science Framework",
+    "cited_by": 0,
+    "abstract": "This study evaluates autoresearch, a loop in which an AI coding agent repeatedly revises a model and a fixed evaluator scores each revision, applied to tropical cyclone rapid intensification (RI). In each iteration, a sandboxed Claude Code session edits one candidate-model file; a non-AI evaluator fits it on 1982-2015, scores it by mean Brier score on 2016-2020, and returns only a score released under the Ladder rule (Blum & Hardt 2015). The study asks whether the agent's validation improvement persists when the selected model is scored once on a locked test partition (2021-2023), unused for fitting, selection, or feedback, and on 2026 cyclones that formed after the agent model's training-data cutoff. It is framed as a test of regressional Goodharting, where selection on a noisy validation score inflates the apparent gain (Manheim & Garrabrant 2018). The aim is to evaluate the automated model-selection process, not to produce a new operational forecast.",
+    "authors": [
+     "A. Britton"
+    ],
+    "url": "https://doi.org/10.17605/osf.io/wz4k2"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7223406898",
+    "doi": "https://doi.org/10.1007/s10791-026-10777-8",
+    "title": "Multi-strategy enhanced dung beetle optimizer for reliable hyperparameter search in multimodal emotion recognition",
+    "year": 2026,
+    "venue": "Discover Computing",
+    "cited_by": 0,
+    "abstract": "Hyperparameter selection in multimodal emotion recognition is challenging because heterogeneous and incomplete modalities can produce noisy validation responses, while configurations selected primarily for peak predictive performance may exhibit poor probability calibration, limited robustness, or unnecessary computational cost. Reliable model selection therefore requires jointly considering discrimination, probability quality, robustness to modality loss, and search efficiency under a limited evaluation budget. To address this problem, this study proposes a multi-strategy enhanced dung beetle optimizer (MSA-DBO) that combines opposition-based initialization, diversity- and remaining-budget-dependent behavioral-role allocation, stagnation-triggered bounded chaotic escape, feasibility repair, and an uncertainty-aware validation objective. The method was evaluated against six hyperparameter-search baselines across four controlled MELD-derived feature domains. MSA-DBO achieved the highest mean weighted F1 of 79.85%, exceeding standard DBO by 4.63% points while showing lower between-run variability. It also obtained the lowest Brier score of 0.146 and negative log-likelihood of 0.425, although Gaussian-process Bayesian optimization achieved a marginally lower expected calibration error. Confidence-based deferral increased selective weighted F1 to 85.31% while retaining 84.8% of predictions. Under controlled modality masking, MSA-DBO achieved the highest weighted F1 under each single-modality omission, whereas BOHB performed slightly better when two modalities were simultaneously unavailable and retained an advantage in search efficiency. Overall, the results indicate that MSA-DBO provides a reliability-oriented hyperparameter-search strategy under the present controlled MELD-derived feature-level conditions.",
+    "authors": [
+     "Yajin Rui"
+    ],
+    "url": "https://doi.org/10.1007/s10791-026-10777-8"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7223300043",
+    "doi": "https://doi.org/10.55529/jaimlnn.62.84.97",
+    "title": "Learning before memorising: How far does early stopping protect multilayer perceptrons from label noise?",
+    "year": 2026,
+    "venue": "Journal of Artificial Intelligence Machine Learning and Neural Network",
+    "cited_by": 0,
+    "abstract": "Supervised neural networks are trained on labels that are frequently wrong, and over-parameterised models are able to fit such errors exactly. This study quantifies, on a controlled benchmark, how much of the resulting damage is prevented by early stopping when the stopping signal itself comes from a validation split carrying the same label noise. Using the UCI handwritten digits dataset, training labels were corrupted with symmetric noise (0–60%) and with structured pair-flip noise (10–40%), and a multilayer perceptron (MLP) trained without regularisation, with strong weight decay (MLP-L2) or with early stopping (MLP-ES) was compared with logistic regression, a support vector machine, a random forest and k-nearest-neighbour classifiers over five random splits. Per-epoch tracking showed a clear learning-before-memorising phase under symmetric noise: with 40% corrupted labels, the MLP fitted 95% of the correctly labelled training examples by epoch 14 while reproducing only 2.2% of the corrupted ones, whereas memorisation of the latter exceeded 50% only after about 89 epochs. Consequently, clean test accuracy fell from a peak of 0.928 to 0.646 when training continued, while early stopping on noisy validation data retained 0.911. Across symmetric noise levels, MLP-ES improved on the unregularised MLP by 0.239 in accuracy on average (30 of 30 paired comparisons, Holm-adjusted p < 0.001) and reached 0.873 at 60% noise. Under pair-flip noise, however, the learning and memorising phases overlapped, the benefit shrank to 0.084, and MLP-ES was no better than weight decay. A random forest reproduced every corrupted label yet remained accurate, showing that memorisation alone does not determine harm. Early stopping is therefore an effective and nearly free defence against random label noise, but not a substitute for noise-aware methods when errors are systematic.",
+    "authors": [
+     "Muntaser Mansur Syed",
+     "Hidayath Ali Baig Mohammed"
+    ],
+    "url": "https://doi.org/10.55529/jaimlnn.62.84.97"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7221518590",
+    "doi": "https://doi.org/10.5281/zenodo.23318052",
+    "title": "Code and data for: Linear-regime geometry explains label-noise resilience and easy unlearning in amplitude-encoded quantum neural networks",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "cited_by": 0,
+    "abstract": "Code and per-run records for the paper. Version 2 adds the experiments of the Physica Scripta revision (24,148 runs: learning-rate tuning, robust baselines, noisy-validation early stopping, multi-class, gate and shot noise, encodings, depth, system size and training-set size). See README.md inside zenodo_revision_v2.zip.",
+    "authors": [
+     "Atul Tripathi",
+     "Akhtar Rasool",
+     "Nilay Khare"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.23318052"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7216468647",
+    "doi": "https://doi.org/10.48550/arxiv.2610.00873",
+    "title": "Rethinking Data Augmentation under Covariate Shift: Invariant-Guided Diffusion and Prototype Reweighting",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "In many industrial applications, 1) tabular data is scarce and imbalanced and thus requires synthetic expansion; 2) input distributions drift between training and deployment (covariate shift); 3) validation sets often diverge from unseen test environments; or 4) standard generative models simply mimic outdated source distributions. This learning setting limits the stability of standard augmentation and adaptation pipelines. We generalize the task under such setting as the Augmented and Weighted Learning under Covariate Shift problem (AWL-CS). AWL-CS imposes two critical challenges on existing methods: 1) misleading generative guidance where models optimize for source similarity rather than downstream task relevance, and 2) structural instability of distributional density where reweighting mechanisms overfit to noisy validation signals. To tackle these challenges, we propose IGDPR (Invariant-Guided Diffusion with Prototype Reweighting), a unified framework that synergizes stable synthesis and structural adaptation: i) To achieve task-relevant generation, we steer the diffusion sampling process using invariant potentials to ensure synthetic samples align with stable decision boundaries rather than outdated correlations. ii) To ensure stable adaptation, we develop a prototype-based reweighting strategy that assesses sample reliability through structural clusters instead of isolated points, effectively filtering validation noise. Extensive experiments on real data demonstrate our method improves data quality by augmenting the most beneficial data for robust learning.",
+    "authors": [
+     "Hongyu Cao",
+     "Xinyuan Wang",
+     "Arun Vignesh Malarkkan",
+     "Kunpeng Liu",
+     "Haifeng Chen",
+     "Yanjie Fu"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2610.00873"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7202272848",
+    "doi": "https://doi.org/10.3390/sym18081353",
+    "title": "A Machine Learning-Assisted Framework for Commutation Failure Classification in High-Voltage Direct-Current (HVDC) Transmission Networks",
+    "year": 2026,
+    "venue": "Symmetry",
+    "cited_by": 0,
+    "abstract": "This paper presents a machine-learning based strategy for accurate identification of commutation failures instances. A commutation-failure identification (CFI) block has been proposed and implemented, which utilizes the DC current and the valve-side AC currents for accurate detection. The well-established CIGRE benchmark model, implemented in PSCAD/EMTDC, is employed as the test system. Extensive simulations are performed under diverse fault scenarios, and a comprehensive dataset is generated under both commutation failure and normal operating conditions. Six different machine-learning classifier models are trained using a sufficient portion of the generated dataset and are subsequently evaluated against the remaining test dataset. The performance of the classification is assessed though confusion matrices and several statistical metrics including Accuracy, Precision, Recall and F1-Score for the base case study. Several other studies including the reduced feature cases, noisy validation scenario, five-fold cross validation, and hyperparameter sensitivity analysis have been performed to validate the effectiveness and reliability of the proposed ML-assisted approach. The results demonstrate that the proposed framework can reliably distinguish commutation failure events from normal operating conditions with high accuracy. Among all these classifier models, the Random Forest classifier has been identified as the most suitable model to classify the commutation failure instances with an Accuracy of 99.53% and Recall score of 99.63% for the base case. This accurate classification of commutation failure will ensure enhanced reliability of an HVDC system.",
+    "authors": [
+     "Bilal Anwar",
+     "Muhammad Asghar Saqib",
+     "Rizwan Khan",
+     "Ahmed Abdi Yusuf Ali",
+     "Akhtar Rasool"
+    ],
+    "url": "https://doi.org/10.3390/sym18081353"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7167800457",
+    "doi": "https://doi.org/10.21227/ftz8-g017",
+    "title": "\"Real Sentinel-1 SAR Despeckling Labelled Dataset\"",
+    "year": 2026,
+    "venue": "IEEE DataPort",
+    "cited_by": 0,
+    "abstract": "\"This dataset contains paired noisy and reference SAR image patches for supervised SAR image despeckling. It was generated from 19 Sentinel-1A Ground Range Detected (GRD) acquisitions downloaded from the Alaska Satellite Facility (ASF) portal ( https:\\/\\/search.asf.alaska.edu). All images were acquired in Interferometric Wide Swath (IW) mode with VV polarization over the Goa coastal region, India. The Sentinel-1 acquisitions were preprocessed, including orbit correction, thermal noise removal, radiometric calibration, and terrain correction. The images were then co-registered using the SAR-SIFT algorithm, and a high-quality reference image was generated through multi-temporal geometric mean fusion of all the aligned acquisitions. One original Sentinel-1 image was used as the corresponding noisy image, forming paired noisy-reference data suitable for supervised learning. The noisy and reference images were divided into 256 \\u00d7 256 pixel patches. The final dataset consists of:Ground_Truth: 2,500 noiseless training imagesGround_Truth_Validation: 100 noiseless validation imagesNoisy: 2,500 noisy training imagesNoisy_Validation: 100 noisy validation imagesThe dataset contains 5,200 individual 8-bit grayscale TIFF images (2,600 paired samples) and is intended for the development, training, and benchmarking of classical and deep learning-based SAR image despeckling algorithms.\"",
+    "authors": [
+     "Swarna Aishwarya Twinkle"
+    ],
+    "url": "https://doi.org/10.21227/ftz8-g017"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7139991093",
+    "doi": "https://doi.org/10.30772/qjes.2025.155626.1429",
+    "title": "Breast cancer detection using deep learning techniques: An investigation using the CBIS-DDSM dataset and customized neural network model, ResNetV2 and YOLO",
+    "year": 2026,
+    "venue": "Al-Qadisiyah Journal for Engineering Sciences",
+    "cited_by": 0,
+    "abstract": "The current work investigates the application of deep learning methodologies for detecting and classifying tumors in mammograms. A comprehensive analysis was conducted by evaluating various pre-trained neural network architectures to identify the model that delivers optimal performance. Among the tested architectures, Residual Neural Networks and Densely Connected Convolutional Networks were explored extensively. Data preprocessing, including data augmentation, was a critical step due to the limited availability of public medical imaging datasets. This process ensured diversity in the data and improved model robustness. This paper evaluates deep-learning models for mammogram tumor detection. Experiments without the AdamW optimizer and horizontal flip showed overfitting and low precision (below 40%). Densely Connected Convolutional Networks achieved high precision but exhibited overfitting with noisy validation loss curves. Adding AdamW and horizontal flip reduced overfitting but lowered overall performance. In classification, the model detected tumors in 9 out of 16 images, showing potential but requiring improvement. The model’s ability to detect calcification tumors enhances robustness. YOLO network metrics were modest, reflecting the task’s complexity, but results were acceptable for tumor classification challenges.",
+    "authors": [
+     "Qutaiba Humadi Mohammed",
+     "Kh Ibrahim",
+     "Anupama Namburu",
+     "Chaitanya Konda"
+    ],
+    "url": "https://doi.org/10.30772/qjes.2025.155626.1429"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7138915446",
+    "doi": "https://doi.org/10.1038/s41598-026-44009-2",
+    "title": "Stabilizing updates in differentially private stochastic gradient descent with buffered rejection",
+    "year": 2026,
+    "venue": "Scientific Reports",
+    "cited_by": 0,
+    "abstract": "Differentially private stochastic gradient descent is a standard algorithm for training deep models on sensitive data, but under tight privacy budgets it must add large noise to every step, which slows convergence and reduces accuracy. Selective update methods for differential private stochastic gradient descent reject updates that fail a noisy validation test and save privacy cost, but each decision still relies on a single noisy signal and remains unstable. We propose a differential private training algorithm that combines a buffered rejection mechanism with a phased parameter decay strategy for stochastic gradient descent. In each iteration, the proposed algorithm maintains two candidate updates, evaluates their privately perturbed loss improvements, and applies a local preferential choice. This buffered comparison spends privacy budget on directions that are more likely to be beneficial. The phased decay strategy tracks validation accuracy and gradually adjusts the noise multipliers, learning rate, and rejection threshold to match the current training stage. Experiments on MNIST, Fashion-MNIST, CIFAR-10, and IMDb with identical privacy budgets show that the proposed algorithm consistently improves test accuracy over the standard differential private stochastic gradient descent and the selective update based differential private stochastic gradient descent, typically by 0.5–2 percentage points, and converges faster at the same privacy level. Membership inference evaluations report area under the ROC curve values close to 0.5, indicating that these gains do not weaken empirical privacy.",
+    "authors": [
+     "Sifan Deng",
+     "Kai Zhang",
+     "Weilin Zhang",
+     "Huiqin Jiang",
+     "Pei‐Wei Tsai"
+    ],
+    "url": "https://doi.org/10.1038/s41598-026-44009-2"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7165653471",
+    "doi": "https://doi.org/10.2139/ssrn.6985527",
+    "title": "Mixed-Precision Quantization-Aware FPGA Edge Inference for Lightweight Bearing Fault Diagnosis under Resource-Constrained Deployment",
+    "year": 2026,
+    "venue": "SSRN Electronic Journal",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Xiyuan Zhang",
+     "Yongqing Wang",
+     "Qisheng Zhang",
+     "Mingwei Qi",
+     "ZHOU Keyu",
+     "Samson S. Yu"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.6985527"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7160937725",
+    "doi": "https://doi.org/10.5281/zenodo.20137856",
+    "title": "Cleaning Digital Audio Collections using SelfClean",
+    "year": 2024,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "cited_by": 0,
+    "abstract": "The existing data cleaning strategy called SelfClean reveals irrelevant samples, near duplicates, and label errors in image datasets. Recognising and eliminating these data quality issues has several benefits for model training and validation. A noisy training set can lead to inferior optimisation results, and a noisy validation set can mask the true model performance (Gröger et al., 2023a). However, the image domain is not the only one that can capitalise on these advantages. Studies such as Sturm (2014) indicate that audio datasets also suffer from data quality issues. That is why this work transfers the strategy of SelfClean to the audio domain. The field of audio and speech processing includes various tasks that remain to be solved. To this end, different model architectures and algorithms are tested and developed, which can benefit from clean datasets. The high dimensionality of audio data further complicates the manual search for data quality issues in datasets. For this reason, an automatic data cleaning strategy such as SelfClean is essential. Analysing a dataset with SelfClean is a multi-step process. First, a self-supervised learning approach pre-trains on the dataset to be cleaned. The resulting pre-trained model then embeds all samples of the dataset. These embedding vectors each represent a high-dimensional data point in latent space. Ideally, the embeddings contain all the information about the respective sample that is relevant for SelfClean. This is essential, as SelfClean then analyses the embeddings to detect the different data quality issues. For example, each sample is assigned a score that indicates how likely it is to be an irrelevant sample. A ranking can then be created from the scores. The samples that are most likely to be irrelevant samples are placed at the top of the ranking. The same procedure applies to the detection of near duplicates and label errors. The basic idea of SelfClean can be transferred directly to the audio domain. However, the definitions of data quality issues need to be adapted. Due to the additional time axis of audio data, several definitions are possible. As a result, this project deals with the question of what irrelevant samples, near duplicates, and label errors are in the context of audio data and SelfClean. Furthermore, a self-supervised learning approach that operates with audio data must be identified. Therefore, this project includes a comprehensive literature review, which identifies two promising approaches. In different practical experiments, their pre-training performance is evaluated with different configurations. The resulting embeddings of the most encouraging configurations are further analysed to ensure that they contain the information required for SelfClean. In addition, SelfClean is evaluated on datasets with synthetically generated and real data quality issues. The best approach, which works with embeddings at frame level, shows encouraging results. It is able to recognise several of the known data quality issues in GTZAN. With this approach, it was also possible to find some previously unknown near duplicates and label errors in the ESC-10 and ESC-50 datasets. No irrelevant samples were recognised.",
+    "authors": [
+     "Linda Wermelinger"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.20137856"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4387800999",
+    "doi": "https://doi.org/10.1093/mnrasl/slad155",
+    "title": "Characterization of extrasolar giant planets with machine learning",
+    "year": 2023,
+    "venue": "Monthly Notices of the Royal Astronomical Society: Letters",
+    "cited_by": 0,
+    "abstract": "More than 5000 extrasolar planets have already been detected. JWST and near-term ground-based telescopes like the Extremely Large Telescope (ELT), Giant Magellan Telescope (GMT), Thirty Meter Telescope (TMT), and upcoming telescopes such as the Nancy Grace Roman Space Telescope, Xuntian, and Ariel are designed to characterize the atmosphere of directly imaged Jovian planets. Here, we used five diverse machine learning algorithms to investigate how well broad-band filter photometric fluxes could initially characterize giant exoplanets. We use an established grid of 8813 reflected light model spectra of different metallicities, planet–star distances, and cloud properties to assess the performance of several machine learning algorithms on both noiseless and noisy data to provide classification and regression results as a function of signal to noise of the data. In all cases, the algorithms were tested on noisy validation data. The results show that the use of machine learning to characterize giant planets from reflected broad-band filter photometry provides a promising tool for initial characterization, with over 65 per cent accuracy in characterizing metallicity for signal-to-noise ratios (S/N) ≳ 30, over 80 per cent for cloud coverage for S/N ≳ 30. This approach will allow initial characterization for large surveys of giant exoplanets and prioritization for spectroscopy observations of a subset of these worlds.",
+    "authors": [
+     "Jiayin Li",
+     "Lisa Kaltenegger",
+     "Dang Pham",
+     "David E. Ruppert"
+    ],
+    "url": "https://doi.org/10.1093/mnrasl/slad155"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3154434177",
+    "doi": null,
+    "title": "Label noise injection methods for model robustness assessment in fraud detection datasets",
+    "year": 2021,
+    "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+    "cited_by": 0,
+    "abstract": "Label noise is a common issue in real-life applications of machine learning for fraud detection, that can lead to sub-optimal decisions during the model building phase, and, ultimately, lead to poor model performance. A key factor to the impact of noisy data on the performance of a model is the algorithm used to train and its robustness to label noise. In this work,we studied the robustness of the models generated by two different supervised tree-based algorithms, Random Forest and LightGBM, to different types of random and not at random artificial label noise injection techniques, at different percentages of noise, and using different datasets to both train and evaluate them. We also observed the impacts of label noise in the evaluation of the performance of a model. Finally, we analyzed the importance of the different hyperparameters of both algorithms in their performance. We show that both algorithms are robust to random label noise at different noise percentages, however they fail to separate between the classes when in the presence of noise not at random. We also show that, for random label noise, the correlation between the model performance over the noisy validation set and the test set decreases as we increase the noise percentage, however, for noise not at random there is no obvious correlation between the two sets. Finally, we conclude which hyperparameters are the most relevant for the performance of Random Forest models in the presence of random label noise, and in most cases, neither of the studied hyperparameters for LightGBM seem to be more relevant than the others for model performance.",
+    "authors": [
+     "Sofia Jerónimo dos Santos"
+    ],
+    "url": "https://openalex.org/W3154434177"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2970592679",
+    "doi": null,
+    "title": "Improved Overall Image Quality and Lesion Detectability Enabled by High Definition 2mm Voxel Reconstruction: An Intra-individual Comparison Study in Whole Body FDG PET/CT",
+    "year": 2016,
+    "venue": "Journal of Nuclear Medicine",
+    "cited_by": 0,
+    "abstract": "619 Objectives Current generation clinical PET/CT is routinely reconstructed using 4 or 3 mm voxel length volume leading to 144x144 to 288x288 matrix sizes for the standard field of view. This has not changed nearly over the last decade despite many other PET system improvements. With the availability of GPU based reconstruction systems larger reconstruction matrix with smaller voxel volumes have become clinically feasible. Therefore, we investigated if differences in overall image quality and lesion detectability can be observed by an intra-individual comparison of the system default 4x4x4 mm3 voxel volume reconstruction and a previously optimized 2x2x2 mm3 approach in a population of patients enrolled in a breast cancer therapy response assessment trial. Methods 36 list-mode acquired FDG PET/CT studies performed within a clinical response assessment in 13 patients performed using a Gemini 64 TF, Astonish PET/CT (576 mm FOV) were reconstructed using 4 mm 3i33s (144x144 matrix, 64 mm3 voxel volume) and with 2 mm isotropic voxel datasets using previously optimized 15 subsets with 3 iterations (288x288 matrix, 8 mm3 voxel volume). Overall image quality was assessed by blinded readers using a preference scale for individual blinded case assessment as well as for the blinded matched pair comparison. As the patients were enrolled within a therapy trial of metastatic recurrent disease, conventional RECIST assessment was not enabling enough insight into lesion detectability, however was performed. Using a blinded matched pair comparison, the readers were asked to review similar to a baseline follow up comparison and identify if lesions could be better identified at one or the other image set, what the reader preference is and the level of confidence. All findings were tabulated and statistical assessment performed after correction for multiple comparisons. Results Blinded, independent reads found in 85% of the cases a significant (p<.01) improvement in whole body image quality using the optimized 2mm voxel length (64 vs 8 mm3 voxel volume) reconstruction; 15% were rated equivalent and none was rated inferior. The image quality improvement was most commonly described as crisper, sharper, better delineated and better visualization of lesion heterogeneity. As a side note, if non optimized recon setting were used, all 2mm recons were rated noisier, validating that the recon parameter settings have to be optimized when major changes in voxel size and thus relative count density occur.\nIn 2/3 of the cases (p Conclusions Smaller voxel, higher definition optimized reconstruction improves significantly overall PET image quality as well as lesion detectability. This study should encourage the utilization of smaller voxel reconstruction in today’s clinical PET systems that should lead to considerable improvement of image quality and diagnostic impact. Current generation system should increasingly support advanced reconstruction approaches similar to the vast improvements we have seen on CT in the recent years.",
+    "authors": [
+     "Preethi Subramanian",
+     "Prayna Bhatia",
+     "Chadwick Wright",
+     "Katherine Binzel",
+     "Nathan C. Hall",
+     "Jun Zhang",
+     "Maryam B. Lustberg",
+     "Bhuvaneswari Ramaswamy"
+    ],
+    "url": "https://openalex.org/W2970592679"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2131230954",
+   "doi": "https://doi.org/10.1186/1752-0509-6-120",
+   "title": "Likelihood based observability analysis and confidence intervals for predictions of dynamic models",
+   "year": 2012,
+   "venue": "BMC Systems Biology",
+   "cited_by": 181,
+   "abstract": "BACKGROUND: Predicting a system's behavior based on a mathematical model is a primary task in Systems Biology. If the model parameters are estimated from experimental data, the parameter uncertainty has to be translated into confidence intervals for model predictions. For dynamic models of biochemical networks, the nonlinearity in combination with the large number of parameters hampers the calculation of prediction confidence intervals and renders classical approaches as hardly feasible. RESULTS: In this article reliable confidence intervals are calculated based on the prediction profile likelihood. Such prediction confidence intervals of the dynamic states can be utilized for a data-based observability analysis. The method is also applicable if there are non-identifiable parameters yielding to some insufficiently specified model predictions that can be interpreted as non-observability. Moreover, a validation profile likelihood is introduced that should be applied when noisy validation experiments are to be interpreted. CONCLUSIONS: The presented methodology allows the propagation of uncertainty from experimental to model predictions. Although presented in the context of ordinary differential equations, the concept is general and also applicable to other types of models. Matlab code which can be used as a template to implement the method is provided at http://www.fdmold.uni-freiburg.de/∼ckreutz/PPL.",
+   "authors": [
+    "Clemens Kreutz",
+    "Andreas Raue",
+    "Jens Timmer"
+   ],
+   "url": "https://doi.org/10.1186/1752-0509-6-120"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3173733742",
+   "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 48,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng‐Ann Heng"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7164892613",
+   "doi": "https://doi.org/10.1016/j.ress.2026.113029",
+   "title": "Pipeline Posterior Scoring Module for out-of-distribution detection via attachable uncertainty quantification",
+   "year": 2026,
+   "venue": "Reliability Engineering & System Safety",
+   "cited_by": 28,
+   "abstract": "Intelligent monitoring models effectively support pipeline structural health monitoring, yet closed-world training causes overconfident predictions on untrained samples, threatening structural safety and necessitating out-of-distribution detection. Existing uncertainty quantification methods require retraining or intervention in frozen production systems, limiting practical applicability. This paper proposes the Pipeline Posterior Scoring Module (PPSM), an attachable component designed specifically for deep neural network-based leak detection models, endowing them with out-of-distribution risk identification capability without modifying their parameters. PPSM fuses multi-level features spanning signal textures to fault semantics via self-attention, outputs Dirichlet parameters for Bayesian uncertainty quantification, and realigns the training objective from accuracy maximization toward risk perception under frozen-parameter deployment constraints, combined with a noisy validation strategy to select model configurations most sensitive to out-of-distribution samples. Experiments on ResNet101, VGG19, and MobileNetV2 across real out-of-distribution and synthetic fault scenarios showed that PPSM achieves AUROC exceeding 0.88 with missed alarm rates below 0.15 in the vast majority of configurations, consistently outperforming all comparison methods. With 263K parameters and 5ms inference time, PPSM provides an efficient architecture-agnostic solution for reliability enhancement in resource-constrained industrial pipeline systems.",
+   "authors": [
+    "Yu-Chen Lu",
+    "Yuxuan Zhang",
+    "Y Zhang",
+    "Dun Li",
+    "Sebastian Bader"
+   ],
+   "url": "https://doi.org/10.1016/j.ress.2026.113029"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4381233031",
+   "doi": "https://doi.org/10.1109/tcsvt.2023.3286546",
+   "title": "LCNME: Label Correction Using Network Prediction Based on Memorization Effects for Cross-Modal Retrieval With Noisy Labels",
+   "year": 2023,
+   "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "cited_by": 23,
+   "abstract": "Cross-modal retrieval with noisy labels has attracted much attention. This state-of-the-art method trains a network to increase weights for clean labels in the loss. However, we have found that the network is eventually overfitted to the remaining noisy labels as training progresses. Motivated by this finding, this paper proposes a method called Label Correction using Network prediction based on Memorization Effects (LCNME) to correct noisy labels. This is unlike the state-of-the-art method, which leaves noisy labels on training. We assume that noisy labels are irrelevant to data features and realize label correction using predicted labels (obtained by network prediction) instead of given labels. However, because of memorization effects (the property whereby the network first learns clean labeled data then learns noisy labeled data), predicted labels are contaminated by noisy labels from the certain epoch called the change epoch. Although the change epoch is unknown in advance, we find that it can be identified by observing the loss of the noisy validation set. Using the change epoch, predicted labels can be generated without being affected by noisy labels. Extensive experiments show that LCNME accurately corrects noisy labels and achieves better cross-modal retrieval than existing methods.",
+   "authors": [
+    "Daiki Okamura",
+    "Ryosuke Harakawa",
+    "Masahiro Iwahashi"
+   ],
+   "url": "https://doi.org/10.1109/tcsvt.2023.3286546"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4385836342",
+   "doi": "https://doi.org/10.1186/s12911-023-02257-6",
+   "title": "Building a trustworthy AI differential diagnosis application for Crohn’s disease and intestinal tuberculosis",
+   "year": 2023,
+   "venue": "BMC Medical Informatics and Decision Making",
+   "cited_by": 22,
+   "abstract": "BACKGROUND: Differentiating between Crohn's disease (CD) and intestinal tuberculosis (ITB) with endoscopy is challenging. We aim to perform more accurate endoscopic diagnosis between CD and ITB by building a trustworthy AI differential diagnosis application. METHODS: A total of 1271 electronic health record (EHR) patients who had undergone colonoscopies at Peking Union Medical College Hospital (PUMCH) and were clinically diagnosed with CD (n = 875) or ITB (n = 396) were used in this study. We build a workflow to make diagnoses with EHRs and mine differential diagnosis features; this involves finetuning the pretrained language models, distilling them into a light and efficient TextCNN model, interpreting the neural network and selecting differential attribution features, and then adopting manual feature checking and carrying out debias training. RESULTS: The accuracy of debiased TextCNN on differential diagnosis between CD and ITB is 0.83 (CR F1: 0.87, ITB F1: 0.77), which is the best among the baselines. On the noisy validation set, its accuracy was 0.70 (CR F1: 0.87, ITB: 0.69), which was significantly higher than that of models without debias. We also find that the debiased model more easily mines the diagnostically significant features. The debiased TextCNN unearthed 39 diagnostic features in the form of phrases, 17 of which were key diagnostic features recognized by the guidelines. CONCLUSION: We build a trustworthy AI differential diagnosis application for differentiating between CD and ITB focusing on accuracy, interpretability and robustness. The classifiers perform well, and the features which had statistical significance were in agreement with clinical guidelines.",
+   "authors": [
+    "Keming Lu",
+    "Yuanren Tong",
+    "Si Yu",
+    "Yucong Lin",
+    "Yingyun Yang",
+    "Hui Xu",
+    "Yue Li",
+    "Sheng Yu"
+   ],
+   "url": "https://doi.org/10.1186/s12911-023-02257-6"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3006052202",
+   "doi": "https://doi.org/10.3389/fdata.2020.00002",
+   "title": "On Robustness of Neural Architecture Search Under Label Noise",
+   "year": 2020,
+   "venue": "Frontiers in Big Data",
+   "cited_by": 14,
+   "abstract": "Neural architecture search (NAS), which aims at automatically seeking proper neural architectures given a specific task, has attracted extensive attention recently in supervised learning applications. In most real-world situations, the class labels provided in the training data would be noisy due to many reasons, such as subjective judgments, inadequate information, and random human errors. Existing work has demonstrated the adverse effects of label noise on the learning of weights of neural networks. These effects could become more critical in NAS since the architectures are not only trained with noisy labels but are also compared based on their performances on noisy validation sets. In this paper, we systematically explore the robustness of NAS under label noise. We show that label noise in the training and/or validation data can lead to various degrees of performance variations. Through empirical experiments, using robust loss functions can mitigate the performance degradation under symmetric label noise as well as under a simple model of class conditional label noise. We also provide a theoretical justification for this. Both empirical and theoretical results provide a strong argument in favor of employing the robust loss function in NAS under high-level noise.",
+   "authors": [
+    "Yiwei Chen",
+    "Qingquan Song",
+    "Xi Liu",
+    "P. Seshadri Sastry",
+    "Xia Hu"
+   ],
+   "url": "https://doi.org/10.3389/fdata.2020.00002"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7214961830",
+   "doi": "https://doi.org/10.48550/arxiv.2609.36043",
+   "title": "SAGE: A Statistical Acceptance Gate for Self-Evolving Agents",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 11,
+   "abstract": "Large Language Model (LLM)-based agents increasingly self-evolve by editing a persistent skill document that encodes their workflow, tool-use rules, and decision logic. This loop has two steps, an optimizer that proposes a candidate edit and a gate that accepts or rejects it. Prior work has concentrated on the optimizer, while the gate still follows a naive rule that keeps any edit which improves an aggregate validation score. We show that this rule fails in two ways. First, it admits permanent regressions, since an edit can raise the average while breaking items the skill already solves. Second, it is vulnerable to the Optimizer's Curse, since the best observed score on a finite and noisy validation set is upward biased. To solve the above two limitations, we propose a statistical acceptance gate for self-evolving agents (SAGE). Compared with previous work, SAGE has two contributions. First, SAGE proposes a per-item paired comparison that evaluates the current skill and the edited skill on identical validation items, which exposes regressions that an aggregate score hides and penalizes them asymmetrically. Second, SAGE also employs a one-sided paired test that commits an edit only when its wins are statistically reliable against its losses, and it abstains otherwise. SAGE is a conservative refinement of the standard gate that recovers the baseline exactly at a boundary setting. It commits only a subset of the baseline's edits, filtering out those whose gains are unreliable or purchased by breaking already-solved items. Across five benchmarks and four backbone LLMs under an equal-budget protocol, SAGE lowers the regression rate in 19 of 20 settings and matches the baseline in the remaining one, for example from 36.5% to 0% on LiveMath and from 42.8% to 0% on OfficeQA with DeepSeek-V4. SAGE also attains the highest final score in all 20 settings, raising LiveMath from 34.15 to 48.78.",
+   "authors": [
+    "Yihao Wang",
+    "Linhan Xia",
+    "Rui Liu",
+    "Zhaofeng Zhang",
+    "Hongyu Wu",
+    "Yang Yang",
+    "Jinglu He",
+    "Yu Guo"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2609.36043"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4406260910",
+   "doi": "https://doi.org/10.1109/bibm62325.2024.10822818",
+   "title": "Reinforcement Learning for Enhancing Classifier Performance",
+   "year": 2024,
+   "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+   "cited_by": 2,
+   "abstract": "Classifier performance enhancement remains a key research area in machine learning, particularly given the scarcity and high cost of labeled data. This study addresses the challenge of improving classifier performance using a novel reinforcement learning (RL) approach. Specifically, our proposed method uses RL to enhance classifier performance by representing the state as a data sample, the action as the standard deviation of Gaussian noise added to the data sample, and the reward as a composite of three components: 1) validation set, 2) noisy validation set, and 3) adversarial validation set. Through six commonly used convolution neural networks (CNNs), our Rl-based approach demonstrates higher performance metrics using breast cancer, COVID-19, and eye disease datasets. In particular, compared to these CNNs, the test accuracy for these classifications improved by 10%∼20% using RL. The implementation code is available at https://github.com/AIPMLab/Graduation-2024/tree/main/oujinajie.",
+   "authors": [
+    "Ahmad Chaddad",
+    "Yuchen Jiang",
+    "Junchao Ou"
+   ],
+   "url": "https://doi.org/10.1109/bibm62325.2024.10822818"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4401751433",
+   "doi": "https://doi.org/10.1109/isbi56570.2024.10635160",
+   "title": "A Joint Training and Confidence Calibration Procedure That is Robust to Label Noise",
+   "year": 2024,
+   "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+   "cited_by": 1,
+   "abstract": "Manually annotated medical imaging data tend to have unreliable labels due to the complexity of the medical data and the considerable variability across experts. Noisy data can pose a significant challenge when it comes to learning the model’s parameters and calibrating its predictive confidence. This study presents a joint training and confidence calibration procedure that is robust to label noise. The method is based on estimating the noise level as part of a noise-robust training procedure. The estimated noise level is then used to modify the computed network accuracy on the noisy validation set which is required by the calibration procedure. We demonstrate that, despite the unreliable labels, we can still achieve calibration results similar to those obtained by a procedure using data with noise-free labels.",
+   "authors": [
+    "Coby Penso",
+    "Jacob Goldberger"
+   ],
+   "url": "https://doi.org/10.1109/isbi56570.2024.10635160"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7225647937",
+   "doi": "https://doi.org/10.3390/ai7110465",
+   "title": "A Guarded Trainable Exponent Operator: Structure-Matched Extrapolation, Loss Targets, and Numerical Boundaries",
+   "year": 2026,
+   "venue": "AI",
+   "cited_by": 0,
+   "abstract": "Positive power products have established roots in product-unit networks, neural arithmetic modules, and log-linear regression, where log transformation yields a quadratic objective with a unique ordinary least squares (OLS) solution and a compact, interpretable elasticity. Reliable use remains limited by three gaps: how exponent constraints interact with target structure to affect out-of-distribution prediction, how loss targets change the estimand and the interpretation of magnitude-weighted WAPE versus mean absolute relative error, and how numerical guards—input floor ε and cap L—and precision alter bias and finiteness without guaranteeing correctness. We conduct a reproducible audit of a guarded operator, ŷ = exp(clip(Σ q_j log max(x_j, ε) + b, ±L)), against analytic log-OLS using identical observations: 10,368 primary fits across four power families and 24 seeds; 2520 matched-budget fits with noisy-validation checkpointing including a finite Müntz–Szász network and raw/log-input multilayer perceptrons; and 2016 guard and mixture diagnostics with factorial ε, L, and precision paths. Independent exponents improve OOD prediction when the shared constraint is violated (WAPE ~0.09 versus ~0.79–0.96 for shared), whereas the correctly matched shared constraint reduces WAPE from 0.0920 to 0.0605, demonstrating constraint matching rather than universal superiority. Analytic log-OLS attains WAPE 0.0666 versus 0.3443 for same-family Adam, revealing optimization effects. Flooring informative near-zero inputs induces severe bias (WAPE 0.044 at ε = 1 × 10−12 versus 9.71 at 1 × 10−8) despite finite outputs, and a 0.1 anchor-weight non-power mixture exceeds an illustrative 0.10 tolerance. Results support guarded single-product use in which a positive power relation is scientifically plausible and range/precision are validated while delineating boundaries where multi-term bases are preferable.",
+   "authors": [
+    "Jen-Hsiang Chang",
+    "Der‐Shan Sun",
+    "Hsin‐Hou Chang"
+   ],
+   "url": "https://doi.org/10.3390/ai7110465"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7225339543",
+   "doi": "https://doi.org/10.17605/osf.io/wz4k2",
+   "title": "Testing Autoresearch in Earth Science: Potential Benefits, Failure Modes, and Required Safeguards in Tropical Cyclone Rapid Intensification",
+   "year": 2026,
+   "venue": "Open Science Framework",
+   "cited_by": 0,
+   "abstract": "This study evaluates autoresearch, a loop in which an AI coding agent repeatedly revises a model and a fixed evaluator scores each revision, applied to tropical cyclone rapid intensification (RI). In each iteration, a sandboxed Claude Code session edits one candidate-model file; a non-AI evaluator fits it on 1982-2015, scores it by mean Brier score on 2016-2020, and returns only a score released under the Ladder rule (Blum & Hardt 2015). The study asks whether the agent's validation improvement persists when the selected model is scored once on a locked test partition (2021-2023), unused for fitting, selection, or feedback, and on 2026 cyclones that formed after the agent model's training-data cutoff. It is framed as a test of regressional Goodharting, where selection on a noisy validation score inflates the apparent gain (Manheim & Garrabrant 2018). The aim is to evaluate the automated model-selection process, not to produce a new operational forecast.",
+   "authors": [
+    "A. Britton"
+   ],
+   "url": "https://doi.org/10.17605/osf.io/wz4k2"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7223406898",
+   "doi": "https://doi.org/10.1007/s10791-026-10777-8",
+   "title": "Multi-strategy enhanced dung beetle optimizer for reliable hyperparameter search in multimodal emotion recognition",
+   "year": 2026,
+   "venue": "Discover Computing",
+   "cited_by": 0,
+   "abstract": "Hyperparameter selection in multimodal emotion recognition is challenging because heterogeneous and incomplete modalities can produce noisy validation responses, while configurations selected primarily for peak predictive performance may exhibit poor probability calibration, limited robustness, or unnecessary computational cost. Reliable model selection therefore requires jointly considering discrimination, probability quality, robustness to modality loss, and search efficiency under a limited evaluation budget. To address this problem, this study proposes a multi-strategy enhanced dung beetle optimizer (MSA-DBO) that combines opposition-based initialization, diversity- and remaining-budget-dependent behavioral-role allocation, stagnation-triggered bounded chaotic escape, feasibility repair, and an uncertainty-aware validation objective. The method was evaluated against six hyperparameter-search baselines across four controlled MELD-derived feature domains. MSA-DBO achieved the highest mean weighted F1 of 79.85%, exceeding standard DBO by 4.63% points while showing lower between-run variability. It also obtained the lowest Brier score of 0.146 and negative log-likelihood of 0.425, although Gaussian-process Bayesian optimization achieved a marginally lower expected calibration error. Confidence-based deferral increased selective weighted F1 to 85.31% while retaining 84.8% of predictions. Under controlled modality masking, MSA-DBO achieved the highest weighted F1 under each single-modality omission, whereas BOHB performed slightly better when two modalities were simultaneously unavailable and retained an advantage in search efficiency. Overall, the results indicate that MSA-DBO provides a reliability-oriented hyperparameter-search strategy under the present controlled MELD-derived feature-level conditions.",
+   "authors": [
+    "Yajin Rui"
+   ],
+   "url": "https://doi.org/10.1007/s10791-026-10777-8"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7223300043",
+   "doi": "https://doi.org/10.55529/jaimlnn.62.84.97",
+   "title": "Learning before memorising: How far does early stopping protect multilayer perceptrons from label noise?",
+   "year": 2026,
+   "venue": "Journal of Artificial Intelligence Machine Learning and Neural Network",
+   "cited_by": 0,
+   "abstract": "Supervised neural networks are trained on labels that are frequently wrong, and over-parameterised models are able to fit such errors exactly. This study quantifies, on a controlled benchmark, how much of the resulting damage is prevented by early stopping when the stopping signal itself comes from a validation split carrying the same label noise. Using the UCI handwritten digits dataset, training labels were corrupted with symmetric noise (0–60%) and with structured pair-flip noise (10–40%), and a multilayer perceptron (MLP) trained without regularisation, with strong weight decay (MLP-L2) or with early stopping (MLP-ES) was compared with logistic regression, a support vector machine, a random forest and k-nearest-neighbour classifiers over five random splits. Per-epoch tracking showed a clear learning-before-memorising phase under symmetric noise: with 40% corrupted labels, the MLP fitted 95% of the correctly labelled training examples by epoch 14 while reproducing only 2.2% of the corrupted ones, whereas memorisation of the latter exceeded 50% only after about 89 epochs. Consequently, clean test accuracy fell from a peak of 0.928 to 0.646 when training continued, while early stopping on noisy validation data retained 0.911. Across symmetric noise levels, MLP-ES improved on the unregularised MLP by 0.239 in accuracy on average (30 of 30 paired comparisons, Holm-adjusted p < 0.001) and reached 0.873 at 60% noise. Under pair-flip noise, however, the learning and memorising phases overlapped, the benefit shrank to 0.084, and MLP-ES was no better than weight decay. A random forest reproduced every corrupted label yet remained accurate, showing that memorisation alone does not determine harm. Early stopping is therefore an effective and nearly free defence against random label noise, but not a substitute for noise-aware methods when errors are systematic.",
+   "authors": [
+    "Muntaser Mansur Syed",
+    "Hidayath Ali Baig Mohammed"
+   ],
+   "url": "https://doi.org/10.55529/jaimlnn.62.84.97"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7221518590",
+   "doi": "https://doi.org/10.5281/zenodo.23318052",
+   "title": "Code and data for: Linear-regime geometry explains label-noise resilience and easy unlearning in amplitude-encoded quantum neural networks",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 0,
+   "abstract": "Code and per-run records for the paper. Version 2 adds the experiments of the Physica Scripta revision (24,148 runs: learning-rate tuning, robust baselines, noisy-validation early stopping, multi-class, gate and shot noise, encodings, depth, system size and training-set size). See README.md inside zenodo_revision_v2.zip.",
+   "authors": [
+    "Atul Tripathi",
+    "Akhtar Rasool",
+    "Nilay Khare"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.23318052"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7216468647",
+   "doi": "https://doi.org/10.48550/arxiv.2610.00873",
+   "title": "Rethinking Data Augmentation under Covariate Shift: Invariant-Guided Diffusion and Prototype Reweighting",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "In many industrial applications, 1) tabular data is scarce and imbalanced and thus requires synthetic expansion; 2) input distributions drift between training and deployment (covariate shift); 3) validation sets often diverge from unseen test environments; or 4) standard generative models simply mimic outdated source distributions. This learning setting limits the stability of standard augmentation and adaptation pipelines. We generalize the task under such setting as the Augmented and Weighted Learning under Covariate Shift problem (AWL-CS). AWL-CS imposes two critical challenges on existing methods: 1) misleading generative guidance where models optimize for source similarity rather than downstream task relevance, and 2) structural instability of distributional density where reweighting mechanisms overfit to noisy validation signals. To tackle these challenges, we propose IGDPR (Invariant-Guided Diffusion with Prototype Reweighting), a unified framework that synergizes stable synthesis and structural adaptation: i) To achieve task-relevant generation, we steer the diffusion sampling process using invariant potentials to ensure synthetic samples align with stable decision boundaries rather than outdated correlations. ii) To ensure stable adaptation, we develop a prototype-based reweighting strategy that assesses sample reliability through structural clusters instead of isolated points, effectively filtering validation noise. Extensive experiments on real data demonstrate our method improves data quality by augmenting the most beneficial data for robust learning.",
+   "authors": [
+    "Hongyu Cao",
+    "Xinyuan Wang",
+    "Arun Vignesh Malarkkan",
+    "Kunpeng Liu",
+    "Haifeng Chen",
+    "Yanjie Fu"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2610.00873"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7202272848",
+   "doi": "https://doi.org/10.3390/sym18081353",
+   "title": "A Machine Learning-Assisted Framework for Commutation Failure Classification in High-Voltage Direct-Current (HVDC) Transmission Networks",
+   "year": 2026,
+   "venue": "Symmetry",
+   "cited_by": 0,
+   "abstract": "This paper presents a machine-learning based strategy for accurate identification of commutation failures instances. A commutation-failure identification (CFI) block has been proposed and implemented, which utilizes the DC current and the valve-side AC currents for accurate detection. The well-established CIGRE benchmark model, implemented in PSCAD/EMTDC, is employed as the test system. Extensive simulations are performed under diverse fault scenarios, and a comprehensive dataset is generated under both commutation failure and normal operating conditions. Six different machine-learning classifier models are trained using a sufficient portion of the generated dataset and are subsequently evaluated against the remaining test dataset. The performance of the classification is assessed though confusion matrices and several statistical metrics including Accuracy, Precision, Recall and F1-Score for the base case study. Several other studies including the reduced feature cases, noisy validation scenario, five-fold cross validation, and hyperparameter sensitivity analysis have been performed to validate the effectiveness and reliability of the proposed ML-assisted approach. The results demonstrate that the proposed framework can reliably distinguish commutation failure events from normal operating conditions with high accuracy. Among all these classifier models, the Random Forest classifier has been identified as the most suitable model to classify the commutation failure instances with an Accuracy of 99.53% and Recall score of 99.63% for the base case. This accurate classification of commutation failure will ensure enhanced reliability of an HVDC system.",
+   "authors": [
+    "Bilal Anwar",
+    "Muhammad Asghar Saqib",
+    "Rizwan Khan",
+    "Ahmed Abdi Yusuf Ali",
+    "Akhtar Rasool"
+   ],
+   "url": "https://doi.org/10.3390/sym18081353"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7167800457",
+   "doi": "https://doi.org/10.21227/ftz8-g017",
+   "title": "\"Real Sentinel-1 SAR Despeckling Labelled Dataset\"",
+   "year": 2026,
+   "venue": "IEEE DataPort",
+   "cited_by": 0,
+   "abstract": "\"This dataset contains paired noisy and reference SAR image patches for supervised SAR image despeckling. It was generated from 19 Sentinel-1A Ground Range Detected (GRD) acquisitions downloaded from the Alaska Satellite Facility (ASF) portal ( https:\\/\\/search.asf.alaska.edu). All images were acquired in Interferometric Wide Swath (IW) mode with VV polarization over the Goa coastal region, India. The Sentinel-1 acquisitions were preprocessed, including orbit correction, thermal noise removal, radiometric calibration, and terrain correction. The images were then co-registered using the SAR-SIFT algorithm, and a high-quality reference image was generated through multi-temporal geometric mean fusion of all the aligned acquisitions. One original Sentinel-1 image was used as the corresponding noisy image, forming paired noisy-reference data suitable for supervised learning. The noisy and reference images were divided into 256 \\u00d7 256 pixel patches. The final dataset consists of:Ground_Truth: 2,500 noiseless training imagesGround_Truth_Validation: 100 noiseless validation imagesNoisy: 2,500 noisy training imagesNoisy_Validation: 100 noisy validation imagesThe dataset contains 5,200 individual 8-bit grayscale TIFF images (2,600 paired samples) and is intended for the development, training, and benchmarking of classical and deep learning-based SAR image despeckling algorithms.\"",
+   "authors": [
+    "Swarna Aishwarya Twinkle"
+   ],
+   "url": "https://doi.org/10.21227/ftz8-g017"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7139991093",
+   "doi": "https://doi.org/10.30772/qjes.2025.155626.1429",
+   "title": "Breast cancer detection using deep learning techniques: An investigation using the CBIS-DDSM dataset and customized neural network model, ResNetV2 and YOLO",
+   "year": 2026,
+   "venue": "Al-Qadisiyah Journal for Engineering Sciences",
+   "cited_by": 0,
+   "abstract": "The current work investigates the application of deep learning methodologies for detecting and classifying tumors in mammograms. A comprehensive analysis was conducted by evaluating various pre-trained neural network architectures to identify the model that delivers optimal performance. Among the tested architectures, Residual Neural Networks and Densely Connected Convolutional Networks were explored extensively. Data preprocessing, including data augmentation, was a critical step due to the limited availability of public medical imaging datasets. This process ensured diversity in the data and improved model robustness. This paper evaluates deep-learning models for mammogram tumor detection. Experiments without the AdamW optimizer and horizontal flip showed overfitting and low precision (below 40%). Densely Connected Convolutional Networks achieved high precision but exhibited overfitting with noisy validation loss curves. Adding AdamW and horizontal flip reduced overfitting but lowered overall performance. In classification, the model detected tumors in 9 out of 16 images, showing potential but requiring improvement. The model’s ability to detect calcification tumors enhances robustness. YOLO network metrics were modest, reflecting the task’s complexity, but results were acceptable for tumor classification challenges.",
+   "authors": [
+    "Qutaiba Humadi Mohammed",
+    "Kh Ibrahim",
+    "Anupama Namburu",
+    "Chaitanya Konda"
+   ],
+   "url": "https://doi.org/10.30772/qjes.2025.155626.1429"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7138915446",
+   "doi": "https://doi.org/10.1038/s41598-026-44009-2",
+   "title": "Stabilizing updates in differentially private stochastic gradient descent with buffered rejection",
+   "year": 2026,
+   "venue": "Scientific Reports",
+   "cited_by": 0,
+   "abstract": "Differentially private stochastic gradient descent is a standard algorithm for training deep models on sensitive data, but under tight privacy budgets it must add large noise to every step, which slows convergence and reduces accuracy. Selective update methods for differential private stochastic gradient descent reject updates that fail a noisy validation test and save privacy cost, but each decision still relies on a single noisy signal and remains unstable. We propose a differential private training algorithm that combines a buffered rejection mechanism with a phased parameter decay strategy for stochastic gradient descent. In each iteration, the proposed algorithm maintains two candidate updates, evaluates their privately perturbed loss improvements, and applies a local preferential choice. This buffered comparison spends privacy budget on directions that are more likely to be beneficial. The phased decay strategy tracks validation accuracy and gradually adjusts the noise multipliers, learning rate, and rejection threshold to match the current training stage. Experiments on MNIST, Fashion-MNIST, CIFAR-10, and IMDb with identical privacy budgets show that the proposed algorithm consistently improves test accuracy over the standard differential private stochastic gradient descent and the selective update based differential private stochastic gradient descent, typically by 0.5–2 percentage points, and converges faster at the same privacy level. Membership inference evaluations report area under the ROC curve values close to 0.5, indicating that these gains do not weaken empirical privacy.",
+   "authors": [
+    "Sifan Deng",
+    "Kai Zhang",
+    "Weilin Zhang",
+    "Huiqin Jiang",
+    "Pei‐Wei Tsai"
+   ],
+   "url": "https://doi.org/10.1038/s41598-026-44009-2"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7165653471",
+   "doi": "https://doi.org/10.2139/ssrn.6985527",
+   "title": "Mixed-Precision Quantization-Aware FPGA Edge Inference for Lightweight Bearing Fault Diagnosis under Resource-Constrained Deployment",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Xiyuan Zhang",
+    "Yongqing Wang",
+    "Qisheng Zhang",
+    "Mingwei Qi",
+    "ZHOU Keyu",
+    "Samson S. Yu"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.6985527"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7160937725",
+   "doi": "https://doi.org/10.5281/zenodo.20137856",
+   "title": "Cleaning Digital Audio Collections using SelfClean",
+   "year": 2024,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 0,
+   "abstract": "The existing data cleaning strategy called SelfClean reveals irrelevant samples, near duplicates, and label errors in image datasets. Recognising and eliminating these data quality issues has several benefits for model training and validation. A noisy training set can lead to inferior optimisation results, and a noisy validation set can mask the true model performance (Gröger et al., 2023a). However, the image domain is not the only one that can capitalise on these advantages. Studies such as Sturm (2014) indicate that audio datasets also suffer from data quality issues. That is why this work transfers the strategy of SelfClean to the audio domain. The field of audio and speech processing includes various tasks that remain to be solved. To this end, different model architectures and algorithms are tested and developed, which can benefit from clean datasets. The high dimensionality of audio data further complicates the manual search for data quality issues in datasets. For this reason, an automatic data cleaning strategy such as SelfClean is essential. Analysing a dataset with SelfClean is a multi-step process. First, a self-supervised learning approach pre-trains on the dataset to be cleaned. The resulting pre-trained model then embeds all samples of the dataset. These embedding vectors each represent a high-dimensional data point in latent space. Ideally, the embeddings contain all the information about the respective sample that is relevant for SelfClean. This is essential, as SelfClean then analyses the embeddings to detect the different data quality issues. For example, each sample is assigned a score that indicates how likely it is to be an irrelevant sample. A ranking can then be created from the scores. The samples that are most likely to be irrelevant samples are placed at the top of the ranking. The same procedure applies to the detection of near duplicates and label errors. The basic idea of SelfClean can be transferred directly to the audio domain. However, the definitions of data quality issues need to be adapted. Due to the additional time axis of audio data, several definitions are possible. As a result, this project deals with the question of what irrelevant samples, near duplicates, and label errors are in the context of audio data and SelfClean. Furthermore, a self-supervised learning approach that operates with audio data must be identified. Therefore, this project includes a comprehensive literature review, which identifies two promising approaches. In different practical experiments, their pre-training performance is evaluated with different configurations. The resulting embeddings of the most encouraging configurations are further analysed to ensure that they contain the information required for SelfClean. In addition, SelfClean is evaluated on datasets with synthetically generated and real data quality issues. The best approach, which works with embeddings at frame level, shows encouraging results. It is able to recognise several of the known data quality issues in GTZAN. With this approach, it was also possible to find some previously unknown near duplicates and label errors in the ESC-10 and ESC-50 datasets. No irrelevant samples were recognised.",
+   "authors": [
+    "Linda Wermelinger"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.20137856"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4387800999",
+   "doi": "https://doi.org/10.1093/mnrasl/slad155",
+   "title": "Characterization of extrasolar giant planets with machine learning",
+   "year": 2023,
+   "venue": "Monthly Notices of the Royal Astronomical Society: Letters",
+   "cited_by": 0,
+   "abstract": "More than 5000 extrasolar planets have already been detected. JWST and near-term ground-based telescopes like the Extremely Large Telescope (ELT), Giant Magellan Telescope (GMT), Thirty Meter Telescope (TMT), and upcoming telescopes such as the Nancy Grace Roman Space Telescope, Xuntian, and Ariel are designed to characterize the atmosphere of directly imaged Jovian planets. Here, we used five diverse machine learning algorithms to investigate how well broad-band filter photometric fluxes could initially characterize giant exoplanets. We use an established grid of 8813 reflected light model spectra of different metallicities, planet–star distances, and cloud properties to assess the performance of several machine learning algorithms on both noiseless and noisy data to provide classification and regression results as a function of signal to noise of the data. In all cases, the algorithms were tested on noisy validation data. The results show that the use of machine learning to characterize giant planets from reflected broad-band filter photometry provides a promising tool for initial characterization, with over 65 per cent accuracy in characterizing metallicity for signal-to-noise ratios (S/N) ≳ 30, over 80 per cent for cloud coverage for S/N ≳ 30. This approach will allow initial characterization for large surveys of giant exoplanets and prioritization for spectroscopy observations of a subset of these worlds.",
+   "authors": [
+    "Jiayin Li",
+    "Lisa Kaltenegger",
+    "Dang Pham",
+    "David E. Ruppert"
+   ],
+   "url": "https://doi.org/10.1093/mnrasl/slad155"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3154434177",
+   "doi": null,
+   "title": "Label noise injection methods for model robustness assessment in fraud detection datasets",
+   "year": 2021,
+   "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+   "cited_by": 0,
+   "abstract": "Label noise is a common issue in real-life applications of machine learning for fraud detection, that can lead to sub-optimal decisions during the model building phase, and, ultimately, lead to poor model performance. A key factor to the impact of noisy data on the performance of a model is the algorithm used to train and its robustness to label noise. In this work,we studied the robustness of the models generated by two different supervised tree-based algorithms, Random Forest and LightGBM, to different types of random and not at random artificial label noise injection techniques, at different percentages of noise, and using different datasets to both train and evaluate them. We also observed the impacts of label noise in the evaluation of the performance of a model. Finally, we analyzed the importance of the different hyperparameters of both algorithms in their performance. We show that both algorithms are robust to random label noise at different noise percentages, however they fail to separate between the classes when in the presence of noise not at random. We also show that, for random label noise, the correlation between the model performance over the noisy validation set and the test set decreases as we increase the noise percentage, however, for noise not at random there is no obvious correlation between the two sets. Finally, we conclude which hyperparameters are the most relevant for the performance of Random Forest models in the presence of random label noise, and in most cases, neither of the studied hyperparameters for LightGBM seem to be more relevant than the others for model performance.",
+   "authors": [
+    "Sofia Jerónimo dos Santos"
+   ],
+   "url": "https://openalex.org/W3154434177"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2970592679",
+   "doi": null,
+   "title": "Improved Overall Image Quality and Lesion Detectability Enabled by High Definition 2mm Voxel Reconstruction: An Intra-individual Comparison Study in Whole Body FDG PET/CT",
+   "year": 2016,
+   "venue": "Journal of Nuclear Medicine",
+   "cited_by": 0,
+   "abstract": "619 Objectives Current generation clinical PET/CT is routinely reconstructed using 4 or 3 mm voxel length volume leading to 144x144 to 288x288 matrix sizes for the standard field of view. This has not changed nearly over the last decade despite many other PET system improvements. With the availability of GPU based reconstruction systems larger reconstruction matrix with smaller voxel volumes have become clinically feasible. Therefore, we investigated if differences in overall image quality and lesion detectability can be observed by an intra-individual comparison of the system default 4x4x4 mm3 voxel volume reconstruction and a previously optimized 2x2x2 mm3 approach in a population of patients enrolled in a breast cancer therapy response assessment trial. Methods 36 list-mode acquired FDG PET/CT studies performed within a clinical response assessment in 13 patients performed using a Gemini 64 TF, Astonish PET/CT (576 mm FOV) were reconstructed using 4 mm 3i33s (144x144 matrix, 64 mm3 voxel volume) and with 2 mm isotropic voxel datasets using previously optimized 15 subsets with 3 iterations (288x288 matrix, 8 mm3 voxel volume). Overall image quality was assessed by blinded readers using a preference scale for individual blinded case assessment as well as for the blinded matched pair comparison. As the patients were enrolled within a therapy trial of metastatic recurrent disease, conventional RECIST assessment was not enabling enough insight into lesion detectability, however was performed. Using a blinded matched pair comparison, the readers were asked to review similar to a baseline follow up comparison and identify if lesions could be better identified at one or the other image set, what the reader preference is and the level of confidence. All findings were tabulated and statistical assessment performed after correction for multiple comparisons. Results Blinded, independent reads found in 85% of the cases a significant (p<.01) improvement in whole body image quality using the optimized 2mm voxel length (64 vs 8 mm3 voxel volume) reconstruction; 15% were rated equivalent and none was rated inferior. The image quality improvement was most commonly described as crisper, sharper, better delineated and better visualization of lesion heterogeneity. As a side note, if non optimized recon setting were used, all 2mm recons were rated noisier, validating that the recon parameter settings have to be optimized when major changes in voxel size and thus relative count density occur.\nIn 2/3 of the cases (p Conclusions Smaller voxel, higher definition optimized reconstruction improves significantly overall PET image quality as well as lesion detectability. This study should encourage the utilization of smaller voxel reconstruction in today’s clinical PET systems that should lead to considerable improvement of image quality and diagnostic impact. Current generation system should increasingly support advanced reconstruction approaches similar to the vast improvements we have seen on CT in the recent years.",
+   "authors": [
+    "Preethi Subramanian",
+    "Prayna Bhatia",
+    "Chadwick Wright",
+    "Katherine Binzel",
+    "Nathan C. Hall",
+    "Jun Zhang",
+    "Maryam B. Lustberg",
+    "Bhuvaneswari Ramaswamy"
+   ],
+   "url": "https://openalex.org/W2970592679"
+  }
+ ]
+}

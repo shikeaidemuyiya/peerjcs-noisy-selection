@@ -1,0 +1,1719 @@
+{
+ "query": "noisy validation model selection tabular label noise",
+ "meta": {
+  "url": "https://api.openalex.org/works?search=noisy+validation+model+selection+tabular+label+noise&per-page=50&mailto=peerjcs.audit%40example.org",
+  "count": 15093,
+  "items": [
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7214775615",
+    "doi": "https://doi.org/10.48550/arxiv.2609.32976",
+    "title": "Adaptive Ensemble Selection for Noisy Labels on Tabular Data",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Incorrect or corrupted labels in tabular datasets can significantly degrade supervised learning performance, particularly when mislabeling is subtle and not easily detectable from feature space alone. In the context of automated or AI-augmented data science workflows, robust detection of such label noise is critical for building reliable models. We propose a data-centric reasoning module for AI data science systems that automatically diagnoses dataset quality and selects appropriate cleaning strategies. Given a dataset, a meta-model predicts weights over a diverse set of detectors, including confidence-based, neighborhood-based, and distributional methods. Across benchmark datasets with controlled noise, our approach achieves performance comparable to a Confident Learning baseline on average, with dataset-dependent gains and losses, particularly in heterogeneous regimes. We further show that detector effectiveness is systematically linked to dataset properties. These results demonstrate the value of descriptor-driven, data-centric ensembling as a component of AI-assisted data-science pipelines for robust dataset assessment and model reliability.",
+    "authors": [
+     "Faizaan Ali",
+     "Inwon Kang",
+     "Oshani Wasana Seneviratne"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2609.32976"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7214406019",
+    "doi": "https://doi.org/10.48550/arxiv.2609.26839",
+    "title": "LWCal: Loss-Weighted Calibration for Tabular Classifiers with Noisy Calibration Labels",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 1,
+    "abstract": "Post-hoc probability calibration is usually evaluated under an optimistic assumption: the held-out calibration labels are clean. In many AI deployment settings, however, labels come from weak annotators, historical decisions, heuristics, or distant supervision, so the same label noise that corrupts training also corrupts calibration. We study this overlooked failure mode for tabular classifiers and propose LWCal, a CPU-only post-hoc calibrator that down-weights calibration examples whose noisy labels are contradicted by the base model's held-out probability. LWCal requires no clean validation labels, no noise-rate estimate, and no retraining of the base classifier. A second variant, Gated-LWCal, adds a conservative disagreement gate that backs off toward the raw score when the calibration split appears extremely inconsistent. On nine local binary tabular tasks, six random seeds, symmetric and asymmetric label corruption, and three tree-based base learners, LWCal obtains the lowest average calibration error while Gated-LWCal obtains the best average proper-score tradeoff. In the main random-forest study over 432 noisy cells, Gated-LWCal reduces expected calibration error from 0.188 to 0.122 and negative log likelihood from 0.438 to 0.396 relative to the raw classifier. Paired bootstrap intervals for Gated-LWCal versus raw, Platt, isotonic, and beta calibration exclude zero on ECE, Brier score, and NLL. The artifact contains all scripts, result tables, figures, and the compiled paper.",
+    "authors": [
+     "Zeming Liu",
+     "Hang Lyu",
+     "Jingtao Zhang",
+     "Yuan Xie"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2609.26839"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4390618169",
+    "doi": "https://doi.org/10.1007/s10994-023-06478-8",
+    "title": "No regret sample selection with noisy labels",
+    "year": 2024,
+    "venue": "Machine Learning",
+    "cited_by": 9,
+    "abstract": "",
+    "authors": [
+     "Heon Song",
+     "Nariaki Mitsuo",
+     "Seiichi Uchida",
+     "Daiki Suehiro"
+    ],
+    "url": "https://doi.org/10.1007/s10994-023-06478-8"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4400081859",
+    "doi": "https://doi.org/10.1186/s12911-024-02581-5",
+    "title": "Addressing label noise for electronic health records: insights from computer vision for tabular data",
+    "year": 2024,
+    "venue": "BMC Medical Informatics and Decision Making",
+    "cited_by": 21,
+    "abstract": "The analysis of extensive electronic health records (EHR) datasets often calls for automated solutions, with machine learning (ML) techniques, including deep learning (DL), taking a lead role. One common task involves categorizing EHR data into predefined groups. However, the vulnerability of EHRs to noise and errors stemming from data collection processes, as well as potential human labeling errors, poses a significant risk. This risk is particularly prominent during the training of DL models, where the possibility of overfitting to noisy labels can have serious repercussions in healthcare. Despite the well-documented existence of label noise in EHR data, few studies have tackled this challenge within the EHR domain. Our work addresses this gap by adapting computer vision (CV) algorithms to mitigate the impact of label noise in DL models trained on EHR data. Notably, it remains uncertain whether CV methods, when applied to the EHR domain, will prove effective, given the substantial divergence between the two domains. We present empirical evidence demonstrating that these methods, whether used individually or in combination, can substantially enhance model performance when applied to EHR data, especially in the presence of noisy/incorrect labels. We validate our methods and underscore their practical utility in real-world EHR data, specifically in the context of COVID-19 diagnosis. Our study highlights the effectiveness of CV methods in the EHR domain, making a valuable contribution to the advancement of healthcare analytics and research.",
+    "authors": [
+     "Jenny Yang",
+     "Hagen Triendl",
+     "Andrew A. S. Soltan",
+     "Mangal Prakash",
+     "David Andrew Clifton"
+    ],
+    "url": "https://doi.org/10.1186/s12911-024-02581-5"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7237337236",
+    "doi": "https://doi.org/10.5281/zenodo.24423840",
+    "title": "Resampling, Stacking Diversity, and Decision Threshold Selection on Noisy Imbalanced Tabular Data",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "cited_by": 0,
+    "abstract": "Classifying rare events in tabular datasets becomes difficult when severe class imbalance coincides with missing values, extreme outliers, and non-linear feature interactions. Under the standard 0.50 probability cutoff, classifiers often fall into the accuracy paradox: overall specificity stays high while minority cases go undetected. To examine how common remedies behave under these conditions, this study benchmarks a noisy synthetic tabular dataset (N = 3,000, 5% baseline minority weight, ~4% missing values, ~2% outliers, and ~1.5% borderline label ambiguity) strictly inside 5-fold Stratified Cross-Validation without data leakage. Across six resampling strategies (No Resampling, ROS, RUS, SMOTE, ADASYN, and SMOTE-Tomek), SMOTE-Tomek reaches the highest minority recall (0.8007) and edges out standard SMOTE on PR-AUC (0.3755 vs. 0.3748), whereas No Resampling retains the strongest PR-AUC (0.5620) and Brier Score (0.0565). Comparing single models, a tree-only stacking ensemble, and a heterogeneous stacking ensemble (Random Forest + XGBoost + Support Vector Machine with a Logistic Regression meta-learner) shows why cross-paradigm pairing helps: SVM (RBF) errors correlate far less with Random Forest (0.4934) and XGBoost (0.5661) than the two tree models correlate with each other (0.6735). That error diversity gives heterogeneous stacking the highest recall (0.8007) and well-calibrated probabilities (Brier Score = 0.0976). Finally, shifting the decision cutoff from 0.50 to Youden's J (0.0748) lifts recall from 0.5351 to 0.8007 (cutting missed detections from 126 down to 54) and raises Balanced Accuracy from 0.7203 to 0.7670.",
+    "authors": [
+     "Muhammad Ketsar Ali Abi Wahid"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.24423840"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3173733742",
+    "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 48,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng‐Ann Heng"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4406170795",
+    "doi": "https://doi.org/10.1038/s41586-024-08328-6",
+    "title": "Accurate predictions on small data with a tabular foundation model",
+    "year": 2025,
+    "venue": "Nature",
+    "cited_by": 2773,
+    "abstract": "Tabular data, spreadsheets organized in rows and columns, are ubiquitous across scientific fields, from biomedicine to particle physics to economics and climate science1,2. The fundamental prediction task of filling in missing values of a label column based on the rest of the columns is essential for various applications as diverse as biomedical risk models, drug discovery and materials science. Although deep learning has revolutionized learning from raw data and led to numerous high-profile success stories3-5, gradient-boosted decision trees6-9 have dominated tabular data for the past 20 years. Here we present the Tabular Prior-data Fitted Network (TabPFN), a tabular foundation model that outperforms all previous methods on datasets with up to 10,000 samples by a wide margin, using substantially less training time. In 2.8 s, TabPFN outperforms an ensemble of the strongest baselines tuned for 4 h in a classification setting. As a generative transformer-based foundation model, this model also allows fine-tuning, data generation, density estimation and learning reusable embeddings. TabPFN is a learning algorithm that is itself learned across millions of synthetic datasets, demonstrating the power of this approach for algorithm development. By improving modelling abilities across diverse fields, TabPFN has the potential to accelerate scientific discovery and enhance important decision-making in various domains.",
+    "authors": [
+     "Noah Hollmann",
+     "Samuel Müller",
+     "Lennart Purucker",
+     "Arjun Krishnakumar",
+     "Max Körfer",
+     "Shi Bin Hoo",
+     "Robin Tibor Schirrmeister",
+     "Frank Hutter"
+    ],
+    "url": "https://doi.org/10.1038/s41586-024-08328-6"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4415950448",
+    "doi": "https://doi.org/10.1016/j.ins.2026.124574",
+    "title": "Benchmarking noisy label detection methods",
+    "year": 2026,
+    "venue": "Information Sciences",
+    "cited_by": 6,
+    "abstract": "Label noise is a common problem in real-world datasets, affecting both model training and validation. Clean data are essential for achieving strong performance and ensuring reliable evaluation. While various techniques have been proposed to detect noisy labels (or label errors), there is no clear consensus on optimal approaches. We perform a comprehensive benchmark of detection methods by decomposing them into three fundamental components: gathering strategy (in-sample vs out-of-sample), label disagreement measure, and aggregation method. This decomposition can be applied to many existing detection methods, and enables systematic comparison across diverse approaches. To fairly compare methods, we propose a unified benchmark task: detecting a fraction of training samples equal to the dataset’s noise rate. We also introduce a novel metric: the false negative rate at this fixed operating point. Our evaluation spans vision and tabular datasets under both synthetic and real-world noise conditions. We identify that in-sample gathering using average probability aggregation combined with the logit margin as the label disagreement measure achieves the best results across most scenarios. Our findings provide practical guidance for designing new detection methods and selecting techniques for specific applications.",
+    "authors": [
+     "Henrique Pickler da Silva",
+     "Jorge Kysnney Santos Kamassury",
+     "Danilo Silva"
+    ],
+    "url": "https://doi.org/10.1016/j.ins.2026.124574"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4403661986",
+    "doi": "https://doi.org/10.48550/arxiv.2409.08647",
+    "title": "Training Gradient Boosted Decision Trees on Tabular Data Containing Label Noise for Classification Tasks",
+    "year": 2024,
+    "venue": "arXiv",
+    "cited_by": 8,
+    "abstract": "Label noise, which refers to the mislabeling of instances in a dataset, can significantly impair classifier performance, increase model complexity, and affect feature selection. While most research has concentrated on deep neural networks for image and text data, this study explores the impact of label noise on gradient-boosted decision trees (GBDTs), the leading algorithm for tabular data. This research fills a gap by examining the robustness of GBDTs to label noise, focusing on adapting two noise detection methods from deep learning for use with GBDTs and introducing a new detection method called Gradients. Additionally, we extend a method initially designed for GBDTs to incorporate relabeling. By using diverse datasets such as Covertype and Breast Cancer, we systematically introduce varying levels of label noise and evaluate the effectiveness of early stopping and noise detection methods in maintaining model performance. Our noise detection methods achieve state-of-the-art results, with a noise detection accuracy above 99% on the Adult dataset across all noise levels. This work enhances the understanding of label noise in GBDTs and provides a foundation for future research in noise detection and correction methods.",
+    "authors": [
+     "Anita Eisenbürger",
+     "Daniel Otten",
+     "Anselm Hudde",
+     "Frank Hopfgartner"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2409.08647"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3165959647",
+    "doi": "https://doi.org/10.1145/3447548.3467222",
+    "title": "Robust Learning by Self-Transition for Handling Noisy Labels",
+    "year": 2021,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "cited_by": 52,
+    "abstract": "Real-world data inevitably contains noisy labels, which induce the poor generalization of deep neural networks. It is known that the network typically begins to rapidly memorize false-labeled samples after a certain point of training. Thus, to counter the label noise challenge, we propose a novel self-transitional learning method called MORPH, which automatically switches its learning phase at the transition point from seeding to evolution. In the seeding phase, the network is updated using all the samples to collect a seed of clean samples. Then, in the evolution phase, the network is updated using only the set of arguably clean samples, which precisely keeps expanding by the updated network. Thus, MORPH effectively avoids the overfitting to false-labeled samples throughout the entire training period. Extensive experiments using five real-world or synthetic benchmark datasets demonstrate substantial improvements over state-of-the-art methods in terms of robustness and efficiency.",
+    "authors": [
+     "Hwanjun Song",
+     "Minseok Kim",
+     "Dongmin Park",
+     "Yooju Shin",
+     "Jae-Gil Lee"
+    ],
+    "url": "https://doi.org/10.1145/3447548.3467222"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7221910949",
+    "doi": "https://doi.org/10.48550/arxiv.2610.19543",
+    "title": "Noisy-Label Calibration with Multiple Unreliable Labels",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 1,
+    "abstract": "In medical annotation and crowdsourcing, multiple annotators assign labels to each example, but these labels may be incorrect. Treating such noisy labels as ground truth can bias calibration evaluation. To address this problem, we propose methods for evaluating and recalibrating a fixed binary predictor under the underlying clean-label distribution, using only noisy annotations. First, given annotator-specific noise probabilities, we propose Noise Corrected ECE (NC-ECE), a binned estimator of expected calibration error (ECE) under class-conditional noise. We derive non-asymptotic bounds on the estimator's bias. Then, we propose practical algorithms for estimating unknown noise probabilities under conditional independence and label-orientation assumptions. We also develop loss-based and histogram post-hoc recalibration with clean-risk and calibration guarantees, respectively. Experiments on semi-synthetic benchmarks show that the proposed ECE estimator closely tracks its clean-label oracle counterpart and that the recalibration methods substantially improve latent-label calibration, whereas uncorrected recalibration against noisy annotations can degrade it.",
+    "authors": [
+     "Keisuke Hanada",
+     "Futoshi Futami"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2610.19543"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4399153297",
+    "doi": "https://doi.org/10.1093/jamia/ocae108",
+    "title": "Deep learning with noisy labels in medical prediction problems: a scoping review",
+    "year": 2024,
+    "venue": "Journal of the American Medical Informatics Association",
+    "cited_by": 68,
+    "abstract": "OBJECTIVES: Medical research faces substantial challenges from noisy labels attributed to factors like inter-expert variability and machine-extracted labels. Despite this, the adoption of label noise management remains limited, and label noise is largely ignored. To this end, there is a critical need to conduct a scoping review focusing on the problem space. This scoping review aims to comprehensively review label noise management in deep learning-based medical prediction problems, which includes label noise detection, label noise handling, and evaluation. Research involving label uncertainty is also included. METHODS: Our scoping review follows the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. We searched 4 databases, including PubMed, IEEE Xplore, Google Scholar, and Semantic Scholar. Our search terms include \"noisy label AND medical/healthcare/clinical,\" \"uncertainty AND medical/healthcare/clinical,\" and \"noise AND medical/healthcare/clinical.\" RESULTS: A total of 60 papers met inclusion criteria between 2016 and 2023. A series of practical questions in medical research are investigated. These include the sources of label noise, the impact of label noise, the detection of label noise, label noise handling techniques, and their evaluation. Categorization of both label noise detection methods and handling techniques are provided. DISCUSSION: From a methodological perspective, we observe that the medical community has been up to date with the broader deep-learning community, given that most techniques have been evaluated on medical data. We recommend considering label noise as a standard element in medical research, even if it is not dedicated to handling noisy labels. Initial experiments can start with easy-to-implement methods, such as noise-robust loss functions, weighting, and curriculum learning.",
+    "authors": [
+     "Yishu Wei",
+     "Yu Deng",
+     "Cong Sun",
+     "Mingquan Lin",
+     "Hongmei Jiang",
+     "Yifan Peng"
+    ],
+    "url": "https://doi.org/10.1093/jamia/ocae108"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7197046822",
+    "doi": "https://doi.org/10.52202/085713-1466",
+    "title": "Enhancing Sample Selection Against Label Noise by Cutting Mislabeled Easy Examples",
+    "year": 2025,
+    "venue": "neural information processing systems",
+    "cited_by": 19,
+    "abstract": "Sample selection is a prevalent approach in learning with noisy labels, aiming to identify confident samples for training. Although existing sample selection methods have achieved decent results by reducing the noise rate of the selected subset, they often overlook that not all mislabeled examples harm the model's performance equally. In this paper, we demonstrate that mislabeled examples correctly predicted by the model early in the training process are particularly harmful to model performance. We refer to these examples as Mislabeled Easy Examples (MEEs). To address this, we propose Early Cutting, which introduces a recalibration step that employs the model's later training state to re-select the confident subset identified early in training, thereby avoiding misleading confidence from early learning and effectively filtering out MEEs. Experiments on the CIFAR, WebVision, and full ImageNet-1k datasets demonstrate that our method effectively improves sample selection and model performance by reducing MEEs.",
+    "authors": [
+     "Suqin Yuan",
+     "Lei Feng",
+     "Bo Han",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.52202/085713-1466"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4415795244",
+    "doi": "https://doi.org/10.52202/079017-4051",
+    "title": "Sample Selection via Contrastive Fragmentation for Noisy Label Regression",
+    "year": 2024,
+    "venue": "neural information processing systems",
+    "cited_by": 13,
+    "abstract": "As with many other problems, real-world regression is plagued by the presence of noisy labels, an inevitable issue that demands our attention. Fortunately, much real-world data often exhibits an intrinsic property of continuously ordered correlations between labels and features, where data points with similar labels are also represented with closely related features. In response, we propose a novel approach named ConFrag, where we collectively model the regression data by transforming them into disjoint yet contrasting fragmentation pairs. This enables the training of more distinctive representations, enhancing the ability to select clean samples. Our ConFrag framework leverages a mixture of neighboring fragments to discern noisy labels through neighborhood agreement among expert feature extractors. We extensively perform experiments on six newly curated benchmark datasets of diverse domains, including age prediction, price prediction, and music production year estimation. We also introduce a metric called Error Residual Ratio (ERR) to better account for varying degrees of label noise. Our approach consistently outperforms fourteen state-of-the-art baselines, being robust against symmetric and random Gaussian label noise.",
+    "authors": [
+     "Chris Dongjoo Kim",
+     "Sangwoo Moon",
+     "Jihwan Moon",
+     "Dongyeon Woo",
+     "Gun-Hee Kim"
+    ],
+    "url": "https://doi.org/10.52202/079017-4051"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4402702560",
+    "doi": "https://doi.org/10.48550/arxiv.2408.14358",
+    "title": "An Embedding is Worth a Thousand Noisy Labels",
+    "year": 2025,
+    "venue": "Transactions on machine learning research",
+    "cited_by": 7,
+    "abstract": "The performance of deep neural networks scales with dataset size and label quality, rendering the efficient mitigation of low-quality data annotations crucial for building robust and cost-effective systems. Existing strategies to address label noise exhibit severe limitations due to computational complexity and application dependency. In this work, we propose WANN, a Weighted Adaptive Nearest Neighbor approach that builds on self-supervised feature representations obtained from foundation models. To guide the weighted voting scheme, we introduce a reliability score $η$, which measures the likelihood of a data label being correct. WANN outperforms reference methods, including a linear layer trained with robust loss functions, on diverse datasets of varying size and under various noise types and severities. WANN also exhibits superior generalization on imbalanced data compared to both Adaptive-NNs (ANN) and fixed k-NNs. Furthermore, the proposed weighting scheme enhances supervised dimensionality reduction under noisy labels. This yields a significant boost in classification performance with 10x and 100x smaller image embeddings, minimizing latency and storage requirements. Our approach, emphasizing efficiency and explainability, emerges as a simple, robust solution to overcome inherent limitations of deep neural network training. The code is available at https://github.com/francescodisalvo05/wann-noisy-labels .",
+    "authors": [
+     "Francesco Di Salvo",
+     "Sebastian Doerrich",
+     "Ines Rieger",
+     "Christian Ledig"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2408.14358"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3169246815",
+    "doi": "https://doi.org/10.48550/arxiv.2106.04462",
+    "title": "Muddling Label Regularization: Deep Learning for Tabular Datasets",
+    "year": 2021,
+    "venue": "arXiv",
+    "cited_by": 12,
+    "abstract": "Deep Learning (DL) is considered the state-of-the-art in computer vision, speech recognition and natural language processing. Until recently, it was also widely accepted that DL is irrelevant for learning tasks on tabular data, especially in the small sample regime where ensemble methods are acknowledged as the gold standard. We present a new end-to-end differentiable method to train a standard FFNN. Our method, \\textbf{Muddling labels for Regularization} (\\texttt{MLR}), penalizes memorization through the generation of uninformative labels and the application of a differentiable close-form regularization scheme on the last hidden layer during training. \\texttt{MLR} outperforms classical NN and the gold standard (GBDT, RF) for regression and classification tasks on several datasets from the UCI database and Kaggle covering a large range of sample sizes and feature to sample ratios. Researchers and practitioners can use \\texttt{MLR} on its own as an off-the-shelf \\DL{} solution or integrate it into the most advanced ML pipelines.",
+    "authors": [
+     "Karim Lounici",
+     "Katia Méziani",
+     "Benjamin Riu"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2106.04462"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7250116618",
+    "doi": "https://doi.org/10.22105/scfa.v3i2.102",
+    "title": "Label-Efficient Active Learning on Clinical-Style Tabular Data: Uncertainty, Margin, and Committee Strategies Across Imbalance and Noise Regimes",
+    "year": 2026,
+    "venue": "Soft Computing Fusion with Applications",
+    "cited_by": 0,
+    "abstract": "This study compares uncertainty, margin, entropy and Query-by-Committee (QbC) acquisition with random sampling on the Wisconsin Diagnostic Breast Cancer dataset and two derived stress regimes. The reported design uses thirty seeds, three learners, twenty initial labels and batches of ten up to 150 labels. The retained summaries report favorable Area-Under-Learning-Curve (AULC) differences in all 36 strategy-regime-learner cells and Holm-adjusted paired Wilcoxon p-values at most 0.0039. Under the noisy regime, logistic-regression AULC is reported as 0.9587 for random and 0.9837 for uncertainty; the corresponding mean retrospective threshold budgets are 32.0 and 24.7 labels, approximately 23% lower. QbC has the largest reported mean AULC gain under imbalance for each learner. Favorable cell medians coexist with individual seeds below random sampling. AULC integration, binary-score tie handling, ANOVA units and execution provenance require original code and outputs to validate these comparisons. The conclusions concern one retrospective benchmark with controlled fixed-count label corruption, rather than clinical annotation policies or a general benefit of noisy labels.",
+    "authors": [
+     "Mahmoud Alimoradi",
+     "Awaz Ahmed Shaban",
+     "Мадина Исаметова"
+    ],
+    "url": "https://doi.org/10.22105/scfa.v3i2.102"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7140047245",
+    "doi": "https://doi.org/10.22266/ijies2026.0430.17",
+    "title": "Robust Rare Event Detection with TAMS–DCSL in Noisy Imbalanced Tabular Data: Composite Severe Anthropometric Failure",
+    "year": 2026,
+    "venue": "International journal of intelligent engineering and systems",
+    "cited_by": 1,
+    "abstract": "Routine growth-monitoring records enable scalable screening of severe child undernutrition, yet learning reliable models is difficult because severe cases are rare and routine measurements introduce feature/label noise. We propose TAMS-DCSL, a two-stage framework for rare-event classification in noisy, highly imbalanced tabular data. Topology-Aware Minority Sampling (TAMS) generates synthetic minority instances while preserving local neighborhood structure and restricting sampling to safe-core minority regions identified via neighborhood density and label consistency, reducing noise and class overlap. Dynamic Cost-Sensitive Learning (DCSL) updates misclassification costs during training using validation feedback, mitigating the brittleness of static cost ratios. We evaluate on a child growth monitoring dataset (N=47,964) with a composite severe anthropometric failure label (SAF) based on WHO severe z-score criteria. Stratified k-fold results improve minority recall from 0.643 to 0.785 and GMean from 0.801 to 0.863 versus standard XGBoost while maintaining high specificity. Public benchmarks confirm robustness under extreme imbalance and noisy label conditions.",
+    "authors": [
+     "Joko Minardi",
+     "Fikri Budiman",
+     "Ahmad Zainul Fanani",
+     "Nova Rijati"
+    ],
+    "url": "https://doi.org/10.22266/ijies2026.0430.17"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7128723349",
+    "doi": "https://doi.org/10.48550/arxiv.2602.11139",
+    "title": "TabICLv2: A better, faster, scalable, and open tabular foundation model",
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 330,
+    "abstract": "Tabular foundation models, such as TabPFNv2 and TabICL, have recently dethroned gradient-boosted trees at the top of predictive benchmarks, demonstrating the value of in-context learning for tabular data. We introduce TabICLv2, a new state-of-the-art foundation model for regression and classification built on three pillars: (1) a novel synthetic data generation engine designed for high pretraining diversity; (2) various architectural innovations, including a new scalable softmax in attention improving generalization to larger datasets without prohibitive long-sequence pretraining; and (3) optimized pretraining protocols, notably replacing AdamW with the Muon optimizer. On the TabArena and TALENT benchmarks, TabICLv2 without any tuning surpasses the performance of the current state of the art, RealTabPFN-2.5 (hyperparameter-tuned, ensembled, and fine-tuned on real data). With only moderate pretraining compute, TabICLv2 generalizes effectively to million-scale datasets under 50 GB GPU memory while being markedly faster than RealTabPFN-2.5. We provide extensive ablation studies to quantify these contributions and foster open research by releasing code for inference, pretraining, and synthetic data generation at https://github.com/soda-inria/tabicl.",
+    "authors": [
+     "Jingang Qu",
+     "David Holzmüller",
+     "Gael P. Varoquaux",
+     "Marine Le Morvan"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2602.11139"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4402334274",
+    "doi": "https://doi.org/10.1016/j.asoc.2024.112223",
+    "title": "Challenges and opportunities of generative models on tabular data",
+    "year": 2024,
+    "venue": "Applied Soft Computing",
+    "cited_by": 108,
+    "abstract": "Tabular data, organized like tables with rows and columns, is widely used. Existing models for tabular data synthesis often face limitations related to data size or complexity. In contrast, deep generative models , a part of deep learning , demonstrate proficiency in handling large and complex data sets. While these models have shown remarkable success in generating image and audio data, their application in tabular data synthesis is relatively new, lacking a comprehensive comparison with existing methods. To fill this gap, this study aims to systematically evaluate and compare the performance of deep generative models with these existing methods for tabular data synthesis, while also investigating the efficacy of post-processing techniques. We aim to identify strengths and limitations and provide insights for future research and practical applications. Our study showed that the Synthetic Minority Oversampling Technique (SMOTE) and its variants outperform deep generative models, especially for small datasets. However, we observed that an ensemble of deep generative models and post-generation processing performs better on large datasets than SMOTE alone. The results of our study indicate that deep generative models hold promise as a valuable tool for generating tabular data. Nonetheless, further research is warranted to enhance the performance of deep generative models and gain a comprehensive understanding of their limitations.",
+    "authors": [
+     "Alex X. Wang",
+     "Stefanka S. Chukova",
+     "Colin R Simpson",
+     "Binh Phu Nguyen"
+    ],
+    "url": "https://doi.org/10.1016/j.asoc.2024.112223"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4388994349",
+    "doi": "https://doi.org/10.1145/3604237.3626876",
+    "title": "FinDiff: Diffusion Models for Financial Tabular Data Generation",
+    "year": 2023,
+    "venue": "ACM International Conference on AI in Finance (ICAIF)",
+    "cited_by": 122,
+    "abstract": "The sharing of microdata, such as fund holdings and derivative instruments, by regulatory institutions presents a unique challenge due to strict data confidentiality and privacy regulations. These challenges often hinder the ability of both academics and practitioners to conduct collaborative research effectively. The emergence of generative models, particularly diffusion models, capable of synthesizing data mimicking the underlying distributions of real-world data presents a compelling solution. This work introduces Financial Tabular Diffusion (FinDiff), a diffusion model designed to generate real-world mixed-type financial tabular data for a variety of downstream tasks, for example, economic scenario modeling, stress tests, and fraud detection. The model uses embedding encodings to model mixed modality financial data, comprising both categorical and numeric attributes. The performance of FinDiff in generating synthetic tabular financial data is evaluated against state-of-the-art baseline models using three real-world financial datasets (including two publicly available datasets and one proprietary dataset). Empirical results demonstrate that FinDiff excels in generating synthetic tabular financial data with high fidelity, privacy, and utility.",
+    "authors": [
+     "Timur Sattarov",
+     "Marco Schreyer",
+     "Damian Borth"
+    ],
+    "url": "https://doi.org/10.1145/3604237.3626876"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7241965190",
+    "doi": "https://doi.org/10.1109/tkde.2026.3759196",
+    "title": "Towards Robust Adaptation of Graph Foundation Models under Label Noise",
+    "year": 2026,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "cited_by": 0,
+    "abstract": "Graph foundation models (GFMs) have shown promising transferability across tasks, but adapting them to downstream settings still relies heavily on fine-tuning. Under label noise, however, adaptation becomes particularly challenging: GFMs cannot reliably detect corrupted labels before adaptation, yet direct supervised fine-tuning on noisy data may distort the useful priors learned during pre-training. To address this issue, we propose Prototype-calibrated Adaptation with Collaborative Tuning (PACT), a teacher-student distillation framework in which a robust teacher distills guidance to the student, aided by prototypes derived from pre-trained GFM priors. Specifically, PACT first employs a parameter-efficient LoRA teacher, which is less prone to memorizing noisy labels, to provide stable supervision for a high-capacity student and thus prevent pre-trained GFM representations from being rapidly distorted during full fine-tuning. With these representations preserved, PACT further introduces a graph-aware prototype calibration module that constructs class prototypes from frozen representations for reliable sample selection and label correction. Extensive experiments on multiple benchmark datasets across diverse noise settings demonstrate the effectiveness and robustness of PACT.",
+    "authors": [
+     "Rui Zhao",
+     "Bin Shi",
+     "Bo Dong"
+    ],
+    "url": "https://doi.org/10.1109/tkde.2026.3759196"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7128776458",
+    "doi": "https://doi.org/10.18653/2026.emnlp-main.1253",
+    "title": "TabSieve: Explicit In-Table Evidence Selection for Tabular Prediction",
+    "year": 2026,
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "cited_by": 8,
+    "abstract": "Tabular prediction can benefit from in-table rows as few-shot evidence, yet existing tabular models typically perform instance-wise inference and LLM-based prompting is often brittle. Models do not consistently leverage relevant rows, and noisy context can degrade performance. To address this challenge, we propose TabSieve, a select-then-predict framework that makes evidence usage explicit and auditable. Given a table and a query row, TabSieve first selects a small set of informative rows as evidence and then predicts the missing target conditioned on the selected evidence. To enable this capability, we construct TabSieve-SFT-40K by synthesizing high-quality reasoning trajectories from 331 real tables using a strong teacher model with strict filtering. Furthermore, we introduce TAB-GRPO, a reinforcement learning recipe that jointly optimizes evidence selection and prediction correctness with separate rewards, and stabilizes mixed regression and classification training via dynamic task-advantage balancing. Experiments on a held-out benchmark of 75 classification and 52 regression tables show that TabSieve consistently improves performance across shot budgets, with average gains of 2.92% on classification and 4.56% on regression over the second-best baseline. Further analysis indicates that TabSieve concentrates more attention on the selected evidence, which improves robustness to noisy context.",
+    "authors": [
+     "Yongyao Wang",
+     "Ziqi Miao",
+     "Lu Yang",
+     "Haonan Jia",
+     "Wenting Yan",
+     "Chen Qian",
+     "Lijun Li"
+    ],
+    "url": "https://doi.org/10.18653/2026.emnlp-main.1253"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3202428668",
+    "doi": "https://doi.org/10.1109/tnnls.2022.3229161",
+    "title": "Deep Neural Networks and Tabular Data: A Survey",
+    "year": 2022,
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+    "cited_by": 2192,
+    "abstract": "Heterogeneous tabular data are the most commonly used form of data and are essential for numerous critical and computationally demanding applications. On homogeneous datasets, deep neural networks have repeatedly shown excellent performance and have therefore been widely adopted. However, their adaptation to tabular data for inference or data generation tasks remains highly challenging. To facilitate further progress in the field, this work provides an overview of state-of-the-art deep learning methods for tabular data. We categorize these methods into three groups: data transformations, specialized architectures, and regularization models. For each of these groups, our work offers a comprehensive overview of the main approaches. Moreover, we discuss deep learning approaches for generating tabular data and also provide an overview over strategies for explaining deep models on tabular data. Thus, our first contribution is to address the main research streams and existing methodologies in the mentioned areas while highlighting relevant challenges and open research questions. Our second contribution is to provide an empirical comparison of traditional machine learning methods with 11 deep learning approaches across five popular real-world tabular datasets of different sizes and with different learning objectives. Our results, which we have made publicly available as competitive benchmarks, indicate that algorithms based on gradient-boosted tree ensembles still mostly outperform deep learning models on supervised learning tasks, suggesting that the research progress on competitive deep learning models for tabular data is stagnating. To the best of our knowledge, this is the first in-depth overview of deep learning approaches for tabular data; as such, this work can serve as a valuable starting point to guide researchers and practitioners interested in deep learning with tabular data.",
+    "authors": [
+     "Vadim Borisov",
+     "Tobias Leemann",
+     "Kathrin Seßler",
+     "Johannes Haug",
+     "Martin Pawelczyk",
+     "Gjergji Kasneci"
+    ],
+    "url": "https://doi.org/10.1109/tnnls.2022.3229161"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7204452659",
+    "doi": "https://doi.org/10.48550/arxiv.2608.25365",
+    "title": "PaSta: Noisy Node Classification with Partial Label Learning",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 1,
+    "abstract": "Noisy node classification problem is a fundamental yet challenging task for real-world graph-related web services, where node labels are often corrupted or unreliable due to weak supervision or automatic annotation. However, existing methods typically train models based on one-hot labels, which not only makes models susceptible to overfitting on noisy labels, but also leads to error accumulation after pseudo-label-guided enhancement. In this paper, we propose a novel Partial label-based Self-training framework (PaSta for short) that leverages partial label learning technique to overcome the limitations of existing methods. Specifically, PaSta first trains multiple annotators to comprehensively capture the class distribution of nodes and aggregates their predictions to construct high-quality partial labels. Subsequently, we design a partial label-based classification model with two well-crafted loss functions to guide the model learning at both label and representation spaces. To further enhance the robustness against noisy labels, we introduce a self-training strategy where the labels refined by partial label learning are then used to further optimize the annotators in a closed-loop iterative manner. Extensive experiments on five datasets demonstrate that, compared with existing state-of-the-art methods, PaSta achieves an average improvement of 1.1% in classification performance under various noise settings.",
+    "authors": [
+     "Yujing Liu",
+     "Yixin Liu",
+     "Yu Zheng",
+     "Yue Tan",
+     "Alan Wee‐Chung Liew",
+     "Shirui Pan"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2608.25365"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4414856811",
+    "doi": "https://doi.org/10.48550/arxiv.2505.24267",
+    "title": "MUSE: Model-Agnostic Tabular Watermarking via Multi-Sample Selection",
+    "year": 2026,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 8,
+    "abstract": "We introduce MUSE, a watermarking algorithm for tabular generative models. Previous approaches typically leverage DDIM invertibility to watermark tabular diffusion models, but tabular diffusion models exhibit significantly poorer invertibility compared to other modalities, compromising performance. Simultaneously, tabular diffusion models require substantially less computation than other modalities, enabling a multi-sample selection approach to tabular generative model watermarking. MUSE embeds watermarks by generating multiple candidate samples and selecting one based on a specialized scoring function, without relying on model invertibility. Our theoretical analysis establishes the relationship between watermark detectability, candidate count, and dataset size, allowing precise calibration of watermarking strength. Extensive experiments demonstrate that MUSE achieves state-of-the-art watermark detectability and robustness against various attacks while maintaining data quality, and remains compatible with any tabular generative model supporting repeated sampling, effectively addressing key challenges in tabular data watermarking. Specifically, it reduces the distortion rates on fidelity metrics by 81-89%, while achieving a 1.0 TPR@0.1%FPR detection rate. Implementation of MUSE can be found at https://github.com/fangliancheng/MUSE.",
+    "authors": [
+     "Liancheng Fang",
+     "Aiwei Liu",
+     "Henry Peng Zou",
+     "Yankai Chen",
+     "Hengrui Zhang",
+     "Zhongfen Deng",
+     "Philip S. Yu"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2505.24267"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7249778938",
+    "doi": "https://doi.org/10.48313/uda.v3i3.110",
+    "title": "Interval fuzzy rough feature selection under simulated missingness and training label noise",
+    "year": 2026,
+    "venue": "Uncertainty Discourse and Applications",
+    "cited_by": 0,
+    "abstract": "Feature selection on incomplete tables requires a criterion whose uncertainty representation is distinguished from the preprocessing used in its evaluation. We formulate an interval fuzzy-rough framework based on admissible completions and examine a simpler implementation, Interval Type-2 Fuzzy-Rough Feature Selection (IT2-FRFS), using interval Gaussian similarity scales after mean imputation. Reported experiments cover breast cancer, wine, an 800-row digits subsample, and an 800-by-20 synthetic table under 15% Missing Completely at Random (MCAR) and 10% label noise in downstream training folds, with ten corruption seeds. Selection uses clean labels. The tested midpoint-gain search reaches its feature cap on every dataset, selecting all features on wine and the synthetic table. Mean k-nearest-neighbour accuracy is 0.8738, compared with 0.8964 for minimum Redundancy Maximum Relevance (mRMR) and 0.9093 for ReliefF. A fixed-width ablation on two datasets produces small accuracy differences, without establishing an advantage of interval scales. Logistic regression improves relative to all features on breast cancer and digits, but mRMR remains stronger. The results characterize this capped, mean-imputed implementation; they do not evaluate selection from noisy labels, completion envelopes, adaptive interval widths, or missing-at-random and missing-not-at-random mechanisms. Reported pooled significance tests require reconsideration of seed dependence and validation nesting before they support general inference.",
+    "authors": [
+     "Trayambak Rai",
+     "Kuan Mo"
+    ],
+    "url": "https://doi.org/10.48313/uda.v3i3.110"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7221039825",
+    "doi": "https://doi.org/10.48550/arxiv.2610.08314",
+    "title": "The Standardization Trap: Certifying Joint Label Processing in Tabular Foundation Models",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 2,
+    "abstract": "Linear regression and kernel smoothing offer tractable explanations of in-context learning: in both, the features determine the weight assigned to each context label. However, whether this fixed-weight account describes pretrained tabular foundation models (TFMs) remains unclear. Testing this account using derivatives runs into a standardization trap: public TFM packages standardize the labels before the model sees them, yet ordinary derivatives also reflect behavior outside the set of standardized labels, making a model appear nonlinear even when every prediction it makes agrees with a fixed-weight map. We propose two certificates that depend only on predictions at standardized labels and can reject two distinct explanations: fixed-weight prediction and sums of independent nonlinear label transformations. Across the five public TFMs that we evaluate, our certificates show that changing one context label alters how other labels influence the prediction, a behavior we call joint processing. We further find that joint processing emerges with training and that attention scores carry most of the measured interaction. Together, these findings motivate TFM explanations that account for how context labels change the influence of individual examples.",
+    "authors": [
+     "Duong Nguyen",
+     "Nicolas Chesneau",
+     "Milan Bhan"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2610.08314"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7196933538",
+    "doi": "https://doi.org/10.52202/085713-3178",
+    "title": "Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings",
+    "year": 2025,
+    "venue": "neural information processing systems",
+    "cited_by": 10,
+    "abstract": "Deep neural networks often under-perform on tabular data due to their sensitivity to irrelevant features and a spectral bias toward smooth, low-frequency functions. These limitations hinder their ability to capture the sharp, high-frequency signals that often define tabular structure, especially under limited labeled samples. While self-supervised learning (SSL) offers promise in such settings, it remains challenging in tabular domains due to the lack of effective data augmentations. We propose a hybrid autoencoder that combines a neural encoder with an oblivious soft decision tree (OSDT) encoder, each guided by its own stochastic gating network that performs sample-specific feature selection. Together, these structurally different encoders and model-specific gating networks implement model-based augmentation, producing complementary input views tailored to each architecture. The two encoders, trained with a shared decoder and cross-reconstruction loss, learn distinct yet aligned representations that reflect their respective inductive biases. During training, the OSDT encoder (robust to noise and effective at modeling localized, high-frequency structure) guides the neural encoder toward representations more aligned with tabular data. At inference, only the neural encoder is used, preserving flexibility and SSL compatibility. Spectral analysis highlights the distinct inductive biases of each encoder. Our method achieves consistent gains in low-label classification and regression across diverse tabular datasets, outperforming deep and tree-based supervised baselines.",
+    "authors": [
+     "Erel Naor",
+     "Ofir Lindenbaum"
+    ],
+    "url": "https://doi.org/10.52202/085713-3178"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7131763960",
+    "doi": null,
+    "title": "Resurfacing the Instance-only Dependent Label Noise Model through Loss Correction",
+    "year": 2026,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 1,
+    "abstract": "We investigate the label noise problem in supervised binary classification settings and resurface the underutilized instance-only dependent noise model through loss correction. On the one hand, based on risk equivalence, the instance-aware loss correction scheme completes the bridge from empirical noisy risk minimization to true clean risk minimization provided the base loss is classification calibrated (e.g., cross-entropy). On the other hand, the instance-only dependent modeling of the label noise at the core of the correction enables us to estimate a single value per instance instead of a matrix. Furthermore, the estimation of the transition rates becomes a very flexible process, for which we offer several computationally efficient ways. Empirical findings over different dataset domains (image, audio, tabular) with different learners (neural networks, gradient-boosted machines) validate the promised generalization ability of the method. We summarize our main contributions as follows. • We introduce an instance-aware loss correction mechanism based on risk equivalence to fortify a given loss function to combat instance-dependent label noise effectively (theorywise) and efficiently (computation-wise). • We resurface the underutilized instance-only dependent noise model to estimate the transition probability of each instance to complement the surrogate loss function design. We also provide computationally efficient ways to model the transition rates. • Empirically, we validate our approach with moderate and high noise rates over three datasets of different domains with neural networks and tree-based models, showing comparable/better results against the current approaches while being dataset-and machineagnostic. 2 RELATED WORK Noise models. Angluin & Laird (1988) formalized the label noise problem and showed learnability under RCN where the transition rate is the same for all x, y pairs. The more realistic CCN model appoints a distinct rate for each possible transition among classes, which is the most widely studied noise model: Liu & Tao (2016) employed data reweighting; Zhang & Sabuncu (2018), Patrini et al. (2017) and Wang et al. (2019) focused on loss correction; and Han et al. (2018), Yu et al. (2019) and Li et al. (2020) introduced effective neural network machineries based on the difference of loss suffered among samples. The more natural noise model where labeling errors depend on the instance itself has also been heavily studied: Xia et al. (2020) and Yang et al. (2022) learn the transition matrix for ILDN via three stage training where the former learns partial matrices to be combined and the latter uses distillation to acquire Bayes-optimal labels; Zhang et al. (2021) and Cheng et al. (2021) progressively correct suspicious data pairs; Bae et al. (2024) perform Dirichletbased resampling using the transition matrix; Du & Cai (2015) reinterpret linear classifiers from a distance-to-boundary perspective under IDN, which Bylander (1998) also studied under monotonic",
+    "authors": [
+     "Mustafa Enes Aydin",
+     "M. De Vos",
+     "Alexander Bertrand"
+    ],
+    "url": "https://openalex.org/W7131763960"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7125791001",
+    "doi": "https://doi.org/10.1016/j.array.2026.100697",
+    "title": "Tabular and graph-based representations for noise and missing data in robust machine learning",
+    "year": 2026,
+    "venue": "Array",
+    "cited_by": 4,
+    "abstract": "The performance of machine learning models in industrial settings is often limited by noise and missing values in real-world data. Tabular data representations, commonly used in traditional machine learning, may not effectively capture complex relationships or maintain reliability under such data degradation. This study comparatively evaluates the robustness of tabular and graph-based data representations for machine learning models when faced with data corruption. Using a real-world steel industry energy consumption dataset, we assess six models: Random Forest, XGBoost, Multi-Layer Perceptron (MLP), Graph Convolutional Network, SAGE, and Graph Attention Network, across clean, noisy, missing, and combined noise and missing data scenarios. A novel transformation technique converts tabular data into graph structures to facilitate relational learning in graph-based models. Graph-based models demonstrated 30.8% greater robustness than tabular models, as measured by their lower average drop in classification accuracy across missing, noisy, and combined data corruption scenarios. These findings pave the way for deploying more resilient artificial intelligence (AI) systems in complex industrial environments, emphasizing the critical role of relational data representations in robust machine learning. For validation, we applied another study with the UCI Machine Learning Repository: the Concrete Compressive Strength Dataset, and found comparable resonance in this regard.",
+    "authors": [
+     "Golam Imran",
+     "Md Parvez Hossain",
+     "Mahmudul Hasan",
+     "Md Tarek Hasan",
+     "Ohidujjaman Ohidujjaman"
+    ],
+    "url": "https://doi.org/10.1016/j.array.2026.100697"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4403577299",
+    "doi": "https://doi.org/10.48550/arxiv.2410.12034",
+    "title": "A Survey on Deep Tabular Learning",
+    "year": 2024,
+    "venue": "arXiv",
+    "cited_by": 105,
+    "abstract": "Tabular data, widely used in industries like healthcare, finance, and transportation, presents unique challenges for deep learning due to its heterogeneous nature and lack of spatial structure. This survey reviews the evolution of deep learning models for tabular data, from early fully connected networks (FCNs) to advanced architectures like TabNet, SAINT, TabTranSELU, and MambaNet. These models incorporate attention mechanisms, feature embeddings, and hybrid architectures to address tabular data complexities. TabNet uses sequential attention for instance-wise feature selection, improving interpretability, while SAINT combines self-attention and intersample attention to capture complex interactions across features and data points, both advancing scalability and reducing computational overhead. Hybrid architectures such as TabTransformer and FT-Transformer integrate attention mechanisms with multi-layer perceptrons (MLPs) to handle categorical and numerical data, with FT-Transformer adapting transformers for tabular datasets. Research continues to balance performance and efficiency for large datasets. Graph-based models like GNN4TDL and GANDALF combine neural networks with decision trees or graph structures, enhancing feature representation and mitigating overfitting in small datasets through advanced regularization techniques. Diffusion-based models like the Tabular Denoising Diffusion Probabilistic Model (TabDDPM) generate synthetic data to address data scarcity, improving model robustness. Similarly, models like TabPFN and Ptab leverage pre-trained language models, incorporating transfer learning and self-supervised techniques into tabular tasks. This survey highlights key advancements and outlines future research directions on scalability, generalization, and interpretability in diverse tabular data applications.",
+    "authors": [
+     "Shriyank Somvanshi",
+     "Subasish Das",
+     "Syed Aaqib Javed",
+     "Gian Antariksa",
+     "Ahmed Hossain"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2410.12034"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7221492844",
+    "doi": null,
+    "title": "Robust lightweight federated learning with model heterogeneity and label noise",
+    "year": 2025,
+    "venue": "Otago University Research Archive (University of Otago)",
+    "cited_by": 0,
+    "abstract": "A large-scale, high-quality annotated dataset is crucial for building a powerful deep learning model. However, creating such a dataset raises significant privacy and security concerns, especially when it involves multiple organizations. Ensuring high-quality annotations is also expensive and time-consuming. Federated Learning (FL) has emerged as a new paradigm of distributed learning, enabling multiple participants to collaboratively build a powerful model without the need to collect local data from participants. Despite its great potentials, FL faces several challenges, including achieving local model heterogeneity among the clients, and dealing with label noises, which is not yet extensively addressed in the literature, not even for the conventional centralized learning (CL) scenarios.",
+    "authors": [
+     "Ying Pang"
+    ],
+    "url": "https://openalex.org/W7221492844"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7238708522",
+    "doi": null,
+    "title": "Just Y-Prediction: Enabling Historical Cumulative Inconsistency in Label Diffusion for Learning with Noisy Labels",
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 0,
+    "abstract": "Label noise is pervasive in real-world datasets and significantly compromises model generalization, fueling extensive research into Learning with Noisy Labels (LNL). Most LNL methods focus on robust discriminative learning, while recent generative classifiers such as label diffusion models (LDMs) show superior robustness by modeling class posteriors. However, current LDMs predominantly rely on standard $\\epsilon$-prediction, where Gaussian pnoise lacks explicit class semantics, limiting both optimization and inference under label noise environments. To address this issue, we propose just y-prediction (JYP), a novel training paradigm that enables LDMs to directly characterize the label manifold and leverage explicit class-semantic guidance. Theoretically, we prove that JYP converges to an optimal solution equivalent to that of $\\epsilon$-prediction within the label diffusion framework, while facilitating accelerated convergence and enabling one-step inference. Leveraging JYP as a foundation, we further incorporate historical cumulative inconsistency to adaptively tailor optimization strategies for clean, noisy, and hard samples. Extensive experiments demonstrate that our method consistently outperforms competitors across diverse synthetic noisy datasets and achieves state-of-the-art performance on multiple real-world benchmarks.",
+    "authors": [
+     "Senyu Hou",
+     "Gaoxia Jiang",
+     "Xinyi Zheng",
+     "Yaqing Guo",
+     "Shuna Liang",
+     "Wenjian Wang"
+    ],
+    "url": "https://openalex.org/W7238708522"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4321649127",
+    "doi": "https://doi.org/10.48550/arxiv.2302.11075",
+    "title": "Deep Active Learning in the Presence of Label Noise: A Survey",
+    "year": 2023,
+    "venue": "arXiv",
+    "cited_by": 9,
+    "abstract": "Deep active learning has emerged as a powerful tool for training deep learning models within a predefined labeling budget. These models have achieved performances comparable to those trained in an offline setting. However, deep active learning faces substantial issues when dealing with classification datasets containing noisy labels. In this literature review, we discuss the current state of deep active learning in the presence of label noise, highlighting unique approaches, their strengths, and weaknesses. With the recent success of vision transformers in image classification tasks, we provide a brief overview and consider how the transformer layers and attention mechanisms can be used to enhance diversity, importance, and uncertainty-based selection in queries sent to an oracle for labeling. We further propose exploring contrastive learning methods to derive good image representations that can aid in selecting high-value samples for labeling in an active learning setting. We also highlight the need for creating unified benchmarks and standardized datasets for deep active learning in the presence of label noise for image classification to promote the reproducibility of research. The review concludes by suggesting avenues for future research in this area.",
+    "authors": [
+     "Moseli Mots’Oehli",
+     "Kyungim Baek"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2302.11075"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7234462240",
+    "doi": "https://doi.org/10.3390/electronics15225333",
+    "title": "Learning from Noisy Labels in Medical Image Classification: Transition-Matrix Estimation, Loss Correction, and Sample Selection on MedMNIST Benchmarks",
+    "year": 2026,
+    "venue": "Electronics",
+    "cited_by": 0,
+    "abstract": "Loss corrections based on the noise transition matrix T promise to undo the annotation errors that deep networks memorize in medical images. On six public MedMNIST benchmarks with synthetic label noise, we separately evaluate the estimation of T, the selection of clean examples, and the clean test accuracy. Two propositions show that backward correction inflates the loss variance and that forward correction with an estimate changes decisions only where the clean margin is below twice an explicit error measure of the estimate. In 2175 runs, backward correction was below cross-entropy in 29 of 30 noisy settings, and the cost of forward correction grew with this error measure. The proposed validation-gated forward correction (VGFC), which chooses between forward correction and small-loss selection without clean labels or a known noise rate, was more accurate on average than either candidate but not clearly better than a disagreement-gated variant (+0.13 percentage points, 95% CI [−1.41, +1.24]). Post hoc, it was close to self-adaptive training on the four datasets with accurate estimates of T (above it with ResNet-18 on three of them) and below it on the other two. The benefit of transition-based methods is thus bounded by the accuracy of the estimated matrix. The conclusions are limited to synthetic noise on benchmark data.",
+    "authors": [
+     "Dong-Hyun Won",
+     "Kwang-Seong Shin"
+    ],
+    "url": "https://doi.org/10.3390/electronics15225333"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4302009014",
+    "doi": "https://doi.org/10.48550/arxiv.2207.01848",
+    "title": "TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second",
+    "year": 2023,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 1566,
+    "abstract": "We present TabPFN, a trained Transformer that can do supervised classification for small tabular datasets in less than a second, needs no hyperparameter tuning and is competitive with state-of-the-art classification methods. TabPFN performs in-context learning (ICL), it learns to make predictions using sequences of labeled examples (x, f(x)) given in the input, without requiring further parameter updates. TabPFN is fully entailed in the weights of our network, which accepts training and test samples as a set-valued input and yields predictions for the entire test set in a single forward pass. TabPFN is a Prior-Data Fitted Network (PFN) and is trained offline once, to approximate Bayesian inference on synthetic datasets drawn from our prior. This prior incorporates ideas from causal reasoning: It entails a large space of structural causal models with a preference for simple structures. On the 18 datasets in the OpenML-CC18 suite that contain up to 1 000 training data points, up to 100 purely numerical features without missing values, and up to 10 classes, we show that our method clearly outperforms boosted trees and performs on par with complex state-of-the-art AutoML systems with up to 230$\\times$ speedup. This increases to a 5 700$\\times$ speedup when using a GPU. We also validate these results on an additional 67 small numerical datasets from OpenML. We provide all our code, the trained TabPFN, an interactive browser demo and a Colab notebook at https://github.com/automl/TabPFN.",
+    "authors": [
+     "Noah Hollmann",
+     "Müller, Samuel",
+     "Katharina Eggensperger",
+     "Frank Hutter"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2207.01848"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4400375396",
+    "doi": "https://doi.org/10.1145/3742435",
+    "title": "Diffusion Models for Tabular Data Imputation and Synthetic Data Generation",
+    "year": 2025,
+    "venue": "ACM Transactions on Knowledge Discovery from Data",
+    "cited_by": 77,
+    "abstract": "Data imputation and data generation have important applications across many domains where incomplete or missing data can hinder accurate analysis and decision-making. Diffusion models have emerged as powerful generative models capable of capturing complex data distributions across various data modalities such as image, audio, and time series. Recently, they have been also adapted to generate tabular data. In this article, we propose a diffusion model for tabular data that introduces three key enhancements: (1) a conditioning attention mechanism, (2) an encoder–decoder transformer as the denoising network, and (3) dynamic masking. The conditioning attention mechanism is designed to improve the model’s ability to capture the relationship between the condition and synthetic data. The transformer layers help model interactions within the condition (encoder) or synthetic data (decoder), while dynamic masking enables our model to efficiently handle both missing data imputation and synthetic data generation tasks within a unified framework. We conduct a comprehensive evaluation by comparing the performance of diffusion models with transformer conditioning against state-of-the-art techniques such as Variational Autoencoders, Generative Adversarial Networks, and Diffusion Models, on benchmark datasets. Our evaluation focuses on the assessment of the generated samples with respect to three important criteria, namely: (1) machine learning efficiency, (2) statistical similarity, and (3) privacy risk mitigation. For the task of data imputation, we consider the efficiency of the generated samples across different levels of missing features. The results demonstrate average superior machine learning efficiency and statistical accuracy compared to the baselines, while maintaining privacy risks at a comparable level, particularly showing increased performance in datasets with a large number of features. By conditioning the data generation on a desired target variable, the model can mitigate systemic biases, generate augmented datasets to address data imbalance issues, and improve data quality for subsequent analysis. This has significant implications for domains such as healthcare and finance, where accurate, unbiased, and privacy-preserving data are critical for informed decision-making and fair model outcomes.",
+    "authors": [
+     "Mario Villaizán-Vallelado",
+     "Matteo Salvatori",
+     "Carlos Segura",
+     "Ioannis Arapakis"
+    ],
+    "url": "https://doi.org/10.1145/3742435"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7168123872",
+    "doi": "https://doi.org/10.1109/tpami.2026.3712551",
+    "title": "Early Stopping Without Validation Data in Weakly Supervised Learning",
+    "year": 2026,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 0,
+    "abstract": "Early stopping is a fundamental technique for mitigating overfitting in machine learning and is especially critical in many weakly supervised learning scenarios. Conventional early stopping, however, needs a sufficiently sized and representative validation set. This creates a trade-off: dedicating more data for validation can diminish the training set and limit model performance, while an insufficient validation set may lead to sub-optimal model selection. This challenge is particularly serious in many weakly supervised learning scenarios where validation data may be entirely unavailable or unreliable. In this paper, we propose Label Wave, which does not require validation data for selecting the desired model across various weakly supervised learning paradigms, including learning with noisy labels (LNL), positive-unlabeled learning, and unlabeled-unlabeled learning. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model excessively fits misleading patterns. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model transitions from fitting reliable patterns to misleading ones. Extensive experiments further provide large-scale evaluation for LNL across diverse noise conditions, model families, optimizers, and data modalities. Label Wave selects near-oracle checkpoints (test-accuracy oracle gaps: 0.15-0.93 percentage points in controlled sweeps and 1.90 percentage points on 71 tabular tasks) and boosts 7 LNL methods by 1.98/2.86 percentage points over 10%/20% hold-out validation.",
+    "authors": [
+     "Suqin Yuan",
+     "Muyang Li",
+     "Lei Feng",
+     "Bo Han",
+     "Gang Niu",
+     "Masashi Sugiyama",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2026.3712551"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7238624239",
+    "doi": null,
+    "title": "Noise-Robust Density Estimation for Tabular Data Anomaly Detection",
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 0,
+    "abstract": "Density-based anomaly detection methods often provide accurate and interpretable predictions but their performance can be severely degraded by the inherent noise of data, such as changes arising from environmental conditions during data collection or background noise. To deal with such noise, we present noise-robust density estimation (NRDE) for tabular data anomaly detection. We aim to estimate the density of pure data with the influence of noises isolated, which is a non-trivial task since the data-generating process is completely unknown. Specifically, NRDE learns a Jacobian-regularized normalizing flow to estimate the sources of data and categorizes sources into two groups, where one group generates pure data and the other generates noise. After generating pure data, we can use the density of such pure data to detect anomalies caused by the sources of pure data solely. Therefore, NRDE is robust to inherent noise. We provide theoretical results to support the effectiveness of NRDE and compare NRDE with $17$ baselines on $47$ benchmark datasets under different settings, including vanilla anomaly detection, anomaly detection with anomaly contamination, anomaly detection on noisy data, and transductive outlier detection.",
+    "authors": [
+     "Dazhi Fu",
+     "Zhao Zhang",
+     "Jicong Fan"
+    ],
+    "url": "https://openalex.org/W7238624239"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4415797679",
+    "doi": "https://doi.org/10.52202/079017-1435",
+    "title": "Large Scale Transfer Learning for Tabular Data via Language Modeling",
+    "year": 2024,
+    "venue": "neural information processing systems",
+    "cited_by": 132,
+    "abstract": "Tabular data -- structured, heterogeneous, spreadsheet-style data with rows and columns -- is widely used in practice across many domains. However, while recent foundation models have reduced the need for developing task-specific datasets and predictors in domains such as language modeling and computer vision, this transfer learning paradigm has not had similar impact in the tabular domain. In this work, we seek to narrow this gap and present TabuLa-8B, a language model for tabular prediction. We define a process for extracting a large, high-quality training dataset from the TabLib corpus, proposing methods for tabular data filtering and quality control. Using the resulting dataset, which comprises over 2.1B rows from over 4M unique tables, we fine-tune a Llama 3-8B large language model (LLM) for tabular data prediction (classification and binned regression) using a novel packing and attention scheme for tabular prediction. Through evaluation across a test suite of 329 datasets, we find that TabuLa-8B has zero-shot accuracy on unseen tables that is over 15 percentage points (pp) higher than random guessing, a feat that is not possible with existing state-of-the-art tabular prediction models (e.g. XGBoost, TabPFN). In the few-shot setting (1-32 shots), without any fine-tuning on the target datasets, TabuLa-8B is 5-15 pp more accurate than XGBoost and TabPFN models that are explicitly trained on equal, or even up to 16x more data. We release our model, code, and data along with the publication of this paper.",
+    "authors": [
+     "Josh Gardner",
+     "Juan Carlos Perdomo",
+     "Ludwig Schmidt"
+    ],
+    "url": "https://doi.org/10.52202/079017-1435"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7161120977",
+    "doi": "https://doi.org/10.48550/arxiv.2605.12904",
+    "title": "VIP-COP: Context Optimization for Tabular Foundation Models",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 9,
+    "abstract": "Tabular foundation models (TFMs) have emerged as a powerful paradigm for in-context learning on structured data, enabling direct prediction on new tabular tasks without task-specific training. However, their effectiveness is constrained by context length limits, restricting application to medium-scale data and degrading performance when inference-time data exceed pretraining size distributions. Our work introduces VIP-COP, estimating the Value of Importance for Prediction of training examples and features for hard Context OPtimization for TFMs. Its explicit selection mechanism suppresses noise and isolates influential data, enabling the model to also benefit from data augmentation by prioritizing high-value augmented samples and features. VIP-COP is (i) fast, boosting performance often within minutes of optimization, based on an online KernelSHAP-based regression with iterative refinement, value-guided context sampling, and multi-fidelity pruning; (ii) budget-aware and any-time, improving with additional test-time compute unlike heuristics that produce fixed contexts; (iii) model-aware yet fully black-box, requiring no access to model internals, making it compatible with both proprietary and open-source TFMs; (iv) interpretable, identifying discrete ``Very Important Predictors'' (samples and features) that maximize signal-to-noise, which makes it (v) robust, isolating high-value data from noise. In contrast, soft-prompt optimization requires model gradients, produces abstract latent tokens, and lacks explicit signal discrimination. Extensive experiments show that VIP-COP consistently outperforms heuristic and optimized baselines across large-scale high-dimensional testbeds, including data augmentation and data-noise settings, establishing a new state of the art in test-time context refinement for TFMs.",
+    "authors": [
+     "Yilong Chen",
+     "Xueying Ding",
+     "Leman Akoglu"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2605.12904"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7208825537",
+    "doi": "https://doi.org/10.2139/ssrn.7417885",
+    "title": "When Labels Lie and Classes Skew: Robust Tabular Deep Learning via Confidence-Calibrated Reweighting",
+    "year": 2026,
+    "venue": "SSRN Electronic Journal",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Mohammed Shoaib Uddin Chanda"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7417885"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4400065244",
+    "doi": "https://doi.org/10.48550/arxiv.2406.17673",
+    "title": "LaTable: Towards Large Tabular Models",
+    "year": 2024,
+    "venue": "arXiv",
+    "cited_by": 9,
+    "abstract": "Tabular data is one of the most ubiquitous modalities, yet the literature on tabular generative foundation models is lagging far behind its text and vision counterparts. Creating such a model is hard, due to the heterogeneous feature spaces of different tabular datasets, tabular metadata (e.g. dataset description and feature headers), and tables lacking prior knowledge (e.g. feature order). In this work we propose LaTable: a novel tabular diffusion model that addresses these challenges and can be trained across different datasets. Through extensive experiments we find that LaTable outperforms baselines on in-distribution generation, and that finetuning LaTable can generate out-of-distribution datasets better with fewer samples. On the other hand, we explore the poor zero-shot performance of LaTable, and what it may teach us about building generative tabular foundation models with better zero- and few-shot generation capabilities.",
+    "authors": [
+     "Boris van Breugel",
+     "Jonathan Crabbé",
+     "Robert E. Davis",
+     "Mihaela van der Schaar"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2406.17673"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4414848304",
+    "doi": "https://doi.org/10.48550/arxiv.2502.17119",
+    "title": "Diffusion and Flow Matching Models for Tabular Data: A Survey",
+    "year": 2025,
+    "venue": "arXiv",
+    "cited_by": 29,
+    "abstract": "Deep generative models have made rapid progress in image, text, audio, and video generation, and are increasingly being applied to structured records. For tabular data, however, generative modeling remains difficult: a dataset may contain numerical and categorical attributes, missing values, sensitive fields, imbalanced categories, complex feature dependencies, and domain constraints. Earlier tabular data modeling methods based on GANs or VAEs have achieved useful results, but they can suffer from unstable training, mode collapse, weak modeling of multimodal distributions, and fragile handling of mixed-type features. Diffusion models have therefore attracted growing interest because their noising-and-denoising formulation provides a flexible and stable way to model complex data distributions, and has been adapted to tabular synthesis, missing-value imputation, trustworthy data generation, and anomaly detection. Flow matching offers a closely related route by learning transport vector fields along probability paths, often with more direct control over path design and sampling efficiency. Despite this progress, the literature on diffusion and flow matching models for tabular data remains difficult to compare because methods target different tasks and rely on different representations, objectives, evaluation protocols, and domain assumptions. To the best of our knowledge, this is the first survey dedicated specifically to diffusion and flow matching models for tabular data. We review work from June 2015 to May 2026, organize it around data-engineering challenges, tasks, design choices, and evaluation dimensions, and discuss open problems in scalability, feature dependency modeling, privacy, fairness, benchmarking, and constraint-aware generation. We maintain updates in a GitHub repository.",
+    "authors": [
+     "Zhong Li",
+     "Qi Huang",
+     "Lincen Yang",
+     "Jiayang Shi",
+     "Yang Zhao",
+     "Bas van Stein",
+     "Thomas H.W. Bäck",
+     "Matthijs van Leeuwen"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2502.17119"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4416445928",
+    "doi": "https://doi.org/10.1109/becithcon69222.2025.11503962",
+    "title": "Advancing Tabular Stroke Modelling Through a Novel Hybrid Architecture and Feature-Selection Synergy",
+    "year": 2025,
+    "venue": "IEEE International Conference on Biomedical Engineering, Computer and Information Technology for Health (BECITHCON)",
+    "cited_by": 7,
+    "abstract": "Brain strokes are a prominent cause of death and disability globally, making early and accurate forecasting essential for prompt medical intervention. This study introduces a thorough machine learning method for classifying brain strokes through the use of ensemble learning techniques and targeted feature selection. We analyze various classification algorithms, including LightGBM, Random Forest, Support Vector Machines, and Neural Networks, on a dataset comprising 4,981 patient records with 11 clinical features. To tackle the inherent class imbalance (with 95.02% being non-stroke cases), we apply the Synthetic Minority Over-sampling Technique (SMOTE) along with systematic outlier removal using the Interquartile Range method. Our approach integrates three different feature selection methods: the complete feature set, correlation-based selection, and Random Forest-based importance ranking. Advanced ensemble techniques, such as soft voting and stacking classifiers, are utilized to improve prediction accuracy. Experimental findings reveal that the stacking ensemble achieves exceptional performance with a ROC-AUC of 99.66% ± 0.29%, an accuracy of 97.20% ± 1.57%, and an F1-score of 97.15% ± 1.70%. Individual classifiers indicate that LightGBM consistently performs well across various feature sets, with ROC-AUC scores surpassing 91%. The suggested ensemble method outperforms individual classifiers significantly, offering a solid framework for clinical decision-making in stroke prediction and illustrating the effectiveness of integrating multiple learning algorithms for medical diagnostic applications.",
+    "authors": [
+     "Yousuf Islam",
+     "Md. Jalal Uddin Chowdhury",
+     "Sumon Chandra Das",
+     "Tajwar Elahi Choudhury",
+     "Suhrath Tahra",
+     "Rukaiya Akther Sharmin"
+    ],
+    "url": "https://doi.org/10.1109/becithcon69222.2025.11503962"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4401863471",
+    "doi": "https://doi.org/10.1145/3637528.3671893",
+    "title": "Can a Deep Learning Model be a Sure Bet for Tabular Prediction?",
+    "year": 2024,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "cited_by": 52,
+    "abstract": "Data organized in tabular format is ubiquitous in real-world applications, and users often craft tables with biased feature definitions and flexibly set prediction targets of their interests. Thus, a rapid development of a robust, effective, dataset-versatile, user-friendly tabular prediction approach is highly desired. While Gradient Boosting Decision Trees (GBDTs) and existing deep neural networks (DNNs) have been extensively utilized by professional users, they present several challenges for casual users, particularly: (i) the dilemma of model selection due to their different dataset preferences, and (ii) the need for heavy hyperparameter searching, failing which their performances are deemed inadequate. In this paper, we delve into this question: Can we develop a deep learning model that serves as a sure bet solution for a wide range of tabular prediction tasks, while also being user-friendly for casual users? We delve into three key drawbacks of deep tabular models, encompassing: (P1) lack of rotational variance property, (P2) large data demand, and (P3) over-smooth solution. We propose ExcelFormer, addressing these challenges through a semi-permeable attention module that effectively constrains the influence of less informative features to break the DNNs' rotational invariance property (for P1), data augmentation approaches tailored for tabular data (for P2), and attentive feedforward network to boost the model fitting capability (for P3). These designs collectively make ExcelFormer a sure bet solution for diverse tabular datasets. Extensive and stratified experiments conducted on real-world datasets demonstrate that our model outperforms previous approaches across diverse tabular data prediction tasks, and this framework can be friendly to casual users, offering ease of use without the heavy hyperparameter tuning. The codes are available at https://github.com/whatashot/excelformer.",
+    "authors": [
+     "Jintai Chen",
+     "Jiahuan Yan",
+     "Qiyuan Chen",
+     "Danny Ziyi Chen",
+     "Jian Wu",
+     "Jimeng Sun"
+    ],
+    "url": "https://doi.org/10.1145/3637528.3671893"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7137423387",
+    "doi": null,
+    "title": "HIERARCHICAL SHRINKAGE IN TREE-BASED MODELS APPLIED TO IMAGE, HIGH-DIMENSIONAL, AND NOISY DATA",
+    "year": 2025,
+    "venue": "SHAREOK (University of Oklahoma; University of Central Oklahoma)",
+    "cited_by": 0,
+    "abstract": "Machine learning models often face a trade-off between predictive performance and interpretability—an issue of growing importance as AI systems become increasingly embedded in critical domains such as healthcare and finance. Tree-based models, like decision trees and random forests, are widely used due to their interpretability, but they are also known to overfit, especially in high-dimensional or imbalanced settings. This thesis investigates the use of \\textit{hierarchical shrinkage}, a recently proposed post-hoc regularization technique, as a way to improve the generalization of decision tree-based models without compromising interpretability. The work of Agarwal et al.~\\cite{DT:HS} focused on regression as well as on some tabular datasets for binary classification.%I begin by replicating the experiments from Agarwal et al.~\\cite{DT:HS} to verify the behavior of hierarchical shrinkage before extending the method to new domains, which focused solely on tabular datasets. This motivated me to extended the evaluation of hierarchical shrinkage to new settings, not explored by Agarwal et al.~\\cite{DT:HS}. First, I tested hierarchical shrinkage on image classification tasks. Our results indicate that, unlike in the tabular setting, hierarchical shrinkage does not improve performance on image data—regardless of whether dimensionality reduction via Principal Component Analysis (PCA) is applied, or not—and this holds for both decision trees and random forests. Next, I expanded the investigation to a broader range of tabular datasets, including both binary and multi-class problems. Our findings confirm that hierarchical shrinkage consistently improves performance on binary classification datasets and continues to offer improvements, though to a lesser extent, on multi-class datasets. I also observe that hierarchical shrinkage yields more substantial gains on high-dimensional tabular datasets. These trends hold across both individual decision trees and random forests. I further introduce synthetic label noise and apply confident learning to identify and denoise mislabeled instances. While confident learning leads to improved performance in some cases, especially when the noise is high, our experiments suggest that the impact of confident learning varies depending on the dataset and noise level. Moreover, some of the results that we obtain under noise are conflicting with the results that we obtain in the no-noise setting, thus indicating that more experimentation is needed here so that some safe conclusions can be drawn. Overall, this thesis provides a comprehensive evaluation of hierarchical shrinkage under a variety of learning conditions. Our results suggest that hierarchical shrinkage is a promising, interpretable regularization method for decision tree-based models.",
+    "authors": [
+     "Luis Eduardo Vazquez"
+    ],
+    "url": "https://openalex.org/W7137423387"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4390665506",
+    "doi": "https://doi.org/10.3389/fdata.2023.1296508",
+    "title": "CTAB-GAN+: enhancing tabular data synthesis",
+    "year": 2024,
+    "venue": "Frontiers in Big Data",
+    "cited_by": 304,
+    "abstract": "The usage of synthetic data is gaining momentum in part due to the unavailability of original data due to privacy and legal considerations and in part due to its utility as an augmentation to the authentic data. Generative adversarial networks (GANs), a paragon of generative models, initially for images and subsequently for tabular data, has contributed many of the state-of-the-art synthesizers. As GANs improve, the synthesized data increasingly resemble the real data risking to leak privacy. Differential privacy (DP) provides theoretical guarantees on privacy loss but degrades data utility. Striking the best trade-off remains yet a challenging research question. In this study, we propose CTAB-GAN+ a novel conditional tabular GAN. CTAB-GAN+ improves upon state-of-the-art by (i) adding downstream losses to conditional GAN for higher utility synthetic data in both classification and regression domains; (ii) using Wasserstein loss with gradient penalty for better training convergence; (iii) introducing novel encoders targeting mixed continuous-categorical variables and variables with unbalanced or skewed data; and (iv) training with DP stochastic gradient descent to impose strict privacy guarantees. We extensively evaluate CTAB-GAN+ on statistical similarity and machine learning utility against state-of-the-art tabular GANs. The results show that CTAB-GAN+ synthesizes privacy-preserving data with at least 21.9% higher machine learning utility (i.e., F1-Score) across multiple datasets and learning tasks under given privacy budget.",
+    "authors": [
+     "Zilong Zhao",
+     "Aditya Kunar",
+     "Robert Birke",
+     "Hiek Van der Scheer",
+     "Lydia Y. Chen"
+    ],
+    "url": "https://doi.org/10.3389/fdata.2023.1296508"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7160945162",
+    "doi": "https://doi.org/10.48550/arxiv.2605.09424",
+    "title": "TabFORGE: A Tabular Foundation Model for Generative Modelling",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 4,
+    "abstract": "Generative modelling is a demanding test of foundation models, because it requires robust, holistic representation learning for a given data modality, rather than optimisation for a supervised prediction target alone. While recent work on tabular foundation models has achieved remarkable progress in predictive modelling, generative tabular foundation models remain underexplored. Existing tabular foundation generators, in particular, have not yet consistently matched strong dataset-specific generators in synthetic data quality. A key reason is their insufficient alignment with the inter-feature dependency structure of tabular data, which can reflect underlying causal relationships. In this paper, we address this gap by introducing a novel tabular foundation model, $\\textbf{TabFORGE}$, built on pretrained $\\textbf{Tab}$ular $\\textbf{FO}$undational $\\textbf{R}$epresentations for $\\textbf{GE}$neration. TabFORGE is designed to utilise transferable representations induced by a pretrained structure-aware feature encoder, which captures information useful for characterising inter-feature dependencies. It further decouples latent modelling from decoding through a two-stage design: we first pretrain a score-based diffusion transformer, and then pretrain a denoising-aligned decoder using the denoised latent embeddings. This design elegantly mitigates the distribution shifts in latent embeddings that typically arise between training and inference. We evaluate TabFORGE comprehensively against 22 benchmark methods on 45 real-world datasets. Our results show that TabFORGE effectively learns and leverages generalisable tabular representations, enabling efficient generation of high-quality synthetic tabular data, particularly with strong structural fidelity. Code is available at https://github.com/SilenceX12138/TabFORGE.",
+    "authors": [
+     "Xiangjian Jiang",
+     "Mingxuan Liu",
+     "Nikola Simidjievski",
+     "Tassilo Klein",
+     "Mateja Jamnik"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2605.09424"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7214775615",
+   "doi": "https://doi.org/10.48550/arxiv.2609.32976",
+   "title": "Adaptive Ensemble Selection for Noisy Labels on Tabular Data",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Incorrect or corrupted labels in tabular datasets can significantly degrade supervised learning performance, particularly when mislabeling is subtle and not easily detectable from feature space alone. In the context of automated or AI-augmented data science workflows, robust detection of such label noise is critical for building reliable models. We propose a data-centric reasoning module for AI data science systems that automatically diagnoses dataset quality and selects appropriate cleaning strategies. Given a dataset, a meta-model predicts weights over a diverse set of detectors, including confidence-based, neighborhood-based, and distributional methods. Across benchmark datasets with controlled noise, our approach achieves performance comparable to a Confident Learning baseline on average, with dataset-dependent gains and losses, particularly in heterogeneous regimes. We further show that detector effectiveness is systematically linked to dataset properties. These results demonstrate the value of descriptor-driven, data-centric ensembling as a component of AI-assisted data-science pipelines for robust dataset assessment and model reliability.",
+   "authors": [
+    "Faizaan Ali",
+    "Inwon Kang",
+    "Oshani Wasana Seneviratne"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2609.32976"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7214406019",
+   "doi": "https://doi.org/10.48550/arxiv.2609.26839",
+   "title": "LWCal: Loss-Weighted Calibration for Tabular Classifiers with Noisy Calibration Labels",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "abstract": "Post-hoc probability calibration is usually evaluated under an optimistic assumption: the held-out calibration labels are clean. In many AI deployment settings, however, labels come from weak annotators, historical decisions, heuristics, or distant supervision, so the same label noise that corrupts training also corrupts calibration. We study this overlooked failure mode for tabular classifiers and propose LWCal, a CPU-only post-hoc calibrator that down-weights calibration examples whose noisy labels are contradicted by the base model's held-out probability. LWCal requires no clean validation labels, no noise-rate estimate, and no retraining of the base classifier. A second variant, Gated-LWCal, adds a conservative disagreement gate that backs off toward the raw score when the calibration split appears extremely inconsistent. On nine local binary tabular tasks, six random seeds, symmetric and asymmetric label corruption, and three tree-based base learners, LWCal obtains the lowest average calibration error while Gated-LWCal obtains the best average proper-score tradeoff. In the main random-forest study over 432 noisy cells, Gated-LWCal reduces expected calibration error from 0.188 to 0.122 and negative log likelihood from 0.438 to 0.396 relative to the raw classifier. Paired bootstrap intervals for Gated-LWCal versus raw, Platt, isotonic, and beta calibration exclude zero on ECE, Brier score, and NLL. The artifact contains all scripts, result tables, figures, and the compiled paper.",
+   "authors": [
+    "Zeming Liu",
+    "Hang Lyu",
+    "Jingtao Zhang",
+    "Yuan Xie"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2609.26839"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4390618169",
+   "doi": "https://doi.org/10.1007/s10994-023-06478-8",
+   "title": "No regret sample selection with noisy labels",
+   "year": 2024,
+   "venue": "Machine Learning",
+   "cited_by": 9,
+   "abstract": "",
+   "authors": [
+    "Heon Song",
+    "Nariaki Mitsuo",
+    "Seiichi Uchida",
+    "Daiki Suehiro"
+   ],
+   "url": "https://doi.org/10.1007/s10994-023-06478-8"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4400081859",
+   "doi": "https://doi.org/10.1186/s12911-024-02581-5",
+   "title": "Addressing label noise for electronic health records: insights from computer vision for tabular data",
+   "year": 2024,
+   "venue": "BMC Medical Informatics and Decision Making",
+   "cited_by": 21,
+   "abstract": "The analysis of extensive electronic health records (EHR) datasets often calls for automated solutions, with machine learning (ML) techniques, including deep learning (DL), taking a lead role. One common task involves categorizing EHR data into predefined groups. However, the vulnerability of EHRs to noise and errors stemming from data collection processes, as well as potential human labeling errors, poses a significant risk. This risk is particularly prominent during the training of DL models, where the possibility of overfitting to noisy labels can have serious repercussions in healthcare. Despite the well-documented existence of label noise in EHR data, few studies have tackled this challenge within the EHR domain. Our work addresses this gap by adapting computer vision (CV) algorithms to mitigate the impact of label noise in DL models trained on EHR data. Notably, it remains uncertain whether CV methods, when applied to the EHR domain, will prove effective, given the substantial divergence between the two domains. We present empirical evidence demonstrating that these methods, whether used individually or in combination, can substantially enhance model performance when applied to EHR data, especially in the presence of noisy/incorrect labels. We validate our methods and underscore their practical utility in real-world EHR data, specifically in the context of COVID-19 diagnosis. Our study highlights the effectiveness of CV methods in the EHR domain, making a valuable contribution to the advancement of healthcare analytics and research.",
+   "authors": [
+    "Jenny Yang",
+    "Hagen Triendl",
+    "Andrew A. S. Soltan",
+    "Mangal Prakash",
+    "David Andrew Clifton"
+   ],
+   "url": "https://doi.org/10.1186/s12911-024-02581-5"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7237337236",
+   "doi": "https://doi.org/10.5281/zenodo.24423840",
+   "title": "Resampling, Stacking Diversity, and Decision Threshold Selection on Noisy Imbalanced Tabular Data",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 0,
+   "abstract": "Classifying rare events in tabular datasets becomes difficult when severe class imbalance coincides with missing values, extreme outliers, and non-linear feature interactions. Under the standard 0.50 probability cutoff, classifiers often fall into the accuracy paradox: overall specificity stays high while minority cases go undetected. To examine how common remedies behave under these conditions, this study benchmarks a noisy synthetic tabular dataset (N = 3,000, 5% baseline minority weight, ~4% missing values, ~2% outliers, and ~1.5% borderline label ambiguity) strictly inside 5-fold Stratified Cross-Validation without data leakage. Across six resampling strategies (No Resampling, ROS, RUS, SMOTE, ADASYN, and SMOTE-Tomek), SMOTE-Tomek reaches the highest minority recall (0.8007) and edges out standard SMOTE on PR-AUC (0.3755 vs. 0.3748), whereas No Resampling retains the strongest PR-AUC (0.5620) and Brier Score (0.0565). Comparing single models, a tree-only stacking ensemble, and a heterogeneous stacking ensemble (Random Forest + XGBoost + Support Vector Machine with a Logistic Regression meta-learner) shows why cross-paradigm pairing helps: SVM (RBF) errors correlate far less with Random Forest (0.4934) and XGBoost (0.5661) than the two tree models correlate with each other (0.6735). That error diversity gives heterogeneous stacking the highest recall (0.8007) and well-calibrated probabilities (Brier Score = 0.0976). Finally, shifting the decision cutoff from 0.50 to Youden's J (0.0748) lifts recall from 0.5351 to 0.8007 (cutting missed detections from 126 down to 54) and raises Balanced Accuracy from 0.7203 to 0.7670.",
+   "authors": [
+    "Muhammad Ketsar Ali Abi Wahid"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.24423840"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3173733742",
+   "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 48,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng‐Ann Heng"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4406170795",
+   "doi": "https://doi.org/10.1038/s41586-024-08328-6",
+   "title": "Accurate predictions on small data with a tabular foundation model",
+   "year": 2025,
+   "venue": "Nature",
+   "cited_by": 2773,
+   "abstract": "Tabular data, spreadsheets organized in rows and columns, are ubiquitous across scientific fields, from biomedicine to particle physics to economics and climate science1,2. The fundamental prediction task of filling in missing values of a label column based on the rest of the columns is essential for various applications as diverse as biomedical risk models, drug discovery and materials science. Although deep learning has revolutionized learning from raw data and led to numerous high-profile success stories3-5, gradient-boosted decision trees6-9 have dominated tabular data for the past 20 years. Here we present the Tabular Prior-data Fitted Network (TabPFN), a tabular foundation model that outperforms all previous methods on datasets with up to 10,000 samples by a wide margin, using substantially less training time. In 2.8 s, TabPFN outperforms an ensemble of the strongest baselines tuned for 4 h in a classification setting. As a generative transformer-based foundation model, this model also allows fine-tuning, data generation, density estimation and learning reusable embeddings. TabPFN is a learning algorithm that is itself learned across millions of synthetic datasets, demonstrating the power of this approach for algorithm development. By improving modelling abilities across diverse fields, TabPFN has the potential to accelerate scientific discovery and enhance important decision-making in various domains.",
+   "authors": [
+    "Noah Hollmann",
+    "Samuel Müller",
+    "Lennart Purucker",
+    "Arjun Krishnakumar",
+    "Max Körfer",
+    "Shi Bin Hoo",
+    "Robin Tibor Schirrmeister",
+    "Frank Hutter"
+   ],
+   "url": "https://doi.org/10.1038/s41586-024-08328-6"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4415950448",
+   "doi": "https://doi.org/10.1016/j.ins.2026.124574",
+   "title": "Benchmarking noisy label detection methods",
+   "year": 2026,
+   "venue": "Information Sciences",
+   "cited_by": 6,
+   "abstract": "Label noise is a common problem in real-world datasets, affecting both model training and validation. Clean data are essential for achieving strong performance and ensuring reliable evaluation. While various techniques have been proposed to detect noisy labels (or label errors), there is no clear consensus on optimal approaches. We perform a comprehensive benchmark of detection methods by decomposing them into three fundamental components: gathering strategy (in-sample vs out-of-sample), label disagreement measure, and aggregation method. This decomposition can be applied to many existing detection methods, and enables systematic comparison across diverse approaches. To fairly compare methods, we propose a unified benchmark task: detecting a fraction of training samples equal to the dataset’s noise rate. We also introduce a novel metric: the false negative rate at this fixed operating point. Our evaluation spans vision and tabular datasets under both synthetic and real-world noise conditions. We identify that in-sample gathering using average probability aggregation combined with the logit margin as the label disagreement measure achieves the best results across most scenarios. Our findings provide practical guidance for designing new detection methods and selecting techniques for specific applications.",
+   "authors": [
+    "Henrique Pickler da Silva",
+    "Jorge Kysnney Santos Kamassury",
+    "Danilo Silva"
+   ],
+   "url": "https://doi.org/10.1016/j.ins.2026.124574"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4403661986",
+   "doi": "https://doi.org/10.48550/arxiv.2409.08647",
+   "title": "Training Gradient Boosted Decision Trees on Tabular Data Containing Label Noise for Classification Tasks",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 8,
+   "abstract": "Label noise, which refers to the mislabeling of instances in a dataset, can significantly impair classifier performance, increase model complexity, and affect feature selection. While most research has concentrated on deep neural networks for image and text data, this study explores the impact of label noise on gradient-boosted decision trees (GBDTs), the leading algorithm for tabular data. This research fills a gap by examining the robustness of GBDTs to label noise, focusing on adapting two noise detection methods from deep learning for use with GBDTs and introducing a new detection method called Gradients. Additionally, we extend a method initially designed for GBDTs to incorporate relabeling. By using diverse datasets such as Covertype and Breast Cancer, we systematically introduce varying levels of label noise and evaluate the effectiveness of early stopping and noise detection methods in maintaining model performance. Our noise detection methods achieve state-of-the-art results, with a noise detection accuracy above 99% on the Adult dataset across all noise levels. This work enhances the understanding of label noise in GBDTs and provides a foundation for future research in noise detection and correction methods.",
+   "authors": [
+    "Anita Eisenbürger",
+    "Daniel Otten",
+    "Anselm Hudde",
+    "Frank Hopfgartner"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2409.08647"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3165959647",
+   "doi": "https://doi.org/10.1145/3447548.3467222",
+   "title": "Robust Learning by Self-Transition for Handling Noisy Labels",
+   "year": 2021,
+   "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+   "cited_by": 52,
+   "abstract": "Real-world data inevitably contains noisy labels, which induce the poor generalization of deep neural networks. It is known that the network typically begins to rapidly memorize false-labeled samples after a certain point of training. Thus, to counter the label noise challenge, we propose a novel self-transitional learning method called MORPH, which automatically switches its learning phase at the transition point from seeding to evolution. In the seeding phase, the network is updated using all the samples to collect a seed of clean samples. Then, in the evolution phase, the network is updated using only the set of arguably clean samples, which precisely keeps expanding by the updated network. Thus, MORPH effectively avoids the overfitting to false-labeled samples throughout the entire training period. Extensive experiments using five real-world or synthetic benchmark datasets demonstrate substantial improvements over state-of-the-art methods in terms of robustness and efficiency.",
+   "authors": [
+    "Hwanjun Song",
+    "Minseok Kim",
+    "Dongmin Park",
+    "Yooju Shin",
+    "Jae-Gil Lee"
+   ],
+   "url": "https://doi.org/10.1145/3447548.3467222"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7221910949",
+   "doi": "https://doi.org/10.48550/arxiv.2610.19543",
+   "title": "Noisy-Label Calibration with Multiple Unreliable Labels",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "abstract": "In medical annotation and crowdsourcing, multiple annotators assign labels to each example, but these labels may be incorrect. Treating such noisy labels as ground truth can bias calibration evaluation. To address this problem, we propose methods for evaluating and recalibrating a fixed binary predictor under the underlying clean-label distribution, using only noisy annotations. First, given annotator-specific noise probabilities, we propose Noise Corrected ECE (NC-ECE), a binned estimator of expected calibration error (ECE) under class-conditional noise. We derive non-asymptotic bounds on the estimator's bias. Then, we propose practical algorithms for estimating unknown noise probabilities under conditional independence and label-orientation assumptions. We also develop loss-based and histogram post-hoc recalibration with clean-risk and calibration guarantees, respectively. Experiments on semi-synthetic benchmarks show that the proposed ECE estimator closely tracks its clean-label oracle counterpart and that the recalibration methods substantially improve latent-label calibration, whereas uncorrected recalibration against noisy annotations can degrade it.",
+   "authors": [
+    "Keisuke Hanada",
+    "Futoshi Futami"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2610.19543"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4399153297",
+   "doi": "https://doi.org/10.1093/jamia/ocae108",
+   "title": "Deep learning with noisy labels in medical prediction problems: a scoping review",
+   "year": 2024,
+   "venue": "Journal of the American Medical Informatics Association",
+   "cited_by": 68,
+   "abstract": "OBJECTIVES: Medical research faces substantial challenges from noisy labels attributed to factors like inter-expert variability and machine-extracted labels. Despite this, the adoption of label noise management remains limited, and label noise is largely ignored. To this end, there is a critical need to conduct a scoping review focusing on the problem space. This scoping review aims to comprehensively review label noise management in deep learning-based medical prediction problems, which includes label noise detection, label noise handling, and evaluation. Research involving label uncertainty is also included. METHODS: Our scoping review follows the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. We searched 4 databases, including PubMed, IEEE Xplore, Google Scholar, and Semantic Scholar. Our search terms include \"noisy label AND medical/healthcare/clinical,\" \"uncertainty AND medical/healthcare/clinical,\" and \"noise AND medical/healthcare/clinical.\" RESULTS: A total of 60 papers met inclusion criteria between 2016 and 2023. A series of practical questions in medical research are investigated. These include the sources of label noise, the impact of label noise, the detection of label noise, label noise handling techniques, and their evaluation. Categorization of both label noise detection methods and handling techniques are provided. DISCUSSION: From a methodological perspective, we observe that the medical community has been up to date with the broader deep-learning community, given that most techniques have been evaluated on medical data. We recommend considering label noise as a standard element in medical research, even if it is not dedicated to handling noisy labels. Initial experiments can start with easy-to-implement methods, such as noise-robust loss functions, weighting, and curriculum learning.",
+   "authors": [
+    "Yishu Wei",
+    "Yu Deng",
+    "Cong Sun",
+    "Mingquan Lin",
+    "Hongmei Jiang",
+    "Yifan Peng"
+   ],
+   "url": "https://doi.org/10.1093/jamia/ocae108"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7197046822",
+   "doi": "https://doi.org/10.52202/085713-1466",
+   "title": "Enhancing Sample Selection Against Label Noise by Cutting Mislabeled Easy Examples",
+   "year": 2025,
+   "venue": "neural information processing systems",
+   "cited_by": 19,
+   "abstract": "Sample selection is a prevalent approach in learning with noisy labels, aiming to identify confident samples for training. Although existing sample selection methods have achieved decent results by reducing the noise rate of the selected subset, they often overlook that not all mislabeled examples harm the model's performance equally. In this paper, we demonstrate that mislabeled examples correctly predicted by the model early in the training process are particularly harmful to model performance. We refer to these examples as Mislabeled Easy Examples (MEEs). To address this, we propose Early Cutting, which introduces a recalibration step that employs the model's later training state to re-select the confident subset identified early in training, thereby avoiding misleading confidence from early learning and effectively filtering out MEEs. Experiments on the CIFAR, WebVision, and full ImageNet-1k datasets demonstrate that our method effectively improves sample selection and model performance by reducing MEEs.",
+   "authors": [
+    "Suqin Yuan",
+    "Lei Feng",
+    "Bo Han",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.52202/085713-1466"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4415795244",
+   "doi": "https://doi.org/10.52202/079017-4051",
+   "title": "Sample Selection via Contrastive Fragmentation for Noisy Label Regression",
+   "year": 2024,
+   "venue": "neural information processing systems",
+   "cited_by": 13,
+   "abstract": "As with many other problems, real-world regression is plagued by the presence of noisy labels, an inevitable issue that demands our attention. Fortunately, much real-world data often exhibits an intrinsic property of continuously ordered correlations between labels and features, where data points with similar labels are also represented with closely related features. In response, we propose a novel approach named ConFrag, where we collectively model the regression data by transforming them into disjoint yet contrasting fragmentation pairs. This enables the training of more distinctive representations, enhancing the ability to select clean samples. Our ConFrag framework leverages a mixture of neighboring fragments to discern noisy labels through neighborhood agreement among expert feature extractors. We extensively perform experiments on six newly curated benchmark datasets of diverse domains, including age prediction, price prediction, and music production year estimation. We also introduce a metric called Error Residual Ratio (ERR) to better account for varying degrees of label noise. Our approach consistently outperforms fourteen state-of-the-art baselines, being robust against symmetric and random Gaussian label noise.",
+   "authors": [
+    "Chris Dongjoo Kim",
+    "Sangwoo Moon",
+    "Jihwan Moon",
+    "Dongyeon Woo",
+    "Gun-Hee Kim"
+   ],
+   "url": "https://doi.org/10.52202/079017-4051"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4402702560",
+   "doi": "https://doi.org/10.48550/arxiv.2408.14358",
+   "title": "An Embedding is Worth a Thousand Noisy Labels",
+   "year": 2025,
+   "venue": "Transactions on machine learning research",
+   "cited_by": 7,
+   "abstract": "The performance of deep neural networks scales with dataset size and label quality, rendering the efficient mitigation of low-quality data annotations crucial for building robust and cost-effective systems. Existing strategies to address label noise exhibit severe limitations due to computational complexity and application dependency. In this work, we propose WANN, a Weighted Adaptive Nearest Neighbor approach that builds on self-supervised feature representations obtained from foundation models. To guide the weighted voting scheme, we introduce a reliability score $η$, which measures the likelihood of a data label being correct. WANN outperforms reference methods, including a linear layer trained with robust loss functions, on diverse datasets of varying size and under various noise types and severities. WANN also exhibits superior generalization on imbalanced data compared to both Adaptive-NNs (ANN) and fixed k-NNs. Furthermore, the proposed weighting scheme enhances supervised dimensionality reduction under noisy labels. This yields a significant boost in classification performance with 10x and 100x smaller image embeddings, minimizing latency and storage requirements. Our approach, emphasizing efficiency and explainability, emerges as a simple, robust solution to overcome inherent limitations of deep neural network training. The code is available at https://github.com/francescodisalvo05/wann-noisy-labels .",
+   "authors": [
+    "Francesco Di Salvo",
+    "Sebastian Doerrich",
+    "Ines Rieger",
+    "Christian Ledig"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2408.14358"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3169246815",
+   "doi": "https://doi.org/10.48550/arxiv.2106.04462",
+   "title": "Muddling Label Regularization: Deep Learning for Tabular Datasets",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 12,
+   "abstract": "Deep Learning (DL) is considered the state-of-the-art in computer vision, speech recognition and natural language processing. Until recently, it was also widely accepted that DL is irrelevant for learning tasks on tabular data, especially in the small sample regime where ensemble methods are acknowledged as the gold standard. We present a new end-to-end differentiable method to train a standard FFNN. Our method, \\textbf{Muddling labels for Regularization} (\\texttt{MLR}), penalizes memorization through the generation of uninformative labels and the application of a differentiable close-form regularization scheme on the last hidden layer during training. \\texttt{MLR} outperforms classical NN and the gold standard (GBDT, RF) for regression and classification tasks on several datasets from the UCI database and Kaggle covering a large range of sample sizes and feature to sample ratios. Researchers and practitioners can use \\texttt{MLR} on its own as an off-the-shelf \\DL{} solution or integrate it into the most advanced ML pipelines.",
+   "authors": [
+    "Karim Lounici",
+    "Katia Méziani",
+    "Benjamin Riu"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2106.04462"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7250116618",
+   "doi": "https://doi.org/10.22105/scfa.v3i2.102",
+   "title": "Label-Efficient Active Learning on Clinical-Style Tabular Data: Uncertainty, Margin, and Committee Strategies Across Imbalance and Noise Regimes",
+   "year": 2026,
+   "venue": "Soft Computing Fusion with Applications",
+   "cited_by": 0,
+   "abstract": "This study compares uncertainty, margin, entropy and Query-by-Committee (QbC) acquisition with random sampling on the Wisconsin Diagnostic Breast Cancer dataset and two derived stress regimes. The reported design uses thirty seeds, three learners, twenty initial labels and batches of ten up to 150 labels. The retained summaries report favorable Area-Under-Learning-Curve (AULC) differences in all 36 strategy-regime-learner cells and Holm-adjusted paired Wilcoxon p-values at most 0.0039. Under the noisy regime, logistic-regression AULC is reported as 0.9587 for random and 0.9837 for uncertainty; the corresponding mean retrospective threshold budgets are 32.0 and 24.7 labels, approximately 23% lower. QbC has the largest reported mean AULC gain under imbalance for each learner. Favorable cell medians coexist with individual seeds below random sampling. AULC integration, binary-score tie handling, ANOVA units and execution provenance require original code and outputs to validate these comparisons. The conclusions concern one retrospective benchmark with controlled fixed-count label corruption, rather than clinical annotation policies or a general benefit of noisy labels.",
+   "authors": [
+    "Mahmoud Alimoradi",
+    "Awaz Ahmed Shaban",
+    "Мадина Исаметова"
+   ],
+   "url": "https://doi.org/10.22105/scfa.v3i2.102"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7140047245",
+   "doi": "https://doi.org/10.22266/ijies2026.0430.17",
+   "title": "Robust Rare Event Detection with TAMS–DCSL in Noisy Imbalanced Tabular Data: Composite Severe Anthropometric Failure",
+   "year": 2026,
+   "venue": "International journal of intelligent engineering and systems",
+   "cited_by": 1,
+   "abstract": "Routine growth-monitoring records enable scalable screening of severe child undernutrition, yet learning reliable models is difficult because severe cases are rare and routine measurements introduce feature/label noise. We propose TAMS-DCSL, a two-stage framework for rare-event classification in noisy, highly imbalanced tabular data. Topology-Aware Minority Sampling (TAMS) generates synthetic minority instances while preserving local neighborhood structure and restricting sampling to safe-core minority regions identified via neighborhood density and label consistency, reducing noise and class overlap. Dynamic Cost-Sensitive Learning (DCSL) updates misclassification costs during training using validation feedback, mitigating the brittleness of static cost ratios. We evaluate on a child growth monitoring dataset (N=47,964) with a composite severe anthropometric failure label (SAF) based on WHO severe z-score criteria. Stratified k-fold results improve minority recall from 0.643 to 0.785 and GMean from 0.801 to 0.863 versus standard XGBoost while maintaining high specificity. Public benchmarks confirm robustness under extreme imbalance and noisy label conditions.",
+   "authors": [
+    "Joko Minardi",
+    "Fikri Budiman",
+    "Ahmad Zainul Fanani",
+    "Nova Rijati"
+   ],
+   "url": "https://doi.org/10.22266/ijies2026.0430.17"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7128723349",
+   "doi": "https://doi.org/10.48550/arxiv.2602.11139",
+   "title": "TabICLv2: A better, faster, scalable, and open tabular foundation model",
+   "year": 2026,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 330,
+   "abstract": "Tabular foundation models, such as TabPFNv2 and TabICL, have recently dethroned gradient-boosted trees at the top of predictive benchmarks, demonstrating the value of in-context learning for tabular data. We introduce TabICLv2, a new state-of-the-art foundation model for regression and classification built on three pillars: (1) a novel synthetic data generation engine designed for high pretraining diversity; (2) various architectural innovations, including a new scalable softmax in attention improving generalization to larger datasets without prohibitive long-sequence pretraining; and (3) optimized pretraining protocols, notably replacing AdamW with the Muon optimizer. On the TabArena and TALENT benchmarks, TabICLv2 without any tuning surpasses the performance of the current state of the art, RealTabPFN-2.5 (hyperparameter-tuned, ensembled, and fine-tuned on real data). With only moderate pretraining compute, TabICLv2 generalizes effectively to million-scale datasets under 50 GB GPU memory while being markedly faster than RealTabPFN-2.5. We provide extensive ablation studies to quantify these contributions and foster open research by releasing code for inference, pretraining, and synthetic data generation at https://github.com/soda-inria/tabicl.",
+   "authors": [
+    "Jingang Qu",
+    "David Holzmüller",
+    "Gael P. Varoquaux",
+    "Marine Le Morvan"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2602.11139"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4402334274",
+   "doi": "https://doi.org/10.1016/j.asoc.2024.112223",
+   "title": "Challenges and opportunities of generative models on tabular data",
+   "year": 2024,
+   "venue": "Applied Soft Computing",
+   "cited_by": 108,
+   "abstract": "Tabular data, organized like tables with rows and columns, is widely used. Existing models for tabular data synthesis often face limitations related to data size or complexity. In contrast, deep generative models , a part of deep learning , demonstrate proficiency in handling large and complex data sets. While these models have shown remarkable success in generating image and audio data, their application in tabular data synthesis is relatively new, lacking a comprehensive comparison with existing methods. To fill this gap, this study aims to systematically evaluate and compare the performance of deep generative models with these existing methods for tabular data synthesis, while also investigating the efficacy of post-processing techniques. We aim to identify strengths and limitations and provide insights for future research and practical applications. Our study showed that the Synthetic Minority Oversampling Technique (SMOTE) and its variants outperform deep generative models, especially for small datasets. However, we observed that an ensemble of deep generative models and post-generation processing performs better on large datasets than SMOTE alone. The results of our study indicate that deep generative models hold promise as a valuable tool for generating tabular data. Nonetheless, further research is warranted to enhance the performance of deep generative models and gain a comprehensive understanding of their limitations.",
+   "authors": [
+    "Alex X. Wang",
+    "Stefanka S. Chukova",
+    "Colin R Simpson",
+    "Binh Phu Nguyen"
+   ],
+   "url": "https://doi.org/10.1016/j.asoc.2024.112223"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4388994349",
+   "doi": "https://doi.org/10.1145/3604237.3626876",
+   "title": "FinDiff: Diffusion Models for Financial Tabular Data Generation",
+   "year": 2023,
+   "venue": "ACM International Conference on AI in Finance (ICAIF)",
+   "cited_by": 122,
+   "abstract": "The sharing of microdata, such as fund holdings and derivative instruments, by regulatory institutions presents a unique challenge due to strict data confidentiality and privacy regulations. These challenges often hinder the ability of both academics and practitioners to conduct collaborative research effectively. The emergence of generative models, particularly diffusion models, capable of synthesizing data mimicking the underlying distributions of real-world data presents a compelling solution. This work introduces Financial Tabular Diffusion (FinDiff), a diffusion model designed to generate real-world mixed-type financial tabular data for a variety of downstream tasks, for example, economic scenario modeling, stress tests, and fraud detection. The model uses embedding encodings to model mixed modality financial data, comprising both categorical and numeric attributes. The performance of FinDiff in generating synthetic tabular financial data is evaluated against state-of-the-art baseline models using three real-world financial datasets (including two publicly available datasets and one proprietary dataset). Empirical results demonstrate that FinDiff excels in generating synthetic tabular financial data with high fidelity, privacy, and utility.",
+   "authors": [
+    "Timur Sattarov",
+    "Marco Schreyer",
+    "Damian Borth"
+   ],
+   "url": "https://doi.org/10.1145/3604237.3626876"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7241965190",
+   "doi": "https://doi.org/10.1109/tkde.2026.3759196",
+   "title": "Towards Robust Adaptation of Graph Foundation Models under Label Noise",
+   "year": 2026,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "cited_by": 0,
+   "abstract": "Graph foundation models (GFMs) have shown promising transferability across tasks, but adapting them to downstream settings still relies heavily on fine-tuning. Under label noise, however, adaptation becomes particularly challenging: GFMs cannot reliably detect corrupted labels before adaptation, yet direct supervised fine-tuning on noisy data may distort the useful priors learned during pre-training. To address this issue, we propose Prototype-calibrated Adaptation with Collaborative Tuning (PACT), a teacher-student distillation framework in which a robust teacher distills guidance to the student, aided by prototypes derived from pre-trained GFM priors. Specifically, PACT first employs a parameter-efficient LoRA teacher, which is less prone to memorizing noisy labels, to provide stable supervision for a high-capacity student and thus prevent pre-trained GFM representations from being rapidly distorted during full fine-tuning. With these representations preserved, PACT further introduces a graph-aware prototype calibration module that constructs class prototypes from frozen representations for reliable sample selection and label correction. Extensive experiments on multiple benchmark datasets across diverse noise settings demonstrate the effectiveness and robustness of PACT.",
+   "authors": [
+    "Rui Zhao",
+    "Bin Shi",
+    "Bo Dong"
+   ],
+   "url": "https://doi.org/10.1109/tkde.2026.3759196"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7128776458",
+   "doi": "https://doi.org/10.18653/2026.emnlp-main.1253",
+   "title": "TabSieve: Explicit In-Table Evidence Selection for Tabular Prediction",
+   "year": 2026,
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "cited_by": 8,
+   "abstract": "Tabular prediction can benefit from in-table rows as few-shot evidence, yet existing tabular models typically perform instance-wise inference and LLM-based prompting is often brittle. Models do not consistently leverage relevant rows, and noisy context can degrade performance. To address this challenge, we propose TabSieve, a select-then-predict framework that makes evidence usage explicit and auditable. Given a table and a query row, TabSieve first selects a small set of informative rows as evidence and then predicts the missing target conditioned on the selected evidence. To enable this capability, we construct TabSieve-SFT-40K by synthesizing high-quality reasoning trajectories from 331 real tables using a strong teacher model with strict filtering. Furthermore, we introduce TAB-GRPO, a reinforcement learning recipe that jointly optimizes evidence selection and prediction correctness with separate rewards, and stabilizes mixed regression and classification training via dynamic task-advantage balancing. Experiments on a held-out benchmark of 75 classification and 52 regression tables show that TabSieve consistently improves performance across shot budgets, with average gains of 2.92% on classification and 4.56% on regression over the second-best baseline. Further analysis indicates that TabSieve concentrates more attention on the selected evidence, which improves robustness to noisy context.",
+   "authors": [
+    "Yongyao Wang",
+    "Ziqi Miao",
+    "Lu Yang",
+    "Haonan Jia",
+    "Wenting Yan",
+    "Chen Qian",
+    "Lijun Li"
+   ],
+   "url": "https://doi.org/10.18653/2026.emnlp-main.1253"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3202428668",
+   "doi": "https://doi.org/10.1109/tnnls.2022.3229161",
+   "title": "Deep Neural Networks and Tabular Data: A Survey",
+   "year": 2022,
+   "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+   "cited_by": 2192,
+   "abstract": "Heterogeneous tabular data are the most commonly used form of data and are essential for numerous critical and computationally demanding applications. On homogeneous datasets, deep neural networks have repeatedly shown excellent performance and have therefore been widely adopted. However, their adaptation to tabular data for inference or data generation tasks remains highly challenging. To facilitate further progress in the field, this work provides an overview of state-of-the-art deep learning methods for tabular data. We categorize these methods into three groups: data transformations, specialized architectures, and regularization models. For each of these groups, our work offers a comprehensive overview of the main approaches. Moreover, we discuss deep learning approaches for generating tabular data and also provide an overview over strategies for explaining deep models on tabular data. Thus, our first contribution is to address the main research streams and existing methodologies in the mentioned areas while highlighting relevant challenges and open research questions. Our second contribution is to provide an empirical comparison of traditional machine learning methods with 11 deep learning approaches across five popular real-world tabular datasets of different sizes and with different learning objectives. Our results, which we have made publicly available as competitive benchmarks, indicate that algorithms based on gradient-boosted tree ensembles still mostly outperform deep learning models on supervised learning tasks, suggesting that the research progress on competitive deep learning models for tabular data is stagnating. To the best of our knowledge, this is the first in-depth overview of deep learning approaches for tabular data; as such, this work can serve as a valuable starting point to guide researchers and practitioners interested in deep learning with tabular data.",
+   "authors": [
+    "Vadim Borisov",
+    "Tobias Leemann",
+    "Kathrin Seßler",
+    "Johannes Haug",
+    "Martin Pawelczyk",
+    "Gjergji Kasneci"
+   ],
+   "url": "https://doi.org/10.1109/tnnls.2022.3229161"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7204452659",
+   "doi": "https://doi.org/10.48550/arxiv.2608.25365",
+   "title": "PaSta: Noisy Node Classification with Partial Label Learning",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "abstract": "Noisy node classification problem is a fundamental yet challenging task for real-world graph-related web services, where node labels are often corrupted or unreliable due to weak supervision or automatic annotation. However, existing methods typically train models based on one-hot labels, which not only makes models susceptible to overfitting on noisy labels, but also leads to error accumulation after pseudo-label-guided enhancement. In this paper, we propose a novel Partial label-based Self-training framework (PaSta for short) that leverages partial label learning technique to overcome the limitations of existing methods. Specifically, PaSta first trains multiple annotators to comprehensively capture the class distribution of nodes and aggregates their predictions to construct high-quality partial labels. Subsequently, we design a partial label-based classification model with two well-crafted loss functions to guide the model learning at both label and representation spaces. To further enhance the robustness against noisy labels, we introduce a self-training strategy where the labels refined by partial label learning are then used to further optimize the annotators in a closed-loop iterative manner. Extensive experiments on five datasets demonstrate that, compared with existing state-of-the-art methods, PaSta achieves an average improvement of 1.1% in classification performance under various noise settings.",
+   "authors": [
+    "Yujing Liu",
+    "Yixin Liu",
+    "Yu Zheng",
+    "Yue Tan",
+    "Alan Wee‐Chung Liew",
+    "Shirui Pan"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2608.25365"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4414856811",
+   "doi": "https://doi.org/10.48550/arxiv.2505.24267",
+   "title": "MUSE: Model-Agnostic Tabular Watermarking via Multi-Sample Selection",
+   "year": 2026,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 8,
+   "abstract": "We introduce MUSE, a watermarking algorithm for tabular generative models. Previous approaches typically leverage DDIM invertibility to watermark tabular diffusion models, but tabular diffusion models exhibit significantly poorer invertibility compared to other modalities, compromising performance. Simultaneously, tabular diffusion models require substantially less computation than other modalities, enabling a multi-sample selection approach to tabular generative model watermarking. MUSE embeds watermarks by generating multiple candidate samples and selecting one based on a specialized scoring function, without relying on model invertibility. Our theoretical analysis establishes the relationship between watermark detectability, candidate count, and dataset size, allowing precise calibration of watermarking strength. Extensive experiments demonstrate that MUSE achieves state-of-the-art watermark detectability and robustness against various attacks while maintaining data quality, and remains compatible with any tabular generative model supporting repeated sampling, effectively addressing key challenges in tabular data watermarking. Specifically, it reduces the distortion rates on fidelity metrics by 81-89%, while achieving a 1.0 TPR@0.1%FPR detection rate. Implementation of MUSE can be found at https://github.com/fangliancheng/MUSE.",
+   "authors": [
+    "Liancheng Fang",
+    "Aiwei Liu",
+    "Henry Peng Zou",
+    "Yankai Chen",
+    "Hengrui Zhang",
+    "Zhongfen Deng",
+    "Philip S. Yu"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2505.24267"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7249778938",
+   "doi": "https://doi.org/10.48313/uda.v3i3.110",
+   "title": "Interval fuzzy rough feature selection under simulated missingness and training label noise",
+   "year": 2026,
+   "venue": "Uncertainty Discourse and Applications",
+   "cited_by": 0,
+   "abstract": "Feature selection on incomplete tables requires a criterion whose uncertainty representation is distinguished from the preprocessing used in its evaluation. We formulate an interval fuzzy-rough framework based on admissible completions and examine a simpler implementation, Interval Type-2 Fuzzy-Rough Feature Selection (IT2-FRFS), using interval Gaussian similarity scales after mean imputation. Reported experiments cover breast cancer, wine, an 800-row digits subsample, and an 800-by-20 synthetic table under 15% Missing Completely at Random (MCAR) and 10% label noise in downstream training folds, with ten corruption seeds. Selection uses clean labels. The tested midpoint-gain search reaches its feature cap on every dataset, selecting all features on wine and the synthetic table. Mean k-nearest-neighbour accuracy is 0.8738, compared with 0.8964 for minimum Redundancy Maximum Relevance (mRMR) and 0.9093 for ReliefF. A fixed-width ablation on two datasets produces small accuracy differences, without establishing an advantage of interval scales. Logistic regression improves relative to all features on breast cancer and digits, but mRMR remains stronger. The results characterize this capped, mean-imputed implementation; they do not evaluate selection from noisy labels, completion envelopes, adaptive interval widths, or missing-at-random and missing-not-at-random mechanisms. Reported pooled significance tests require reconsideration of seed dependence and validation nesting before they support general inference.",
+   "authors": [
+    "Trayambak Rai",
+    "Kuan Mo"
+   ],
+   "url": "https://doi.org/10.48313/uda.v3i3.110"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7221039825",
+   "doi": "https://doi.org/10.48550/arxiv.2610.08314",
+   "title": "The Standardization Trap: Certifying Joint Label Processing in Tabular Foundation Models",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 2,
+   "abstract": "Linear regression and kernel smoothing offer tractable explanations of in-context learning: in both, the features determine the weight assigned to each context label. However, whether this fixed-weight account describes pretrained tabular foundation models (TFMs) remains unclear. Testing this account using derivatives runs into a standardization trap: public TFM packages standardize the labels before the model sees them, yet ordinary derivatives also reflect behavior outside the set of standardized labels, making a model appear nonlinear even when every prediction it makes agrees with a fixed-weight map. We propose two certificates that depend only on predictions at standardized labels and can reject two distinct explanations: fixed-weight prediction and sums of independent nonlinear label transformations. Across the five public TFMs that we evaluate, our certificates show that changing one context label alters how other labels influence the prediction, a behavior we call joint processing. We further find that joint processing emerges with training and that attention scores carry most of the measured interaction. Together, these findings motivate TFM explanations that account for how context labels change the influence of individual examples.",
+   "authors": [
+    "Duong Nguyen",
+    "Nicolas Chesneau",
+    "Milan Bhan"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2610.08314"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7196933538",
+   "doi": "https://doi.org/10.52202/085713-3178",
+   "title": "Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings",
+   "year": 2025,
+   "venue": "neural information processing systems",
+   "cited_by": 10,
+   "abstract": "Deep neural networks often under-perform on tabular data due to their sensitivity to irrelevant features and a spectral bias toward smooth, low-frequency functions. These limitations hinder their ability to capture the sharp, high-frequency signals that often define tabular structure, especially under limited labeled samples. While self-supervised learning (SSL) offers promise in such settings, it remains challenging in tabular domains due to the lack of effective data augmentations. We propose a hybrid autoencoder that combines a neural encoder with an oblivious soft decision tree (OSDT) encoder, each guided by its own stochastic gating network that performs sample-specific feature selection. Together, these structurally different encoders and model-specific gating networks implement model-based augmentation, producing complementary input views tailored to each architecture. The two encoders, trained with a shared decoder and cross-reconstruction loss, learn distinct yet aligned representations that reflect their respective inductive biases. During training, the OSDT encoder (robust to noise and effective at modeling localized, high-frequency structure) guides the neural encoder toward representations more aligned with tabular data. At inference, only the neural encoder is used, preserving flexibility and SSL compatibility. Spectral analysis highlights the distinct inductive biases of each encoder. Our method achieves consistent gains in low-label classification and regression across diverse tabular datasets, outperforming deep and tree-based supervised baselines.",
+   "authors": [
+    "Erel Naor",
+    "Ofir Lindenbaum"
+   ],
+   "url": "https://doi.org/10.52202/085713-3178"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7131763960",
+   "doi": null,
+   "title": "Resurfacing the Instance-only Dependent Label Noise Model through Loss Correction",
+   "year": 2026,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 1,
+   "abstract": "We investigate the label noise problem in supervised binary classification settings and resurface the underutilized instance-only dependent noise model through loss correction. On the one hand, based on risk equivalence, the instance-aware loss correction scheme completes the bridge from empirical noisy risk minimization to true clean risk minimization provided the base loss is classification calibrated (e.g., cross-entropy). On the other hand, the instance-only dependent modeling of the label noise at the core of the correction enables us to estimate a single value per instance instead of a matrix. Furthermore, the estimation of the transition rates becomes a very flexible process, for which we offer several computationally efficient ways. Empirical findings over different dataset domains (image, audio, tabular) with different learners (neural networks, gradient-boosted machines) validate the promised generalization ability of the method. We summarize our main contributions as follows. • We introduce an instance-aware loss correction mechanism based on risk equivalence to fortify a given loss function to combat instance-dependent label noise effectively (theorywise) and efficiently (computation-wise). • We resurface the underutilized instance-only dependent noise model to estimate the transition probability of each instance to complement the surrogate loss function design. We also provide computationally efficient ways to model the transition rates. • Empirically, we validate our approach with moderate and high noise rates over three datasets of different domains with neural networks and tree-based models, showing comparable/better results against the current approaches while being dataset-and machineagnostic. 2 RELATED WORK Noise models. Angluin & Laird (1988) formalized the label noise problem and showed learnability under RCN where the transition rate is the same for all x, y pairs. The more realistic CCN model appoints a distinct rate for each possible transition among classes, which is the most widely studied noise model: Liu & Tao (2016) employed data reweighting; Zhang & Sabuncu (2018), Patrini et al. (2017) and Wang et al. (2019) focused on loss correction; and Han et al. (2018), Yu et al. (2019) and Li et al. (2020) introduced effective neural network machineries based on the difference of loss suffered among samples. The more natural noise model where labeling errors depend on the instance itself has also been heavily studied: Xia et al. (2020) and Yang et al. (2022) learn the transition matrix for ILDN via three stage training where the former learns partial matrices to be combined and the latter uses distillation to acquire Bayes-optimal labels; Zhang et al. (2021) and Cheng et al. (2021) progressively correct suspicious data pairs; Bae et al. (2024) perform Dirichletbased resampling using the transition matrix; Du & Cai (2015) reinterpret linear classifiers from a distance-to-boundary perspective under IDN, which Bylander (1998) also studied under monotonic",
+   "authors": [
+    "Mustafa Enes Aydin",
+    "M. De Vos",
+    "Alexander Bertrand"
+   ],
+   "url": "https://openalex.org/W7131763960"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7125791001",
+   "doi": "https://doi.org/10.1016/j.array.2026.100697",
+   "title": "Tabular and graph-based representations for noise and missing data in robust machine learning",
+   "year": 2026,
+   "venue": "Array",
+   "cited_by": 4,
+   "abstract": "The performance of machine learning models in industrial settings is often limited by noise and missing values in real-world data. Tabular data representations, commonly used in traditional machine learning, may not effectively capture complex relationships or maintain reliability under such data degradation. This study comparatively evaluates the robustness of tabular and graph-based data representations for machine learning models when faced with data corruption. Using a real-world steel industry energy consumption dataset, we assess six models: Random Forest, XGBoost, Multi-Layer Perceptron (MLP), Graph Convolutional Network, SAGE, and Graph Attention Network, across clean, noisy, missing, and combined noise and missing data scenarios. A novel transformation technique converts tabular data into graph structures to facilitate relational learning in graph-based models. Graph-based models demonstrated 30.8% greater robustness than tabular models, as measured by their lower average drop in classification accuracy across missing, noisy, and combined data corruption scenarios. These findings pave the way for deploying more resilient artificial intelligence (AI) systems in complex industrial environments, emphasizing the critical role of relational data representations in robust machine learning. For validation, we applied another study with the UCI Machine Learning Repository: the Concrete Compressive Strength Dataset, and found comparable resonance in this regard.",
+   "authors": [
+    "Golam Imran",
+    "Md Parvez Hossain",
+    "Mahmudul Hasan",
+    "Md Tarek Hasan",
+    "Ohidujjaman Ohidujjaman"
+   ],
+   "url": "https://doi.org/10.1016/j.array.2026.100697"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4403577299",
+   "doi": "https://doi.org/10.48550/arxiv.2410.12034",
+   "title": "A Survey on Deep Tabular Learning",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 105,
+   "abstract": "Tabular data, widely used in industries like healthcare, finance, and transportation, presents unique challenges for deep learning due to its heterogeneous nature and lack of spatial structure. This survey reviews the evolution of deep learning models for tabular data, from early fully connected networks (FCNs) to advanced architectures like TabNet, SAINT, TabTranSELU, and MambaNet. These models incorporate attention mechanisms, feature embeddings, and hybrid architectures to address tabular data complexities. TabNet uses sequential attention for instance-wise feature selection, improving interpretability, while SAINT combines self-attention and intersample attention to capture complex interactions across features and data points, both advancing scalability and reducing computational overhead. Hybrid architectures such as TabTransformer and FT-Transformer integrate attention mechanisms with multi-layer perceptrons (MLPs) to handle categorical and numerical data, with FT-Transformer adapting transformers for tabular datasets. Research continues to balance performance and efficiency for large datasets. Graph-based models like GNN4TDL and GANDALF combine neural networks with decision trees or graph structures, enhancing feature representation and mitigating overfitting in small datasets through advanced regularization techniques. Diffusion-based models like the Tabular Denoising Diffusion Probabilistic Model (TabDDPM) generate synthetic data to address data scarcity, improving model robustness. Similarly, models like TabPFN and Ptab leverage pre-trained language models, incorporating transfer learning and self-supervised techniques into tabular tasks. This survey highlights key advancements and outlines future research directions on scalability, generalization, and interpretability in diverse tabular data applications.",
+   "authors": [
+    "Shriyank Somvanshi",
+    "Subasish Das",
+    "Syed Aaqib Javed",
+    "Gian Antariksa",
+    "Ahmed Hossain"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2410.12034"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7221492844",
+   "doi": null,
+   "title": "Robust lightweight federated learning with model heterogeneity and label noise",
+   "year": 2025,
+   "venue": "Otago University Research Archive (University of Otago)",
+   "cited_by": 0,
+   "abstract": "A large-scale, high-quality annotated dataset is crucial for building a powerful deep learning model. However, creating such a dataset raises significant privacy and security concerns, especially when it involves multiple organizations. Ensuring high-quality annotations is also expensive and time-consuming. Federated Learning (FL) has emerged as a new paradigm of distributed learning, enabling multiple participants to collaboratively build a powerful model without the need to collect local data from participants. Despite its great potentials, FL faces several challenges, including achieving local model heterogeneity among the clients, and dealing with label noises, which is not yet extensively addressed in the literature, not even for the conventional centralized learning (CL) scenarios.",
+   "authors": [
+    "Ying Pang"
+   ],
+   "url": "https://openalex.org/W7221492844"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7238708522",
+   "doi": null,
+   "title": "Just Y-Prediction: Enabling Historical Cumulative Inconsistency in Label Diffusion for Learning with Noisy Labels",
+   "year": 2026,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 0,
+   "abstract": "Label noise is pervasive in real-world datasets and significantly compromises model generalization, fueling extensive research into Learning with Noisy Labels (LNL). Most LNL methods focus on robust discriminative learning, while recent generative classifiers such as label diffusion models (LDMs) show superior robustness by modeling class posteriors. However, current LDMs predominantly rely on standard $\\epsilon$-prediction, where Gaussian pnoise lacks explicit class semantics, limiting both optimization and inference under label noise environments. To address this issue, we propose just y-prediction (JYP), a novel training paradigm that enables LDMs to directly characterize the label manifold and leverage explicit class-semantic guidance. Theoretically, we prove that JYP converges to an optimal solution equivalent to that of $\\epsilon$-prediction within the label diffusion framework, while facilitating accelerated convergence and enabling one-step inference. Leveraging JYP as a foundation, we further incorporate historical cumulative inconsistency to adaptively tailor optimization strategies for clean, noisy, and hard samples. Extensive experiments demonstrate that our method consistently outperforms competitors across diverse synthetic noisy datasets and achieves state-of-the-art performance on multiple real-world benchmarks.",
+   "authors": [
+    "Senyu Hou",
+    "Gaoxia Jiang",
+    "Xinyi Zheng",
+    "Yaqing Guo",
+    "Shuna Liang",
+    "Wenjian Wang"
+   ],
+   "url": "https://openalex.org/W7238708522"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4321649127",
+   "doi": "https://doi.org/10.48550/arxiv.2302.11075",
+   "title": "Deep Active Learning in the Presence of Label Noise: A Survey",
+   "year": 2023,
+   "venue": "arXiv",
+   "cited_by": 9,
+   "abstract": "Deep active learning has emerged as a powerful tool for training deep learning models within a predefined labeling budget. These models have achieved performances comparable to those trained in an offline setting. However, deep active learning faces substantial issues when dealing with classification datasets containing noisy labels. In this literature review, we discuss the current state of deep active learning in the presence of label noise, highlighting unique approaches, their strengths, and weaknesses. With the recent success of vision transformers in image classification tasks, we provide a brief overview and consider how the transformer layers and attention mechanisms can be used to enhance diversity, importance, and uncertainty-based selection in queries sent to an oracle for labeling. We further propose exploring contrastive learning methods to derive good image representations that can aid in selecting high-value samples for labeling in an active learning setting. We also highlight the need for creating unified benchmarks and standardized datasets for deep active learning in the presence of label noise for image classification to promote the reproducibility of research. The review concludes by suggesting avenues for future research in this area.",
+   "authors": [
+    "Moseli Mots’Oehli",
+    "Kyungim Baek"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2302.11075"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7234462240",
+   "doi": "https://doi.org/10.3390/electronics15225333",
+   "title": "Learning from Noisy Labels in Medical Image Classification: Transition-Matrix Estimation, Loss Correction, and Sample Selection on MedMNIST Benchmarks",
+   "year": 2026,
+   "venue": "Electronics",
+   "cited_by": 0,
+   "abstract": "Loss corrections based on the noise transition matrix T promise to undo the annotation errors that deep networks memorize in medical images. On six public MedMNIST benchmarks with synthetic label noise, we separately evaluate the estimation of T, the selection of clean examples, and the clean test accuracy. Two propositions show that backward correction inflates the loss variance and that forward correction with an estimate changes decisions only where the clean margin is below twice an explicit error measure of the estimate. In 2175 runs, backward correction was below cross-entropy in 29 of 30 noisy settings, and the cost of forward correction grew with this error measure. The proposed validation-gated forward correction (VGFC), which chooses between forward correction and small-loss selection without clean labels or a known noise rate, was more accurate on average than either candidate but not clearly better than a disagreement-gated variant (+0.13 percentage points, 95% CI [−1.41, +1.24]). Post hoc, it was close to self-adaptive training on the four datasets with accurate estimates of T (above it with ResNet-18 on three of them) and below it on the other two. The benefit of transition-based methods is thus bounded by the accuracy of the estimated matrix. The conclusions are limited to synthetic noise on benchmark data.",
+   "authors": [
+    "Dong-Hyun Won",
+    "Kwang-Seong Shin"
+   ],
+   "url": "https://doi.org/10.3390/electronics15225333"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4302009014",
+   "doi": "https://doi.org/10.48550/arxiv.2207.01848",
+   "title": "TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second",
+   "year": 2023,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 1566,
+   "abstract": "We present TabPFN, a trained Transformer that can do supervised classification for small tabular datasets in less than a second, needs no hyperparameter tuning and is competitive with state-of-the-art classification methods. TabPFN performs in-context learning (ICL), it learns to make predictions using sequences of labeled examples (x, f(x)) given in the input, without requiring further parameter updates. TabPFN is fully entailed in the weights of our network, which accepts training and test samples as a set-valued input and yields predictions for the entire test set in a single forward pass. TabPFN is a Prior-Data Fitted Network (PFN) and is trained offline once, to approximate Bayesian inference on synthetic datasets drawn from our prior. This prior incorporates ideas from causal reasoning: It entails a large space of structural causal models with a preference for simple structures. On the 18 datasets in the OpenML-CC18 suite that contain up to 1 000 training data points, up to 100 purely numerical features without missing values, and up to 10 classes, we show that our method clearly outperforms boosted trees and performs on par with complex state-of-the-art AutoML systems with up to 230$\\times$ speedup. This increases to a 5 700$\\times$ speedup when using a GPU. We also validate these results on an additional 67 small numerical datasets from OpenML. We provide all our code, the trained TabPFN, an interactive browser demo and a Colab notebook at https://github.com/automl/TabPFN.",
+   "authors": [
+    "Noah Hollmann",
+    "Müller, Samuel",
+    "Katharina Eggensperger",
+    "Frank Hutter"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2207.01848"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4400375396",
+   "doi": "https://doi.org/10.1145/3742435",
+   "title": "Diffusion Models for Tabular Data Imputation and Synthetic Data Generation",
+   "year": 2025,
+   "venue": "ACM Transactions on Knowledge Discovery from Data",
+   "cited_by": 77,
+   "abstract": "Data imputation and data generation have important applications across many domains where incomplete or missing data can hinder accurate analysis and decision-making. Diffusion models have emerged as powerful generative models capable of capturing complex data distributions across various data modalities such as image, audio, and time series. Recently, they have been also adapted to generate tabular data. In this article, we propose a diffusion model for tabular data that introduces three key enhancements: (1) a conditioning attention mechanism, (2) an encoder–decoder transformer as the denoising network, and (3) dynamic masking. The conditioning attention mechanism is designed to improve the model’s ability to capture the relationship between the condition and synthetic data. The transformer layers help model interactions within the condition (encoder) or synthetic data (decoder), while dynamic masking enables our model to efficiently handle both missing data imputation and synthetic data generation tasks within a unified framework. We conduct a comprehensive evaluation by comparing the performance of diffusion models with transformer conditioning against state-of-the-art techniques such as Variational Autoencoders, Generative Adversarial Networks, and Diffusion Models, on benchmark datasets. Our evaluation focuses on the assessment of the generated samples with respect to three important criteria, namely: (1) machine learning efficiency, (2) statistical similarity, and (3) privacy risk mitigation. For the task of data imputation, we consider the efficiency of the generated samples across different levels of missing features. The results demonstrate average superior machine learning efficiency and statistical accuracy compared to the baselines, while maintaining privacy risks at a comparable level, particularly showing increased performance in datasets with a large number of features. By conditioning the data generation on a desired target variable, the model can mitigate systemic biases, generate augmented datasets to address data imbalance issues, and improve data quality for subsequent analysis. This has significant implications for domains such as healthcare and finance, where accurate, unbiased, and privacy-preserving data are critical for informed decision-making and fair model outcomes.",
+   "authors": [
+    "Mario Villaizán-Vallelado",
+    "Matteo Salvatori",
+    "Carlos Segura",
+    "Ioannis Arapakis"
+   ],
+   "url": "https://doi.org/10.1145/3742435"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7168123872",
+   "doi": "https://doi.org/10.1109/tpami.2026.3712551",
+   "title": "Early Stopping Without Validation Data in Weakly Supervised Learning",
+   "year": 2026,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 0,
+   "abstract": "Early stopping is a fundamental technique for mitigating overfitting in machine learning and is especially critical in many weakly supervised learning scenarios. Conventional early stopping, however, needs a sufficiently sized and representative validation set. This creates a trade-off: dedicating more data for validation can diminish the training set and limit model performance, while an insufficient validation set may lead to sub-optimal model selection. This challenge is particularly serious in many weakly supervised learning scenarios where validation data may be entirely unavailable or unreliable. In this paper, we propose Label Wave, which does not require validation data for selecting the desired model across various weakly supervised learning paradigms, including learning with noisy labels (LNL), positive-unlabeled learning, and unlabeled-unlabeled learning. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model excessively fits misleading patterns. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model transitions from fitting reliable patterns to misleading ones. Extensive experiments further provide large-scale evaluation for LNL across diverse noise conditions, model families, optimizers, and data modalities. Label Wave selects near-oracle checkpoints (test-accuracy oracle gaps: 0.15-0.93 percentage points in controlled sweeps and 1.90 percentage points on 71 tabular tasks) and boosts 7 LNL methods by 1.98/2.86 percentage points over 10%/20% hold-out validation.",
+   "authors": [
+    "Suqin Yuan",
+    "Muyang Li",
+    "Lei Feng",
+    "Bo Han",
+    "Gang Niu",
+    "Masashi Sugiyama",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2026.3712551"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7238624239",
+   "doi": null,
+   "title": "Noise-Robust Density Estimation for Tabular Data Anomaly Detection",
+   "year": 2026,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 0,
+   "abstract": "Density-based anomaly detection methods often provide accurate and interpretable predictions but their performance can be severely degraded by the inherent noise of data, such as changes arising from environmental conditions during data collection or background noise. To deal with such noise, we present noise-robust density estimation (NRDE) for tabular data anomaly detection. We aim to estimate the density of pure data with the influence of noises isolated, which is a non-trivial task since the data-generating process is completely unknown. Specifically, NRDE learns a Jacobian-regularized normalizing flow to estimate the sources of data and categorizes sources into two groups, where one group generates pure data and the other generates noise. After generating pure data, we can use the density of such pure data to detect anomalies caused by the sources of pure data solely. Therefore, NRDE is robust to inherent noise. We provide theoretical results to support the effectiveness of NRDE and compare NRDE with $17$ baselines on $47$ benchmark datasets under different settings, including vanilla anomaly detection, anomaly detection with anomaly contamination, anomaly detection on noisy data, and transductive outlier detection.",
+   "authors": [
+    "Dazhi Fu",
+    "Zhao Zhang",
+    "Jicong Fan"
+   ],
+   "url": "https://openalex.org/W7238624239"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4415797679",
+   "doi": "https://doi.org/10.52202/079017-1435",
+   "title": "Large Scale Transfer Learning for Tabular Data via Language Modeling",
+   "year": 2024,
+   "venue": "neural information processing systems",
+   "cited_by": 132,
+   "abstract": "Tabular data -- structured, heterogeneous, spreadsheet-style data with rows and columns -- is widely used in practice across many domains. However, while recent foundation models have reduced the need for developing task-specific datasets and predictors in domains such as language modeling and computer vision, this transfer learning paradigm has not had similar impact in the tabular domain. In this work, we seek to narrow this gap and present TabuLa-8B, a language model for tabular prediction. We define a process for extracting a large, high-quality training dataset from the TabLib corpus, proposing methods for tabular data filtering and quality control. Using the resulting dataset, which comprises over 2.1B rows from over 4M unique tables, we fine-tune a Llama 3-8B large language model (LLM) for tabular data prediction (classification and binned regression) using a novel packing and attention scheme for tabular prediction. Through evaluation across a test suite of 329 datasets, we find that TabuLa-8B has zero-shot accuracy on unseen tables that is over 15 percentage points (pp) higher than random guessing, a feat that is not possible with existing state-of-the-art tabular prediction models (e.g. XGBoost, TabPFN). In the few-shot setting (1-32 shots), without any fine-tuning on the target datasets, TabuLa-8B is 5-15 pp more accurate than XGBoost and TabPFN models that are explicitly trained on equal, or even up to 16x more data. We release our model, code, and data along with the publication of this paper.",
+   "authors": [
+    "Josh Gardner",
+    "Juan Carlos Perdomo",
+    "Ludwig Schmidt"
+   ],
+   "url": "https://doi.org/10.52202/079017-1435"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7161120977",
+   "doi": "https://doi.org/10.48550/arxiv.2605.12904",
+   "title": "VIP-COP: Context Optimization for Tabular Foundation Models",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 9,
+   "abstract": "Tabular foundation models (TFMs) have emerged as a powerful paradigm for in-context learning on structured data, enabling direct prediction on new tabular tasks without task-specific training. However, their effectiveness is constrained by context length limits, restricting application to medium-scale data and degrading performance when inference-time data exceed pretraining size distributions. Our work introduces VIP-COP, estimating the Value of Importance for Prediction of training examples and features for hard Context OPtimization for TFMs. Its explicit selection mechanism suppresses noise and isolates influential data, enabling the model to also benefit from data augmentation by prioritizing high-value augmented samples and features. VIP-COP is (i) fast, boosting performance often within minutes of optimization, based on an online KernelSHAP-based regression with iterative refinement, value-guided context sampling, and multi-fidelity pruning; (ii) budget-aware and any-time, improving with additional test-time compute unlike heuristics that produce fixed contexts; (iii) model-aware yet fully black-box, requiring no access to model internals, making it compatible with both proprietary and open-source TFMs; (iv) interpretable, identifying discrete ``Very Important Predictors'' (samples and features) that maximize signal-to-noise, which makes it (v) robust, isolating high-value data from noise. In contrast, soft-prompt optimization requires model gradients, produces abstract latent tokens, and lacks explicit signal discrimination. Extensive experiments show that VIP-COP consistently outperforms heuristic and optimized baselines across large-scale high-dimensional testbeds, including data augmentation and data-noise settings, establishing a new state of the art in test-time context refinement for TFMs.",
+   "authors": [
+    "Yilong Chen",
+    "Xueying Ding",
+    "Leman Akoglu"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2605.12904"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7208825537",
+   "doi": "https://doi.org/10.2139/ssrn.7417885",
+   "title": "When Labels Lie and Classes Skew: Robust Tabular Deep Learning via Confidence-Calibrated Reweighting",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Mohammed Shoaib Uddin Chanda"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7417885"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4400065244",
+   "doi": "https://doi.org/10.48550/arxiv.2406.17673",
+   "title": "LaTable: Towards Large Tabular Models",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 9,
+   "abstract": "Tabular data is one of the most ubiquitous modalities, yet the literature on tabular generative foundation models is lagging far behind its text and vision counterparts. Creating such a model is hard, due to the heterogeneous feature spaces of different tabular datasets, tabular metadata (e.g. dataset description and feature headers), and tables lacking prior knowledge (e.g. feature order). In this work we propose LaTable: a novel tabular diffusion model that addresses these challenges and can be trained across different datasets. Through extensive experiments we find that LaTable outperforms baselines on in-distribution generation, and that finetuning LaTable can generate out-of-distribution datasets better with fewer samples. On the other hand, we explore the poor zero-shot performance of LaTable, and what it may teach us about building generative tabular foundation models with better zero- and few-shot generation capabilities.",
+   "authors": [
+    "Boris van Breugel",
+    "Jonathan Crabbé",
+    "Robert E. Davis",
+    "Mihaela van der Schaar"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2406.17673"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4414848304",
+   "doi": "https://doi.org/10.48550/arxiv.2502.17119",
+   "title": "Diffusion and Flow Matching Models for Tabular Data: A Survey",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 29,
+   "abstract": "Deep generative models have made rapid progress in image, text, audio, and video generation, and are increasingly being applied to structured records. For tabular data, however, generative modeling remains difficult: a dataset may contain numerical and categorical attributes, missing values, sensitive fields, imbalanced categories, complex feature dependencies, and domain constraints. Earlier tabular data modeling methods based on GANs or VAEs have achieved useful results, but they can suffer from unstable training, mode collapse, weak modeling of multimodal distributions, and fragile handling of mixed-type features. Diffusion models have therefore attracted growing interest because their noising-and-denoising formulation provides a flexible and stable way to model complex data distributions, and has been adapted to tabular synthesis, missing-value imputation, trustworthy data generation, and anomaly detection. Flow matching offers a closely related route by learning transport vector fields along probability paths, often with more direct control over path design and sampling efficiency. Despite this progress, the literature on diffusion and flow matching models for tabular data remains difficult to compare because methods target different tasks and rely on different representations, objectives, evaluation protocols, and domain assumptions. To the best of our knowledge, this is the first survey dedicated specifically to diffusion and flow matching models for tabular data. We review work from June 2015 to May 2026, organize it around data-engineering challenges, tasks, design choices, and evaluation dimensions, and discuss open problems in scalability, feature dependency modeling, privacy, fairness, benchmarking, and constraint-aware generation. We maintain updates in a GitHub repository.",
+   "authors": [
+    "Zhong Li",
+    "Qi Huang",
+    "Lincen Yang",
+    "Jiayang Shi",
+    "Yang Zhao",
+    "Bas van Stein",
+    "Thomas H.W. Bäck",
+    "Matthijs van Leeuwen"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2502.17119"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4416445928",
+   "doi": "https://doi.org/10.1109/becithcon69222.2025.11503962",
+   "title": "Advancing Tabular Stroke Modelling Through a Novel Hybrid Architecture and Feature-Selection Synergy",
+   "year": 2025,
+   "venue": "IEEE International Conference on Biomedical Engineering, Computer and Information Technology for Health (BECITHCON)",
+   "cited_by": 7,
+   "abstract": "Brain strokes are a prominent cause of death and disability globally, making early and accurate forecasting essential for prompt medical intervention. This study introduces a thorough machine learning method for classifying brain strokes through the use of ensemble learning techniques and targeted feature selection. We analyze various classification algorithms, including LightGBM, Random Forest, Support Vector Machines, and Neural Networks, on a dataset comprising 4,981 patient records with 11 clinical features. To tackle the inherent class imbalance (with 95.02% being non-stroke cases), we apply the Synthetic Minority Over-sampling Technique (SMOTE) along with systematic outlier removal using the Interquartile Range method. Our approach integrates three different feature selection methods: the complete feature set, correlation-based selection, and Random Forest-based importance ranking. Advanced ensemble techniques, such as soft voting and stacking classifiers, are utilized to improve prediction accuracy. Experimental findings reveal that the stacking ensemble achieves exceptional performance with a ROC-AUC of 99.66% ± 0.29%, an accuracy of 97.20% ± 1.57%, and an F1-score of 97.15% ± 1.70%. Individual classifiers indicate that LightGBM consistently performs well across various feature sets, with ROC-AUC scores surpassing 91%. The suggested ensemble method outperforms individual classifiers significantly, offering a solid framework for clinical decision-making in stroke prediction and illustrating the effectiveness of integrating multiple learning algorithms for medical diagnostic applications.",
+   "authors": [
+    "Yousuf Islam",
+    "Md. Jalal Uddin Chowdhury",
+    "Sumon Chandra Das",
+    "Tajwar Elahi Choudhury",
+    "Suhrath Tahra",
+    "Rukaiya Akther Sharmin"
+   ],
+   "url": "https://doi.org/10.1109/becithcon69222.2025.11503962"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4401863471",
+   "doi": "https://doi.org/10.1145/3637528.3671893",
+   "title": "Can a Deep Learning Model be a Sure Bet for Tabular Prediction?",
+   "year": 2024,
+   "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+   "cited_by": 52,
+   "abstract": "Data organized in tabular format is ubiquitous in real-world applications, and users often craft tables with biased feature definitions and flexibly set prediction targets of their interests. Thus, a rapid development of a robust, effective, dataset-versatile, user-friendly tabular prediction approach is highly desired. While Gradient Boosting Decision Trees (GBDTs) and existing deep neural networks (DNNs) have been extensively utilized by professional users, they present several challenges for casual users, particularly: (i) the dilemma of model selection due to their different dataset preferences, and (ii) the need for heavy hyperparameter searching, failing which their performances are deemed inadequate. In this paper, we delve into this question: Can we develop a deep learning model that serves as a sure bet solution for a wide range of tabular prediction tasks, while also being user-friendly for casual users? We delve into three key drawbacks of deep tabular models, encompassing: (P1) lack of rotational variance property, (P2) large data demand, and (P3) over-smooth solution. We propose ExcelFormer, addressing these challenges through a semi-permeable attention module that effectively constrains the influence of less informative features to break the DNNs' rotational invariance property (for P1), data augmentation approaches tailored for tabular data (for P2), and attentive feedforward network to boost the model fitting capability (for P3). These designs collectively make ExcelFormer a sure bet solution for diverse tabular datasets. Extensive and stratified experiments conducted on real-world datasets demonstrate that our model outperforms previous approaches across diverse tabular data prediction tasks, and this framework can be friendly to casual users, offering ease of use without the heavy hyperparameter tuning. The codes are available at https://github.com/whatashot/excelformer.",
+   "authors": [
+    "Jintai Chen",
+    "Jiahuan Yan",
+    "Qiyuan Chen",
+    "Danny Ziyi Chen",
+    "Jian Wu",
+    "Jimeng Sun"
+   ],
+   "url": "https://doi.org/10.1145/3637528.3671893"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7137423387",
+   "doi": null,
+   "title": "HIERARCHICAL SHRINKAGE IN TREE-BASED MODELS APPLIED TO IMAGE, HIGH-DIMENSIONAL, AND NOISY DATA",
+   "year": 2025,
+   "venue": "SHAREOK (University of Oklahoma; University of Central Oklahoma)",
+   "cited_by": 0,
+   "abstract": "Machine learning models often face a trade-off between predictive performance and interpretability—an issue of growing importance as AI systems become increasingly embedded in critical domains such as healthcare and finance. Tree-based models, like decision trees and random forests, are widely used due to their interpretability, but they are also known to overfit, especially in high-dimensional or imbalanced settings. This thesis investigates the use of \\textit{hierarchical shrinkage}, a recently proposed post-hoc regularization technique, as a way to improve the generalization of decision tree-based models without compromising interpretability. The work of Agarwal et al.~\\cite{DT:HS} focused on regression as well as on some tabular datasets for binary classification.%I begin by replicating the experiments from Agarwal et al.~\\cite{DT:HS} to verify the behavior of hierarchical shrinkage before extending the method to new domains, which focused solely on tabular datasets. This motivated me to extended the evaluation of hierarchical shrinkage to new settings, not explored by Agarwal et al.~\\cite{DT:HS}. First, I tested hierarchical shrinkage on image classification tasks. Our results indicate that, unlike in the tabular setting, hierarchical shrinkage does not improve performance on image data—regardless of whether dimensionality reduction via Principal Component Analysis (PCA) is applied, or not—and this holds for both decision trees and random forests. Next, I expanded the investigation to a broader range of tabular datasets, including both binary and multi-class problems. Our findings confirm that hierarchical shrinkage consistently improves performance on binary classification datasets and continues to offer improvements, though to a lesser extent, on multi-class datasets. I also observe that hierarchical shrinkage yields more substantial gains on high-dimensional tabular datasets. These trends hold across both individual decision trees and random forests. I further introduce synthetic label noise and apply confident learning to identify and denoise mislabeled instances. While confident learning leads to improved performance in some cases, especially when the noise is high, our experiments suggest that the impact of confident learning varies depending on the dataset and noise level. Moreover, some of the results that we obtain under noise are conflicting with the results that we obtain in the no-noise setting, thus indicating that more experimentation is needed here so that some safe conclusions can be drawn. Overall, this thesis provides a comprehensive evaluation of hierarchical shrinkage under a variety of learning conditions. Our results suggest that hierarchical shrinkage is a promising, interpretable regularization method for decision tree-based models.",
+   "authors": [
+    "Luis Eduardo Vazquez"
+   ],
+   "url": "https://openalex.org/W7137423387"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4390665506",
+   "doi": "https://doi.org/10.3389/fdata.2023.1296508",
+   "title": "CTAB-GAN+: enhancing tabular data synthesis",
+   "year": 2024,
+   "venue": "Frontiers in Big Data",
+   "cited_by": 304,
+   "abstract": "The usage of synthetic data is gaining momentum in part due to the unavailability of original data due to privacy and legal considerations and in part due to its utility as an augmentation to the authentic data. Generative adversarial networks (GANs), a paragon of generative models, initially for images and subsequently for tabular data, has contributed many of the state-of-the-art synthesizers. As GANs improve, the synthesized data increasingly resemble the real data risking to leak privacy. Differential privacy (DP) provides theoretical guarantees on privacy loss but degrades data utility. Striking the best trade-off remains yet a challenging research question. In this study, we propose CTAB-GAN+ a novel conditional tabular GAN. CTAB-GAN+ improves upon state-of-the-art by (i) adding downstream losses to conditional GAN for higher utility synthetic data in both classification and regression domains; (ii) using Wasserstein loss with gradient penalty for better training convergence; (iii) introducing novel encoders targeting mixed continuous-categorical variables and variables with unbalanced or skewed data; and (iv) training with DP stochastic gradient descent to impose strict privacy guarantees. We extensively evaluate CTAB-GAN+ on statistical similarity and machine learning utility against state-of-the-art tabular GANs. The results show that CTAB-GAN+ synthesizes privacy-preserving data with at least 21.9% higher machine learning utility (i.e., F1-Score) across multiple datasets and learning tasks under given privacy budget.",
+   "authors": [
+    "Zilong Zhao",
+    "Aditya Kunar",
+    "Robert Birke",
+    "Hiek Van der Scheer",
+    "Lydia Y. Chen"
+   ],
+   "url": "https://doi.org/10.3389/fdata.2023.1296508"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7160945162",
+   "doi": "https://doi.org/10.48550/arxiv.2605.09424",
+   "title": "TabFORGE: A Tabular Foundation Model for Generative Modelling",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 4,
+   "abstract": "Generative modelling is a demanding test of foundation models, because it requires robust, holistic representation learning for a given data modality, rather than optimisation for a supervised prediction target alone. While recent work on tabular foundation models has achieved remarkable progress in predictive modelling, generative tabular foundation models remain underexplored. Existing tabular foundation generators, in particular, have not yet consistently matched strong dataset-specific generators in synthetic data quality. A key reason is their insufficient alignment with the inter-feature dependency structure of tabular data, which can reflect underlying causal relationships. In this paper, we address this gap by introducing a novel tabular foundation model, $\\textbf{TabFORGE}$, built on pretrained $\\textbf{Tab}$ular $\\textbf{FO}$undational $\\textbf{R}$epresentations for $\\textbf{GE}$neration. TabFORGE is designed to utilise transferable representations induced by a pretrained structure-aware feature encoder, which captures information useful for characterising inter-feature dependencies. It further decouples latent modelling from decoding through a two-stage design: we first pretrain a score-based diffusion transformer, and then pretrain a denoising-aligned decoder using the denoised latent embeddings. This design elegantly mitigates the distribution shifts in latent embeddings that typically arise between training and inference. We evaluate TabFORGE comprehensively against 22 benchmark methods on 45 real-world datasets. Our results show that TabFORGE effectively learns and leverages generalisable tabular representations, enabling efficient generation of high-quality synthetic tabular data, particularly with strong structural fidelity. Code is available at https://github.com/SilenceX12138/TabFORGE.",
+   "authors": [
+    "Xiangjian Jiang",
+    "Mingxuan Liu",
+    "Nikola Simidjievski",
+    "Tassilo Klein",
+    "Mateja Jamnik"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2605.09424"
+  }
+ ]
+}

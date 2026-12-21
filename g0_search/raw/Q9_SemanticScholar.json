@@ -1,0 +1,795 @@
+{
+ "query": "T-revision anchor points label noise transition matrix",
+ "meta": {
+  "url": "https://api.semanticscholar.org/graph/v1/paper/search?query=T-revision+anchor+points+label+noise+transition+matrix&limit=40&fields=title%2Cabstract%2Cyear%2Cvenue%2CexternalIds%2CcitationCount%2Cauthors",
+  "count": 21,
+  "items": [
+   {
+    "source": "SemanticScholar",
+    "id": "4f62d8a036f7616510909d4a19db19b735264d9c",
+    "doi": "https://doi.org/10.48550/arXiv.1906.00189",
+    "title": "Are Anchor Points Really Indispensable in Label-Noise Learning?",
+    "year": 2019,
+    "venue": "Neural Information Processing Systems",
+    "cited_by": 484,
+    "abstract": "In label-noise learning, \\textit{noise transition matrix}, denoting the probabilities that clean labels flip into noisy labels, plays a central role in building \\textit{statistically consistent classifiers}. Existing theories have shown that the transition matrix can be learned by exploiting \\textit{anchor points} (i.e., data points that belong to a specific class almost surely). However, when there are no anchor points, the transition matrix will be poorly learned, and those current consistent classifiers will significantly degenerate. In this paper, without employing anchor points, we propose a \\textit{transition-revision} ($T$-Revision) method to effectively learn transition matrices, leading to better classifiers. Specifically, to learn a transition matrix, we first initialize it by exploiting data points that are similar to anchor points, having high \\textit{noisy class posterior probabilities}. Then, we modify the initialized matrix by adding a \\textit{slack variable}, which can be learned and validated together with the classifier by using noisy data. Empirical results on benchmark-simulated and real-world label-noise datasets demonstrate that without using exact anchor points, the proposed method is superior to the state-of-the-art label-noise learning methods.",
+    "authors": [
+     "Xiao-Bo Xia",
+     "Tong-Liang Liu",
+     "N. Wang",
+     "Bo Han",
+     "Chen Gong",
+     "Gang Niu",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.1906.00189",
+    "arxiv": "1906.00189"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "ac1d369905fef4cbcbdc7f5f2fec3b63a5bd4223",
+    "doi": "https://doi.org/10.5220/0014292700004084",
+    "title": "A Conformal Loss Correction Approach for Label-Noise Learning",
+    "year": 2026,
+    "venue": "International Conference on Computer Vision Theory and Applications",
+    "cited_by": 0,
+    "abstract": ": Label noise is a pervasive challenge in applying supervised learning in real-world datasets, particularly for deep neural networks that can easily overfit to corrupted labels. Loss correction methods, such as T-Revision, address this issue by estimating a transition matrix that models the noise process. However, in practice, these approaches typically rely on heuristics to identify anchor points, samples that are reliably clean, which can undermine their performance. In this work, we introduce the CP T-Revision, a novel method that integrates conformal prediction into loss correction to provide statistically grounded anchor points and improve transition matrix initialization. Our approach leverages prediction sets to identify reliable anchor point samples and apply the reweight loss accordingly, enhancing robustness against different types and levels of noise. We applied CP T-Revision on benchmark image classification datasets (MNIST, CIFAR-10, CIFAR-100) under synthetic symmetric and asymmetric noise, also noisy human-annotated datasets (CIFAR-N). Experimental results demonstrate that CP T-Revision consistently outperforms T-Revision and baseline cross-entropy meth-ods across varying noise intensities, achieving higher classification accuracy and stability. These findings highlight the potential of conformal prediction as a primary tool to advance label noise learning.",
+    "authors": [
+     "M. Mota",
+     "H. Pedrini",
+     "A. Santanchè"
+    ],
+    "url": "https://doi.org/10.5220/0014292700004084",
+    "arxiv": null
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "b6d91e549f327b8484a28d872d24347de33540fa",
+    "doi": "https://doi.org/10.48550/arXiv.2501.01402",
+    "title": "Best Transition Matrix Esitimation or Best Label Noise Robustness Classifier? Two Possible Methods to Enhance the Performance of T-revision",
+    "year": 2025,
+    "venue": "arXiv.org",
+    "cited_by": 1,
+    "abstract": "Label noise refers to incorrect labels in a dataset caused by human errors or collection defects, which is common in real-world applications and can significantly reduce the accuracy of models. This report explores how to estimate noise transition matrices and construct deep learning classifiers that are robust against label noise. In cases where the transition matrix is known, we apply forward correction and importance reweighting methods to correct the impact of label noise using the transition matrix. When the transition matrix is unknown or inaccurate, we use the anchor point assumption and T-Revision series methods to estimate or correct the noise matrix. In this study, we further improved the T-Revision method by developing T-Revision-Alpha and T-Revision-Softmax to enhance stability and robustness. Additionally, we designed and implemented two baseline classifiers, a Multi-Layer Perceptron (MLP) and ResNet-18, based on the cross-entropy loss function. We compared the performance of these methods on predicting clean labels and estimating transition matrices using the FashionMINIST dataset with known noise transition matrices. For the CIFAR-10 dataset, where the noise transition matrix is unknown, we estimated the noise matrix and evaluated the ability of the methods to predict clean labels.",
+    "authors": [
+     "Haixu Liu",
+     "Zerui Tao",
+     "Na Zhang",
+     "Si-Xing Liu"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2501.01402",
+    "arxiv": "2501.01402"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "3d621beabf8b7712d07fe5f62696cbc772af5a66",
+    "doi": "https://doi.org/10.1016/j.neunet.2025.107464",
+    "title": "Adaptive estimation of instance-dependent noise transition matrix for learning with instance-dependent label noise",
+    "year": 2025,
+    "venue": "Neural Networks",
+    "cited_by": 3,
+    "abstract": "Instance-dependent noise (IDN) widely exists in real-world datasets, seriously hindering the effective application of deep neural networks. In contrast to class-dependent noise, IDN is influenced not solely by the class but also by the intrinsic features of the instance. Current methods for addressing IDN typically involve estimating the instance-dependent noise transition matrix (IDNT). However, these approaches often either assume a specific form for the IDNT or rely on anchor points, which can result in significant estimation errors. To tackle this issue, we propose a method that makes no assumptions about the form of IDNT or the need for anchor points. Specifically, by computing similarity scores between each instance's feature representation and the label representations, the instance-label confusion matrix (ILCM) captures the relationships between global instance features and different categories, providing valuable insights into the degree of noise. We then adaptively combine the noisy class posteriors from network predictions (for noisy data) or given labels (for clean data) with the ILCM, weighted by the degree of noise, to enhance the accuracy of IDNT estimation. Finally, the obtained IDNT adjusts the loss function, resulting in a more robust classifier. Comprehensive experiments comparing our method with state-of-the-art approaches on synthetic IDN datasets (F-MNIST, SVHN, CIFAR-10, CIFAR-100) and a real-world noisy dataset (Clothing1M) demonstrate the superiority and effectiveness of our approach.",
+    "authors": [
+     "Yuan Wang",
+     "Hua-Xin Pang",
+     "Ying Qin",
+     "Shi-Kui Wei",
+     "Yao Zhao"
+    ],
+    "url": "https://doi.org/10.1016/j.neunet.2025.107464",
+    "arxiv": null
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "18c180b99a5c9a31e223eea1fd382d2129cd93d3",
+    "doi": "https://doi.org/10.48550/arXiv.2202.01273",
+    "title": "Beyond Images: Label Noise Transition Matrix Estimation for Tasks with Lower-Quality Features",
+    "year": 2022,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 47,
+    "abstract": "The label noise transition matrix, denoting the transition probabilities from clean labels to noisy labels, is crucial for designing statistically robust solutions. Existing estimators for noise transition matrices, e.g., using either anchor points or clusterability, focus on computer vision tasks that are relatively easier to obtain high-quality representations. We observe that tasks with lower-quality features fail to meet the anchor-point or clusterability condition, due to the coexistence of both uninformative and informative representations. To handle this issue, we propose a generic and practical information-theoretic approach to down-weight the less informative parts of the lower-quality features. This improvement is crucial to identifying and estimating the label noise transition matrix. The salient technical challenge is to compute the relevant information-theoretical metrics using only noisy labels instead of clean ones. We prove that the celebrated $f$-mutual information measure can often preserve the order when calculated using noisy labels. We then build our transition matrix estimator using this distilled version of features. The necessity and effectiveness of the proposed method are also demonstrated by evaluating the estimation error on a varied set of tabular data and text classification tasks with lower-quality features. Code is available at github.com/UCSC-REAL/BeyondImages.",
+    "authors": [
+     "Zhaowei Zhu",
+     "Jia-Lu Wang",
+     "Yang Liu"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2202.01273",
+    "arxiv": "2202.01273"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "bb6d948b7136ca62e75e681dc1a2d00a8ab1031b",
+    "doi": "https://doi.org/10.48550/arXiv.2309.12706",
+    "title": "Multi-Label Noise Transition Matrix Estimation with Label Correlations: Theory and Algorithm",
+    "year": 2023,
+    "venue": "arXiv.org",
+    "cited_by": 1,
+    "abstract": "Noisy multi-label learning has garnered increasing attention due to the challenges posed by collecting large-scale accurate labels, making noisy labels a more practical alternative. Motivated by noisy multi-class learning, the introduction of transition matrices can help model multi-label noise and enable the development of statistically consistent algorithms for noisy multi-label learning. However, estimating multi-label noise transition matrices remains a challenging task, as most existing estimators in noisy multi-class learning rely on anchor points and accurate fitting of noisy class posteriors, which is hard to satisfy in noisy multi-label learning. In this paper, we address this problem by first investigating the identifiability of class-dependent transition matrices in noisy multi-label learning. Building upon the identifiability results, we propose a novel estimator that leverages label correlations without the need for anchor points or precise fitting of noisy class posteriors. Specifically, we first estimate the occurrence probability of two noisy labels to capture noisy label correlations. Subsequently, we employ sample selection techniques to extract information implying clean label correlations, which are then used to estimate the occurrence probability of one noisy label when a certain clean label appears. By exploiting the mismatches in label correlations implied by these occurrence probabilities, we demonstrate that the transition matrix becomes identifiable and can be acquired by solving a bilinear decomposition problem. Theoretically, we establish an estimation error bound for our multi-label transition matrix estimator and derive a generalization error bound for our statistically consistent algorithm. Empirically, we validate the effectiveness of our estimator in estimating multi-label noise transition matrices, leading to excellent classification performance.",
+    "authors": [
+     "Shikun Li",
+     "Xiao-Bo Xia",
+     "Han Zhang",
+     "Shi-Ming Ge",
+     "Tong-Liang Liu"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2309.12706",
+    "arxiv": "2309.12706"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "cee36fe5bf94d6351de2d29b947b4a36fcdf8d4b",
+    "doi": null,
+    "title": "A Holistic View of Label Noise Transition Matrix in Deep Learning and Beyond",
+    "year": 2023,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 31,
+    "abstract": "",
+    "authors": [
+     "Yong Lin",
+     "Ren-Jie Pi",
+     "Wei-Zhong Zhang",
+     "Xiao-Bo Xia",
+     "Jia-Hui Gao",
+     "Xiao Zhou",
+     "Tong-Liang Liu",
+     "Bo Han"
+    ],
+    "url": "cee36fe5bf94d6351de2d29b947b4a36fcdf8d4b",
+    "arxiv": null
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "c040d921429cd402b4e9fffb44221a5b479475ec",
+    "doi": "https://doi.org/10.52202/068431-1756",
+    "title": "Estimating Noise Transition Matrix with Label Correlations for Noisy Multi-Label Learning",
+    "year": 2022,
+    "venue": "Neural Information Processing Systems",
+    "cited_by": 100,
+    "abstract": "In label-noise learning, the noise transition matrix , bridging the class posterior for noisy and clean data, has been widely exploited to learn statistically consistent classiﬁers. The effectiveness of these algorithms relies heavily on estimating the transition matrix. Recently, the problem of label-noise learning in multi-label clas-siﬁcation has received increasing attention, and these consistent algorithms can be applied in multi-label cases. However, the estimation of transition matrices in noisy multi-label learning has not been studied and remains challenging, since most of the existing estimators in noisy multi-class learning depend on the existence of anchor points and the accurate ﬁtting of noisy class posterior. To address this problem, in this paper, we ﬁrst study the identiﬁability problem of the class-dependent transition matrix in noisy multi-label learning, and then inspired by the identiﬁability results, we propose a new estimator by exploiting label correlations without neither anchor points nor accurate ﬁtting of noisy class posterior. Speciﬁcally, we estimate the occurrence probability of two noisy labels to get noisy label correlations. Then, we perform sample selection to further extract information that implies clean label correlations, which is used to estimate the occurrence probability of one noisy label when a certain clean label appears. By utilizing the mismatch of label correlations implied in these occurrence probabilities, the transition matrix is identiﬁable , and can then be acquired by solving a simple bilinear decomposition problem. Empirical results demonstrate the effectiveness of our estimator to estimate the transition matrix with label correlations, leading to better classiﬁcation performance. Source codes are available at https://github.com/tmllab/Multi-Label-T.",
+    "authors": [
+     "Shikun Li",
+     "Xiao-Bo Xia",
+     "Han Zhang",
+     "Yi-Bing Zhan",
+     "Shi-Ming Ge",
+     "Tong-Liang Liu"
+    ],
+    "url": "https://doi.org/10.52202/068431-1756",
+    "arxiv": null
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "fa4f7d412cdab2d545a8b5a08262b745c63267f1",
+    "doi": "https://doi.org/10.48550/arXiv.2102.02400",
+    "title": "Provably End-to-end Label-Noise Learning without Anchor Points",
+    "year": 2021,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 180,
+    "abstract": "In label-noise learning, the transition matrix plays a key role in building statistically consistent classifiers. Existing consistent estimators for the transition matrix have been developed by exploiting anchor points. However, the anchor-point assumption is not always satisfied in real scenarios. In this paper, we propose an end-to-end framework for solving label-noise learning without anchor points, in which we simultaneously optimize two objectives: the cross entropy loss between the noisy label and the predicted probability by the neural network, and the volume of the simplex formed by the columns of the transition matrix. Our proposed framework can identify the transition matrix if the clean class-posterior probabilities are sufficiently scattered. This is by far the mildest assumption under which the transition matrix is provably identifiable and the learned classifier is statistically consistent. Experimental results on benchmark datasets demonstrate the effectiveness and robustness of the proposed method.",
+    "authors": [
+     "Xue-Feng Li",
+     "Tong-Liang Liu",
+     "Bo Han",
+     "Gang Niu",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2102.02400",
+    "arxiv": "2102.02400"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "e9216c9b4dbd93551de772ddc8f4d9fd123e9f85",
+    "doi": null,
+    "title": "Part-dependent Label Noise: Towards Instance-dependent Label Noise",
+    "year": 2020,
+    "venue": "Neural Information Processing Systems",
+    "cited_by": 362,
+    "abstract": "",
+    "authors": [
+     "Xiao-Bo Xia",
+     "Tong-Liang Liu",
+     "Bo Han",
+     "Nannan Wang",
+     "Ming-Ming Gong",
+     "Hai-Feng Liu",
+     "Gang Niu",
+     "Dacheng Tao"
+    ],
+    "url": "e9216c9b4dbd93551de772ddc8f4d9fd123e9f85",
+    "arxiv": null
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "646c28e0bee560f6a37b37289284774e53962ce6",
+    "doi": "https://doi.org/10.48550/arXiv.2102.05291",
+    "title": "Clusterability as an Alternative to Anchor Points When Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 122,
+    "abstract": "The label noise transition matrix, characterizing the probabilities of a training instance being wrongly annotated, is crucial to designing popular solutions to learning with noisy labels. Existing works heavily rely on finding\"anchor points\"or their approximates, defined as instances belonging to a particular class almost surely. Nonetheless, finding anchor points remains a non-trivial task, and the estimation accuracy is also often throttled by the number of available anchor points. In this paper, we propose an alternative option to the above task. Our main contribution is the discovery of an efficient estimation procedure based on a clusterability condition. We prove that with clusterable representations of features, using up to third-order consensuses of noisy labels among neighbor representations is sufficient to estimate a unique transition matrix. Compared with methods using anchor points, our approach uses substantially more instances and benefits from a much better sample complexity. We demonstrate the estimation accuracy and advantages of our estimates using both synthetic noisy labels (on CIFAR-10/100) and real human-level noisy labels (on Clothing1M and our self-collected human-annotated CIFAR-10). Our code and human-level noisy CIFAR-10 labels are available at https://github.com/UCSC-REAL/HOC.",
+    "authors": [
+     "Zhaowei Zhu",
+     "Yiwen Song",
+     "Yang Liu"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2102.05291",
+    "arxiv": "2102.05291"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "550cddc453df8c3dc48ad4cb3978bbd692f0b9ae",
+    "doi": "https://doi.org/10.3390/electronics15225333",
+    "title": "Learning from Noisy Labels in Medical Image Classification: Transition-Matrix Estimation, Loss Correction, and Sample Selection on MedMNIST Benchmarks",
+    "year": 2026,
+    "venue": "Electronics",
+    "cited_by": 0,
+    "abstract": "Loss corrections based on the noise transition matrix T promise to undo the annotation errors that deep networks memorize in medical images. On six public MedMNIST benchmarks with synthetic label noise, we separately evaluate the estimation of T, the selection of clean examples, and the clean test accuracy. Two propositions show that backward correction inflates the loss variance and that forward correction with an estimate changes decisions only where the clean margin is below twice an explicit error measure of the estimate. In 2175 runs, backward correction was below cross-entropy in 29 of 30 noisy settings, and the cost of forward correction grew with this error measure. The proposed validation-gated forward correction (VGFC), which chooses between forward correction and small-loss selection without clean labels or a known noise rate, was more accurate on average than either candidate but not clearly better than a disagreement-gated variant (+0.13 percentage points, 95% CI [−1.41, +1.24]). Post hoc, it was close to self-adaptive training on the four datasets with accurate estimates of T (above it with ResNet-18 on three of them) and below it on the other two. The benefit of transition-based methods is thus bounded by the accuracy of the estimated matrix. The conclusions are limited to synthetic noise on benchmark data.",
+    "authors": [
+     "Dong-Hyun Won",
+     "Kwang-Seong Shin"
+    ],
+    "url": "https://doi.org/10.3390/electronics15225333",
+    "arxiv": null
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "6a523692c7a26064ff8af973ffe5a2f458cc1e28",
+    "doi": "https://doi.org/10.1007/s11263-024-02299-x",
+    "title": "Instance-dependent Label Distribution Estimation for Learning with Label Noise",
+    "year": 2022,
+    "venue": "International Journal of Computer Vision",
+    "cited_by": 29,
+    "abstract": "Noise transition matrix estimation is a promising approach for learning with label noise. It can infer clean posterior probabilities, known as Label Distribution (LD), based on noisy ones and reduce the impact of noisy labels. However, this estimation is challenging, since the ground truth labels are not always available. Most existing methods estimate a global noise transition matrix using either correctly labeled samples (anchor points) or detected reliable samples (pseudo anchor points). These methods heavily rely on the existence of anchor points or the quality of pseudo ones, and the global noise transition matrix can hardly provide accurate label transition information for each sample, since the label noise in real applications is mostly instance-dependent. To address these challenges, we propose an Instance-dependent Label Distribution Estimation (ILDE) method to learn from noisy labels for image classification. The method’s workflow has three major steps. First, we estimate each sample’s noisy posterior probability, supervised by noisy labels. Second, since mislabeling probability closely correlates with inter-class correlation, we compute the inter-class correlation matrix to estimate the noise transition matrix, bypassing the need for (pseudo) anchor points. Moreover, for a precise approximation of the instance-dependent noise transition matrix, we calculate the inter-class correlation matrix using only mini-batch samples rather than the entire training dataset. Third, we transform the noisy posterior probability into instance-dependent LD by multiplying it with the estimated noise transition matrix, using the resulting LD for enhanced supervision to prevent DCNNs from memorizing noisy labels. The proposed ILDE method has been evaluated against several state-of-the-art methods on two synthetic and three real-world noisy datasets. Our results indicate that the proposed ILDE method outperforms all competing methods, no matter whether the noise is synthetic or real noise.",
+    "authors": [
+     "Zehui Liao",
+     "Shishuai Hu",
+     "Yutong Xie",
+     "Yong Xia"
+    ],
+    "url": "https://doi.org/10.1007/s11263-024-02299-x",
+    "arxiv": "2212.08380"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "960142cd8239bb9f155368d76c0b66377e0c987a",
+    "doi": "https://doi.org/10.48550/arXiv.2212.08380",
+    "title": "Instance-specific Label Distribution Regularization for Learning with Label Noise",
+    "year": 2022,
+    "venue": "arXiv.org",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Zehui Liao",
+     "Shishuai Hu",
+     "Yutong Xie",
+     "Yong Xia"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2212.08380",
+    "arxiv": null
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "6ea2643fe5da510345afefda24b92f124d839640",
+    "doi": "https://doi.org/10.48550/arXiv.2006.07836",
+    "title": "Parts-dependent Label Noise: Towards Instance-dependent Label Noise",
+    "year": 2020,
+    "venue": "arXiv.org",
+    "cited_by": 58,
+    "abstract": "Learning with the \\textit{instance-dependent} label noise is challenging, because it is hard to model such real-world noise. Note that there are psychological and physiological evidences showing that we humans perceive instances by decomposing them into parts. Annotators are therefore more likely to annotate instances based on the parts rather than the whole instances. Motivated by this human cognition, in this paper, we approximate the instance-dependent label noise by exploiting \\textit{parts-dependent} label noise. Specifically, since instances can be approximately reconstructed by a combination of parts, we approximate the instance-dependent \\textit{transition matrix} for an instance by a combination of the transition matrices for the parts of the instance. The transition matrices for parts can be learned by exploiting anchor points (i.e., data points that belong to a specific class almost surely). Empirical evaluations on synthetic and real-world datasets demonstrate our method is superior to the state-of-the-art approaches for learning from the instance-dependent label noise.",
+    "authors": [
+     "Xiao-Bo Xia",
+     "Tong-Liang Liu",
+     "Bo Han",
+     "Nannan Wang",
+     "Ming-Ming Gong",
+     "Hai-Feng Liu",
+     "Gang Niu",
+     "D. Tao"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2006.07836",
+    "arxiv": "2006.07836"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "2c1805105a49062a2c857043d1b7a867628a0ba7",
+    "doi": "https://doi.org/10.1109/TNNLS.2022.3190528",
+    "title": "Biased Complementary-Label Learning Without True Labels",
+    "year": 2022,
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+    "cited_by": 7,
+    "abstract": "In complementary-label learning (CLL), the complementary transition matrix, denoting the probabilities that true labels flip into complementary labels (CLs) which specify classes observations do not belong to, is crucial to building statistically consistent classifiers. Most existing works implicitly assume that the transition probabilities are identical, which is not true in practice and may lead to undesirable bias in solutions. Few recent works have extended the problem to a biased setting but limit their explorations to modeling the transition matrix by exploiting the complementary class posteriors of anchor points (i.e., instances that almost certainly belong to a specific class). However, due to the severe corruption and unevenness of biased CLs, both anchor points and complementary class posteriors are difficult to predict accurately in the absence of true labels. In this article, rather than directly predicting these two error-prone items, we instead propose a divided-T estimator as an alternative to effectively learn transition matrices from only biased CLs. Specifically, we exploit semantic clustering to mitigate the adverse effects arising from CLs. By introducing the learned semantic clusters as an intermediate class, we factorize the original transition matrix into the product of two easy-to-estimate matrices that are not reliant on the two error-prone items. Both theoretical analyses and empirical results justify the effectiveness of the divided- $T$ estimator for estimating transition matrices under a mild assumption. Experimental results on benchmark datasets further demonstrate that the divided- $T$ estimator outperforms state-of-the-art (SOTA) methods by a substantial margin.",
+    "authors": [
+     "Jian-Fei Ruan",
+     "Qing-Hua Zheng",
+     "Rui Zhao",
+     "B. Dong"
+    ],
+    "url": "https://doi.org/10.1109/TNNLS.2022.3190528",
+    "arxiv": null
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "3d85d0d80c4052eee25bacb50b400cf61d402552",
+    "doi": "https://doi.org/10.48550/arXiv.2006.05697",
+    "title": "Meta Transition Adaptation for Robust Deep Learning with Noisy Labels",
+    "year": 2020,
+    "venue": "arXiv.org",
+    "cited_by": 34,
+    "abstract": "To discover intrinsic inter-class transition probabilities underlying data, learning with noise transition has become an important approach for robust deep learning on corrupted labels. Prior methods attempt to achieve such transition knowledge by pre-assuming strongly confident anchor points with 1-probability belonging to a specific class, generally infeasible in practice, or directly jointly estimating the transition matrix and learning the classifier from the noisy samples, always leading to inaccurate estimation misguided by wrong annotation information especially in large noise cases. To alleviate these issues, this study proposes a new meta-transition-learning strategy for the task. Specifically, through the sound guidance of a small set of meta data with clean labels, the noise transition matrix and the classifier parameters can be mutually ameliorated to avoid being trapped by noisy training samples, and without need of any anchor point assumptions. Besides, we prove our method is with statistical consistency guarantee on correctly estimating the desired transition matrix. Extensive synthetic and real experiments validate that our method can more accurately extract the transition matrix, naturally following its more robust performance than prior arts. Its essential relationship with label distribution learning is also discussed, which explains its fine performance even under no-noise scenarios.",
+    "authors": [
+     "Jun Shu",
+     "Qian Zhao",
+     "Zong-Ben Xu",
+     "De-Yu Meng"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2006.05697",
+    "arxiv": "2006.05697"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "a51bee37cbc82551613a64089ce8fa7cf704bbdd",
+    "doi": "https://doi.org/10.1145/3534678.3539351",
+    "title": "Adaptive Learning for Weakly Labeled Streams",
+    "year": 2022,
+    "venue": "Knowledge Discovery and Data Mining",
+    "cited_by": 8,
+    "abstract": "In plenty of real-world applications, data are collected in a streaming fashion, and their accurate labels are hard to obtain. For instance, in the environmental monitoring task, sensors are collecting the data all the time. Still, their labels are scarce because the labeling process requires human effort and can conceal annotation errors. This paper investigates the problem of learning with weakly labeled data streams, in which data are continuously collected, and only a limited subset of streaming data is labeled but potentially with noise. This setting is challenging and of great importance but rarely studied in the literature. When the data are constantly gathered with unknown noise on labels, it is quite challenging to design algorithms to obtain a well-generalized classifier. To address this difficulty, we propose a novel noise transition matrix estimation approach for data streams with scarce noisy labels by online anchor points identification. Based on that, we propose an adaptive learning algorithm for weakly labeled data streams via model reuse and effectively alleviate the negative influence of label noise with unlabeled data. Both theoretical analysis and extensive experiments justify and validate the effectiveness of the proposed approach.",
+    "authors": [
+     "Zhenyu Zhang",
+     "Yuyang Qian",
+     "Yu-Jie Zhang",
+     "Yuan Jiang",
+     "Zhi-Hua Zhou"
+    ],
+    "url": "https://doi.org/10.1145/3534678.3539351",
+    "arxiv": null
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "40c49a129375b3dfa50f7b8855b3dbb0166a9d5b",
+    "doi": "https://doi.org/10.48550/arXiv.2106.00274",
+    "title": "Analysis of classifiers robust to noisy labels",
+    "year": 2021,
+    "venue": "arXiv.org",
+    "cited_by": 1,
+    "abstract": "We explore contemporary robust classification algorithms for overcoming class-dependant labelling noise: Forward, Importance Re-weighting and T-revision. The classifiers are trained and evaluated on class-conditional random label noise data while the final test data is clean. We demonstrate methods for estimating the transition matrix in order to obtain better classifier performance when working with noisy data. We apply deep learning to three data-sets and derive an end-to-end analysis with unknown noise on the CIFAR data-set from scratch. The effectiveness and robustness of the classifiers are analysed, and we compare and contrast the results of each experiment are using top-1 accuracy as our criterion.",
+    "authors": [
+     "A. Díaz",
+     "David Steele"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2106.00274",
+    "arxiv": "2106.00274"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "ce25d39a654ad8e4b37b2929fca3e95f501c73bd",
+    "doi": null,
+    "title": "Cell phenotypic transition proceeds through concerted reorganization of gene regulatory network",
+    "year": 2021,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "Phenotype transition takes place in many biological processes such as differentiation, and understanding how a cell reprograms its global gene expression profile is a problem of rate theories. A cell phenotype transition accompanies with switching of expression rates of clusters of genes, analogous to domain flipping in an Ising system. Here through analyzing single cell RNA sequencing data in the framework of transition path theory, we set to study how such a genome-wide expression program switching proceeds in three different cell transition processes. For each process after reconstructing a Markov transition model in the cell state space, we formed an ensemble of shortest paths connecting the initial and final cell states, reconstructed a reaction coordinate describing the transition progression, and inferred the gene regulation network (GRN) along the reaction coordinate. In all three processes we observed common pattern that the frustration of gene regulatory network (GRN), defined as overall confliction between the regulation received by genes and their expression states, first increases then decreases when approaching a new phenotype. The results support a mechanism of concerted silencing of genes that are active in the initial phenotype and activation of genes that are active in the final phenotype. A lasting topic in science and engineering is how a dynamical system transits from one stable attractor to a new one in a corresponding state space [1]. For example, a substitution reaction in organic chemistry can proceed either through first breaking an old chemical bond to form an intermediate planar structure followed by forming a new bond (termed as a SN1 mechanism), or through forming a trigonal bipyramidal intermediate complex with breaking of the old bond and formation of the new bond take place concertedly (termed as a SN2 mechanism) [2]. Which mechanism dominates a process is determined by both the relative thermodynamic stability of the two intermediate structures, and the kinetics of forming them. Figure 1 State transitions may proceed through different mechanisms. (A) SN1 and SN2 mechanisms for chemical reactions. The nodes and edges represent chemical groups and chemical bonds, respectively. (B) Sequential and concerted mechanisms for a cell phenotypic transition. Filled circles represents genes are active. Empty circle represents genes are silenced. Colors represent marker genes of different states. Recent years there has been increasing interest in studying transitions between different cell phenotypes, partly due to available genome-wide characterization of the cell gene expression state throughout a transition process due to advances of single cell genomics techniques. A cell is a nonlinear dynamical system governed by a complex regulatory network. The latter is formed by a large number of interacting genes, and can have multiple stable attractors corresponding to different cell phenotypes. Typically a large number of phenotype-specific genes maintain a specific phenotype through mutual activation while suppressing expression of genes corresponding to other exclusive phenotypes. In some sense it resembles a spin system segregating into upward and downward domains. When a cell phenotypic transition takes place, the genes need to switch their expression status, analogous to flipping some upward and downward spin domains. A question arises as to how this transition proceeds (Fig. 1B). The transition may be sequential with gene silence first to form an intermediate with the initial cell phenotype destabilized without commitment to a new phenotype, followed by activation of other genes to instruct the cell into one specific final stable phenotype (similar to the SN1 mechanism). Alternatively gene activation and silence may happen concurrently as in the SN2 mechanism, with hybrid intermediate states co-expressing genes corresponding to the two phenotypes. One can vision two qualitatively different characteristics of the two mechanisms. Compared to the initial and final states, the intermediate states tend to have increased number of smaller subsets together with lost gene-gene interactions for the sequential mechanism, but a fewer giant clusters reflecting an increased number of gene-gene interactions for the concerted mechanism. The latter also tends to have increased number of frustrated interactions at the intermediate states. Here we borrow the concept of frustration from spin glasses, and define an interaction Fij from an active gene j to a target gene i being frustrated if the expression status of gene i mismatches the nature of the interaction, e.g., activation acting on silenced gene i. While several existing studies have discussed frustration in undirected model network systems [3,4], here we set to examine the above two competing mechanisms against genome-wide network models reconstructed from single cell RNA-seq (scRNA-seq) datasets. We first analyzed a scRNA-seq dataset of epithelial-mesenchymal transition (EMT) of human A549 treated with TGF-β[5], a total of N = 3003 single cell samples measured at several time points (Fig. S1a). During EMT cells change from epithelial to mesenchymal phenotypes with increased EMT hallmark gene set score. We selected M = 391 genes showing switch-like behaviors during EMT to form an M-dimensional state space (see SI for details). While scRNAseq data only provide snapshots of cell transcriptomic states, a recently developed RNA velocity analysis makes it possible to extract some dynamical information [6]. RNA velocity is a highdimensional vector that can be inferred from the quantity of spliced and un-spliced RNA, and predicts the future state of individual cells on a timescale of hours. Following Qiu et al. [7], from the RNA velocities we constructed a Markov transition model with an N × N transition matrix T specifying the transition probabilities among the N measured cells using a Fokker-Planck kernel (Fig.S1b). For rate theory analyses we estimated the kernel density of the day 0 samples using Scikit-learn [8], and defined the cells whose local densities 0d  are in top 100 as within the initial state A. Similarly we estimated the kernel density of the day 3 samples and selected those cells whose 3d  are in top 100 as within the final state B. We randomly selected pairs of cells in state A and the state B, and obtained an ensemble of Dijkstra shortest paths between them based on the transition matrix (Fig. 2a). We applied a modified finite temperature string method [9-11] to the ensembles of transition paths (see SI for details), and obtained an array of reaction coordinate (RC) points reflecting the average dynamics of simulated shortest paths (Fig.2b). The RC points divide the M-dimensional state space into Voronoi cells (Fig. S2a), so the value of RC of each cell was assigned by the Voronoi cell that it locates in. Next, to study how the regulatory network reconfigures along the RC, we need the governing dynamical equations of the EMT process. Qiu et al.[7] developed a procedure of reconstructing the generally nonlinear equations from the single cell expression vectors {x} and velocity vectors {v = (dx / dt)}, with α representing the α-th cell. Here we adopted a simpler linear model by assuming the governing equation as v =Fx+e , with ε being random white noises, and Fij quantifying the regulation of gene j on gene i so the node strength and direction in the intracellular gene regulatory network (GRN). The regulation can be direct such as gene j acting as a transcription factor on gene i, or indirect mediated through molecular species not resolved by the scRNA-seq measurements. We inferred the matrix F, which is in general asymmetric, from the data {x ,v}with the partial least square regression (PLSR) together with local false discovery rate (LFDR) methods to ensure F is sparse (see SI) [12]. Figure 2 Analyses on the EMT scRNA-seq data. (a) Dijkstra shortest path simulation on the transition graph represented in the 2D leading PCA space. Each path is a single cell trajectory (labeled with cyan triangle) that start from the epithelial state (labeled with magenta star) and transit into the mesenchymal state (labeled with lime cross). Each dot represents a cell. (b) RCs calculated from the Dijkstra shortest paths. The cyan dots are cells close to the RC to form a reaction tube, i.e., cells within each Voronoi cell that are k-nearest-neighbors of the corresponding RC point.. These cells are used to infer the F matrix. (c) Frustration score along the RC (s) of EMT. (d) Cell-specific variation of effective regulation edges in the GRN of EMT. Colors represent proportions of effective regulation edges to all edges in the GRN within each cell (represented as a dot). With F being the same for all cells, the effective GRN may differ between different cells. Notice that a prerequisite for gene j acting on i is that gene j is expressed in the cell, otherwise the j → i edge is treated as non-exist in this specific cell. Therefore with the gene expression binarized as 0 for silence, and 1 for active expression, we defined a frustration score for the interaction between a pair of genes (i, j) as fs ij = s j sgn (2s i -1)F ij ( ) , assuming a value 1 (not frustrated), 0 (no regulation), and -1 (frustrated), and sgn(x) is the usual sign function, sgn x ( ) = 1 if x > 0",
+    "authors": [
+     "Wei-Kang Wang",
+     "Dante Poe",
+     "Ke Ni",
+     "Jian-Hua Xing"
+    ],
+    "url": "https://arxiv.org/abs/2107.03581",
+    "arxiv": "2107.03581"
+   },
+   {
+    "source": "SemanticScholar",
+    "id": "9e11bf492958c3735bec4f09e4ff8a85ddbab753",
+    "doi": null,
+    "title": "Uncovering low-dimensional structures in high-dimensional 1 electrophysiological recordings of epilepsy",
+    "year": 2018,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "J. Rapela",
+     "Timothée Proix",
+     "D. Todorov",
+     "W. Truccolo"
+    ],
+    "url": "9e11bf492958c3735bec4f09e4ff8a85ddbab753",
+    "arxiv": null
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "SemanticScholar",
+   "id": "4f62d8a036f7616510909d4a19db19b735264d9c",
+   "doi": "https://doi.org/10.48550/arXiv.1906.00189",
+   "title": "Are Anchor Points Really Indispensable in Label-Noise Learning?",
+   "year": 2019,
+   "venue": "Neural Information Processing Systems",
+   "cited_by": 484,
+   "abstract": "In label-noise learning, \\textit{noise transition matrix}, denoting the probabilities that clean labels flip into noisy labels, plays a central role in building \\textit{statistically consistent classifiers}. Existing theories have shown that the transition matrix can be learned by exploiting \\textit{anchor points} (i.e., data points that belong to a specific class almost surely). However, when there are no anchor points, the transition matrix will be poorly learned, and those current consistent classifiers will significantly degenerate. In this paper, without employing anchor points, we propose a \\textit{transition-revision} ($T$-Revision) method to effectively learn transition matrices, leading to better classifiers. Specifically, to learn a transition matrix, we first initialize it by exploiting data points that are similar to anchor points, having high \\textit{noisy class posterior probabilities}. Then, we modify the initialized matrix by adding a \\textit{slack variable}, which can be learned and validated together with the classifier by using noisy data. Empirical results on benchmark-simulated and real-world label-noise datasets demonstrate that without using exact anchor points, the proposed method is superior to the state-of-the-art label-noise learning methods.",
+   "authors": [
+    "Xiao-Bo Xia",
+    "Tong-Liang Liu",
+    "N. Wang",
+    "Bo Han",
+    "Chen Gong",
+    "Gang Niu",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.48550/arXiv.1906.00189",
+   "arxiv": "1906.00189"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "ac1d369905fef4cbcbdc7f5f2fec3b63a5bd4223",
+   "doi": "https://doi.org/10.5220/0014292700004084",
+   "title": "A Conformal Loss Correction Approach for Label-Noise Learning",
+   "year": 2026,
+   "venue": "International Conference on Computer Vision Theory and Applications",
+   "cited_by": 0,
+   "abstract": ": Label noise is a pervasive challenge in applying supervised learning in real-world datasets, particularly for deep neural networks that can easily overfit to corrupted labels. Loss correction methods, such as T-Revision, address this issue by estimating a transition matrix that models the noise process. However, in practice, these approaches typically rely on heuristics to identify anchor points, samples that are reliably clean, which can undermine their performance. In this work, we introduce the CP T-Revision, a novel method that integrates conformal prediction into loss correction to provide statistically grounded anchor points and improve transition matrix initialization. Our approach leverages prediction sets to identify reliable anchor point samples and apply the reweight loss accordingly, enhancing robustness against different types and levels of noise. We applied CP T-Revision on benchmark image classification datasets (MNIST, CIFAR-10, CIFAR-100) under synthetic symmetric and asymmetric noise, also noisy human-annotated datasets (CIFAR-N). Experimental results demonstrate that CP T-Revision consistently outperforms T-Revision and baseline cross-entropy meth-ods across varying noise intensities, achieving higher classification accuracy and stability. These findings highlight the potential of conformal prediction as a primary tool to advance label noise learning.",
+   "authors": [
+    "M. Mota",
+    "H. Pedrini",
+    "A. Santanchè"
+   ],
+   "url": "https://doi.org/10.5220/0014292700004084",
+   "arxiv": null
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "b6d91e549f327b8484a28d872d24347de33540fa",
+   "doi": "https://doi.org/10.48550/arXiv.2501.01402",
+   "title": "Best Transition Matrix Esitimation or Best Label Noise Robustness Classifier? Two Possible Methods to Enhance the Performance of T-revision",
+   "year": 2025,
+   "venue": "arXiv.org",
+   "cited_by": 1,
+   "abstract": "Label noise refers to incorrect labels in a dataset caused by human errors or collection defects, which is common in real-world applications and can significantly reduce the accuracy of models. This report explores how to estimate noise transition matrices and construct deep learning classifiers that are robust against label noise. In cases where the transition matrix is known, we apply forward correction and importance reweighting methods to correct the impact of label noise using the transition matrix. When the transition matrix is unknown or inaccurate, we use the anchor point assumption and T-Revision series methods to estimate or correct the noise matrix. In this study, we further improved the T-Revision method by developing T-Revision-Alpha and T-Revision-Softmax to enhance stability and robustness. Additionally, we designed and implemented two baseline classifiers, a Multi-Layer Perceptron (MLP) and ResNet-18, based on the cross-entropy loss function. We compared the performance of these methods on predicting clean labels and estimating transition matrices using the FashionMINIST dataset with known noise transition matrices. For the CIFAR-10 dataset, where the noise transition matrix is unknown, we estimated the noise matrix and evaluated the ability of the methods to predict clean labels.",
+   "authors": [
+    "Haixu Liu",
+    "Zerui Tao",
+    "Na Zhang",
+    "Si-Xing Liu"
+   ],
+   "url": "https://doi.org/10.48550/arXiv.2501.01402",
+   "arxiv": "2501.01402"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "3d621beabf8b7712d07fe5f62696cbc772af5a66",
+   "doi": "https://doi.org/10.1016/j.neunet.2025.107464",
+   "title": "Adaptive estimation of instance-dependent noise transition matrix for learning with instance-dependent label noise",
+   "year": 2025,
+   "venue": "Neural Networks",
+   "cited_by": 3,
+   "abstract": "Instance-dependent noise (IDN) widely exists in real-world datasets, seriously hindering the effective application of deep neural networks. In contrast to class-dependent noise, IDN is influenced not solely by the class but also by the intrinsic features of the instance. Current methods for addressing IDN typically involve estimating the instance-dependent noise transition matrix (IDNT). However, these approaches often either assume a specific form for the IDNT or rely on anchor points, which can result in significant estimation errors. To tackle this issue, we propose a method that makes no assumptions about the form of IDNT or the need for anchor points. Specifically, by computing similarity scores between each instance's feature representation and the label representations, the instance-label confusion matrix (ILCM) captures the relationships between global instance features and different categories, providing valuable insights into the degree of noise. We then adaptively combine the noisy class posteriors from network predictions (for noisy data) or given labels (for clean data) with the ILCM, weighted by the degree of noise, to enhance the accuracy of IDNT estimation. Finally, the obtained IDNT adjusts the loss function, resulting in a more robust classifier. Comprehensive experiments comparing our method with state-of-the-art approaches on synthetic IDN datasets (F-MNIST, SVHN, CIFAR-10, CIFAR-100) and a real-world noisy dataset (Clothing1M) demonstrate the superiority and effectiveness of our approach.",
+   "authors": [
+    "Yuan Wang",
+    "Hua-Xin Pang",
+    "Ying Qin",
+    "Shi-Kui Wei",
+    "Yao Zhao"
+   ],
+   "url": "https://doi.org/10.1016/j.neunet.2025.107464",
+   "arxiv": null
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "18c180b99a5c9a31e223eea1fd382d2129cd93d3",
+   "doi": "https://doi.org/10.48550/arXiv.2202.01273",
+   "title": "Beyond Images: Label Noise Transition Matrix Estimation for Tasks with Lower-Quality Features",
+   "year": 2022,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 47,
+   "abstract": "The label noise transition matrix, denoting the transition probabilities from clean labels to noisy labels, is crucial for designing statistically robust solutions. Existing estimators for noise transition matrices, e.g., using either anchor points or clusterability, focus on computer vision tasks that are relatively easier to obtain high-quality representations. We observe that tasks with lower-quality features fail to meet the anchor-point or clusterability condition, due to the coexistence of both uninformative and informative representations. To handle this issue, we propose a generic and practical information-theoretic approach to down-weight the less informative parts of the lower-quality features. This improvement is crucial to identifying and estimating the label noise transition matrix. The salient technical challenge is to compute the relevant information-theoretical metrics using only noisy labels instead of clean ones. We prove that the celebrated $f$-mutual information measure can often preserve the order when calculated using noisy labels. We then build our transition matrix estimator using this distilled version of features. The necessity and effectiveness of the proposed method are also demonstrated by evaluating the estimation error on a varied set of tabular data and text classification tasks with lower-quality features. Code is available at github.com/UCSC-REAL/BeyondImages.",
+   "authors": [
+    "Zhaowei Zhu",
+    "Jia-Lu Wang",
+    "Yang Liu"
+   ],
+   "url": "https://doi.org/10.48550/arXiv.2202.01273",
+   "arxiv": "2202.01273"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "bb6d948b7136ca62e75e681dc1a2d00a8ab1031b",
+   "doi": "https://doi.org/10.48550/arXiv.2309.12706",
+   "title": "Multi-Label Noise Transition Matrix Estimation with Label Correlations: Theory and Algorithm",
+   "year": 2023,
+   "venue": "arXiv.org",
+   "cited_by": 1,
+   "abstract": "Noisy multi-label learning has garnered increasing attention due to the challenges posed by collecting large-scale accurate labels, making noisy labels a more practical alternative. Motivated by noisy multi-class learning, the introduction of transition matrices can help model multi-label noise and enable the development of statistically consistent algorithms for noisy multi-label learning. However, estimating multi-label noise transition matrices remains a challenging task, as most existing estimators in noisy multi-class learning rely on anchor points and accurate fitting of noisy class posteriors, which is hard to satisfy in noisy multi-label learning. In this paper, we address this problem by first investigating the identifiability of class-dependent transition matrices in noisy multi-label learning. Building upon the identifiability results, we propose a novel estimator that leverages label correlations without the need for anchor points or precise fitting of noisy class posteriors. Specifically, we first estimate the occurrence probability of two noisy labels to capture noisy label correlations. Subsequently, we employ sample selection techniques to extract information implying clean label correlations, which are then used to estimate the occurrence probability of one noisy label when a certain clean label appears. By exploiting the mismatches in label correlations implied by these occurrence probabilities, we demonstrate that the transition matrix becomes identifiable and can be acquired by solving a bilinear decomposition problem. Theoretically, we establish an estimation error bound for our multi-label transition matrix estimator and derive a generalization error bound for our statistically consistent algorithm. Empirically, we validate the effectiveness of our estimator in estimating multi-label noise transition matrices, leading to excellent classification performance.",
+   "authors": [
+    "Shikun Li",
+    "Xiao-Bo Xia",
+    "Han Zhang",
+    "Shi-Ming Ge",
+    "Tong-Liang Liu"
+   ],
+   "url": "https://doi.org/10.48550/arXiv.2309.12706",
+   "arxiv": "2309.12706"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "cee36fe5bf94d6351de2d29b947b4a36fcdf8d4b",
+   "doi": null,
+   "title": "A Holistic View of Label Noise Transition Matrix in Deep Learning and Beyond",
+   "year": 2023,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 31,
+   "abstract": "",
+   "authors": [
+    "Yong Lin",
+    "Ren-Jie Pi",
+    "Wei-Zhong Zhang",
+    "Xiao-Bo Xia",
+    "Jia-Hui Gao",
+    "Xiao Zhou",
+    "Tong-Liang Liu",
+    "Bo Han"
+   ],
+   "url": "cee36fe5bf94d6351de2d29b947b4a36fcdf8d4b",
+   "arxiv": null
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "c040d921429cd402b4e9fffb44221a5b479475ec",
+   "doi": "https://doi.org/10.52202/068431-1756",
+   "title": "Estimating Noise Transition Matrix with Label Correlations for Noisy Multi-Label Learning",
+   "year": 2022,
+   "venue": "Neural Information Processing Systems",
+   "cited_by": 100,
+   "abstract": "In label-noise learning, the noise transition matrix , bridging the class posterior for noisy and clean data, has been widely exploited to learn statistically consistent classiﬁers. The effectiveness of these algorithms relies heavily on estimating the transition matrix. Recently, the problem of label-noise learning in multi-label clas-siﬁcation has received increasing attention, and these consistent algorithms can be applied in multi-label cases. However, the estimation of transition matrices in noisy multi-label learning has not been studied and remains challenging, since most of the existing estimators in noisy multi-class learning depend on the existence of anchor points and the accurate ﬁtting of noisy class posterior. To address this problem, in this paper, we ﬁrst study the identiﬁability problem of the class-dependent transition matrix in noisy multi-label learning, and then inspired by the identiﬁability results, we propose a new estimator by exploiting label correlations without neither anchor points nor accurate ﬁtting of noisy class posterior. Speciﬁcally, we estimate the occurrence probability of two noisy labels to get noisy label correlations. Then, we perform sample selection to further extract information that implies clean label correlations, which is used to estimate the occurrence probability of one noisy label when a certain clean label appears. By utilizing the mismatch of label correlations implied in these occurrence probabilities, the transition matrix is identiﬁable , and can then be acquired by solving a simple bilinear decomposition problem. Empirical results demonstrate the effectiveness of our estimator to estimate the transition matrix with label correlations, leading to better classiﬁcation performance. Source codes are available at https://github.com/tmllab/Multi-Label-T.",
+   "authors": [
+    "Shikun Li",
+    "Xiao-Bo Xia",
+    "Han Zhang",
+    "Yi-Bing Zhan",
+    "Shi-Ming Ge",
+    "Tong-Liang Liu"
+   ],
+   "url": "https://doi.org/10.52202/068431-1756",
+   "arxiv": null
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "fa4f7d412cdab2d545a8b5a08262b745c63267f1",
+   "doi": "https://doi.org/10.48550/arXiv.2102.02400",
+   "title": "Provably End-to-end Label-Noise Learning without Anchor Points",
+   "year": 2021,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 180,
+   "abstract": "In label-noise learning, the transition matrix plays a key role in building statistically consistent classifiers. Existing consistent estimators for the transition matrix have been developed by exploiting anchor points. However, the anchor-point assumption is not always satisfied in real scenarios. In this paper, we propose an end-to-end framework for solving label-noise learning without anchor points, in which we simultaneously optimize two objectives: the cross entropy loss between the noisy label and the predicted probability by the neural network, and the volume of the simplex formed by the columns of the transition matrix. Our proposed framework can identify the transition matrix if the clean class-posterior probabilities are sufficiently scattered. This is by far the mildest assumption under which the transition matrix is provably identifiable and the learned classifier is statistically consistent. Experimental results on benchmark datasets demonstrate the effectiveness and robustness of the proposed method.",
+   "authors": [
+    "Xue-Feng Li",
+    "Tong-Liang Liu",
+    "Bo Han",
+    "Gang Niu",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.48550/arXiv.2102.02400",
+   "arxiv": "2102.02400"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "e9216c9b4dbd93551de772ddc8f4d9fd123e9f85",
+   "doi": null,
+   "title": "Part-dependent Label Noise: Towards Instance-dependent Label Noise",
+   "year": 2020,
+   "venue": "Neural Information Processing Systems",
+   "cited_by": 362,
+   "abstract": "",
+   "authors": [
+    "Xiao-Bo Xia",
+    "Tong-Liang Liu",
+    "Bo Han",
+    "Nannan Wang",
+    "Ming-Ming Gong",
+    "Hai-Feng Liu",
+    "Gang Niu",
+    "Dacheng Tao"
+   ],
+   "url": "e9216c9b4dbd93551de772ddc8f4d9fd123e9f85",
+   "arxiv": null
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "646c28e0bee560f6a37b37289284774e53962ce6",
+   "doi": "https://doi.org/10.48550/arXiv.2102.05291",
+   "title": "Clusterability as an Alternative to Anchor Points When Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 122,
+   "abstract": "The label noise transition matrix, characterizing the probabilities of a training instance being wrongly annotated, is crucial to designing popular solutions to learning with noisy labels. Existing works heavily rely on finding\"anchor points\"or their approximates, defined as instances belonging to a particular class almost surely. Nonetheless, finding anchor points remains a non-trivial task, and the estimation accuracy is also often throttled by the number of available anchor points. In this paper, we propose an alternative option to the above task. Our main contribution is the discovery of an efficient estimation procedure based on a clusterability condition. We prove that with clusterable representations of features, using up to third-order consensuses of noisy labels among neighbor representations is sufficient to estimate a unique transition matrix. Compared with methods using anchor points, our approach uses substantially more instances and benefits from a much better sample complexity. We demonstrate the estimation accuracy and advantages of our estimates using both synthetic noisy labels (on CIFAR-10/100) and real human-level noisy labels (on Clothing1M and our self-collected human-annotated CIFAR-10). Our code and human-level noisy CIFAR-10 labels are available at https://github.com/UCSC-REAL/HOC.",
+   "authors": [
+    "Zhaowei Zhu",
+    "Yiwen Song",
+    "Yang Liu"
+   ],
+   "url": "https://doi.org/10.48550/arXiv.2102.05291",
+   "arxiv": "2102.05291"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "550cddc453df8c3dc48ad4cb3978bbd692f0b9ae",
+   "doi": "https://doi.org/10.3390/electronics15225333",
+   "title": "Learning from Noisy Labels in Medical Image Classification: Transition-Matrix Estimation, Loss Correction, and Sample Selection on MedMNIST Benchmarks",
+   "year": 2026,
+   "venue": "Electronics",
+   "cited_by": 0,
+   "abstract": "Loss corrections based on the noise transition matrix T promise to undo the annotation errors that deep networks memorize in medical images. On six public MedMNIST benchmarks with synthetic label noise, we separately evaluate the estimation of T, the selection of clean examples, and the clean test accuracy. Two propositions show that backward correction inflates the loss variance and that forward correction with an estimate changes decisions only where the clean margin is below twice an explicit error measure of the estimate. In 2175 runs, backward correction was below cross-entropy in 29 of 30 noisy settings, and the cost of forward correction grew with this error measure. The proposed validation-gated forward correction (VGFC), which chooses between forward correction and small-loss selection without clean labels or a known noise rate, was more accurate on average than either candidate but not clearly better than a disagreement-gated variant (+0.13 percentage points, 95% CI [−1.41, +1.24]). Post hoc, it was close to self-adaptive training on the four datasets with accurate estimates of T (above it with ResNet-18 on three of them) and below it on the other two. The benefit of transition-based methods is thus bounded by the accuracy of the estimated matrix. The conclusions are limited to synthetic noise on benchmark data.",
+   "authors": [
+    "Dong-Hyun Won",
+    "Kwang-Seong Shin"
+   ],
+   "url": "https://doi.org/10.3390/electronics15225333",
+   "arxiv": null
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "6a523692c7a26064ff8af973ffe5a2f458cc1e28",
+   "doi": "https://doi.org/10.1007/s11263-024-02299-x",
+   "title": "Instance-dependent Label Distribution Estimation for Learning with Label Noise",
+   "year": 2022,
+   "venue": "International Journal of Computer Vision",
+   "cited_by": 29,
+   "abstract": "Noise transition matrix estimation is a promising approach for learning with label noise. It can infer clean posterior probabilities, known as Label Distribution (LD), based on noisy ones and reduce the impact of noisy labels. However, this estimation is challenging, since the ground truth labels are not always available. Most existing methods estimate a global noise transition matrix using either correctly labeled samples (anchor points) or detected reliable samples (pseudo anchor points). These methods heavily rely on the existence of anchor points or the quality of pseudo ones, and the global noise transition matrix can hardly provide accurate label transition information for each sample, since the label noise in real applications is mostly instance-dependent. To address these challenges, we propose an Instance-dependent Label Distribution Estimation (ILDE) method to learn from noisy labels for image classification. The method’s workflow has three major steps. First, we estimate each sample’s noisy posterior probability, supervised by noisy labels. Second, since mislabeling probability closely correlates with inter-class correlation, we compute the inter-class correlation matrix to estimate the noise transition matrix, bypassing the need for (pseudo) anchor points. Moreover, for a precise approximation of the instance-dependent noise transition matrix, we calculate the inter-class correlation matrix using only mini-batch samples rather than the entire training dataset. Third, we transform the noisy posterior probability into instance-dependent LD by multiplying it with the estimated noise transition matrix, using the resulting LD for enhanced supervision to prevent DCNNs from memorizing noisy labels. The proposed ILDE method has been evaluated against several state-of-the-art methods on two synthetic and three real-world noisy datasets. Our results indicate that the proposed ILDE method outperforms all competing methods, no matter whether the noise is synthetic or real noise.",
+   "authors": [
+    "Zehui Liao",
+    "Shishuai Hu",
+    "Yutong Xie",
+    "Yong Xia"
+   ],
+   "url": "https://doi.org/10.1007/s11263-024-02299-x",
+   "arxiv": "2212.08380"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "960142cd8239bb9f155368d76c0b66377e0c987a",
+   "doi": "https://doi.org/10.48550/arXiv.2212.08380",
+   "title": "Instance-specific Label Distribution Regularization for Learning with Label Noise",
+   "year": 2022,
+   "venue": "arXiv.org",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Zehui Liao",
+    "Shishuai Hu",
+    "Yutong Xie",
+    "Yong Xia"
+   ],
+   "url": "https://doi.org/10.48550/arXiv.2212.08380",
+   "arxiv": null
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "6ea2643fe5da510345afefda24b92f124d839640",
+   "doi": "https://doi.org/10.48550/arXiv.2006.07836",
+   "title": "Parts-dependent Label Noise: Towards Instance-dependent Label Noise",
+   "year": 2020,
+   "venue": "arXiv.org",
+   "cited_by": 58,
+   "abstract": "Learning with the \\textit{instance-dependent} label noise is challenging, because it is hard to model such real-world noise. Note that there are psychological and physiological evidences showing that we humans perceive instances by decomposing them into parts. Annotators are therefore more likely to annotate instances based on the parts rather than the whole instances. Motivated by this human cognition, in this paper, we approximate the instance-dependent label noise by exploiting \\textit{parts-dependent} label noise. Specifically, since instances can be approximately reconstructed by a combination of parts, we approximate the instance-dependent \\textit{transition matrix} for an instance by a combination of the transition matrices for the parts of the instance. The transition matrices for parts can be learned by exploiting anchor points (i.e., data points that belong to a specific class almost surely). Empirical evaluations on synthetic and real-world datasets demonstrate our method is superior to the state-of-the-art approaches for learning from the instance-dependent label noise.",
+   "authors": [
+    "Xiao-Bo Xia",
+    "Tong-Liang Liu",
+    "Bo Han",
+    "Nannan Wang",
+    "Ming-Ming Gong",
+    "Hai-Feng Liu",
+    "Gang Niu",
+    "D. Tao"
+   ],
+   "url": "https://doi.org/10.48550/arXiv.2006.07836",
+   "arxiv": "2006.07836"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "2c1805105a49062a2c857043d1b7a867628a0ba7",
+   "doi": "https://doi.org/10.1109/TNNLS.2022.3190528",
+   "title": "Biased Complementary-Label Learning Without True Labels",
+   "year": 2022,
+   "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+   "cited_by": 7,
+   "abstract": "In complementary-label learning (CLL), the complementary transition matrix, denoting the probabilities that true labels flip into complementary labels (CLs) which specify classes observations do not belong to, is crucial to building statistically consistent classifiers. Most existing works implicitly assume that the transition probabilities are identical, which is not true in practice and may lead to undesirable bias in solutions. Few recent works have extended the problem to a biased setting but limit their explorations to modeling the transition matrix by exploiting the complementary class posteriors of anchor points (i.e., instances that almost certainly belong to a specific class). However, due to the severe corruption and unevenness of biased CLs, both anchor points and complementary class posteriors are difficult to predict accurately in the absence of true labels. In this article, rather than directly predicting these two error-prone items, we instead propose a divided-T estimator as an alternative to effectively learn transition matrices from only biased CLs. Specifically, we exploit semantic clustering to mitigate the adverse effects arising from CLs. By introducing the learned semantic clusters as an intermediate class, we factorize the original transition matrix into the product of two easy-to-estimate matrices that are not reliant on the two error-prone items. Both theoretical analyses and empirical results justify the effectiveness of the divided- $T$ estimator for estimating transition matrices under a mild assumption. Experimental results on benchmark datasets further demonstrate that the divided- $T$ estimator outperforms state-of-the-art (SOTA) methods by a substantial margin.",
+   "authors": [
+    "Jian-Fei Ruan",
+    "Qing-Hua Zheng",
+    "Rui Zhao",
+    "B. Dong"
+   ],
+   "url": "https://doi.org/10.1109/TNNLS.2022.3190528",
+   "arxiv": null
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "3d85d0d80c4052eee25bacb50b400cf61d402552",
+   "doi": "https://doi.org/10.48550/arXiv.2006.05697",
+   "title": "Meta Transition Adaptation for Robust Deep Learning with Noisy Labels",
+   "year": 2020,
+   "venue": "arXiv.org",
+   "cited_by": 34,
+   "abstract": "To discover intrinsic inter-class transition probabilities underlying data, learning with noise transition has become an important approach for robust deep learning on corrupted labels. Prior methods attempt to achieve such transition knowledge by pre-assuming strongly confident anchor points with 1-probability belonging to a specific class, generally infeasible in practice, or directly jointly estimating the transition matrix and learning the classifier from the noisy samples, always leading to inaccurate estimation misguided by wrong annotation information especially in large noise cases. To alleviate these issues, this study proposes a new meta-transition-learning strategy for the task. Specifically, through the sound guidance of a small set of meta data with clean labels, the noise transition matrix and the classifier parameters can be mutually ameliorated to avoid being trapped by noisy training samples, and without need of any anchor point assumptions. Besides, we prove our method is with statistical consistency guarantee on correctly estimating the desired transition matrix. Extensive synthetic and real experiments validate that our method can more accurately extract the transition matrix, naturally following its more robust performance than prior arts. Its essential relationship with label distribution learning is also discussed, which explains its fine performance even under no-noise scenarios.",
+   "authors": [
+    "Jun Shu",
+    "Qian Zhao",
+    "Zong-Ben Xu",
+    "De-Yu Meng"
+   ],
+   "url": "https://doi.org/10.48550/arXiv.2006.05697",
+   "arxiv": "2006.05697"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "a51bee37cbc82551613a64089ce8fa7cf704bbdd",
+   "doi": "https://doi.org/10.1145/3534678.3539351",
+   "title": "Adaptive Learning for Weakly Labeled Streams",
+   "year": 2022,
+   "venue": "Knowledge Discovery and Data Mining",
+   "cited_by": 8,
+   "abstract": "In plenty of real-world applications, data are collected in a streaming fashion, and their accurate labels are hard to obtain. For instance, in the environmental monitoring task, sensors are collecting the data all the time. Still, their labels are scarce because the labeling process requires human effort and can conceal annotation errors. This paper investigates the problem of learning with weakly labeled data streams, in which data are continuously collected, and only a limited subset of streaming data is labeled but potentially with noise. This setting is challenging and of great importance but rarely studied in the literature. When the data are constantly gathered with unknown noise on labels, it is quite challenging to design algorithms to obtain a well-generalized classifier. To address this difficulty, we propose a novel noise transition matrix estimation approach for data streams with scarce noisy labels by online anchor points identification. Based on that, we propose an adaptive learning algorithm for weakly labeled data streams via model reuse and effectively alleviate the negative influence of label noise with unlabeled data. Both theoretical analysis and extensive experiments justify and validate the effectiveness of the proposed approach.",
+   "authors": [
+    "Zhenyu Zhang",
+    "Yuyang Qian",
+    "Yu-Jie Zhang",
+    "Yuan Jiang",
+    "Zhi-Hua Zhou"
+   ],
+   "url": "https://doi.org/10.1145/3534678.3539351",
+   "arxiv": null
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "40c49a129375b3dfa50f7b8855b3dbb0166a9d5b",
+   "doi": "https://doi.org/10.48550/arXiv.2106.00274",
+   "title": "Analysis of classifiers robust to noisy labels",
+   "year": 2021,
+   "venue": "arXiv.org",
+   "cited_by": 1,
+   "abstract": "We explore contemporary robust classification algorithms for overcoming class-dependant labelling noise: Forward, Importance Re-weighting and T-revision. The classifiers are trained and evaluated on class-conditional random label noise data while the final test data is clean. We demonstrate methods for estimating the transition matrix in order to obtain better classifier performance when working with noisy data. We apply deep learning to three data-sets and derive an end-to-end analysis with unknown noise on the CIFAR data-set from scratch. The effectiveness and robustness of the classifiers are analysed, and we compare and contrast the results of each experiment are using top-1 accuracy as our criterion.",
+   "authors": [
+    "A. Díaz",
+    "David Steele"
+   ],
+   "url": "https://doi.org/10.48550/arXiv.2106.00274",
+   "arxiv": "2106.00274"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "ce25d39a654ad8e4b37b2929fca3e95f501c73bd",
+   "doi": null,
+   "title": "Cell phenotypic transition proceeds through concerted reorganization of gene regulatory network",
+   "year": 2021,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "Phenotype transition takes place in many biological processes such as differentiation, and understanding how a cell reprograms its global gene expression profile is a problem of rate theories. A cell phenotype transition accompanies with switching of expression rates of clusters of genes, analogous to domain flipping in an Ising system. Here through analyzing single cell RNA sequencing data in the framework of transition path theory, we set to study how such a genome-wide expression program switching proceeds in three different cell transition processes. For each process after reconstructing a Markov transition model in the cell state space, we formed an ensemble of shortest paths connecting the initial and final cell states, reconstructed a reaction coordinate describing the transition progression, and inferred the gene regulation network (GRN) along the reaction coordinate. In all three processes we observed common pattern that the frustration of gene regulatory network (GRN), defined as overall confliction between the regulation received by genes and their expression states, first increases then decreases when approaching a new phenotype. The results support a mechanism of concerted silencing of genes that are active in the initial phenotype and activation of genes that are active in the final phenotype. A lasting topic in science and engineering is how a dynamical system transits from one stable attractor to a new one in a corresponding state space [1]. For example, a substitution reaction in organic chemistry can proceed either through first breaking an old chemical bond to form an intermediate planar structure followed by forming a new bond (termed as a SN1 mechanism), or through forming a trigonal bipyramidal intermediate complex with breaking of the old bond and formation of the new bond take place concertedly (termed as a SN2 mechanism) [2]. Which mechanism dominates a process is determined by both the relative thermodynamic stability of the two intermediate structures, and the kinetics of forming them. Figure 1 State transitions may proceed through different mechanisms. (A) SN1 and SN2 mechanisms for chemical reactions. The nodes and edges represent chemical groups and chemical bonds, respectively. (B) Sequential and concerted mechanisms for a cell phenotypic transition. Filled circles represents genes are active. Empty circle represents genes are silenced. Colors represent marker genes of different states. Recent years there has been increasing interest in studying transitions between different cell phenotypes, partly due to available genome-wide characterization of the cell gene expression state throughout a transition process due to advances of single cell genomics techniques. A cell is a nonlinear dynamical system governed by a complex regulatory network. The latter is formed by a large number of interacting genes, and can have multiple stable attractors corresponding to different cell phenotypes. Typically a large number of phenotype-specific genes maintain a specific phenotype through mutual activation while suppressing expression of genes corresponding to other exclusive phenotypes. In some sense it resembles a spin system segregating into upward and downward domains. When a cell phenotypic transition takes place, the genes need to switch their expression status, analogous to flipping some upward and downward spin domains. A question arises as to how this transition proceeds (Fig. 1B). The transition may be sequential with gene silence first to form an intermediate with the initial cell phenotype destabilized without commitment to a new phenotype, followed by activation of other genes to instruct the cell into one specific final stable phenotype (similar to the SN1 mechanism). Alternatively gene activation and silence may happen concurrently as in the SN2 mechanism, with hybrid intermediate states co-expressing genes corresponding to the two phenotypes. One can vision two qualitatively different characteristics of the two mechanisms. Compared to the initial and final states, the intermediate states tend to have increased number of smaller subsets together with lost gene-gene interactions for the sequential mechanism, but a fewer giant clusters reflecting an increased number of gene-gene interactions for the concerted mechanism. The latter also tends to have increased number of frustrated interactions at the intermediate states. Here we borrow the concept of frustration from spin glasses, and define an interaction Fij from an active gene j to a target gene i being frustrated if the expression status of gene i mismatches the nature of the interaction, e.g., activation acting on silenced gene i. While several existing studies have discussed frustration in undirected model network systems [3,4], here we set to examine the above two competing mechanisms against genome-wide network models reconstructed from single cell RNA-seq (scRNA-seq) datasets. We first analyzed a scRNA-seq dataset of epithelial-mesenchymal transition (EMT) of human A549 treated with TGF-β[5], a total of N = 3003 single cell samples measured at several time points (Fig. S1a). During EMT cells change from epithelial to mesenchymal phenotypes with increased EMT hallmark gene set score. We selected M = 391 genes showing switch-like behaviors during EMT to form an M-dimensional state space (see SI for details). While scRNAseq data only provide snapshots of cell transcriptomic states, a recently developed RNA velocity analysis makes it possible to extract some dynamical information [6]. RNA velocity is a highdimensional vector that can be inferred from the quantity of spliced and un-spliced RNA, and predicts the future state of individual cells on a timescale of hours. Following Qiu et al. [7], from the RNA velocities we constructed a Markov transition model with an N × N transition matrix T specifying the transition probabilities among the N measured cells using a Fokker-Planck kernel (Fig.S1b). For rate theory analyses we estimated the kernel density of the day 0 samples using Scikit-learn [8], and defined the cells whose local densities 0d  are in top 100 as within the initial state A. Similarly we estimated the kernel density of the day 3 samples and selected those cells whose 3d  are in top 100 as within the final state B. We randomly selected pairs of cells in state A and the state B, and obtained an ensemble of Dijkstra shortest paths between them based on the transition matrix (Fig. 2a). We applied a modified finite temperature string method [9-11] to the ensembles of transition paths (see SI for details), and obtained an array of reaction coordinate (RC) points reflecting the average dynamics of simulated shortest paths (Fig.2b). The RC points divide the M-dimensional state space into Voronoi cells (Fig. S2a), so the value of RC of each cell was assigned by the Voronoi cell that it locates in. Next, to study how the regulatory network reconfigures along the RC, we need the governing dynamical equations of the EMT process. Qiu et al.[7] developed a procedure of reconstructing the generally nonlinear equations from the single cell expression vectors {x} and velocity vectors {v = (dx / dt)}, with α representing the α-th cell. Here we adopted a simpler linear model by assuming the governing equation as v =Fx+e , with ε being random white noises, and Fij quantifying the regulation of gene j on gene i so the node strength and direction in the intracellular gene regulatory network (GRN). The regulation can be direct such as gene j acting as a transcription factor on gene i, or indirect mediated through molecular species not resolved by the scRNA-seq measurements. We inferred the matrix F, which is in general asymmetric, from the data {x ,v}with the partial least square regression (PLSR) together with local false discovery rate (LFDR) methods to ensure F is sparse (see SI) [12]. Figure 2 Analyses on the EMT scRNA-seq data. (a) Dijkstra shortest path simulation on the transition graph represented in the 2D leading PCA space. Each path is a single cell trajectory (labeled with cyan triangle) that start from the epithelial state (labeled with magenta star) and transit into the mesenchymal state (labeled with lime cross). Each dot represents a cell. (b) RCs calculated from the Dijkstra shortest paths. The cyan dots are cells close to the RC to form a reaction tube, i.e., cells within each Voronoi cell that are k-nearest-neighbors of the corresponding RC point.. These cells are used to infer the F matrix. (c) Frustration score along the RC (s) of EMT. (d) Cell-specific variation of effective regulation edges in the GRN of EMT. Colors represent proportions of effective regulation edges to all edges in the GRN within each cell (represented as a dot). With F being the same for all cells, the effective GRN may differ between different cells. Notice that a prerequisite for gene j acting on i is that gene j is expressed in the cell, otherwise the j → i edge is treated as non-exist in this specific cell. Therefore with the gene expression binarized as 0 for silence, and 1 for active expression, we defined a frustration score for the interaction between a pair of genes (i, j) as fs ij = s j sgn (2s i -1)F ij ( ) , assuming a value 1 (not frustrated), 0 (no regulation), and -1 (frustrated), and sgn(x) is the usual sign function, sgn x ( ) = 1 if x > 0",
+   "authors": [
+    "Wei-Kang Wang",
+    "Dante Poe",
+    "Ke Ni",
+    "Jian-Hua Xing"
+   ],
+   "url": "https://arxiv.org/abs/2107.03581",
+   "arxiv": "2107.03581"
+  },
+  {
+   "source": "SemanticScholar",
+   "id": "9e11bf492958c3735bec4f09e4ff8a85ddbab753",
+   "doi": null,
+   "title": "Uncovering low-dimensional structures in high-dimensional 1 electrophysiological recordings of epilepsy",
+   "year": 2018,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "J. Rapela",
+    "Timothée Proix",
+    "D. Todorov",
+    "W. Truccolo"
+   ],
+   "url": "9e11bf492958c3735bec4f09e4ff8a85ddbab753",
+   "arxiv": null
+  }
+ ]
+}

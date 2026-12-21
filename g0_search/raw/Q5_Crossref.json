@@ -1,0 +1,1111 @@
+{
+ "query": "corrupted validation labels model selection",
+ "meta": {
+  "url": "https://api.crossref.org/works?query.bibliographic=corrupted+validation+labels+model+selection&rows=40&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cis-referenced-by-count%2Cabstract%2Cauthor",
+  "count": 4009095,
+  "items": [
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2005/fig-2",
+    "doi": "https://doi.org/10.7717/peerj-cs.2005/fig-2",
+    "title": "Figure 2: Performance with different proportions of corrupted labels (TextCNN).",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2005/fig-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2005/fig-3",
+    "doi": "https://doi.org/10.7717/peerj-cs.2005/fig-3",
+    "title": "Figure 3: Performance with different proportions of corrupted labels (TextGCN).",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2005/fig-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3403/30154607u",
+    "doi": "https://doi.org/10.3403/30154607u",
+    "title": "Medical devices. Symbols to be used with medical device labels, labelling, and information to be supplied",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.3403/30154607u"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3403/30154607",
+    "doi": "https://doi.org/10.3403/30154607",
+    "title": "Medical devices. Symbols to be used with medical device labels, labelling, and information to be supplied",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.3403/30154607"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2345/9781570203879.ch1",
+    "doi": "https://doi.org/10.2345/9781570203879.ch1",
+    "title": "Medical devices—Symbols to be used with medical device labels, labeling, and information to be supplied—Part 2: Symbol development, selection and validation",
+    "year": 2010,
+    "venue": "ANSI/AAMI/ISO 15223-2:2010/(R)2016; Medical devices—Symbols to be used with medical device labels, labeling, and information to be supplied—Part 2: Symbol development, selection and validation",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.2345/9781570203879.ch1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s40304-025-00473-2",
+    "doi": "https://doi.org/10.1007/s40304-025-00473-2",
+    "title": "Robust Transfer Regression with Corrupted Labels",
+    "year": 2026,
+    "venue": "Communications in Mathematics and Statistics",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Sheng Pan"
+    ],
+    "url": "https://doi.org/10.1007/s40304-025-00473-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerjcs.2221/table-2",
+    "doi": "https://doi.org/10.7717/peerjcs.2221/table-2",
+    "title": "Table 2: Model selection cross-validation accuracy metrics.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerjcs.2221/table-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/978-1-84628-347-5_1",
+    "doi": "https://doi.org/10.1007/978-1-84628-347-5_1",
+    "title": "Feature Selection, Model Creation, and Model Validation",
+    "year": null,
+    "venue": "Evolving Connectionist Systems",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1007/978-1-84628-347-5_1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.ifacol.2017.08.1558",
+    "doi": "https://doi.org/10.1016/j.ifacol.2017.08.1558",
+    "title": "LPV Model Order Selection from Noise-corrupted Output and Scheduling Signal Measurements",
+    "year": 2017,
+    "venue": "IFAC-PapersOnLine",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Manas Mejari",
+     "Dario Piga",
+     "Alberto Bemporad"
+    ],
+    "url": "https://doi.org/10.1016/j.ifacol.2017.08.1558"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/cac48633.2019.8996261",
+    "doi": "https://doi.org/10.1109/cac48633.2019.8996261",
+    "title": "Robust Multi-Label Learning with Corrupted Features and Incomplete Labels",
+    "year": 2019,
+    "venue": "2019 Chinese Automation Congress (CAC)",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Ping Ye",
+     "Songhe Feng",
+     "Hua Feng",
+     "Guojun Dai"
+    ],
+    "url": "https://doi.org/10.1109/cac48633.2019.8996261"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1201/9781315140056-3",
+    "doi": "https://doi.org/10.1201/9781315140056-3",
+    "title": "Cross validation",
+    "year": 2017,
+    "venue": "Computer Intensive Statistical Methods",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "J.S. Urban Hjorth"
+    ],
+    "url": "https://doi.org/10.1201/9781315140056-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.15415/mjis.2013.12012",
+    "doi": "https://doi.org/10.15415/mjis.2013.12012",
+    "title": "A Teaching Note for Model Selection and Validation",
+    "year": 2013,
+    "venue": "Mathematical Journal of Interdisciplinary Sciences",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "K. Muralidharan"
+    ],
+    "url": "https://doi.org/10.15415/mjis.2013.12012"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.neunet.2020.02.010",
+    "doi": "https://doi.org/10.1016/j.neunet.2020.02.010",
+    "title": "Collaborative learning with corrupted labels",
+    "year": 2020,
+    "venue": "Neural Networks",
+    "cited_by": 4,
+    "abstract": "",
+    "authors": [
+     "Yulin Wang",
+     "Rui Huang",
+     "Gao Huang",
+     "Shiji Song",
+     "Cheng Wu"
+    ],
+    "url": "https://doi.org/10.1016/j.neunet.2020.02.010"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/math11173636",
+    "doi": "https://doi.org/10.3390/math11173636",
+    "title": "Bounds on Performance for Recovery of Corrupted Labels in Supervised Learning: A Finite Query-Testing Approach",
+    "year": 2023,
+    "venue": "Mathematics",
+    "cited_by": 0,
+    "abstract": "Label corruption leads to a significant challenge in supervised learning, particularly in deep neural networks. This paper considers recovering a small corrupted subset of data samples which are typically caused by non-expert sources, such as automatic classifiers. Our aim is to recover the corrupted data samples by exploiting a finite query-testing system as an additional expert. The task involves identifying the corrupted data samples with minimal expert queries and finding them to their true label values. The proposed query-testing system uses a random selection of a subset of data samples and utilizes finite field operations to construct combined responses. In this paper, we demonstrate an information-theoretic lower bound on the minimum number of queries required for recovering corrupted labels. The lower bound can be represented as a function of joint entropy with an imbalanced rate of data samples and mislabeled probability. In addition, we find an upper bound on the error probability using maximum a posteriori decoding.",
+    "authors": [
+     "Jin-Taek Seong"
+    ],
+    "url": "https://doi.org/10.3390/math11173636"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1214/22-ejs1987",
+    "doi": "https://doi.org/10.1214/22-ejs1987",
+    "title": "Binary classification with corrupted labels",
+    "year": 2022,
+    "venue": "Electronic Journal of Statistics",
+    "cited_by": 4,
+    "abstract": "In a binary classification problem where the goal is to fit an accurate predictor, the presence of corrupted labels in the training data set may create an additional challenge. However, in settings where likelihood maximization is poorly behaved—for example, if positive and negative labels are perfectly separable—then a small fraction of corrupted labels can improve performance by ensuring robustness. In this work, we establish that in such settings, corruption acts as a form of regularization, and we compute precise upper bounds on estimation error in the presence of corruptions. Our results suggest that the presence of corrupted data points is beneficial only up to a small fraction of the total sample, scaling with the square root of the sample size.",
+    "authors": [
+     "Yonghoon Lee",
+     "Rina Foygel Barber"
+    ],
+    "url": "https://doi.org/10.1214/22-ejs1987"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1021/acs.jpcb.7b11871.s001",
+    "doi": "https://doi.org/10.1021/acs.jpcb.7b11871.s001",
+    "title": "Model Selection Using BICePs: A Bayesian Approach for Force Field Validation and Parameterization",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1021/acs.jpcb.7b11871.s001"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a",
+    "doi": "https://doi.org/10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a",
+    "title": "Data-driven model reference control in the frequency-domain : From model reference selection to controller validation",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Contrôle direct dans le domaine fréquentiel : Du choix du modèle de référence à la validation du contrôleur \n                 Dans de nombreuses applications, aucun modèle physique du système n'est disponible, il s'agit alors de contrôler le système à partir de mesures entrées-sorties. Deux types d'approches sont envisageables : identifier un modèle du système puis l'utiliser afin de synthétiser un contrôleur, ce sont les méthodes indirectes, ou identifier le contrôleur directement à partir des données du système, ce sont les méthodes directes. Cette thèse se concentre sur les méthodes directes : l'objectif du travail présenté est de mettre en place une nouvelle méthode directe basée sur des données fréquentielles du système à contrôler. Après un tour d’horizon des méthodes indirectes existantes la méthode proposée est introduite. Il s’agit de résoudre un problème de suivi de modèle de référence : le problème d’identification est déporté du système vers le contrôleur. Dans ce cadre, deux techniques d’identification sont considérées dans cette thèse : l’interpolation de Loewner et l’approche des sous-espaces. De plus, les instabilités du système sont estimées en projetant les données fréquentielles disponibles. Cela permet de connaître les limites en performances du système et, par conséquent, de choisir des spécifications atteignables. Enfin, une analyse de la stabilité en boucle fermée permet d’obtenir un contrôleur stabilisant d’ordre réduit. Tout au long de ce travail, les différentes étapes de la méthode sont appliquées progressivement sur des exemples numériques. Pour finir, la méthode proposée est appliquée sur deux systèmes irrationnels, décrits par des équations aux dérivées partielles: un cristalliseur continu et un canal de génération. Ces deux exemples sont représentatifs de la catégorie de systèmes pour lesquels utiliser une méthode de contrôle directe est plus pertinent.",
+    "authors": [
+     "Pauline Kergus"
+    ],
+    "url": "https://doi.org/10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.4324/9781351154529-27",
+    "doi": "https://doi.org/10.4324/9781351154529-27",
+    "title": "Psychological Determinants of Paying Attention to Eco labels in Purchase Decisions: Model Development and Multinational Validation",
+    "year": 2017,
+    "venue": "Labelling Strategies in Environmental Policy",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.4324/9781351154529-27"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1108/dta-07-2026-0914",
+    "doi": "https://doi.org/10.1108/dta-07-2026-0914",
+    "title": "Auditing offline model selection under selective labels: an exact-budget benchmark",
+    "year": 2026,
+    "venue": "Data Technologies and Applications",
+    "cited_by": 0,
+    "abstract": "Purpose \n                     A reward is recorded only for cases already opened, so a fixed-length shortlist can look better because it was aimed at easier cases. When does that happen, and what can the logging design certify while the other rewards are missing? \n                   \n                   \n                     Design/methodology/approach \n                     Expected loss is controlled by the ratio of reward-weighted mean inspection rates. Four datasets, a 2,000-configuration canonical stress test, a separate 1,200-attempt diagnostic archive and one frozen simulation are used. \n                   \n                   \n                     Findings \n                     The design certificate applies in 25 of 2,000 configurations. With an incumbent rule and random audit, naive selection exceeds 10% regret in 28.7% of configurations; inverse-propensity selection cuts this rate to 9.8%. After the rule change, the same estimator is worse (10.4% versus 8.0%). The screening score is unsuccessful (ROC-AUC 0.592 against 0.758 for a count on the diagnostic archive). \n                   \n                   \n                     Research limitations/implications \n                     Four datasets; every logger is simulated; the reported shares apply to this grid alone; propensities are assumed known. \n                   \n                   \n                     Practical implications \n                     Record the propensity. Certify the unweighted comparison only when rates are nearly equal and enough positives have been seen. Otherwise retain the unweighted pick unless the inverse-propensity pick is clearly preferred, and decline the decision when positives are sparse. \n                   \n                   \n                     Originality/value \n                     A bound on the systematic regret of naive exact-budget ranking that is attainable, a design certificate that is valid yet seldom useable and evidence on when inverse-propensity correction helps or harms.",
+    "authors": [
+     "Sushanta Paul"
+    ],
+    "url": "https://doi.org/10.1108/dta-07-2026-0914"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1201/9781315140056-4",
+    "doi": "https://doi.org/10.1201/9781315140056-4",
+    "title": "Validation of time series problems",
+    "year": 2017,
+    "venue": "Computer Intensive Statistical Methods",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "J.S. Urban Hjorth"
+    ],
+    "url": "https://doi.org/10.1201/9781315140056-4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7733459",
+    "doi": "https://doi.org/10.2139/ssrn.7733459",
+    "title": "Quantum Noise-Model Selection Using Random and Mirror Validation Circuits",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Validation can guide a choice among quantum noise models only when its observations distinguish the candidates. For Clifford circuits with Pauli noise, backward propagation identifies probes whose probabilities are exactly one-half for every candidate. We examine this structural blindness and its consequences for attenuation correction in a simulation with six devices, two noise classes, and two training budgets. Recording one marginal per depth-24 random circuit leaves three of six validation sets blind; in a six-qubit sweep at that depth, 54.6% of sets are blind. Recording complete computational-basis outcomes on those circuit designs exposes informative parities and removes blindness in the six sets. It does not ensure agreement with the target task. For one low-budget Pauli-Lindblad fit, the informative random rule selects the best correction for mirror targets in 44.6% of acquisitions at 1,024 shots and 21.9% at 8,192 shots. Its exact limit favors the other candidate in 286 of 400 redrawn validation sets. A second fit disagrees in 15 of 400 sets; the other ten cases agree throughout the redraws. Mirror validation scored by total variation (TV) selects the lowest-risk candidate in at least 97.1% of acquisitions at 1,024 shots, but the lowest-risk candidate changes in two cases when target depth doubles. Full-distribution plug-in TV also exhibits a finite-shot ranking reversal that empiricalbootstrap correction only partly resolves. These results separate structural sensitivity, finite-shot selection, and agreement with target correction risk, conditional on the evaluated fits and targets.",
+    "authors": [
+     "Kevin Walczak"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7733459"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1201/9781315140056",
+    "doi": "https://doi.org/10.1201/9781315140056",
+    "title": "Computer Intensive Statistical Methods",
+    "year": 2017,
+    "venue": "",
+    "cited_by": 14,
+    "abstract": "",
+    "authors": [
+     "J.S. Urban Hjorth"
+    ],
+    "url": "https://doi.org/10.1201/9781315140056"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/s0165-1684(02)00506-6",
+    "doi": "https://doi.org/10.1016/s0165-1684(02)00506-6",
+    "title": "On the behavior of information theoretic criteria for model order selection of InSAR signals corrupted by multiplicative noise",
+    "year": 2003,
+    "venue": "Signal Processing",
+    "cited_by": 19,
+    "abstract": "",
+    "authors": [
+     "Fulvio Gini",
+     "Federica Bordoni"
+    ],
+    "url": "https://doi.org/10.1016/s0165-1684(02)00506-6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21236/adb046900",
+    "doi": "https://doi.org/10.21236/adb046900",
+    "title": "Selection and Validation of a Multiple Fiber Model",
+    "year": 1980,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Jill H. Smith",
+     "John A. Morrissey"
+    ],
+    "url": "https://doi.org/10.21236/adb046900"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21236/ada264960",
+    "doi": "https://doi.org/10.21236/ada264960",
+    "title": "Neural Network Model Selection Using Asymptotic Jackknife Estimator and Cross-Validation Method",
+    "year": 1993,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Yong Liu"
+    ],
+    "url": "https://doi.org/10.21236/ada264960"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1002/btpr.3413/v2/review1",
+    "doi": "https://doi.org/10.1002/btpr.3413/v2/review1",
+    "title": "Review for \"Model Validation and Selection in Metabolic Flux Analysis and Flux Balance Analysis\"",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1002/btpr.3413/v2/review1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/ismict51748.2021.9434911",
+    "doi": "https://doi.org/10.1109/ismict51748.2021.9434911",
+    "title": "Correcting Corrupted Labels Using Mode Dropping of ACGAN",
+    "year": 2021,
+    "venue": "2021 15th International Symposium on Medical Information and Communication Technology (ISMICT)",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Jizhong Su",
+     "Xing Gao",
+     "Yipeng Qin",
+     "Shihui Guo"
+    ],
+    "url": "https://doi.org/10.1109/ismict51748.2021.9434911"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1002/btpr.3413/v1/review2",
+    "doi": "https://doi.org/10.1002/btpr.3413/v1/review2",
+    "title": "Review for \"Model Validation and Selection in Metabolic Flux Analysis and Flux Balance Analysis\"",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1002/btpr.3413/v1/review2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2345/9781570203879",
+    "doi": "https://doi.org/10.2345/9781570203879",
+    "title": "ANSI/AAMI/ISO 15223-2:2010/(R)2016; Medical devices—Symbols to be used with medical device labels, labeling, and information to be supplied—Part 2: Symbol development, selection and validation",
+    "year": 2010,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.2345/9781570203879"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1002/0471723134.ch9",
+    "doi": "https://doi.org/10.1002/0471723134.ch9",
+    "title": "Model Selection and Validation",
+    "year": 2001,
+    "venue": "System Identification",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1002/0471723134.ch9"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1017/9781009702799.004",
+    "doi": "https://doi.org/10.1017/9781009702799.004",
+    "title": "Prediction Error, Cross-Validation, and Model Selection",
+    "year": 2026,
+    "venue": "All of Regression",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1017/9781009702799.004"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1017/cbo9781107298019.012",
+    "doi": "https://doi.org/10.1017/cbo9781107298019.012",
+    "title": "Model Selection and Validation",
+    "year": 2014,
+    "venue": "Understanding Machine Learning",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1017/cbo9781107298019.012"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.22541/essoar.172656983.36148348/v1",
+    "doi": "https://doi.org/10.22541/essoar.172656983.36148348/v1",
+    "title": "Getting Fit: Principled Model Selection and Validation in Space Weather",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Development of novel techniques in data-driven methods has motivated the application of these methods to space weather. For operational space weather in particular, it is vital to clarify regimes of validity for model fits, and ensure model generalizability. This avoids compromising model performance, especially in operational scenarios, where generalizability is especially important. We show an example of the importance of this class of techniques for the problem of F10.7 nowcasting.",
+    "authors": [
+     "Daniel Brandt",
+     "Erick F Vega"
+    ],
+    "url": "https://doi.org/10.22541/essoar.172656983.36148348/v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/iscas.1990.112581",
+    "doi": "https://doi.org/10.1109/iscas.1990.112581",
+    "title": "Model selection by cross-validation",
+    "year": null,
+    "venue": "IEEE International Symposium on Circuits and Systems",
+    "cited_by": 4,
+    "abstract": "",
+    "authors": [
+     "P.M. Djuric"
+    ],
+    "url": "https://doi.org/10.1109/iscas.1990.112581"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.32614/cran.package.cvms",
+    "doi": "https://doi.org/10.32614/cran.package.cvms",
+    "title": "cvms: Cross-Validation for Model Selection",
+    "year": 2019,
+    "venue": "CRAN: Contributed Packages",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "Ludvig Renbo Olsen",
+     "Hugh Benjamin Zachariae"
+    ],
+    "url": "https://doi.org/10.32614/cran.package.cvms"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1002/9781118287422.ch11",
+    "doi": "https://doi.org/10.1002/9781118287422.ch11",
+    "title": "Model Selection and Validation",
+    "year": 2012,
+    "venue": "System Identification",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1002/9781118287422.ch11"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/isspit.2004.1433714",
+    "doi": "https://doi.org/10.1109/isspit.2004.1433714",
+    "title": "Capon-LS for model order selection of interferometric SAR signals corrupted by multiplicative noise",
+    "year": null,
+    "venue": "Proceedings of the Fourth IEEE International Symposium on Signal Processing and Information Technology, 2004.",
+    "cited_by": 5,
+    "abstract": "",
+    "authors": [
+     "F. Bordoni",
+     "F. Gini",
+     "M. Pardini"
+    ],
+    "url": "https://doi.org/10.1109/isspit.2004.1433714"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1609/aaai.v30i1.10152",
+    "doi": "https://doi.org/10.1609/aaai.v30i1.10152",
+    "title": "Learning with Marginalized Corrupted Features and Labels Together",
+    "year": 2016,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 4,
+    "abstract": "Tagging has become increasingly important in many real-world applications noticeably including web applications, such as web blogs and resource sharing systems. Despite this importance, tagging methods often face difficult challenges such as limited training samples and incomplete labels, which usually lead to degenerated performance on tag prediction. To improve the generalization performance, in this paper, we propose Regularized Marginalized Cross-View learning (RMCV) by jointly modeling on attribute noise and label noise. In more details, the proposed model constructs infinite training examples with attribute noises from known exponential-family distributions and exploits label noise via marginalized denoising autoencoder. Therefore, the model benefits from its robustness and alleviates the problem of tag sparsity. While RMCV is a general method for learning tagging, in the evaluations we focus on the specific application of multi-label text tagging. Extensive evaluations on three benchmark data sets demonstrate that RMCV outstands with a superior performance in comparison with state-of-the-art methods.",
+    "authors": [
+     "Yingming Li",
+     "Ming Yang",
+     "Zenglin Xu",
+     "Zhongfei Zhang"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v30i1.10152"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.18638/ictic.2016.5.1.283",
+    "doi": "https://doi.org/10.18638/ictic.2016.5.1.283",
+    "title": "Business Organization Model in Highly Corrupted Economy (in Armenia)",
+    "year": 2016,
+    "venue": "Virtual Multidisciplinary Conference",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Zaruhi Hakobyan"
+    ],
+    "url": "https://doi.org/10.18638/ictic.2016.5.1.283"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1186/isrctn18275963",
+    "doi": "https://doi.org/10.1186/isrctn18275963",
+    "title": "Health warning labels and alcohol selection study",
+    "year": 2020,
+    "venue": "http://isrctn.com/",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Natasha Clarke"
+    ],
+    "url": "https://doi.org/10.1186/isrctn18275963"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2005/fig-2",
+   "doi": "https://doi.org/10.7717/peerj-cs.2005/fig-2",
+   "title": "Figure 2: Performance with different proportions of corrupted labels (TextCNN).",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2005/fig-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2005/fig-3",
+   "doi": "https://doi.org/10.7717/peerj-cs.2005/fig-3",
+   "title": "Figure 3: Performance with different proportions of corrupted labels (TextGCN).",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2005/fig-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3403/30154607u",
+   "doi": "https://doi.org/10.3403/30154607u",
+   "title": "Medical devices. Symbols to be used with medical device labels, labelling, and information to be supplied",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.3403/30154607u"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3403/30154607",
+   "doi": "https://doi.org/10.3403/30154607",
+   "title": "Medical devices. Symbols to be used with medical device labels, labelling, and information to be supplied",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.3403/30154607"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2345/9781570203879.ch1",
+   "doi": "https://doi.org/10.2345/9781570203879.ch1",
+   "title": "Medical devices—Symbols to be used with medical device labels, labeling, and information to be supplied—Part 2: Symbol development, selection and validation",
+   "year": 2010,
+   "venue": "ANSI/AAMI/ISO 15223-2:2010/(R)2016; Medical devices—Symbols to be used with medical device labels, labeling, and information to be supplied—Part 2: Symbol development, selection and validation",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.2345/9781570203879.ch1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s40304-025-00473-2",
+   "doi": "https://doi.org/10.1007/s40304-025-00473-2",
+   "title": "Robust Transfer Regression with Corrupted Labels",
+   "year": 2026,
+   "venue": "Communications in Mathematics and Statistics",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Sheng Pan"
+   ],
+   "url": "https://doi.org/10.1007/s40304-025-00473-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerjcs.2221/table-2",
+   "doi": "https://doi.org/10.7717/peerjcs.2221/table-2",
+   "title": "Table 2: Model selection cross-validation accuracy metrics.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerjcs.2221/table-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/978-1-84628-347-5_1",
+   "doi": "https://doi.org/10.1007/978-1-84628-347-5_1",
+   "title": "Feature Selection, Model Creation, and Model Validation",
+   "year": null,
+   "venue": "Evolving Connectionist Systems",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1007/978-1-84628-347-5_1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.ifacol.2017.08.1558",
+   "doi": "https://doi.org/10.1016/j.ifacol.2017.08.1558",
+   "title": "LPV Model Order Selection from Noise-corrupted Output and Scheduling Signal Measurements",
+   "year": 2017,
+   "venue": "IFAC-PapersOnLine",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Manas Mejari",
+    "Dario Piga",
+    "Alberto Bemporad"
+   ],
+   "url": "https://doi.org/10.1016/j.ifacol.2017.08.1558"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/cac48633.2019.8996261",
+   "doi": "https://doi.org/10.1109/cac48633.2019.8996261",
+   "title": "Robust Multi-Label Learning with Corrupted Features and Incomplete Labels",
+   "year": 2019,
+   "venue": "2019 Chinese Automation Congress (CAC)",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Ping Ye",
+    "Songhe Feng",
+    "Hua Feng",
+    "Guojun Dai"
+   ],
+   "url": "https://doi.org/10.1109/cac48633.2019.8996261"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1201/9781315140056-3",
+   "doi": "https://doi.org/10.1201/9781315140056-3",
+   "title": "Cross validation",
+   "year": 2017,
+   "venue": "Computer Intensive Statistical Methods",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "J.S. Urban Hjorth"
+   ],
+   "url": "https://doi.org/10.1201/9781315140056-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.15415/mjis.2013.12012",
+   "doi": "https://doi.org/10.15415/mjis.2013.12012",
+   "title": "A Teaching Note for Model Selection and Validation",
+   "year": 2013,
+   "venue": "Mathematical Journal of Interdisciplinary Sciences",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "K. Muralidharan"
+   ],
+   "url": "https://doi.org/10.15415/mjis.2013.12012"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.neunet.2020.02.010",
+   "doi": "https://doi.org/10.1016/j.neunet.2020.02.010",
+   "title": "Collaborative learning with corrupted labels",
+   "year": 2020,
+   "venue": "Neural Networks",
+   "cited_by": 4,
+   "abstract": "",
+   "authors": [
+    "Yulin Wang",
+    "Rui Huang",
+    "Gao Huang",
+    "Shiji Song",
+    "Cheng Wu"
+   ],
+   "url": "https://doi.org/10.1016/j.neunet.2020.02.010"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/math11173636",
+   "doi": "https://doi.org/10.3390/math11173636",
+   "title": "Bounds on Performance for Recovery of Corrupted Labels in Supervised Learning: A Finite Query-Testing Approach",
+   "year": 2023,
+   "venue": "Mathematics",
+   "cited_by": 0,
+   "abstract": "Label corruption leads to a significant challenge in supervised learning, particularly in deep neural networks. This paper considers recovering a small corrupted subset of data samples which are typically caused by non-expert sources, such as automatic classifiers. Our aim is to recover the corrupted data samples by exploiting a finite query-testing system as an additional expert. The task involves identifying the corrupted data samples with minimal expert queries and finding them to their true label values. The proposed query-testing system uses a random selection of a subset of data samples and utilizes finite field operations to construct combined responses. In this paper, we demonstrate an information-theoretic lower bound on the minimum number of queries required for recovering corrupted labels. The lower bound can be represented as a function of joint entropy with an imbalanced rate of data samples and mislabeled probability. In addition, we find an upper bound on the error probability using maximum a posteriori decoding.",
+   "authors": [
+    "Jin-Taek Seong"
+   ],
+   "url": "https://doi.org/10.3390/math11173636"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1214/22-ejs1987",
+   "doi": "https://doi.org/10.1214/22-ejs1987",
+   "title": "Binary classification with corrupted labels",
+   "year": 2022,
+   "venue": "Electronic Journal of Statistics",
+   "cited_by": 4,
+   "abstract": "In a binary classification problem where the goal is to fit an accurate predictor, the presence of corrupted labels in the training data set may create an additional challenge. However, in settings where likelihood maximization is poorly behaved—for example, if positive and negative labels are perfectly separable—then a small fraction of corrupted labels can improve performance by ensuring robustness. In this work, we establish that in such settings, corruption acts as a form of regularization, and we compute precise upper bounds on estimation error in the presence of corruptions. Our results suggest that the presence of corrupted data points is beneficial only up to a small fraction of the total sample, scaling with the square root of the sample size.",
+   "authors": [
+    "Yonghoon Lee",
+    "Rina Foygel Barber"
+   ],
+   "url": "https://doi.org/10.1214/22-ejs1987"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1021/acs.jpcb.7b11871.s001",
+   "doi": "https://doi.org/10.1021/acs.jpcb.7b11871.s001",
+   "title": "Model Selection Using BICePs: A Bayesian Approach for Force Field Validation and Parameterization",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1021/acs.jpcb.7b11871.s001"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a",
+   "doi": "https://doi.org/10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a",
+   "title": "Data-driven model reference control in the frequency-domain : From model reference selection to controller validation",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Contrôle direct dans le domaine fréquentiel : Du choix du modèle de référence à la validation du contrôleur \n                 Dans de nombreuses applications, aucun modèle physique du système n'est disponible, il s'agit alors de contrôler le système à partir de mesures entrées-sorties. Deux types d'approches sont envisageables : identifier un modèle du système puis l'utiliser afin de synthétiser un contrôleur, ce sont les méthodes indirectes, ou identifier le contrôleur directement à partir des données du système, ce sont les méthodes directes. Cette thèse se concentre sur les méthodes directes : l'objectif du travail présenté est de mettre en place une nouvelle méthode directe basée sur des données fréquentielles du système à contrôler. Après un tour d’horizon des méthodes indirectes existantes la méthode proposée est introduite. Il s’agit de résoudre un problème de suivi de modèle de référence : le problème d’identification est déporté du système vers le contrôleur. Dans ce cadre, deux techniques d’identification sont considérées dans cette thèse : l’interpolation de Loewner et l’approche des sous-espaces. De plus, les instabilités du système sont estimées en projetant les données fréquentielles disponibles. Cela permet de connaître les limites en performances du système et, par conséquent, de choisir des spécifications atteignables. Enfin, une analyse de la stabilité en boucle fermée permet d’obtenir un contrôleur stabilisant d’ordre réduit. Tout au long de ce travail, les différentes étapes de la méthode sont appliquées progressivement sur des exemples numériques. Pour finir, la méthode proposée est appliquée sur deux systèmes irrationnels, décrits par des équations aux dérivées partielles: un cristalliseur continu et un canal de génération. Ces deux exemples sont représentatifs de la catégorie de systèmes pour lesquels utiliser une méthode de contrôle directe est plus pertinent.",
+   "authors": [
+    "Pauline Kergus"
+   ],
+   "url": "https://doi.org/10.70675/3f8b5776z6984z4e33z9c83zabbea21a685a"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.4324/9781351154529-27",
+   "doi": "https://doi.org/10.4324/9781351154529-27",
+   "title": "Psychological Determinants of Paying Attention to Eco labels in Purchase Decisions: Model Development and Multinational Validation",
+   "year": 2017,
+   "venue": "Labelling Strategies in Environmental Policy",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.4324/9781351154529-27"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1108/dta-07-2026-0914",
+   "doi": "https://doi.org/10.1108/dta-07-2026-0914",
+   "title": "Auditing offline model selection under selective labels: an exact-budget benchmark",
+   "year": 2026,
+   "venue": "Data Technologies and Applications",
+   "cited_by": 0,
+   "abstract": "Purpose \n                     A reward is recorded only for cases already opened, so a fixed-length shortlist can look better because it was aimed at easier cases. When does that happen, and what can the logging design certify while the other rewards are missing? \n                   \n                   \n                     Design/methodology/approach \n                     Expected loss is controlled by the ratio of reward-weighted mean inspection rates. Four datasets, a 2,000-configuration canonical stress test, a separate 1,200-attempt diagnostic archive and one frozen simulation are used. \n                   \n                   \n                     Findings \n                     The design certificate applies in 25 of 2,000 configurations. With an incumbent rule and random audit, naive selection exceeds 10% regret in 28.7% of configurations; inverse-propensity selection cuts this rate to 9.8%. After the rule change, the same estimator is worse (10.4% versus 8.0%). The screening score is unsuccessful (ROC-AUC 0.592 against 0.758 for a count on the diagnostic archive). \n                   \n                   \n                     Research limitations/implications \n                     Four datasets; every logger is simulated; the reported shares apply to this grid alone; propensities are assumed known. \n                   \n                   \n                     Practical implications \n                     Record the propensity. Certify the unweighted comparison only when rates are nearly equal and enough positives have been seen. Otherwise retain the unweighted pick unless the inverse-propensity pick is clearly preferred, and decline the decision when positives are sparse. \n                   \n                   \n                     Originality/value \n                     A bound on the systematic regret of naive exact-budget ranking that is attainable, a design certificate that is valid yet seldom useable and evidence on when inverse-propensity correction helps or harms.",
+   "authors": [
+    "Sushanta Paul"
+   ],
+   "url": "https://doi.org/10.1108/dta-07-2026-0914"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1201/9781315140056-4",
+   "doi": "https://doi.org/10.1201/9781315140056-4",
+   "title": "Validation of time series problems",
+   "year": 2017,
+   "venue": "Computer Intensive Statistical Methods",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "J.S. Urban Hjorth"
+   ],
+   "url": "https://doi.org/10.1201/9781315140056-4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7733459",
+   "doi": "https://doi.org/10.2139/ssrn.7733459",
+   "title": "Quantum Noise-Model Selection Using Random and Mirror Validation Circuits",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Validation can guide a choice among quantum noise models only when its observations distinguish the candidates. For Clifford circuits with Pauli noise, backward propagation identifies probes whose probabilities are exactly one-half for every candidate. We examine this structural blindness and its consequences for attenuation correction in a simulation with six devices, two noise classes, and two training budgets. Recording one marginal per depth-24 random circuit leaves three of six validation sets blind; in a six-qubit sweep at that depth, 54.6% of sets are blind. Recording complete computational-basis outcomes on those circuit designs exposes informative parities and removes blindness in the six sets. It does not ensure agreement with the target task. For one low-budget Pauli-Lindblad fit, the informative random rule selects the best correction for mirror targets in 44.6% of acquisitions at 1,024 shots and 21.9% at 8,192 shots. Its exact limit favors the other candidate in 286 of 400 redrawn validation sets. A second fit disagrees in 15 of 400 sets; the other ten cases agree throughout the redraws. Mirror validation scored by total variation (TV) selects the lowest-risk candidate in at least 97.1% of acquisitions at 1,024 shots, but the lowest-risk candidate changes in two cases when target depth doubles. Full-distribution plug-in TV also exhibits a finite-shot ranking reversal that empiricalbootstrap correction only partly resolves. These results separate structural sensitivity, finite-shot selection, and agreement with target correction risk, conditional on the evaluated fits and targets.",
+   "authors": [
+    "Kevin Walczak"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7733459"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1201/9781315140056",
+   "doi": "https://doi.org/10.1201/9781315140056",
+   "title": "Computer Intensive Statistical Methods",
+   "year": 2017,
+   "venue": "",
+   "cited_by": 14,
+   "abstract": "",
+   "authors": [
+    "J.S. Urban Hjorth"
+   ],
+   "url": "https://doi.org/10.1201/9781315140056"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/s0165-1684(02)00506-6",
+   "doi": "https://doi.org/10.1016/s0165-1684(02)00506-6",
+   "title": "On the behavior of information theoretic criteria for model order selection of InSAR signals corrupted by multiplicative noise",
+   "year": 2003,
+   "venue": "Signal Processing",
+   "cited_by": 19,
+   "abstract": "",
+   "authors": [
+    "Fulvio Gini",
+    "Federica Bordoni"
+   ],
+   "url": "https://doi.org/10.1016/s0165-1684(02)00506-6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21236/adb046900",
+   "doi": "https://doi.org/10.21236/adb046900",
+   "title": "Selection and Validation of a Multiple Fiber Model",
+   "year": 1980,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Jill H. Smith",
+    "John A. Morrissey"
+   ],
+   "url": "https://doi.org/10.21236/adb046900"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21236/ada264960",
+   "doi": "https://doi.org/10.21236/ada264960",
+   "title": "Neural Network Model Selection Using Asymptotic Jackknife Estimator and Cross-Validation Method",
+   "year": 1993,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Yong Liu"
+   ],
+   "url": "https://doi.org/10.21236/ada264960"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1002/btpr.3413/v2/review1",
+   "doi": "https://doi.org/10.1002/btpr.3413/v2/review1",
+   "title": "Review for \"Model Validation and Selection in Metabolic Flux Analysis and Flux Balance Analysis\"",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1002/btpr.3413/v2/review1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/ismict51748.2021.9434911",
+   "doi": "https://doi.org/10.1109/ismict51748.2021.9434911",
+   "title": "Correcting Corrupted Labels Using Mode Dropping of ACGAN",
+   "year": 2021,
+   "venue": "2021 15th International Symposium on Medical Information and Communication Technology (ISMICT)",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Jizhong Su",
+    "Xing Gao",
+    "Yipeng Qin",
+    "Shihui Guo"
+   ],
+   "url": "https://doi.org/10.1109/ismict51748.2021.9434911"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1002/btpr.3413/v1/review2",
+   "doi": "https://doi.org/10.1002/btpr.3413/v1/review2",
+   "title": "Review for \"Model Validation and Selection in Metabolic Flux Analysis and Flux Balance Analysis\"",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1002/btpr.3413/v1/review2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2345/9781570203879",
+   "doi": "https://doi.org/10.2345/9781570203879",
+   "title": "ANSI/AAMI/ISO 15223-2:2010/(R)2016; Medical devices—Symbols to be used with medical device labels, labeling, and information to be supplied—Part 2: Symbol development, selection and validation",
+   "year": 2010,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.2345/9781570203879"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1002/0471723134.ch9",
+   "doi": "https://doi.org/10.1002/0471723134.ch9",
+   "title": "Model Selection and Validation",
+   "year": 2001,
+   "venue": "System Identification",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1002/0471723134.ch9"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1017/9781009702799.004",
+   "doi": "https://doi.org/10.1017/9781009702799.004",
+   "title": "Prediction Error, Cross-Validation, and Model Selection",
+   "year": 2026,
+   "venue": "All of Regression",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1017/9781009702799.004"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1017/cbo9781107298019.012",
+   "doi": "https://doi.org/10.1017/cbo9781107298019.012",
+   "title": "Model Selection and Validation",
+   "year": 2014,
+   "venue": "Understanding Machine Learning",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1017/cbo9781107298019.012"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.22541/essoar.172656983.36148348/v1",
+   "doi": "https://doi.org/10.22541/essoar.172656983.36148348/v1",
+   "title": "Getting Fit: Principled Model Selection and Validation in Space Weather",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Development of novel techniques in data-driven methods has motivated the application of these methods to space weather. For operational space weather in particular, it is vital to clarify regimes of validity for model fits, and ensure model generalizability. This avoids compromising model performance, especially in operational scenarios, where generalizability is especially important. We show an example of the importance of this class of techniques for the problem of F10.7 nowcasting.",
+   "authors": [
+    "Daniel Brandt",
+    "Erick F Vega"
+   ],
+   "url": "https://doi.org/10.22541/essoar.172656983.36148348/v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/iscas.1990.112581",
+   "doi": "https://doi.org/10.1109/iscas.1990.112581",
+   "title": "Model selection by cross-validation",
+   "year": null,
+   "venue": "IEEE International Symposium on Circuits and Systems",
+   "cited_by": 4,
+   "abstract": "",
+   "authors": [
+    "P.M. Djuric"
+   ],
+   "url": "https://doi.org/10.1109/iscas.1990.112581"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.32614/cran.package.cvms",
+   "doi": "https://doi.org/10.32614/cran.package.cvms",
+   "title": "cvms: Cross-Validation for Model Selection",
+   "year": 2019,
+   "venue": "CRAN: Contributed Packages",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "Ludvig Renbo Olsen",
+    "Hugh Benjamin Zachariae"
+   ],
+   "url": "https://doi.org/10.32614/cran.package.cvms"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1002/9781118287422.ch11",
+   "doi": "https://doi.org/10.1002/9781118287422.ch11",
+   "title": "Model Selection and Validation",
+   "year": 2012,
+   "venue": "System Identification",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1002/9781118287422.ch11"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/isspit.2004.1433714",
+   "doi": "https://doi.org/10.1109/isspit.2004.1433714",
+   "title": "Capon-LS for model order selection of interferometric SAR signals corrupted by multiplicative noise",
+   "year": null,
+   "venue": "Proceedings of the Fourth IEEE International Symposium on Signal Processing and Information Technology, 2004.",
+   "cited_by": 5,
+   "abstract": "",
+   "authors": [
+    "F. Bordoni",
+    "F. Gini",
+    "M. Pardini"
+   ],
+   "url": "https://doi.org/10.1109/isspit.2004.1433714"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1609/aaai.v30i1.10152",
+   "doi": "https://doi.org/10.1609/aaai.v30i1.10152",
+   "title": "Learning with Marginalized Corrupted Features and Labels Together",
+   "year": 2016,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 4,
+   "abstract": "Tagging has become increasingly important in many real-world applications noticeably including web applications, such as web blogs and resource sharing systems. Despite this importance, tagging methods often face difficult challenges such as limited training samples and incomplete labels, which usually lead to degenerated performance on tag prediction. To improve the generalization performance, in this paper, we propose Regularized Marginalized Cross-View learning (RMCV) by jointly modeling on attribute noise and label noise. In more details, the proposed model constructs infinite training examples with attribute noises from known exponential-family distributions and exploits label noise via marginalized denoising autoencoder. Therefore, the model benefits from its robustness and alleviates the problem of tag sparsity. While RMCV is a general method for learning tagging, in the evaluations we focus on the specific application of multi-label text tagging. Extensive evaluations on three benchmark data sets demonstrate that RMCV outstands with a superior performance in comparison with state-of-the-art methods.",
+   "authors": [
+    "Yingming Li",
+    "Ming Yang",
+    "Zenglin Xu",
+    "Zhongfei Zhang"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v30i1.10152"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.18638/ictic.2016.5.1.283",
+   "doi": "https://doi.org/10.18638/ictic.2016.5.1.283",
+   "title": "Business Organization Model in Highly Corrupted Economy (in Armenia)",
+   "year": 2016,
+   "venue": "Virtual Multidisciplinary Conference",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Zaruhi Hakobyan"
+   ],
+   "url": "https://doi.org/10.18638/ictic.2016.5.1.283"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1186/isrctn18275963",
+   "doi": "https://doi.org/10.1186/isrctn18275963",
+   "title": "Health warning labels and alcohol selection study",
+   "year": 2020,
+   "venue": "http://isrctn.com/",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Natasha Clarke"
+   ],
+   "url": "https://doi.org/10.1186/isrctn18275963"
+  }
+ ]
+}

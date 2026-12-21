@@ -1,0 +1,1783 @@
+{
+ "query": "label noise tabular data model selection benchmark",
+ "meta": {
+  "url": "https://api.openalex.org/works?search=label+noise+tabular+data+model+selection+benchmark&per-page=50&mailto=peerjcs.audit%40example.org",
+  "count": 25735,
+  "items": [
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7214775615",
+    "doi": "https://doi.org/10.48550/arxiv.2609.32976",
+    "title": "Adaptive Ensemble Selection for Noisy Labels on Tabular Data",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Incorrect or corrupted labels in tabular datasets can significantly degrade supervised learning performance, particularly when mislabeling is subtle and not easily detectable from feature space alone. In the context of automated or AI-augmented data science workflows, robust detection of such label noise is critical for building reliable models. We propose a data-centric reasoning module for AI data science systems that automatically diagnoses dataset quality and selects appropriate cleaning strategies. Given a dataset, a meta-model predicts weights over a diverse set of detectors, including confidence-based, neighborhood-based, and distributional methods. Across benchmark datasets with controlled noise, our approach achieves performance comparable to a Confident Learning baseline on average, with dataset-dependent gains and losses, particularly in heterogeneous regimes. We further show that detector effectiveness is systematically linked to dataset properties. These results demonstrate the value of descriptor-driven, data-centric ensembling as a component of AI-assisted data-science pipelines for robust dataset assessment and model reliability.",
+    "authors": [
+     "Faizaan Ali",
+     "Inwon Kang",
+     "Oshani Wasana Seneviratne"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2609.32976"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4406170795",
+    "doi": "https://doi.org/10.1038/s41586-024-08328-6",
+    "title": "Accurate predictions on small data with a tabular foundation model",
+    "year": 2025,
+    "venue": "Nature",
+    "cited_by": 2773,
+    "abstract": "Tabular data, spreadsheets organized in rows and columns, are ubiquitous across scientific fields, from biomedicine to particle physics to economics and climate science1,2. The fundamental prediction task of filling in missing values of a label column based on the rest of the columns is essential for various applications as diverse as biomedical risk models, drug discovery and materials science. Although deep learning has revolutionized learning from raw data and led to numerous high-profile success stories3-5, gradient-boosted decision trees6-9 have dominated tabular data for the past 20 years. Here we present the Tabular Prior-data Fitted Network (TabPFN), a tabular foundation model that outperforms all previous methods on datasets with up to 10,000 samples by a wide margin, using substantially less training time. In 2.8 s, TabPFN outperforms an ensemble of the strongest baselines tuned for 4 h in a classification setting. As a generative transformer-based foundation model, this model also allows fine-tuning, data generation, density estimation and learning reusable embeddings. TabPFN is a learning algorithm that is itself learned across millions of synthetic datasets, demonstrating the power of this approach for algorithm development. By improving modelling abilities across diverse fields, TabPFN has the potential to accelerate scientific discovery and enhance important decision-making in various domains.",
+    "authors": [
+     "Noah Hollmann",
+     "Samuel Müller",
+     "Lennart Purucker",
+     "Arjun Krishnakumar",
+     "Max Körfer",
+     "Shi Bin Hoo",
+     "Robin Tibor Schirrmeister",
+     "Frank Hutter"
+    ],
+    "url": "https://doi.org/10.1038/s41586-024-08328-6"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4417255562",
+    "doi": "https://doi.org/10.52202/085713-3699",
+    "title": "RADAR: Benchmarking Language Models on Imperfect Tabular Data",
+    "year": 2025,
+    "venue": "neural information processing systems",
+    "cited_by": 14,
+    "abstract": "Language models (LMs) are increasingly being deployed to perform autonomous data analyses. However, their data awareness-the ability to recognize, reason over, and appropriately handle data artifacts such as missing values, outliers, and logical inconsistencies-remains underexplored. These artifacts are especially common in real-world tabular data and, if mishandled, can significantly compromise the validity of analytical conclusions. To address this gap, we present RADAR, a benchmark for systematically evaluating data-aware reasoning on tabular data. We develop a framework to simulate data artifacts via programmatic perturbations to enable targeted evaluation of model behavior.RADAR comprises 2980 table query pairs, grounded in real-world data spanning 9 domains and 5 data artifact types. In addition to evaluating artifact handling, RADAR systematically varies table size to study how reasoning performance holds when increasing table size. Our evaluation reveals that, despite decent performance on tables without data artifacts, frontier models degrade significantly when data artifacts are introduced, exposing critical gaps in their capacity for robust, data-aware analysis. Designed to be flexible and extensible, RADAR supports diverse perturbation types and controllable table sizes, offering a valuable resource for advancing tabular reasoning.1 1",
+    "authors": [
+     "Ken Gu",
+     "Z.H. Zhang",
+     "Kate Lin",
+     "Yuwei Zhang",
+     "Akshay Paruchuri",
+     "Hongfang Yu",
+     "Mehran Kazemi",
+     "Kumar Ayush"
+    ],
+    "url": "https://doi.org/10.52202/085713-3699"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4416425425",
+    "doi": "https://doi.org/10.1016/j.eswa.2025.130491",
+    "title": "TabAttackBench: A benchmark for adversarial attacks on tabular data",
+    "year": 2025,
+    "venue": "Expert Systems with Applications",
+    "cited_by": 25,
+    "abstract": "Adversarial attacks pose a significant threat to machine learning models by inducing incorrect predictions through imperceptible perturbations to input data. While these attacks are well studied in unstructured domains such as images, their behaviour on tabular data remains underexplored due to mixed feature types and complex inter-feature dependencies. This study introduces a comprehensive benchmark that evaluates adversarial attacks on tabular datasets with respect to both effectiveness and imperceptibility. We assess five white-box attack algorithms (FGSM, BIM, PGD, DeepFool, and C&W) across four representative models (LR, MLP, TabTransformer and FT-Transformer) using eleven datasets spanning finance, energy, and healthcare domains. The benchmark employs four quantitative imperceptibility metrics (proximity, sparsity, deviation, and sensitivity) to characterise perturbation realism. The analysis quantifies the trade-off between these two aspects and reveals consistent differences between attack types, with ℓ ∞ -based attacks achieving higher success but lower subtlety, and ℓ 2 -based attacks offering more realistic perturbations. The benchmark findings offer actionable insights for designing more imperceptible adversarial attacks, advancing the understanding of adversarial vulnerability in tabular machine learning.",
+    "authors": [
+     "Zhipeng He",
+     "Chun Ouyang",
+     "Lijie Wen",
+     "Cong Liu",
+     "Catarina Moreira"
+    ],
+    "url": "https://doi.org/10.1016/j.eswa.2025.130491"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4416287538",
+    "doi": "https://doi.org/10.48550/arxiv.2507.07829",
+    "title": "Towards Benchmarking Foundation Models for Tabular Data With Text",
+    "year": 2025,
+    "venue": "arXiv",
+    "cited_by": 19,
+    "abstract": "Foundation models for tabular data are rapidly evolving, with increasing interest in extending them to support additional modalities such as free-text features. However, existing benchmarks for tabular data rarely include textual columns, and identifying real-world tabular datasets with semantically rich text features is non-trivial. We propose a series of simple yet effective ablation-style strategies for incorporating text into conventional tabular pipelines. Moreover, we benchmark how state-of-the-art tabular foundation models can handle textual data by manually curating a collection of real-world tabular datasets with meaningful textual features. Our study is an important step towards improving benchmarking of foundation models for tabular data with text.",
+    "authors": [
+     "Martin Mráz",
+     "Breenda Das",
+     "Anshul Gupta",
+     "Lennart Purucker",
+     "Frank Hutter"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2507.07829"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4407385137",
+    "doi": "https://doi.org/10.48550/arxiv.2502.05564",
+    "title": "TabICL: A Tabular Foundation Model for In-Context Learning on Large Data",
+    "year": 2025,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 586,
+    "abstract": "The long-standing dominance of gradient-boosted decision trees on tabular data is currently challenged by tabular foundation models using In-Context Learning (ICL): setting the training data as context for the test data and predicting in a single forward pass without parameter updates. While TabPFNv2 foundation model excels on tables with up to 10K samples, its alternating column- and row-wise attentions make handling large training sets computationally prohibitive. So, can ICL be effectively scaled and deliver a benefit for larger tables? We introduce TabICL, a tabular foundation model for classification, pretrained on synthetic datasets with up to 60K samples and capable of handling 500K samples on affordable resources. This is enabled by a novel two-stage architecture: a column-then-row attention mechanism to build fixed-dimensional embeddings of rows, followed by a transformer for efficient ICL. Across 200 classification datasets from the TALENT benchmark, TabICL is on par with TabPFNv2 while being systematically faster (up to 10 times), and significantly outperforms all other approaches. On 53 datasets with over 10K samples, TabICL surpasses both TabPFNv2 and CatBoost, demonstrating the potential of ICL for large data. Pretraining code, inference code, and pre-trained models are available at https://github.com/soda-inria/tabicl.",
+    "authors": [
+     "Jingang Qu",
+     "David Holzmüller",
+     "Gael P. Varoquaux",
+     "Marine Le Morvan"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2502.05564"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7196992538",
+    "doi": "https://doi.org/10.52202/085713-1637",
+    "title": "CLIMB: Class-imbalanced Learning Benchmark on Tabular Data",
+    "year": 2025,
+    "venue": "neural information processing systems",
+    "cited_by": 22,
+    "abstract": "Class-imbalanced learning (CIL) on tabular data is important in many real-world applications where the minority class holds the critical but rare outcomes. In this paper, we present CLIMB, a comprehensive benchmark for class-imbalanced learning on tabular data. CLIMB includes 73 real-world datasets across diverse domains and imbalance levels, along with unified implementations of 29 representative CIL algorithms. Built on a high-quality open-source Python package with unified API designs, detailed documentation, and rigorous code quality controls, CLIMB supports easy implementation and comparison between different CIL algorithms. Through extensive experiments, we provide practical insights on method accuracy and efficiency, highlighting the limitations of naive rebalancing, the effectiveness of ensembles, and the importance of data quality. Our code, documentation, and examples are available at https://github.com/ZhiningLiu1998/imbalanced-ensemble.",
+    "authors": [
+     "Zhining Liu",
+     "Zihao Li",
+     "Ze Yang",
+     "Tianxin Wei",
+     "Jian Kang",
+     "Yada Zhu",
+     "Hendrik F. Hamann",
+     "Jingrui He"
+    ],
+    "url": "https://doi.org/10.52202/085713-1637"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4400081859",
+    "doi": "https://doi.org/10.1186/s12911-024-02581-5",
+    "title": "Addressing label noise for electronic health records: insights from computer vision for tabular data",
+    "year": 2024,
+    "venue": "BMC Medical Informatics and Decision Making",
+    "cited_by": 21,
+    "abstract": "The analysis of extensive electronic health records (EHR) datasets often calls for automated solutions, with machine learning (ML) techniques, including deep learning (DL), taking a lead role. One common task involves categorizing EHR data into predefined groups. However, the vulnerability of EHRs to noise and errors stemming from data collection processes, as well as potential human labeling errors, poses a significant risk. This risk is particularly prominent during the training of DL models, where the possibility of overfitting to noisy labels can have serious repercussions in healthcare. Despite the well-documented existence of label noise in EHR data, few studies have tackled this challenge within the EHR domain. Our work addresses this gap by adapting computer vision (CV) algorithms to mitigate the impact of label noise in DL models trained on EHR data. Notably, it remains uncertain whether CV methods, when applied to the EHR domain, will prove effective, given the substantial divergence between the two domains. We present empirical evidence demonstrating that these methods, whether used individually or in combination, can substantially enhance model performance when applied to EHR data, especially in the presence of noisy/incorrect labels. We validate our methods and underscore their practical utility in real-world EHR data, specifically in the context of COVID-19 diagnosis. Our study highlights the effectiveness of CV methods in the EHR domain, making a valuable contribution to the advancement of healthcare analytics and research.",
+    "authors": [
+     "Jenny Yang",
+     "Hagen Triendl",
+     "Andrew A. S. Soltan",
+     "Mangal Prakash",
+     "David Andrew Clifton"
+    ],
+    "url": "https://doi.org/10.1186/s12911-024-02581-5"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4417172239",
+    "doi": "https://doi.org/10.48550/arxiv.2504.20900",
+    "title": "Evaluating Generative Models for Tabular Data: Novel Metrics and Benchmarking",
+    "year": 2025,
+    "venue": "arXiv",
+    "cited_by": 10,
+    "abstract": "Generative models have revolutionized multiple domains, yet their application to tabular data remains underexplored. Evaluating generative models for tabular data presents unique challenges due to structural complexity, large-scale variability, and mixed data types, making it difficult to intuitively capture intricate patterns. Existing evaluation metrics offer only partial insights, lacking a comprehensive measure of generative performance. To address this limitation, we propose three novel evaluation metrics: FAED, FPCAD, and RFIS. Our extensive experimental analysis, conducted on three standard network intrusion detection datasets, compares these metrics with established evaluation methods such as Fidelity, Utility, TSTR, and TRTS. Our results demonstrate that FAED effectively captures generative modeling issues overlooked by existing metrics. While FPCAD exhibits promising performance, further refinements are necessary to enhance its reliability. Our proposed framework provides a robust and practical approach for assessing generative models in tabular data applications.",
+    "authors": [
+     "Dayananda Herurkar",
+     "Ahmad Ali",
+     "Andreas Dengel"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2504.20900"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4400064868",
+    "doi": "https://doi.org/10.48550/arxiv.2406.17322",
+    "title": "ALPBench: A Benchmark for Active Learning Pipelines on Tabular Data",
+    "year": 2024,
+    "venue": "arXiv",
+    "cited_by": 8,
+    "abstract": "In settings where only a budgeted amount of labeled data can be afforded, active learning seeks to devise query strategies for selecting the most informative data points to be labeled, aiming to enhance learning algorithms' efficiency and performance. Numerous such query strategies have been proposed and compared in the active learning literature. However, the community still lacks standardized benchmarks for comparing the performance of different query strategies. This particularly holds for the combination of query strategies with different learning algorithms into active learning pipelines and examining the impact of the learning algorithm choice. To close this gap, we propose ALPBench, which facilitates the specification, execution, and performance monitoring of active learning pipelines. It has built-in measures to ensure evaluations are done reproducibly, saving exact dataset splits and hyperparameter settings of used algorithms. In total, ALPBench consists of 86 real-world tabular classification datasets and 5 active learning settings, yielding 430 active learning problems. To demonstrate its usefulness and broad compatibility with various learning algorithms and query strategies, we conduct an exemplary study evaluating 9 query strategies paired with 8 learning algorithms in 2 different settings. We provide ALPBench here: https://github.com/ValentinMargraf/ActiveLearningPipelines.",
+    "authors": [
+     "Valentin Margraf",
+     "Marcel Wever",
+     "Sandra Gilhuber",
+     "Gabriel Marques Tavares",
+     "Thomas Seidl",
+     "Eyke Hüllermeier"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2406.17322"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4388483042",
+    "doi": "https://doi.org/10.1109/fmec59375.2023.10305887",
+    "title": "A Federated Learning Benchmark on Tabular Data: Comparing Tree-Based Models and Neural Networks",
+    "year": 2023,
+    "venue": "International Conference on Fog and Mobile Edge Computing (FMEC)",
+    "cited_by": 16,
+    "abstract": "Federated Learning (FL) has lately gained traction as it addresses how machine learning models train on distributed datasets. FL was designed for parametric models, namely Deep Neural Networks (DNNs). Thus, it has shown promise on image and text tasks. However, FL for tabular data has received little attention. Tree-Based Models (TBMs) have been considered to perform better on tabular data and they are starting to see FL integrations. In this study, we benchmark federated TBMs and DNNs for horizontal FL, with varying data partitions, on 10 well-known tabular datasets. Our novel benchmark results indicates that current federated boosted TBMs perform better than federated DNNs in different data partitions. Furthermore, a federated XGBoost outperforms all other models. Lastly, we find that federated TBMs perform better than federated parametric models, even when increasing the number of clients significantly.",
+    "authors": [
+     "William Lindskog",
+     "Christian Prehofer"
+    ],
+    "url": "https://doi.org/10.1109/fmec59375.2023.10305887"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4287686213",
+    "doi": "https://doi.org/10.48550/arxiv.2008.09777",
+    "title": "Surrogate NAS Benchmarks: Going Beyond the Limited Search Spaces of Tabular NAS Benchmarks",
+    "year": 2022,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 239,
+    "abstract": "The most significant barrier to the advancement of Neural Architecture Search (NAS) is its demand for large computational resources, which hinders scientifically sound empirical evaluations of NAS methods. Tabular NAS benchmarks have alleviated this problem substantially, making it possible to properly evaluate NAS methods in seconds on commodity machines. However, an unintended consequence of tabular NAS benchmarks has been a focus on extremely small architectural search spaces since their construction relies on exhaustive evaluations of the space. This leads to unrealistic results that do not transfer to larger spaces. To overcome this fundamental limitation, we propose a methodology to create cheap NAS surrogate benchmarks for arbitrary search spaces. We exemplify this approach by creating surrogate NAS benchmarks on the existing tabular NAS-Bench-101 and on two widely used NAS search spaces with up to $10^{21}$ architectures ($10^{13}$ times larger than any previous tabular NAS benchmark). We show that surrogate NAS benchmarks can model the true performance of architectures better than tabular benchmarks (at a small fraction of the cost), that they lead to faithful estimates of how well different NAS methods work on the original non-surrogate benchmark, and that they can generate new scientific insight. We open-source all our code and believe that surrogate NAS benchmarks are an indispensable tool to extend scientifically sound work on NAS to large and exciting search spaces.",
+    "authors": [
+     "Arber Zela",
+     "Julien Siems",
+     "Lucas Zimmer",
+     "Jovita Lukasik",
+     "Margret Keuper",
+     "Frank Hutter"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2008.09777"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3202428668",
+    "doi": "https://doi.org/10.1109/tnnls.2022.3229161",
+    "title": "Deep Neural Networks and Tabular Data: A Survey",
+    "year": 2022,
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+    "cited_by": 2192,
+    "abstract": "Heterogeneous tabular data are the most commonly used form of data and are essential for numerous critical and computationally demanding applications. On homogeneous datasets, deep neural networks have repeatedly shown excellent performance and have therefore been widely adopted. However, their adaptation to tabular data for inference or data generation tasks remains highly challenging. To facilitate further progress in the field, this work provides an overview of state-of-the-art deep learning methods for tabular data. We categorize these methods into three groups: data transformations, specialized architectures, and regularization models. For each of these groups, our work offers a comprehensive overview of the main approaches. Moreover, we discuss deep learning approaches for generating tabular data and also provide an overview over strategies for explaining deep models on tabular data. Thus, our first contribution is to address the main research streams and existing methodologies in the mentioned areas while highlighting relevant challenges and open research questions. Our second contribution is to provide an empirical comparison of traditional machine learning methods with 11 deep learning approaches across five popular real-world tabular datasets of different sizes and with different learning objectives. Our results, which we have made publicly available as competitive benchmarks, indicate that algorithms based on gradient-boosted tree ensembles still mostly outperform deep learning models on supervised learning tasks, suggesting that the research progress on competitive deep learning models for tabular data is stagnating. To the best of our knowledge, this is the first in-depth overview of deep learning approaches for tabular data; as such, this work can serve as a valuable starting point to guide researchers and practitioners interested in deep learning with tabular data.",
+    "authors": [
+     "Vadim Borisov",
+     "Tobias Leemann",
+     "Kathrin Seßler",
+     "Johannes Haug",
+     "Martin Pawelczyk",
+     "Gjergji Kasneci"
+    ],
+    "url": "https://doi.org/10.1109/tnnls.2022.3229161"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3013003636",
+    "doi": "https://doi.org/10.1007/978-3-030-49461-2_30",
+    "title": "SemTab 2019: Resources to Benchmark Tabular Data to Knowledge Graph Matching Systems",
+    "year": 2020,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 144,
+    "abstract": "",
+    "authors": [
+     "Ernesto Jiménez-Ruiz",
+     "Oktie Hassanzadeh",
+     "Vasilis Efthymiou",
+     "Jiaoyan Chen",
+     "Kavitha Srinivas"
+    ],
+    "url": "https://doi.org/10.1007/978-3-030-49461-2_30"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4310390625",
+    "doi": "https://doi.org/10.1162/tacl_a_00544",
+    "title": "Transformers for Tabular Data Representation: A Survey of Models and Applications",
+    "year": 2023,
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "cited_by": 203,
+    "abstract": "In the last few years, the natural language processing community has witnessed advances in neural representations of free texts with transformer-based language models (LMs). Given the importance of knowledge available in tabular data, recent research efforts extend LMs by developing neural representations for structured data. In this article, we present a survey that analyzes these efforts. We first abstract the different systems according to a traditional machine learning pipeline in terms of training data, input representation, model training, and supported downstream tasks. For each aspect, we characterize and compare the proposed solutions. Finally, we discuss future work directions.",
+    "authors": [
+     "Gilbert Badaro",
+     "Mohammed Saeed",
+     "Paolo Papotti"
+    ],
+    "url": "https://doi.org/10.1162/tacl_a_00544"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4403577758",
+    "doi": "https://doi.org/10.1145/3627673.3680032",
+    "title": "LLP-Bench: A Large Scale Tabular Benchmark for Learning from Label Proportions",
+    "year": 2024,
+    "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+    "cited_by": 6,
+    "abstract": "With large neural models becoming increasingly accurate and powerful, they have raised privacy and transparency concerns on data usage. Therefore, data platforms, regulations and user expectations are rapidly evolving leading to enforcing privacy via aggregation. We focus on the use case of online advertising where the emergence of aggregate data is imminent and can significantly impact the multi-billion dollar industry. In aggregated datasets, labels are assigned to groups of data points rather than individual data points. This leads to a formulation of a weakly supervised task - Learning from Label Proportions where a model is trained on groups (a.k.a bags) of instances and their corresponding label proportions to predict labels for individual instances. While learning on aggregate data due to privacy concerns is becoming increasingly popular there is no large scale benchmark for measuring performance and guiding improvements on this important task. We propose LLP-Bench - a web scale benchmark with ~ 70 datasets and 45 million datapoints. To the best of our knowledge, LLP-Bench is the first large scale tabular LLP benchmark with an extensive diversity in constituent datasets, realistic in terms of the sponsored search datasets used and aggregation mechanisms followed. Through more than 3000 experiments we compare the performance of 9 SOTA methods in detail. To the best of our knowledge, this is the first study that compares diverse approaches in such depth.",
+    "authors": [
+     "Anand Brahmbhatt",
+     "Mohith Pokala",
+     "Rishi Saket",
+     "Aravindan Raghuveer"
+    ],
+    "url": "https://doi.org/10.1145/3627673.3680032"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4387994974",
+    "doi": "https://doi.org/10.48550/arxiv.2310.16981",
+    "title": "Reimagining Synthetic Tabular Data Generation through Data-Centric AI: A Comprehensive Benchmark",
+    "year": 2023,
+    "venue": "arXiv",
+    "cited_by": 17,
+    "abstract": "Synthetic data serves as an alternative in training machine learning models, particularly when real-world data is limited or inaccessible. However, ensuring that synthetic data mirrors the complex nuances of real-world data is a challenging task. This paper addresses this issue by exploring the potential of integrating data-centric AI techniques which profile the data to guide the synthetic data generation process. Moreover, we shed light on the often ignored consequences of neglecting these data profiles during synthetic data generation -- despite seemingly high statistical fidelity. Subsequently, we propose a novel framework to evaluate the integration of data profiles to guide the creation of more representative synthetic data. In an empirical study, we evaluate the performance of five state-of-the-art models for tabular data generation on eleven distinct tabular datasets. The findings offer critical insights into the successes and limitations of current synthetic data generation techniques. Finally, we provide practical recommendations for integrating data-centric insights into the synthetic data generation process, with a specific focus on classification performance, model selection, and feature selection. This study aims to reevaluate conventional approaches to synthetic data generation and promote the application of data-centric AI techniques in improving the quality and effectiveness of synthetic data.",
+    "authors": [
+     "Lasse Hansen",
+     "Nabeel Seedat",
+     "Mihaela van der Schaar",
+     "Andrija Petrović"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2310.16981"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7155550139",
+    "doi": "https://doi.org/10.14778/3849423.3849436",
+    "title": "Towards Universal Tabular Embeddings: A Benchmark Across Data Tasks",
+    "year": 2026,
+    "venue": "Proceedings of the VLDB Endowment",
+    "cited_by": 10,
+    "abstract": "Tabular foundation models aim to learn universal representations of tabular data that transfer across tasks and domains, enabling applications such as table retrieval, semantic search and table-based prediction. Despite the growing number of such models, it remains unclear which approach works best in practice, as existing methods are often evaluated under task-specific settings that make direct comparison difficult. To address this, we introduce TEmBed, the Tabular Embedding Test Bed, a unified benchmark for systematically evaluating tabular embeddings across four representation levels: cell, row, column, and table. Evaluating a diverse set of tabular representation learning models, we show that which model to use depends on the task and representation level. Our results offer practical guidance for selecting tabular embeddings in real-world applications and lay the groundwork for developing more general-purpose tabular representation models.",
+    "authors": [
+     "Liane Vogel",
+     "Kavitha Srinivas",
+     "Niharika S D'Souza",
+     "Sola Shirai",
+     "Oktie Hassanzadeh",
+     "Horst Samulowitz"
+    ],
+    "url": "https://doi.org/10.14778/3849423.3849436"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4402334274",
+    "doi": "https://doi.org/10.1016/j.asoc.2024.112223",
+    "title": "Challenges and opportunities of generative models on tabular data",
+    "year": 2024,
+    "venue": "Applied Soft Computing",
+    "cited_by": 108,
+    "abstract": "Tabular data, organized like tables with rows and columns, is widely used. Existing models for tabular data synthesis often face limitations related to data size or complexity. In contrast, deep generative models , a part of deep learning , demonstrate proficiency in handling large and complex data sets. While these models have shown remarkable success in generating image and audio data, their application in tabular data synthesis is relatively new, lacking a comprehensive comparison with existing methods. To fill this gap, this study aims to systematically evaluate and compare the performance of deep generative models with these existing methods for tabular data synthesis, while also investigating the efficacy of post-processing techniques. We aim to identify strengths and limitations and provide insights for future research and practical applications. Our study showed that the Synthetic Minority Oversampling Technique (SMOTE) and its variants outperform deep generative models, especially for small datasets. However, we observed that an ensemble of deep generative models and post-generation processing performs better on large datasets than SMOTE alone. The results of our study indicate that deep generative models hold promise as a valuable tool for generating tabular data. Nonetheless, further research is warranted to enhance the performance of deep generative models and gain a comprehensive understanding of their limitations.",
+    "authors": [
+     "Alex X. Wang",
+     "Stefanka S. Chukova",
+     "Colin R Simpson",
+     "Binh Phu Nguyen"
+    ],
+    "url": "https://doi.org/10.1016/j.asoc.2024.112223"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4404578565",
+    "doi": "https://doi.org/10.1007/s41060-024-00681-z",
+    "title": "Attention versus contrastive learning of tabular data: a data-centric benchmarking",
+    "year": 2024,
+    "venue": "International Journal of Data Science and Analytics",
+    "cited_by": 33,
+    "abstract": "",
+    "authors": [
+     "Shourav B. Rabbani",
+     "Iván Medri",
+     "Manar D. Samad"
+    ],
+    "url": "https://doi.org/10.1007/s41060-024-00681-z"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4417070096",
+    "doi": "https://doi.org/10.1145/3769764",
+    "title": "Benchmarking Differentially Private Tabular Data Synthesis: [Experiments & Analysis]",
+    "year": 2025,
+    "venue": "Proceedings of the ACM on Management of Data",
+    "cited_by": 35,
+    "abstract": "Differentially private (DP) tabular data synthesis generates artificial data that preserves the statistical properties of private data while safeguarding individual privacy. The emergence of diverse algorithms in recent years has introduced challenges in practical applications, such as inconsistent data processing methods, the lack of in-depth algorithm analysis, and incomplete comparisons due to overlapping development timelines. These factors create significant obstacles to selecting appropriate algorithms. In this paper, we address these challenges by proposing a benchmark for evaluating tabular data synthesis methods. We present a unified evaluation framework that integrates data preprocessing, feature selection, and synthesis modules, facilitating fair and comprehensive comparisons. Our evaluation reveals that a significant utility-efficiency trade-off exists among current state-of-the-art methods. Some statistical methods are superior in synthesis utility, but their efficiency is not as good as most deep learning-based methods. Furthermore, we conduct an in-depth analysis of each module with experimental validation, offering theoretical insights into the strengths and limitations of different strategies. Our code is open-sourced via the link.. https://github.com/KaiChen9909/tab_bench",
+    "authors": [
+     "Kai Chen",
+     "Xiaochen Li",
+     "Chen Gong",
+     "Ryan McKenna",
+     "Tianhao Wang"
+    ],
+    "url": "https://doi.org/10.1145/3769764"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7242030234",
+    "doi": "https://doi.org/10.48550/arxiv.2612.00511",
+    "title": "StruggleTab: A Challenging Benchmark for Tabular Synthesis Models",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "While recent tabular synthesis models have achieved remarkable performance, the standard framework for evaluating these models has remained too simple. In fact, the use of overly sanitized evaluation datasets has created a misleading appearance that synthetic tabular data is nearly at parity with real-world data. This misguided impression quickly falls apart when models are evaluated on more challenging datasets. We introduce the StruggleTab benchmark, comprising seven datasets containing three challenging characteristics common in real-world data: (1) text, (2) feature imbalance and (3) strict invariants. Our audit of 5 leading tabular synthesis models (TabDLM, Tabby, TabDiff, ICL, CTGANP) on StruggleTab evaluation metrics reveals many failure modes including high dimensionality, sequence lengths and more. Concerning results include easy distinguishability from non-synthetics (average 87% score on C2ST) and all 5 models receiving a negative $R^2$ score in the standard downstream utility metric (Machine Learning Efficacy) on the financial Limit Order Book task. StruggleTab raises the empirical standards for tabular synthesis, highlighting the need for architectures compatible with real-world heterogeneity.",
+    "authors": [
+     "Sonia Cromp",
+     "Satya Sai Srinath Namburi GNVV",
+     "Garv Pundir",
+     "Frédéric Sala"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2612.00511"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4388994349",
+    "doi": "https://doi.org/10.1145/3604237.3626876",
+    "title": "FinDiff: Diffusion Models for Financial Tabular Data Generation",
+    "year": 2023,
+    "venue": "ACM International Conference on AI in Finance (ICAIF)",
+    "cited_by": 122,
+    "abstract": "The sharing of microdata, such as fund holdings and derivative instruments, by regulatory institutions presents a unique challenge due to strict data confidentiality and privacy regulations. These challenges often hinder the ability of both academics and practitioners to conduct collaborative research effectively. The emergence of generative models, particularly diffusion models, capable of synthesizing data mimicking the underlying distributions of real-world data presents a compelling solution. This work introduces Financial Tabular Diffusion (FinDiff), a diffusion model designed to generate real-world mixed-type financial tabular data for a variety of downstream tasks, for example, economic scenario modeling, stress tests, and fraud detection. The model uses embedding encodings to model mixed modality financial data, comprising both categorical and numeric attributes. The performance of FinDiff in generating synthetic tabular financial data is evaluated against state-of-the-art baseline models using three real-world financial datasets (including two publicly available datasets and one proprietary dataset). Empirical results demonstrate that FinDiff excels in generating synthetic tabular financial data with high fidelity, privacy, and utility.",
+    "authors": [
+     "Timur Sattarov",
+     "Marco Schreyer",
+     "Damian Borth"
+    ],
+    "url": "https://doi.org/10.1145/3604237.3626876"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4400375396",
+    "doi": "https://doi.org/10.1145/3742435",
+    "title": "Diffusion Models for Tabular Data Imputation and Synthetic Data Generation",
+    "year": 2025,
+    "venue": "ACM Transactions on Knowledge Discovery from Data",
+    "cited_by": 77,
+    "abstract": "Data imputation and data generation have important applications across many domains where incomplete or missing data can hinder accurate analysis and decision-making. Diffusion models have emerged as powerful generative models capable of capturing complex data distributions across various data modalities such as image, audio, and time series. Recently, they have been also adapted to generate tabular data. In this article, we propose a diffusion model for tabular data that introduces three key enhancements: (1) a conditioning attention mechanism, (2) an encoder–decoder transformer as the denoising network, and (3) dynamic masking. The conditioning attention mechanism is designed to improve the model’s ability to capture the relationship between the condition and synthetic data. The transformer layers help model interactions within the condition (encoder) or synthetic data (decoder), while dynamic masking enables our model to efficiently handle both missing data imputation and synthetic data generation tasks within a unified framework. We conduct a comprehensive evaluation by comparing the performance of diffusion models with transformer conditioning against state-of-the-art techniques such as Variational Autoencoders, Generative Adversarial Networks, and Diffusion Models, on benchmark datasets. Our evaluation focuses on the assessment of the generated samples with respect to three important criteria, namely: (1) machine learning efficiency, (2) statistical similarity, and (3) privacy risk mitigation. For the task of data imputation, we consider the efficiency of the generated samples across different levels of missing features. The results demonstrate average superior machine learning efficiency and statistical accuracy compared to the baselines, while maintaining privacy risks at a comparable level, particularly showing increased performance in datasets with a large number of features. By conditioning the data generation on a desired target variable, the model can mitigate systemic biases, generate augmented datasets to address data imbalance issues, and improve data quality for subsequent analysis. This has significant implications for domains such as healthcare and finance, where accurate, unbiased, and privacy-preserving data are critical for informed decision-making and fair model outcomes.",
+    "authors": [
+     "Mario Villaizán-Vallelado",
+     "Matteo Salvatori",
+     "Carlos Segura",
+     "Ioannis Arapakis"
+    ],
+    "url": "https://doi.org/10.1145/3742435"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7128640161",
+    "doi": "https://doi.org/10.1109/access.2026.3663975",
+    "title": "Tabular Data Adapters: Pseudo-Labeling Unlabeled Private Tabular Data for Outlier Detection",
+    "year": 2026,
+    "venue": "IEEE Access",
+    "cited_by": 3,
+    "abstract": "The remarkable success of Deep Learning approaches is often demonstrated on large public datasets. However, when applying such approaches to internal, private datasets, one frequently faces challenges arising from structural differences in the datasets, domain shift, and the lack of labels. This leads practitioners to face a cold-start problem: they cannot determine which model or configuration is reliable without labels. Alternatives such as manual annotation, heuristic thresholding, or blindly applying models are either costly or unreliable. In this work, we introduce Tabular Data Adapters (TDA), a method for generating pseudo-labels for unlabeled tabular data in outlier detection (OD) tasks. By identifying statistically similar public datasets and transforming private data (based on a shared autoencoder) into a format compatible with state-of-the-art public models, our approach enables the generation of weak labels. These labels provide a starting point for training, tuning, and calibrating OD models in label-scarce scenarios. It can thereby help to mitigate the cold start problem of labeling by basing on existing outlier detection models for public datasets. In experiments on 50 tabular datasets across different domains, we demonstrate that our method is able to provide more accurate annotations than baseline approaches while reducing computational time. Our approach offers a scalable, efficient, and cost-effective solution to bridge the gap between public research models and real-world industrial applications.",
+    "authors": [
+     "Dayananda Herurkar",
+     "Jörn Hees",
+     "Vesselin Tzvetkov",
+     "Andreas R. Dengel"
+    ],
+    "url": "https://doi.org/10.1109/access.2026.3663975"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4408444355",
+    "doi": "https://doi.org/10.1016/j.is.2025.102549",
+    "title": "The effects of data quality on machine learning performance on tabular data",
+    "year": 2025,
+    "venue": "Information Systems",
+    "cited_by": 767,
+    "abstract": "Modern artificial intelligence (AI) applications require large quantities of training and test data. This need creates critical challenges not only concerning the availability of such data, but also regarding its quality. For example, incomplete, erroneous, or inappropriate training data can lead to unreliable models that produce ultimately poor decisions. Trustworthy AI applications require high-quality training and test data along many quality dimensions, such as accuracy, completeness, and consistency. We explore empirically the relationship between six data quality dimensions and the performance of 19 popular machine learning algorithms covering the tasks of classification, regression, and clustering, with the goal of explaining their performance in terms of data quality. Our experiments distinguish three scenarios based on the AI pipeline steps that were fed with polluted data: polluted training data, test data, or both. We conclude the paper with an extensive discussion of our observations.",
+    "authors": [
+     "Sedir Mohammed",
+     "Lukas Budach",
+     "Moritz Feuerpfeil",
+     "Nina Ihde",
+     "Andrea Nathansen",
+     "Nele Sina Noack",
+     "Hendrik Patzlaff",
+     "Felix Naumann"
+    ],
+    "url": "https://doi.org/10.1016/j.is.2025.102549"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7128723349",
+    "doi": "https://doi.org/10.48550/arxiv.2602.11139",
+    "title": "TabICLv2: A better, faster, scalable, and open tabular foundation model",
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 330,
+    "abstract": "Tabular foundation models, such as TabPFNv2 and TabICL, have recently dethroned gradient-boosted trees at the top of predictive benchmarks, demonstrating the value of in-context learning for tabular data. We introduce TabICLv2, a new state-of-the-art foundation model for regression and classification built on three pillars: (1) a novel synthetic data generation engine designed for high pretraining diversity; (2) various architectural innovations, including a new scalable softmax in attention improving generalization to larger datasets without prohibitive long-sequence pretraining; and (3) optimized pretraining protocols, notably replacing AdamW with the Muon optimizer. On the TabArena and TALENT benchmarks, TabICLv2 without any tuning surpasses the performance of the current state of the art, RealTabPFN-2.5 (hyperparameter-tuned, ensembled, and fine-tuned on real data). With only moderate pretraining compute, TabICLv2 generalizes effectively to million-scale datasets under 50 GB GPU memory while being markedly faster than RealTabPFN-2.5. We provide extensive ablation studies to quantify these contributions and foster open research by releasing code for inference, pretraining, and synthetic data generation at https://github.com/soda-inria/tabicl.",
+    "authors": [
+     "Jingang Qu",
+     "David Holzmüller",
+     "Gael P. Varoquaux",
+     "Marine Le Morvan"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2602.11139"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7235259228",
+    "doi": "https://doi.org/10.48550/arxiv.2611.18598",
+    "title": "Not All Data Leakage Is Equal: A Controlled Benchmark of Evaluation Inflation in Tabular Classification",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Data leakage is widely recognized as a threat to trustworthy machine-learning evaluation, yet the phrase covers mechanisms with very different statistical consequences. We present a controlled empirical benchmark that measures the inflation in held-out ROC-AUC caused by five common leakage mechanisms: global standardization, global median imputation, duplicate contamination, supervised feature selection before splitting, and target encoding before splitting. The benchmark spans six public datasets and two synthetic stress tests, three model families, and five repeated stratified train/test splits, yielding 600 paired clean-versus-leaked comparisons. To avoid pseudo-replication, inference is performed on dataset-level effects with cluster bootstrap confidence intervals and Holm-corrected one-sided Wilcoxon tests. Label-dependent or direct data-reuse mechanisms produced systematic optimism: global target encoding increased ROC-AUC by 2.42 percentage points on average (95% cluster-bootstrap CI 0.62--4.89), global supervised feature selection by 1.93 points (0.63--3.39), and duplicate contamination by 1.52 points (0.40--2.80). All three remained significant after multiplicity correction. In contrast, global scaling and global median imputation had near-zero average effects under the i.i.d. settings studied here. A controlled target-encoding stress test further shows that leakage becomes sharply worse as categories become sparse. The results support a severity-aware view of leakage: evaluation pipelines should prevent all held-out-data dependence, but label-dependent transformations and observation reuse deserve especially aggressive auditing.",
+    "authors": [
+     "Ankit Sharma"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2611.18598"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7225784619",
+    "doi": "https://doi.org/10.1002/wics.70078",
+    "title": "A Survey on Tabular Data Synthesis: Generation, Evaluation, and Benchmarking",
+    "year": 2026,
+    "venue": "Wiley Interdisciplinary Reviews Computational Statistics",
+    "cited_by": 0,
+    "abstract": "Tabular data synthesis has attracted growing attention as a means of addressing data scarcity, supporting data sharing, and augmenting datasets for analysis. Recent advances in generative modeling motivate an updated review of how emerging synthesis methods relate to established statistical approaches and how their outputs should be evaluated. This review brings together classical statistical methods, deep generative models, and recent approaches involving large language models (LLMs). We examine their generation mechanisms, modeling assumptions, and limitations, and discuss evaluation from three complementary perspectives: distributional similarity, downstream utility, and privacy. An illustrative benchmark of twelve generator configurations on six datasets complements the review by examining dataset‐ and metric‐dependent behavior under the reported experimental protocol. The comparison highlights the need to interpret similarity and utility scores alongside privacy‐related diagnostics and computational requirements. We also discuss challenges involving mixed data types, rare observations, reproducibility, and responsible deployment. The review identifies open questions about how synthetic data should be generated and validated for particular uses, including when LLMs are useful as direct generators or auxiliary components.",
+    "authors": [
+     "Suyeong Kim",
+     "Donghun Jeong",
+     "Hyeondong Lee",
+     "Joseph H.T. Kim",
+     "Young Min Kim",
+     "Jongho Im"
+    ],
+    "url": "https://doi.org/10.1002/wics.70078"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7167572250",
+    "doi": "https://doi.org/10.48550/arxiv.2607.03926",
+    "title": "TabQueryBench: A Query-Centric Benchmark for Synthetic Tabular Data",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 3,
+    "abstract": "Synthetic tabular data support use cases like data sharing, model development under access restrictions, and rapid prototyping of analytical workflows. Modern generative models are evaluated by their statistical similarity, correlation structure, privacy, and downstream machine-learning utility. However, such evaluations leave a gap: they rarely test the structure that matters for analytical queries. We present TabQueryBench, a query-centric benchmark for evaluating synthetic tabular data with SQL-shaped analytical queries. TabQueryBench distills 12 public query sources into 44 reusable query templates and grounds them to each dataset through a policy-guided template-to-SQL pipeline. Across 49 datasets and 11 generative models, it produces more than 100 executable queries per dataset while preserving cross-model comparability. Our evaluation reveals a substantial gap between conventional and query-centric fidelity. Even the strongest model, RealTabFormer, reaches only 0.76 +/- 0.23 query-centric fidelity compared with 1.00 for real data. Failures are most pronounced for high-cardinality attributes and local or tail queries, while model quality also trades off against generation cost. These results show that synthetic data can appear statistically realistic yet still fail to preserve the analytical behavior of real data, motivating query-centric fidelity as a necessary complement to existing evaluation metrics. We open source TabQueryBench to facilitate research in this direction.",
+    "authors": [
+     "Jialin Zhang",
+     "Fenghao Dong",
+     "Yajie Zhou",
+     "Vyas Sekar",
+     "Liu S"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2607.03926"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7213675697",
+    "doi": "https://doi.org/10.48550/arxiv.2609.20218",
+    "title": "Is It Still Worth Training a Classical Model in the Era of LLMs? A Crossover Benchmark on Tabular Data",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Large language models can label a tabular row from a plain-English description with no training - a capability now shipping in mainstream spreadsheet tools such as Microsoft Copilot in Excel and Anthropic's Claude for Excel - raising a practical question for the many business prediction problems where labels are expensive: should you prompt a frozen LLM, or collect data and train a model - and if so, how much data? We quantify the answer with the labeled-data crossover N*, the training-set size at which a trained classical model's learning curve overtakes a frozen LLM's training-free (and therefore flat) error. Aggregating 126 independent student evaluations of small GPT models under eight prompting configurations across 18 tabular datasets, paired with authoritative power-law learning curves for six classical model families, we find that training wins fast: even given an oracle choice of its best prompt configuration, a trained classical model beats the small frozen LLM using no more labeled data than is already on hand in 86% of cases, and wins by the smallest labeled subset we evaluate in 40%, with the observed crossover at a median of ~6% of the training set. In-context few-shot examples do not behave like training - error versus shot count does not follow a power law - and the same protocol re-run by independent implementers varies with a coefficient of variation of 0.148. A controlled probe indicates the LLM depends on recognizable feature-name semantics, which plausibly makes our crossover a conservative estimate (we do not claim memorization). For a typical business table, the evidence is clear: collect a few hundred labels and train a gradient-boosted model.",
+    "authors": [
+     "Kaihua Ding"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2609.20218"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7126150968",
+    "doi": "https://doi.org/10.1109/tpami.2026.3657217",
+    "title": "Representation Learning for Tabular Data: A Comprehensive Survey",
+    "year": 2026,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 145,
+    "abstract": "Tabular data, structured as rows and columns, is among the most prevalent data types in machine learning classification and regression applications. Models for learning from tabular data have continuously evolved, with Deep Neural Networks (DNNs) recently demonstrating promising results through their capability of representation learning. In this survey, we systematically introduce the field of tabular representation learning, covering the background, challenges, and benchmarks, along with the pros and cons of using DNNs. We organize existing methods into three main categories according to their generalization capabilities: specialized, transferable, and general models. Specialized models focus on tasks where training and evaluation occur within the same data distribution. We introduce a hierarchical taxonomy for specialized models based on the key aspects of tabular data-features, samples, and objectives-and delve into detailed strategies for obtaining high-quality feature- and sample-level representations. Transferable models are pre-trained on one or more datasets and subsequently fine-tuned on downstream tasks, leveraging knowledge acquired from homogeneous or heterogeneous sources, or even cross-modalities such as vision and language. General models, also known as tabular foundation models, extend this concept further, allowing direct application to downstream tasks without additional fine-tuning. We group these general models based on the strategies used to adapt across heterogeneous datasets. Additionally, we explore ensemble methods, which integrate the strengths of multiple tabular models. Finally, we discuss representative extensions of tabular learning, including open-environment tabular machine learning, multimodal learning with tabular data, and tabular understanding tasks.",
+    "authors": [
+     "Junpeng Jiang",
+     "Si-Yang Liu",
+     "Hao-Run Cai",
+     "Qi-Le Zhou",
+     "Han-Jia Ye"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2026.3657217"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4400142077",
+    "doi": "https://doi.org/10.48550/arxiv.2406.19380",
+    "title": "TabReD: Analyzing Pitfalls and Filling the Gaps in Tabular Deep Learning Benchmarks",
+    "year": 2025,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 93,
+    "abstract": "Advances in machine learning research drive progress in real-world applications. To ensure this progress, it is important to understand the potential pitfalls on the way from a novel method's success on academic benchmarks to its practical deployment. In this work, we analyze existing tabular benchmarks and find two common characteristics of tabular data in typical industrial applications that are underrepresented in the datasets usually used for evaluation in the literature. First, in real-world deployment scenarios, distribution of data often changes over time. To account for this distribution drift, time-based train/test splits should be used in evaluation. However, popular tabular datasets often lack timestamp metadata to enable such evaluation. Second, a considerable portion of datasets in production settings stem from extensive data acquisition and feature engineering pipelines. This can have an impact on the absolute and relative number of predictive, uninformative, and correlated features compared to academic datasets. In this work, we aim to understand how recent research advances in tabular deep learning transfer to these underrepresented conditions. To this end, we introduce TabReD -- a collection of eight industry-grade tabular datasets. We reassess a large number of tabular ML models and techniques on TabReD. We demonstrate that evaluation on time-based data splits leads to different methods ranking, compared to evaluation on random splits, which are common in current benchmarks. Furthermore, simple MLP-like architectures and GBDT show the best results on the TabReD datasets, while other methods are less effective in the new setting.",
+    "authors": [
+     "Ivan Rubachev",
+     "Nikolay K. Kartashev",
+     "Yury Gorishniy",
+     "Artem Babenko"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2406.19380"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4407704287",
+    "doi": "https://doi.org/10.1186/s12911-024-02731-9",
+    "title": "How good is your synthetic data? SynthRO, a dashboard to evaluate and benchmark synthetic tabular data",
+    "year": 2025,
+    "venue": "BMC Medical Informatics and Decision Making",
+    "cited_by": 38,
+    "abstract": "BACKGROUND: The exponential growth in patient data collection by healthcare providers, governments, and private industries is yielding large and diverse datasets that offer new insights into critical medical questions. Leveraging extensive computational resources, Machine Learning and Artificial Intelligence are increasingly utilized to address health-related issues, such as predicting outcomes from Electronic Health Records and detecting patterns in multi-omics data. Despite the proliferation of medical devices based on Artificial Intelligence, data accessibility for research is limited due to privacy concerns. Efforts to de-identify data have met challenges in maintaining effectiveness, particularly with large datasets. As an alternative, synthetic data, that replicate main statistical properties of real patient data, are proposed. However, the lack of standardized evaluation metrics complicates the selection of appropriate synthetic data generation methods. Effective evaluation of synthetic data must consider resemblance, utility and privacy, tailored to specific applications. Despite available metrics, benchmarking efforts remain limited, necessitating further research in this area. RESULTS: We present SynthRO (Synthetic data Rank and Order), a user-friendly tool for benchmarking health synthetic tabular data across various contexts. SynthRO offers accessible quality evaluation metrics and automated benchmarking, helping users determine the most suitable synthetic data models for specific use cases by prioritizing metrics and providing consistent quantitative scores. Our dashboard is divided into three main sections: (1) Loading Data section, where users can locally upload real and synthetic datasets; (2) Evaluation section, in which several quality assessments are performed by computing different metrics and measures; (3) Benchmarking section, where users can globally compare synthetic datasets based on quality evaluation. CONCLUSIONS: Synthetic data mitigate concerns about privacy and data accessibility, yet lacks standardized evaluation metrics. SynthRO provides an accessible dashboard helping users select suitable synthetic data models, and it also supports various use cases in healthcare, enhancing prognostic scores and enabling federated learning. SynthRO's accessible GUI and modular structure facilitate effective data evaluation, promoting reliability and fairness. Future developments will include temporal data evaluation, further broadening its applicability.",
+    "authors": [
+     "Gabriele Santangelo",
+     "Giovanna Nicora",
+     "Riccardo Bellazzi",
+     "Arianna Dagliati"
+    ],
+    "url": "https://doi.org/10.1186/s12911-024-02731-9"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7163376789",
+    "doi": "https://doi.org/10.1007/s42421-026-00162-8",
+    "title": "Benchmarking Advanced Tabular AI Models for Classifying SAE Automation Levels in Crash Data",
+    "year": 2026,
+    "venue": "Data Science for Transportation",
+    "cited_by": 3,
+    "abstract": "The growing deployment of vehicles equipped with driver assistance and automated driving systems presents new challenges for crash record classification, as existing police-reported databases vary considerably in the completeness and consistency of automation-level metadata. This study benchmarks five tabular machine learning and deep learning models: random forest, XGBoost, MambaAttention, prior-data fitted network (TabPFN), and TabTransformer for classifying reported SAE automation categories using structured crash records from the Texas CRIS database (2024), comprising 4649 records across assisted driving (SAE Level 1), partial automation (SAE Level 2), and advanced automation (SAE Levels 3–5). The SAE automation label in each record reflects the vehicle’s designed automation capability derived from make, model, and year specifications rather than confirmed system engagement at crash time; the classification task, therefore, addresses SAE-coded vehicle capability identification rather than active automation detection. Records were partitioned at the crash level using GroupShuffleSplit to prevent crash-level data leakage, yielding 3721 training and 928 test records with zero Crash_ID overlap. SMOTE-NC was applied exclusively within the training partition to address the 21:1 class imbalance, interpolating continuous features while assigning categorical values by mode selection to preserve feature integrity. Fivefold stratified cross-validation with SMOTE-NC applied independently within each fold provided robust performance estimates. XGBoost achieved the highest macro-F1 (0.573; 95% CI 0.514–0.633), while TabPFN attained the highest macro-AUC (0.786) and accuracy (82.9%) without requiring task-specific training. MambaAttention achieved a macro-F1 of 0.509 and the highest advanced automation recall among the well-performing models (27.6%; 95% CI 11.1–45.2%), reflecting a trade-off between aggregate accuracy and minority-class sensitivity; this estimate carries substantial uncertainty given only 29 advanced automation test cases. McNemar’s significance tests confirmed that TabPFN and XGBoost form a statistically equivalent performance tier ($$p = 0.082$$ p = 0.082), while MambaAttention’s error profile differs significantly from all other models ($$p < 0.001$$ p < 0.001). TabTransformer exhibited persistent cross-validation instability (macro-F1: $$0.212 \\pm 0.100$$ 0.212 ± 0.100) and near-chance discriminative performance (AUC: 0.550) despite multiple architectural stabilization interventions, constituting a reproducible negative finding for vanilla transformer architectures under extreme tabular class imbalance. Feature contribution analysis using exact TreeSHAP decompositions for XGBoost identified population group, vehicle body style, roadway class, and crash timing as the dominant predictors of reported automation category. Each SAE category exhibits a distinct associative feature profile consistent with the geographic distribution and fleet composition of differently automated vehicles in the dataset. These associations are model-specific and exploratory; demographic features reflecting data collection patterns and geographic fleet distribution should not be interpreted as causal crash mechanisms. The findings demonstrate that tabular machine learning models can classify SAE-coded vehicle capabilities in police-reported crash records with meaningful accuracy, supporting applications in crash database quality assurance, automation-label inference at scale, and the design of automation-stratified safety research.",
+    "authors": [
+     "Shriyank Somvanshi",
+     "Anandi K Dutta",
+     "Subasish Das"
+    ],
+    "url": "https://doi.org/10.1007/s42421-026-00162-8"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7196933538",
+    "doi": "https://doi.org/10.52202/085713-3178",
+    "title": "Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings",
+    "year": 2025,
+    "venue": "neural information processing systems",
+    "cited_by": 10,
+    "abstract": "Deep neural networks often under-perform on tabular data due to their sensitivity to irrelevant features and a spectral bias toward smooth, low-frequency functions. These limitations hinder their ability to capture the sharp, high-frequency signals that often define tabular structure, especially under limited labeled samples. While self-supervised learning (SSL) offers promise in such settings, it remains challenging in tabular domains due to the lack of effective data augmentations. We propose a hybrid autoencoder that combines a neural encoder with an oblivious soft decision tree (OSDT) encoder, each guided by its own stochastic gating network that performs sample-specific feature selection. Together, these structurally different encoders and model-specific gating networks implement model-based augmentation, producing complementary input views tailored to each architecture. The two encoders, trained with a shared decoder and cross-reconstruction loss, learn distinct yet aligned representations that reflect their respective inductive biases. During training, the OSDT encoder (robust to noise and effective at modeling localized, high-frequency structure) guides the neural encoder toward representations more aligned with tabular data. At inference, only the neural encoder is used, preserving flexibility and SSL compatibility. Spectral analysis highlights the distinct inductive biases of each encoder. Our method achieves consistent gains in low-label classification and regression across diverse tabular datasets, outperforming deep and tree-based supervised baselines.",
+    "authors": [
+     "Erel Naor",
+     "Ofir Lindenbaum"
+    ],
+    "url": "https://doi.org/10.52202/085713-3178"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7204123580",
+    "doi": "https://doi.org/10.5281/zenodo.22081807",
+    "title": "Empirical Analysis of Model Selection and Augmentation Limits on Small Tabular Datasets",
+    "year": 2026,
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Machine learning pipelines often fail when applied to small tabular datasets (N <= 150) with high feature-to-sample ratios (P/N >= 0.1). While practitioners frequently default to tree ensembles like Random Forests or oversampling techniques like SMOTE, these methods degrade under severe sample sparsity. In this work, we systematically evaluate model stability across three distinct benchmark datasets using Stratified 5-Fold Cross-Validation. Our experiments show that margin-based classifiers (specifically RBF SVMs) outperform Random Forests by 5.7% in weighted F1-score when P/N = 0.600. Additionally, we show that standard SMOTE oversampling introduces label noise in sparse feature spaces, whereas local Gaussian jittering maintains boundary stability. We synthesize these findings into a practical Data Geometry Scanner that inspects basic dataset properties to recommend suitable model families prior to training.",
+    "authors": [
+     "Anantdeep Singh"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.22081807"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4224022798",
+    "doi": "https://doi.org/10.1016/j.neucom.2022.04.053",
+    "title": "Synthetic data generation for tabular health records: A systematic review",
+    "year": 2022,
+    "venue": "Neurocomputing",
+    "cited_by": 476,
+    "abstract": "",
+    "authors": [
+     "Mikel Hernandez",
+     "Gorka Epelde",
+     "Ane Alberdi",
+     "Rodrigo Cilla",
+     "Debbie Rankin"
+    ],
+    "url": "https://doi.org/10.1016/j.neucom.2022.04.053"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4415797679",
+    "doi": "https://doi.org/10.52202/079017-1435",
+    "title": "Large Scale Transfer Learning for Tabular Data via Language Modeling",
+    "year": 2024,
+    "venue": "neural information processing systems",
+    "cited_by": 132,
+    "abstract": "Tabular data -- structured, heterogeneous, spreadsheet-style data with rows and columns -- is widely used in practice across many domains. However, while recent foundation models have reduced the need for developing task-specific datasets and predictors in domains such as language modeling and computer vision, this transfer learning paradigm has not had similar impact in the tabular domain. In this work, we seek to narrow this gap and present TabuLa-8B, a language model for tabular prediction. We define a process for extracting a large, high-quality training dataset from the TabLib corpus, proposing methods for tabular data filtering and quality control. Using the resulting dataset, which comprises over 2.1B rows from over 4M unique tables, we fine-tune a Llama 3-8B large language model (LLM) for tabular data prediction (classification and binned regression) using a novel packing and attention scheme for tabular prediction. Through evaluation across a test suite of 329 datasets, we find that TabuLa-8B has zero-shot accuracy on unseen tables that is over 15 percentage points (pp) higher than random guessing, a feat that is not possible with existing state-of-the-art tabular prediction models (e.g. XGBoost, TabPFN). In the few-shot setting (1-32 shots), without any fine-tuning on the target datasets, TabuLa-8B is 5-15 pp more accurate than XGBoost and TabPFN models that are explicitly trained on equal, or even up to 16x more data. We release our model, code, and data along with the publication of this paper.",
+    "authors": [
+     "Josh Gardner",
+     "Juan Carlos Perdomo",
+     "Ludwig Schmidt"
+    ],
+    "url": "https://doi.org/10.52202/079017-1435"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3179164182",
+    "doi": "https://doi.org/10.3389/fdata.2021.693674",
+    "title": "A Benchmark for Data Imputation Methods",
+    "year": 2021,
+    "venue": "Frontiers in Big Data",
+    "cited_by": 346,
+    "abstract": "With the increasing importance and complexity of data pipelines, data quality became one of the key challenges in modern software applications. The importance of data quality has been recognized beyond the field of data engineering and database management systems (DBMSs). Also, for machine learning (ML) applications, high data quality standards are crucial to ensure robust predictive performance and responsible usage of automated decision making. One of the most frequent data quality problems is missing values. Incomplete datasets can break data pipelines and can have a devastating impact on downstream ML applications when not detected. While statisticians and, more recently, ML researchers have introduced a variety of approaches to impute missing values, comprehensive benchmarks comparing classical and modern imputation approaches under fair and realistic conditions are underrepresented. Here, we aim to fill this gap. We conduct a comprehensive suite of experiments on a large number of datasets with heterogeneous data and realistic missingness conditions, comparing both novel deep learning approaches and classical ML imputation methods when either only test or train and test data are affected by missing data. Each imputation method is evaluated regarding the imputation quality and the impact imputation has on a downstream ML task. Our results provide valuable insights into the performance of a variety of imputation methods under realistic conditions. We hope that our results help researchers and engineers to guide their data preprocessing method selection for automated data quality improvement.",
+    "authors": [
+     "Sebastian Jäger",
+     "Arndt Allhorn",
+     "Felix Bießmann"
+    ],
+    "url": "https://doi.org/10.3389/fdata.2021.693674"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7221133317",
+    "doi": "https://doi.org/10.5281/zenodo.23265423",
+    "title": "Benchmarking synthetic data quality: A comparative implementation of classic and modern generative models for tabular data",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "cited_by": 0,
+    "abstract": "As data privacy regulations increasingly restrict access to sensitive enterprise databases, synthetic data generation has emerged as a critical privacy-enhancing technology. While the transition from classical statistical modeling to deep learning architectures – specifically Tabular Diffusion and Large Language Models (LLMs) – promises superior predictive utility, it introduces opaque, undocumented risks regarding verbatim training data memorization, mode collapse, and attribute inference vulnerabilities. This thesis presents a comprehensive empirical benchmark of five distinct generative paradigms: SDV (Gaussian Copula), TabDiff(Continuous Diffusion), GReaT and TabuLa (Task-Specific LLMs), and Apertus (General-Purpose Sovereign LLM). The architectures were evaluated across datasets of varying dimensionalities and scales. Predictive utility was measured using a downstream Train-Synthetic-Test-Real (TSTR) evaluation, while empirical privacy risks were quantified using the Anonymeter framework and SDMetrics to measure Membership Inference Attacks, Attribute Inference Attacks, and exact row memorization. The results empirically validate the existence of a ”Generative Trilemma,” proving that the simultaneous maximization of statistical fidelity, machine learning utility, and training data privacy is mathematically highly improbable. Continuous diffusion models (TabDiff) achieved near-perfect utility retention (>99%) but suffered from severe Attribute Inference risks due to flawless continuous density estimation. Conversely, task-specific LLMs (TabuLa) maintained high utility but exhibited overfitting on small datasets, memorizing over 33% of records in constrained environments. Ultimately, this research demonstrates that modern tabular synthesis cannot be deployed as a universal silver bullet. Industry practitioners must treat synthetic generation as a deliberate exercise in risk management, selecting architectures based on the dataset’s structural complexity, scale, and the specific regulatory privacy mandate.",
+    "authors": [
+     "Lars Soler"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.23265423"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4414848304",
+    "doi": "https://doi.org/10.48550/arxiv.2502.17119",
+    "title": "Diffusion and Flow Matching Models for Tabular Data: A Survey",
+    "year": 2025,
+    "venue": "arXiv",
+    "cited_by": 29,
+    "abstract": "Deep generative models have made rapid progress in image, text, audio, and video generation, and are increasingly being applied to structured records. For tabular data, however, generative modeling remains difficult: a dataset may contain numerical and categorical attributes, missing values, sensitive fields, imbalanced categories, complex feature dependencies, and domain constraints. Earlier tabular data modeling methods based on GANs or VAEs have achieved useful results, but they can suffer from unstable training, mode collapse, weak modeling of multimodal distributions, and fragile handling of mixed-type features. Diffusion models have therefore attracted growing interest because their noising-and-denoising formulation provides a flexible and stable way to model complex data distributions, and has been adapted to tabular synthesis, missing-value imputation, trustworthy data generation, and anomaly detection. Flow matching offers a closely related route by learning transport vector fields along probability paths, often with more direct control over path design and sampling efficiency. Despite this progress, the literature on diffusion and flow matching models for tabular data remains difficult to compare because methods target different tasks and rely on different representations, objectives, evaluation protocols, and domain assumptions. To the best of our knowledge, this is the first survey dedicated specifically to diffusion and flow matching models for tabular data. We review work from June 2015 to May 2026, organize it around data-engineering challenges, tasks, design choices, and evaluation dimensions, and discuss open problems in scalability, feature dependency modeling, privacy, fairness, benchmarking, and constraint-aware generation. We maintain updates in a GitHub repository.",
+    "authors": [
+     "Zhong Li",
+     "Qi Huang",
+     "Lincen Yang",
+     "Jiayang Shi",
+     "Yang Zhao",
+     "Bas van Stein",
+     "Thomas H.W. Bäck",
+     "Matthijs van Leeuwen"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2502.17119"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7214963093",
+    "doi": "https://doi.org/10.48550/arxiv.2609.37959",
+    "title": "TabFM: A Zero-Shot Foundation Model for Tabular Data",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 35,
+    "abstract": "Tabular machine learning typically relies on per-dataset workflows, fitting tree ensembles or running AutoML searches from scratch for every task. We present TabFM, a 400M-parameter tabular foundation model that formulates supervised tabular prediction as in-context learning. TabFM produces calibrated zero-shot predictions in a single forward pass without task-specific tuning. Trained entirely on synthetic tables generated from structural causal models, TabFM learns general tabular representations that transfer zero-shot to real-world tasks. Across all 51 benchmark datasets in TabArena (38 classification and 13 regression), zero-shot TabFM ranks first among default tabular foundation models and outperforms tuned AutoML pipelines. Two extensions over the same frozen weights improve performance further on both tracks: multi-view feature expansion with ensembling and post-hoc calibration (TabFM+), and LLM-guided, dataset-specific data processing and feature engineering (TabFM-Auto).",
+    "authors": [
+     "Weihao Kong",
+     "Erez Louidor Ilan",
+     "Shuxin Nie",
+     "Taman Narayan",
+     "Rajat Sen",
+     "Yichen Zhou",
+     "Deqing Fu",
+     "Samet Oymak"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2609.37959"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4389519939",
+    "doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.354",
+    "title": "MuG: A Multimodal Classification Benchmark on Game Data with Tabular, Textual, and Visual Fields",
+    "year": 2023,
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+    "cited_by": 15,
+    "abstract": "Previous research has demonstrated the advantages of integrating data from multiple sources over traditional unimodal data, leading to the emergence of numerous novel multimodal applications. We propose a multimodal classification benchmark MuG with eight datasets that allows researchers to evaluate and improve their models. These datasets are collected from four various genres of games that cover tabular, textual, and visual modalities. We conduct multi-aspect data analysis to provide insights into the benchmark, including label balance ratios, percentages of missing features, distributions of data within each modality, and the correlations between labels and input modalities. We further present experimental results obtained by several state-of-the-art unimodal classifiers and multimodal classifiers, which demonstrate the challenging and multimodal-dependent properties of the benchmark. MuG is released at https://github.com/lujiaying/MUG-Bench with the data, tutorials, and implemented baselines.",
+    "authors": [
+     "Jiaying Lu",
+     "Yongchen Qian",
+     "Shifan Zhao",
+     "Yuanzhe Xi",
+     "Carl Yang"
+    ],
+    "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.354"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7203642142",
+    "doi": "https://doi.org/10.48550/arxiv.2608.14496",
+    "title": "Generating Benchmark Health Data Using a Tabular Diffusion Transformer",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Cross-Tabular Data Generation (CTDG) seeks to learn a generative model from multiple heterogeneous tables and produce new synthetic tabular datasets. However, existing synthetic tabular data generation methods are largely restricted to single-input-table scenarios and struggle to effectively handle multiple heterogeneous tables with diverse feature sets. To address this limitation, we propose a two-stage framework for cross-tabular data generation. In the first stage, each heterogeneous raw table is transformed into a standardized statistical table with the same set of columns across all tables. Each statistical table captures the marginal distributions of the original columns and the pairwise correlations among them. In the second stage, a diffusion transformer model is trained to capture structural patterns across these homogeneous statistical tables and to generate synthetic statistical tables. Synthetic raw tables are subsequently reconstructed from the generated statistical tables via multivariate Gaussian sampling followed by an inverse probability integral transform. This two-stage CTDG framework enables the learning of a unified generative model from multiple heterogeneous tables and supports the generation of an unlimited number of realistic synthetic heterogeneous tables. Experimental results demonstrate high fidelity in the learned statistical representations and a favorable fidelity-diversity trade-off in the generated synthetic data, validating the effectiveness of the proposed approach.",
+    "authors": [
+     "Hao Yan",
+     "Lisa Pilgram",
+     "Dan Liu",
+     "Linglong Kong",
+     "Fida Kamal Dankar",
+     "Khaled El Emam"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2608.14496"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7169772333",
+    "doi": "https://doi.org/10.1145/3799682.3841108",
+    "title": "Seq2Synth: Benchmarking Temporal Fidelity in Synthetic Sequential Tabular Data",
+    "year": 2026,
+    "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+    "cited_by": 5,
+    "abstract": "Synthetic sequential tabular data are increasingly used for privacy-preserving data sharing and research, yet conventional tabular metrics often overlook temporal structure. Existing single-table and relational evaluation protocols largely collapse records into static distributions, leaving key temporal properties insufficiently evaluated. We introduce Seq2Synth, a unified benchmark for assessing these properties. Its taxonomy characterizes temporal and schema properties to determine applicable evaluations, covering timestamp, cross-sectional, longitudinal, and structural fidelity, alongside trajectory-aware utility and privacy. Across seven core datasets from a 13-dataset benchmark and eight generators, models with near-perfect static fidelity still violate basic temporal constraints, producing duplicate timestamps, irregular intervals, and incomplete observation grids. Moreover, static and temporal-aware rankings diverge substantially, showing that temporal fidelity must be evaluated directly rather than inferred from static or relational scores. Project page and online appendices are available at: https://seq2synth.github.io/.",
+    "authors": [
+     "Kiwan Kwon",
+     "Kangmin Kim",
+     "Hojin Lee",
+     "Yeseong Jung",
+     "Hyeongwoo Kong",
+     "Vamsi K. Potluru",
+     "Saerom Park",
+     "Yongjae Lee"
+    ],
+    "url": "https://doi.org/10.1145/3799682.3841108"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7213516543",
+    "doi": "https://doi.org/10.48550/arxiv.2609.18130",
+    "title": "Benchmarking Tabular Foundation Models as Surrogates in Expensive Evolutionary Optimization",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 1,
+    "abstract": "Surrogate-assisted evolutionary algorithms (SAEAs) are effective approaches for solving expensive optimization problems (EOPs), where surrogate models are used to reduce the number of expensive evaluations and can substantially influence optimization performance. In recent years, tabular foundation models have attracted increasing attention, and the Tabular Prior-data Fitted Network (TabPFN) has been explored as a surrogate model for EOPs, showing promising predictive and optimization performance. Motivated by its potential application in SAEAs, this work presents an empirical investigation of TabPFNv2 as a surrogate model in evolutionary optimization. Specifically, we evaluate its performance in both offline and online SAEA settings across various problem scenarios, including single-objective, multi-objective, constrained, combinatorial, mixed-variable, and engineering optimization problems. We also compare TabPFNv2 with conventional surrogate models to examine its predictive and optimization performance under different settings. The experimental results indicate that the effectiveness of TabPFNv2 is problem dependent, and it does not consistently outperform conventional surrogate models across all considered scenarios. Based on these observations, we discuss its applicability and limitations in different optimization settings and highlight several practical considerations for incorporating it into SAEAs.",
+    "authors": [
+     "Lu Han",
+     "Jin Wang",
+     "Yuchen Li",
+     "Haoran Gu",
+     "Shulei Liu",
+     "Ziyang Shi",
+     "Wenao Lu",
+     "Handing Wang"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2609.18130"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4304700981",
+    "doi": "https://doi.org/10.48550/arxiv.2210.04018",
+    "title": "STaSy: Score-based Tabular data Synthesis",
+    "year": 2023,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 110,
+    "abstract": "Tabular data synthesis is a long-standing research topic in machine learning. Many different methods have been proposed over the past decades, ranging from statistical methods to deep generative methods. However, it has not always been successful due to the complicated nature of real-world tabular data. In this paper, we present a new model named Score-based Tabular data Synthesis (STaSy) and its training strategy based on the paradigm of score-based generative modeling. Despite the fact that score-based generative models have resolved many issues in generative models, there still exists room for improvement in tabular data synthesis. Our proposed training strategy includes a self-paced learning technique and a fine-tuning strategy, which further increases the sampling quality and diversity by stabilizing the denoising score matching training. Furthermore, we also conduct rigorous experimental studies in terms of the generative task trilemma: sampling quality, diversity, and time. In our experiments with 15 benchmark tabular datasets and 7 baselines, our method outperforms existing methods in terms of task-dependant evaluations and diversity. Code is available at https://github.com/JayoungKim408/STaSy.",
+    "authors": [
+     "Kim, Jayoung",
+     "Chaejeong Lee",
+     "Noseong Park"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2210.04018"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7160981103",
+    "doi": "https://doi.org/10.48550/arxiv.2605.12292",
+    "title": "STRABLE: Benchmarking Tabular Machine Learning with Strings",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 14,
+    "abstract": "Benchmarking tabular learning has revealed the benefit of dedicated architectures, pushing the state of the art. But real-world tables often contain string entries, beyond numbers, and these settings have been understudied due to a lack of a solid benchmarking suite. They lead to new research questions: Are dedicated learners needed, with end-to-end modeling of strings and numbers? Or does it suffice to encode strings as numbers, as with a categorical encoding? And if so, do the resulting tables resemble numerical tabular data, calling for the same learners? To enable these studies, we contribute STRABLE, a benchmarking corpus of 108 tables, all real-world learning problems with strings and numbers across diverse application fields. We run the first large-scale empirical study of tabular learning with strings, evaluating 445 pipelines. These pipelines span end-to-end architectures and modular pipelines, where strings are first encoded, then post-processed, and finally passed to a tabular learner. We find that, because most tables in the wild are categorical-dominant, advanced tabular learners paired with simple string embeddings achieve good predictions at low computational cost. On free-text-dominant tables, large LLM encoders become competitive. Their performance also appears sensitive to post-processing, with differences across LLM families. Finally, we show that STRABLE is a good set of tables to study \"string tabular\" learning as it leads to generalizable pipeline rankings that are close to the oracle rankings. We thus establish STRABLE as a foundation for research on tabular learning with strings, an important yet understudied area.",
+    "authors": [
+     "Gioia Blayer",
+     "Myung Jun Kim",
+     "Aimee Coelho",
+     "Lennart Purucker",
+     "Alan Arazi",
+     "Eilam Shapira",
+     "Roi Reichart",
+     "Frank Hutter"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2605.12292"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4399657644",
+    "doi": "https://doi.org/10.1145/3770855.3817519",
+    "title": "Causality for Tabular Data Synthesis: A High-Order Structure Causal Benchmark Framework",
+    "year": 2026,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "cited_by": 11,
+    "abstract": "Existing evaluations of tabular synthesis models rely primarily on low-order statistics and downstream task performance, leaving multivariate causal relationships that go beyond pairwise correlations largely unmeasured. We argue that a systematic evaluation on high-order structural information is a crucial first step in addressing this issue in tabular data synthesis. In this paper, we present high-order structural causal information as a natural form of prior knowledge and introduce a benchmark framework to evaluate tabular synthesis models. This framework allows us to generate benchmark datasets through a flexible range of data generation processes, allowing for the training of tabular synthesis models using these datasets for further evaluation. We propose multiple benchmark tasks, high-order metrics, and causal inference tasks as downstream tasks for evaluating the quality of synthetic data generated by the trained models. Our experiments demonstrate the effectiveness of the benchmark framework in evaluating the model's ability to capture high-order structural causal information. Furthermore, our benchmarking results provide an initial assessment of state-of-the-art tabular synthesis models. These results reveal significant gaps between ideal and actual performance and highlight how baseline methods differ. We position the framework as a controlled diagnostic benchmark for causal fidelity, complementing existing low-order and downstream evaluations. We open source the benchmark framework, including both code and data along with documentation, to support further research in this area.",
+    "authors": [
+     "Zineb Senane",
+     "Axel Karlsson",
+     "Lele Cao",
+     "Oleg Smirnov",
+     "Cheng Zhang",
+     "Sahar Asadi",
+     "Hedvig Kjellström",
+     "Gustav Eje Henter"
+    ],
+    "url": "https://doi.org/10.1145/3770855.3817519"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7214775615",
+   "doi": "https://doi.org/10.48550/arxiv.2609.32976",
+   "title": "Adaptive Ensemble Selection for Noisy Labels on Tabular Data",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Incorrect or corrupted labels in tabular datasets can significantly degrade supervised learning performance, particularly when mislabeling is subtle and not easily detectable from feature space alone. In the context of automated or AI-augmented data science workflows, robust detection of such label noise is critical for building reliable models. We propose a data-centric reasoning module for AI data science systems that automatically diagnoses dataset quality and selects appropriate cleaning strategies. Given a dataset, a meta-model predicts weights over a diverse set of detectors, including confidence-based, neighborhood-based, and distributional methods. Across benchmark datasets with controlled noise, our approach achieves performance comparable to a Confident Learning baseline on average, with dataset-dependent gains and losses, particularly in heterogeneous regimes. We further show that detector effectiveness is systematically linked to dataset properties. These results demonstrate the value of descriptor-driven, data-centric ensembling as a component of AI-assisted data-science pipelines for robust dataset assessment and model reliability.",
+   "authors": [
+    "Faizaan Ali",
+    "Inwon Kang",
+    "Oshani Wasana Seneviratne"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2609.32976"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4406170795",
+   "doi": "https://doi.org/10.1038/s41586-024-08328-6",
+   "title": "Accurate predictions on small data with a tabular foundation model",
+   "year": 2025,
+   "venue": "Nature",
+   "cited_by": 2773,
+   "abstract": "Tabular data, spreadsheets organized in rows and columns, are ubiquitous across scientific fields, from biomedicine to particle physics to economics and climate science1,2. The fundamental prediction task of filling in missing values of a label column based on the rest of the columns is essential for various applications as diverse as biomedical risk models, drug discovery and materials science. Although deep learning has revolutionized learning from raw data and led to numerous high-profile success stories3-5, gradient-boosted decision trees6-9 have dominated tabular data for the past 20 years. Here we present the Tabular Prior-data Fitted Network (TabPFN), a tabular foundation model that outperforms all previous methods on datasets with up to 10,000 samples by a wide margin, using substantially less training time. In 2.8 s, TabPFN outperforms an ensemble of the strongest baselines tuned for 4 h in a classification setting. As a generative transformer-based foundation model, this model also allows fine-tuning, data generation, density estimation and learning reusable embeddings. TabPFN is a learning algorithm that is itself learned across millions of synthetic datasets, demonstrating the power of this approach for algorithm development. By improving modelling abilities across diverse fields, TabPFN has the potential to accelerate scientific discovery and enhance important decision-making in various domains.",
+   "authors": [
+    "Noah Hollmann",
+    "Samuel Müller",
+    "Lennart Purucker",
+    "Arjun Krishnakumar",
+    "Max Körfer",
+    "Shi Bin Hoo",
+    "Robin Tibor Schirrmeister",
+    "Frank Hutter"
+   ],
+   "url": "https://doi.org/10.1038/s41586-024-08328-6"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4417255562",
+   "doi": "https://doi.org/10.52202/085713-3699",
+   "title": "RADAR: Benchmarking Language Models on Imperfect Tabular Data",
+   "year": 2025,
+   "venue": "neural information processing systems",
+   "cited_by": 14,
+   "abstract": "Language models (LMs) are increasingly being deployed to perform autonomous data analyses. However, their data awareness-the ability to recognize, reason over, and appropriately handle data artifacts such as missing values, outliers, and logical inconsistencies-remains underexplored. These artifacts are especially common in real-world tabular data and, if mishandled, can significantly compromise the validity of analytical conclusions. To address this gap, we present RADAR, a benchmark for systematically evaluating data-aware reasoning on tabular data. We develop a framework to simulate data artifacts via programmatic perturbations to enable targeted evaluation of model behavior.RADAR comprises 2980 table query pairs, grounded in real-world data spanning 9 domains and 5 data artifact types. In addition to evaluating artifact handling, RADAR systematically varies table size to study how reasoning performance holds when increasing table size. Our evaluation reveals that, despite decent performance on tables without data artifacts, frontier models degrade significantly when data artifacts are introduced, exposing critical gaps in their capacity for robust, data-aware analysis. Designed to be flexible and extensible, RADAR supports diverse perturbation types and controllable table sizes, offering a valuable resource for advancing tabular reasoning.1 1",
+   "authors": [
+    "Ken Gu",
+    "Z.H. Zhang",
+    "Kate Lin",
+    "Yuwei Zhang",
+    "Akshay Paruchuri",
+    "Hongfang Yu",
+    "Mehran Kazemi",
+    "Kumar Ayush"
+   ],
+   "url": "https://doi.org/10.52202/085713-3699"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4416425425",
+   "doi": "https://doi.org/10.1016/j.eswa.2025.130491",
+   "title": "TabAttackBench: A benchmark for adversarial attacks on tabular data",
+   "year": 2025,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 25,
+   "abstract": "Adversarial attacks pose a significant threat to machine learning models by inducing incorrect predictions through imperceptible perturbations to input data. While these attacks are well studied in unstructured domains such as images, their behaviour on tabular data remains underexplored due to mixed feature types and complex inter-feature dependencies. This study introduces a comprehensive benchmark that evaluates adversarial attacks on tabular datasets with respect to both effectiveness and imperceptibility. We assess five white-box attack algorithms (FGSM, BIM, PGD, DeepFool, and C&W) across four representative models (LR, MLP, TabTransformer and FT-Transformer) using eleven datasets spanning finance, energy, and healthcare domains. The benchmark employs four quantitative imperceptibility metrics (proximity, sparsity, deviation, and sensitivity) to characterise perturbation realism. The analysis quantifies the trade-off between these two aspects and reveals consistent differences between attack types, with ℓ ∞ -based attacks achieving higher success but lower subtlety, and ℓ 2 -based attacks offering more realistic perturbations. The benchmark findings offer actionable insights for designing more imperceptible adversarial attacks, advancing the understanding of adversarial vulnerability in tabular machine learning.",
+   "authors": [
+    "Zhipeng He",
+    "Chun Ouyang",
+    "Lijie Wen",
+    "Cong Liu",
+    "Catarina Moreira"
+   ],
+   "url": "https://doi.org/10.1016/j.eswa.2025.130491"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4416287538",
+   "doi": "https://doi.org/10.48550/arxiv.2507.07829",
+   "title": "Towards Benchmarking Foundation Models for Tabular Data With Text",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 19,
+   "abstract": "Foundation models for tabular data are rapidly evolving, with increasing interest in extending them to support additional modalities such as free-text features. However, existing benchmarks for tabular data rarely include textual columns, and identifying real-world tabular datasets with semantically rich text features is non-trivial. We propose a series of simple yet effective ablation-style strategies for incorporating text into conventional tabular pipelines. Moreover, we benchmark how state-of-the-art tabular foundation models can handle textual data by manually curating a collection of real-world tabular datasets with meaningful textual features. Our study is an important step towards improving benchmarking of foundation models for tabular data with text.",
+   "authors": [
+    "Martin Mráz",
+    "Breenda Das",
+    "Anshul Gupta",
+    "Lennart Purucker",
+    "Frank Hutter"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2507.07829"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4407385137",
+   "doi": "https://doi.org/10.48550/arxiv.2502.05564",
+   "title": "TabICL: A Tabular Foundation Model for In-Context Learning on Large Data",
+   "year": 2025,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 586,
+   "abstract": "The long-standing dominance of gradient-boosted decision trees on tabular data is currently challenged by tabular foundation models using In-Context Learning (ICL): setting the training data as context for the test data and predicting in a single forward pass without parameter updates. While TabPFNv2 foundation model excels on tables with up to 10K samples, its alternating column- and row-wise attentions make handling large training sets computationally prohibitive. So, can ICL be effectively scaled and deliver a benefit for larger tables? We introduce TabICL, a tabular foundation model for classification, pretrained on synthetic datasets with up to 60K samples and capable of handling 500K samples on affordable resources. This is enabled by a novel two-stage architecture: a column-then-row attention mechanism to build fixed-dimensional embeddings of rows, followed by a transformer for efficient ICL. Across 200 classification datasets from the TALENT benchmark, TabICL is on par with TabPFNv2 while being systematically faster (up to 10 times), and significantly outperforms all other approaches. On 53 datasets with over 10K samples, TabICL surpasses both TabPFNv2 and CatBoost, demonstrating the potential of ICL for large data. Pretraining code, inference code, and pre-trained models are available at https://github.com/soda-inria/tabicl.",
+   "authors": [
+    "Jingang Qu",
+    "David Holzmüller",
+    "Gael P. Varoquaux",
+    "Marine Le Morvan"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2502.05564"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7196992538",
+   "doi": "https://doi.org/10.52202/085713-1637",
+   "title": "CLIMB: Class-imbalanced Learning Benchmark on Tabular Data",
+   "year": 2025,
+   "venue": "neural information processing systems",
+   "cited_by": 22,
+   "abstract": "Class-imbalanced learning (CIL) on tabular data is important in many real-world applications where the minority class holds the critical but rare outcomes. In this paper, we present CLIMB, a comprehensive benchmark for class-imbalanced learning on tabular data. CLIMB includes 73 real-world datasets across diverse domains and imbalance levels, along with unified implementations of 29 representative CIL algorithms. Built on a high-quality open-source Python package with unified API designs, detailed documentation, and rigorous code quality controls, CLIMB supports easy implementation and comparison between different CIL algorithms. Through extensive experiments, we provide practical insights on method accuracy and efficiency, highlighting the limitations of naive rebalancing, the effectiveness of ensembles, and the importance of data quality. Our code, documentation, and examples are available at https://github.com/ZhiningLiu1998/imbalanced-ensemble.",
+   "authors": [
+    "Zhining Liu",
+    "Zihao Li",
+    "Ze Yang",
+    "Tianxin Wei",
+    "Jian Kang",
+    "Yada Zhu",
+    "Hendrik F. Hamann",
+    "Jingrui He"
+   ],
+   "url": "https://doi.org/10.52202/085713-1637"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4400081859",
+   "doi": "https://doi.org/10.1186/s12911-024-02581-5",
+   "title": "Addressing label noise for electronic health records: insights from computer vision for tabular data",
+   "year": 2024,
+   "venue": "BMC Medical Informatics and Decision Making",
+   "cited_by": 21,
+   "abstract": "The analysis of extensive electronic health records (EHR) datasets often calls for automated solutions, with machine learning (ML) techniques, including deep learning (DL), taking a lead role. One common task involves categorizing EHR data into predefined groups. However, the vulnerability of EHRs to noise and errors stemming from data collection processes, as well as potential human labeling errors, poses a significant risk. This risk is particularly prominent during the training of DL models, where the possibility of overfitting to noisy labels can have serious repercussions in healthcare. Despite the well-documented existence of label noise in EHR data, few studies have tackled this challenge within the EHR domain. Our work addresses this gap by adapting computer vision (CV) algorithms to mitigate the impact of label noise in DL models trained on EHR data. Notably, it remains uncertain whether CV methods, when applied to the EHR domain, will prove effective, given the substantial divergence between the two domains. We present empirical evidence demonstrating that these methods, whether used individually or in combination, can substantially enhance model performance when applied to EHR data, especially in the presence of noisy/incorrect labels. We validate our methods and underscore their practical utility in real-world EHR data, specifically in the context of COVID-19 diagnosis. Our study highlights the effectiveness of CV methods in the EHR domain, making a valuable contribution to the advancement of healthcare analytics and research.",
+   "authors": [
+    "Jenny Yang",
+    "Hagen Triendl",
+    "Andrew A. S. Soltan",
+    "Mangal Prakash",
+    "David Andrew Clifton"
+   ],
+   "url": "https://doi.org/10.1186/s12911-024-02581-5"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4417172239",
+   "doi": "https://doi.org/10.48550/arxiv.2504.20900",
+   "title": "Evaluating Generative Models for Tabular Data: Novel Metrics and Benchmarking",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 10,
+   "abstract": "Generative models have revolutionized multiple domains, yet their application to tabular data remains underexplored. Evaluating generative models for tabular data presents unique challenges due to structural complexity, large-scale variability, and mixed data types, making it difficult to intuitively capture intricate patterns. Existing evaluation metrics offer only partial insights, lacking a comprehensive measure of generative performance. To address this limitation, we propose three novel evaluation metrics: FAED, FPCAD, and RFIS. Our extensive experimental analysis, conducted on three standard network intrusion detection datasets, compares these metrics with established evaluation methods such as Fidelity, Utility, TSTR, and TRTS. Our results demonstrate that FAED effectively captures generative modeling issues overlooked by existing metrics. While FPCAD exhibits promising performance, further refinements are necessary to enhance its reliability. Our proposed framework provides a robust and practical approach for assessing generative models in tabular data applications.",
+   "authors": [
+    "Dayananda Herurkar",
+    "Ahmad Ali",
+    "Andreas Dengel"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2504.20900"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4400064868",
+   "doi": "https://doi.org/10.48550/arxiv.2406.17322",
+   "title": "ALPBench: A Benchmark for Active Learning Pipelines on Tabular Data",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 8,
+   "abstract": "In settings where only a budgeted amount of labeled data can be afforded, active learning seeks to devise query strategies for selecting the most informative data points to be labeled, aiming to enhance learning algorithms' efficiency and performance. Numerous such query strategies have been proposed and compared in the active learning literature. However, the community still lacks standardized benchmarks for comparing the performance of different query strategies. This particularly holds for the combination of query strategies with different learning algorithms into active learning pipelines and examining the impact of the learning algorithm choice. To close this gap, we propose ALPBench, which facilitates the specification, execution, and performance monitoring of active learning pipelines. It has built-in measures to ensure evaluations are done reproducibly, saving exact dataset splits and hyperparameter settings of used algorithms. In total, ALPBench consists of 86 real-world tabular classification datasets and 5 active learning settings, yielding 430 active learning problems. To demonstrate its usefulness and broad compatibility with various learning algorithms and query strategies, we conduct an exemplary study evaluating 9 query strategies paired with 8 learning algorithms in 2 different settings. We provide ALPBench here: https://github.com/ValentinMargraf/ActiveLearningPipelines.",
+   "authors": [
+    "Valentin Margraf",
+    "Marcel Wever",
+    "Sandra Gilhuber",
+    "Gabriel Marques Tavares",
+    "Thomas Seidl",
+    "Eyke Hüllermeier"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2406.17322"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4388483042",
+   "doi": "https://doi.org/10.1109/fmec59375.2023.10305887",
+   "title": "A Federated Learning Benchmark on Tabular Data: Comparing Tree-Based Models and Neural Networks",
+   "year": 2023,
+   "venue": "International Conference on Fog and Mobile Edge Computing (FMEC)",
+   "cited_by": 16,
+   "abstract": "Federated Learning (FL) has lately gained traction as it addresses how machine learning models train on distributed datasets. FL was designed for parametric models, namely Deep Neural Networks (DNNs). Thus, it has shown promise on image and text tasks. However, FL for tabular data has received little attention. Tree-Based Models (TBMs) have been considered to perform better on tabular data and they are starting to see FL integrations. In this study, we benchmark federated TBMs and DNNs for horizontal FL, with varying data partitions, on 10 well-known tabular datasets. Our novel benchmark results indicates that current federated boosted TBMs perform better than federated DNNs in different data partitions. Furthermore, a federated XGBoost outperforms all other models. Lastly, we find that federated TBMs perform better than federated parametric models, even when increasing the number of clients significantly.",
+   "authors": [
+    "William Lindskog",
+    "Christian Prehofer"
+   ],
+   "url": "https://doi.org/10.1109/fmec59375.2023.10305887"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4287686213",
+   "doi": "https://doi.org/10.48550/arxiv.2008.09777",
+   "title": "Surrogate NAS Benchmarks: Going Beyond the Limited Search Spaces of Tabular NAS Benchmarks",
+   "year": 2022,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 239,
+   "abstract": "The most significant barrier to the advancement of Neural Architecture Search (NAS) is its demand for large computational resources, which hinders scientifically sound empirical evaluations of NAS methods. Tabular NAS benchmarks have alleviated this problem substantially, making it possible to properly evaluate NAS methods in seconds on commodity machines. However, an unintended consequence of tabular NAS benchmarks has been a focus on extremely small architectural search spaces since their construction relies on exhaustive evaluations of the space. This leads to unrealistic results that do not transfer to larger spaces. To overcome this fundamental limitation, we propose a methodology to create cheap NAS surrogate benchmarks for arbitrary search spaces. We exemplify this approach by creating surrogate NAS benchmarks on the existing tabular NAS-Bench-101 and on two widely used NAS search spaces with up to $10^{21}$ architectures ($10^{13}$ times larger than any previous tabular NAS benchmark). We show that surrogate NAS benchmarks can model the true performance of architectures better than tabular benchmarks (at a small fraction of the cost), that they lead to faithful estimates of how well different NAS methods work on the original non-surrogate benchmark, and that they can generate new scientific insight. We open-source all our code and believe that surrogate NAS benchmarks are an indispensable tool to extend scientifically sound work on NAS to large and exciting search spaces.",
+   "authors": [
+    "Arber Zela",
+    "Julien Siems",
+    "Lucas Zimmer",
+    "Jovita Lukasik",
+    "Margret Keuper",
+    "Frank Hutter"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2008.09777"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3202428668",
+   "doi": "https://doi.org/10.1109/tnnls.2022.3229161",
+   "title": "Deep Neural Networks and Tabular Data: A Survey",
+   "year": 2022,
+   "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+   "cited_by": 2192,
+   "abstract": "Heterogeneous tabular data are the most commonly used form of data and are essential for numerous critical and computationally demanding applications. On homogeneous datasets, deep neural networks have repeatedly shown excellent performance and have therefore been widely adopted. However, their adaptation to tabular data for inference or data generation tasks remains highly challenging. To facilitate further progress in the field, this work provides an overview of state-of-the-art deep learning methods for tabular data. We categorize these methods into three groups: data transformations, specialized architectures, and regularization models. For each of these groups, our work offers a comprehensive overview of the main approaches. Moreover, we discuss deep learning approaches for generating tabular data and also provide an overview over strategies for explaining deep models on tabular data. Thus, our first contribution is to address the main research streams and existing methodologies in the mentioned areas while highlighting relevant challenges and open research questions. Our second contribution is to provide an empirical comparison of traditional machine learning methods with 11 deep learning approaches across five popular real-world tabular datasets of different sizes and with different learning objectives. Our results, which we have made publicly available as competitive benchmarks, indicate that algorithms based on gradient-boosted tree ensembles still mostly outperform deep learning models on supervised learning tasks, suggesting that the research progress on competitive deep learning models for tabular data is stagnating. To the best of our knowledge, this is the first in-depth overview of deep learning approaches for tabular data; as such, this work can serve as a valuable starting point to guide researchers and practitioners interested in deep learning with tabular data.",
+   "authors": [
+    "Vadim Borisov",
+    "Tobias Leemann",
+    "Kathrin Seßler",
+    "Johannes Haug",
+    "Martin Pawelczyk",
+    "Gjergji Kasneci"
+   ],
+   "url": "https://doi.org/10.1109/tnnls.2022.3229161"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3013003636",
+   "doi": "https://doi.org/10.1007/978-3-030-49461-2_30",
+   "title": "SemTab 2019: Resources to Benchmark Tabular Data to Knowledge Graph Matching Systems",
+   "year": 2020,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 144,
+   "abstract": "",
+   "authors": [
+    "Ernesto Jiménez-Ruiz",
+    "Oktie Hassanzadeh",
+    "Vasilis Efthymiou",
+    "Jiaoyan Chen",
+    "Kavitha Srinivas"
+   ],
+   "url": "https://doi.org/10.1007/978-3-030-49461-2_30"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4310390625",
+   "doi": "https://doi.org/10.1162/tacl_a_00544",
+   "title": "Transformers for Tabular Data Representation: A Survey of Models and Applications",
+   "year": 2023,
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "cited_by": 203,
+   "abstract": "In the last few years, the natural language processing community has witnessed advances in neural representations of free texts with transformer-based language models (LMs). Given the importance of knowledge available in tabular data, recent research efforts extend LMs by developing neural representations for structured data. In this article, we present a survey that analyzes these efforts. We first abstract the different systems according to a traditional machine learning pipeline in terms of training data, input representation, model training, and supported downstream tasks. For each aspect, we characterize and compare the proposed solutions. Finally, we discuss future work directions.",
+   "authors": [
+    "Gilbert Badaro",
+    "Mohammed Saeed",
+    "Paolo Papotti"
+   ],
+   "url": "https://doi.org/10.1162/tacl_a_00544"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4403577758",
+   "doi": "https://doi.org/10.1145/3627673.3680032",
+   "title": "LLP-Bench: A Large Scale Tabular Benchmark for Learning from Label Proportions",
+   "year": 2024,
+   "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+   "cited_by": 6,
+   "abstract": "With large neural models becoming increasingly accurate and powerful, they have raised privacy and transparency concerns on data usage. Therefore, data platforms, regulations and user expectations are rapidly evolving leading to enforcing privacy via aggregation. We focus on the use case of online advertising where the emergence of aggregate data is imminent and can significantly impact the multi-billion dollar industry. In aggregated datasets, labels are assigned to groups of data points rather than individual data points. This leads to a formulation of a weakly supervised task - Learning from Label Proportions where a model is trained on groups (a.k.a bags) of instances and their corresponding label proportions to predict labels for individual instances. While learning on aggregate data due to privacy concerns is becoming increasingly popular there is no large scale benchmark for measuring performance and guiding improvements on this important task. We propose LLP-Bench - a web scale benchmark with ~ 70 datasets and 45 million datapoints. To the best of our knowledge, LLP-Bench is the first large scale tabular LLP benchmark with an extensive diversity in constituent datasets, realistic in terms of the sponsored search datasets used and aggregation mechanisms followed. Through more than 3000 experiments we compare the performance of 9 SOTA methods in detail. To the best of our knowledge, this is the first study that compares diverse approaches in such depth.",
+   "authors": [
+    "Anand Brahmbhatt",
+    "Mohith Pokala",
+    "Rishi Saket",
+    "Aravindan Raghuveer"
+   ],
+   "url": "https://doi.org/10.1145/3627673.3680032"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4387994974",
+   "doi": "https://doi.org/10.48550/arxiv.2310.16981",
+   "title": "Reimagining Synthetic Tabular Data Generation through Data-Centric AI: A Comprehensive Benchmark",
+   "year": 2023,
+   "venue": "arXiv",
+   "cited_by": 17,
+   "abstract": "Synthetic data serves as an alternative in training machine learning models, particularly when real-world data is limited or inaccessible. However, ensuring that synthetic data mirrors the complex nuances of real-world data is a challenging task. This paper addresses this issue by exploring the potential of integrating data-centric AI techniques which profile the data to guide the synthetic data generation process. Moreover, we shed light on the often ignored consequences of neglecting these data profiles during synthetic data generation -- despite seemingly high statistical fidelity. Subsequently, we propose a novel framework to evaluate the integration of data profiles to guide the creation of more representative synthetic data. In an empirical study, we evaluate the performance of five state-of-the-art models for tabular data generation on eleven distinct tabular datasets. The findings offer critical insights into the successes and limitations of current synthetic data generation techniques. Finally, we provide practical recommendations for integrating data-centric insights into the synthetic data generation process, with a specific focus on classification performance, model selection, and feature selection. This study aims to reevaluate conventional approaches to synthetic data generation and promote the application of data-centric AI techniques in improving the quality and effectiveness of synthetic data.",
+   "authors": [
+    "Lasse Hansen",
+    "Nabeel Seedat",
+    "Mihaela van der Schaar",
+    "Andrija Petrović"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2310.16981"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7155550139",
+   "doi": "https://doi.org/10.14778/3849423.3849436",
+   "title": "Towards Universal Tabular Embeddings: A Benchmark Across Data Tasks",
+   "year": 2026,
+   "venue": "Proceedings of the VLDB Endowment",
+   "cited_by": 10,
+   "abstract": "Tabular foundation models aim to learn universal representations of tabular data that transfer across tasks and domains, enabling applications such as table retrieval, semantic search and table-based prediction. Despite the growing number of such models, it remains unclear which approach works best in practice, as existing methods are often evaluated under task-specific settings that make direct comparison difficult. To address this, we introduce TEmBed, the Tabular Embedding Test Bed, a unified benchmark for systematically evaluating tabular embeddings across four representation levels: cell, row, column, and table. Evaluating a diverse set of tabular representation learning models, we show that which model to use depends on the task and representation level. Our results offer practical guidance for selecting tabular embeddings in real-world applications and lay the groundwork for developing more general-purpose tabular representation models.",
+   "authors": [
+    "Liane Vogel",
+    "Kavitha Srinivas",
+    "Niharika S D'Souza",
+    "Sola Shirai",
+    "Oktie Hassanzadeh",
+    "Horst Samulowitz"
+   ],
+   "url": "https://doi.org/10.14778/3849423.3849436"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4402334274",
+   "doi": "https://doi.org/10.1016/j.asoc.2024.112223",
+   "title": "Challenges and opportunities of generative models on tabular data",
+   "year": 2024,
+   "venue": "Applied Soft Computing",
+   "cited_by": 108,
+   "abstract": "Tabular data, organized like tables with rows and columns, is widely used. Existing models for tabular data synthesis often face limitations related to data size or complexity. In contrast, deep generative models , a part of deep learning , demonstrate proficiency in handling large and complex data sets. While these models have shown remarkable success in generating image and audio data, their application in tabular data synthesis is relatively new, lacking a comprehensive comparison with existing methods. To fill this gap, this study aims to systematically evaluate and compare the performance of deep generative models with these existing methods for tabular data synthesis, while also investigating the efficacy of post-processing techniques. We aim to identify strengths and limitations and provide insights for future research and practical applications. Our study showed that the Synthetic Minority Oversampling Technique (SMOTE) and its variants outperform deep generative models, especially for small datasets. However, we observed that an ensemble of deep generative models and post-generation processing performs better on large datasets than SMOTE alone. The results of our study indicate that deep generative models hold promise as a valuable tool for generating tabular data. Nonetheless, further research is warranted to enhance the performance of deep generative models and gain a comprehensive understanding of their limitations.",
+   "authors": [
+    "Alex X. Wang",
+    "Stefanka S. Chukova",
+    "Colin R Simpson",
+    "Binh Phu Nguyen"
+   ],
+   "url": "https://doi.org/10.1016/j.asoc.2024.112223"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4404578565",
+   "doi": "https://doi.org/10.1007/s41060-024-00681-z",
+   "title": "Attention versus contrastive learning of tabular data: a data-centric benchmarking",
+   "year": 2024,
+   "venue": "International Journal of Data Science and Analytics",
+   "cited_by": 33,
+   "abstract": "",
+   "authors": [
+    "Shourav B. Rabbani",
+    "Iván Medri",
+    "Manar D. Samad"
+   ],
+   "url": "https://doi.org/10.1007/s41060-024-00681-z"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4417070096",
+   "doi": "https://doi.org/10.1145/3769764",
+   "title": "Benchmarking Differentially Private Tabular Data Synthesis: [Experiments & Analysis]",
+   "year": 2025,
+   "venue": "Proceedings of the ACM on Management of Data",
+   "cited_by": 35,
+   "abstract": "Differentially private (DP) tabular data synthesis generates artificial data that preserves the statistical properties of private data while safeguarding individual privacy. The emergence of diverse algorithms in recent years has introduced challenges in practical applications, such as inconsistent data processing methods, the lack of in-depth algorithm analysis, and incomplete comparisons due to overlapping development timelines. These factors create significant obstacles to selecting appropriate algorithms. In this paper, we address these challenges by proposing a benchmark for evaluating tabular data synthesis methods. We present a unified evaluation framework that integrates data preprocessing, feature selection, and synthesis modules, facilitating fair and comprehensive comparisons. Our evaluation reveals that a significant utility-efficiency trade-off exists among current state-of-the-art methods. Some statistical methods are superior in synthesis utility, but their efficiency is not as good as most deep learning-based methods. Furthermore, we conduct an in-depth analysis of each module with experimental validation, offering theoretical insights into the strengths and limitations of different strategies. Our code is open-sourced via the link.. https://github.com/KaiChen9909/tab_bench",
+   "authors": [
+    "Kai Chen",
+    "Xiaochen Li",
+    "Chen Gong",
+    "Ryan McKenna",
+    "Tianhao Wang"
+   ],
+   "url": "https://doi.org/10.1145/3769764"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7242030234",
+   "doi": "https://doi.org/10.48550/arxiv.2612.00511",
+   "title": "StruggleTab: A Challenging Benchmark for Tabular Synthesis Models",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "While recent tabular synthesis models have achieved remarkable performance, the standard framework for evaluating these models has remained too simple. In fact, the use of overly sanitized evaluation datasets has created a misleading appearance that synthetic tabular data is nearly at parity with real-world data. This misguided impression quickly falls apart when models are evaluated on more challenging datasets. We introduce the StruggleTab benchmark, comprising seven datasets containing three challenging characteristics common in real-world data: (1) text, (2) feature imbalance and (3) strict invariants. Our audit of 5 leading tabular synthesis models (TabDLM, Tabby, TabDiff, ICL, CTGANP) on StruggleTab evaluation metrics reveals many failure modes including high dimensionality, sequence lengths and more. Concerning results include easy distinguishability from non-synthetics (average 87% score on C2ST) and all 5 models receiving a negative $R^2$ score in the standard downstream utility metric (Machine Learning Efficacy) on the financial Limit Order Book task. StruggleTab raises the empirical standards for tabular synthesis, highlighting the need for architectures compatible with real-world heterogeneity.",
+   "authors": [
+    "Sonia Cromp",
+    "Satya Sai Srinath Namburi GNVV",
+    "Garv Pundir",
+    "Frédéric Sala"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2612.00511"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4388994349",
+   "doi": "https://doi.org/10.1145/3604237.3626876",
+   "title": "FinDiff: Diffusion Models for Financial Tabular Data Generation",
+   "year": 2023,
+   "venue": "ACM International Conference on AI in Finance (ICAIF)",
+   "cited_by": 122,
+   "abstract": "The sharing of microdata, such as fund holdings and derivative instruments, by regulatory institutions presents a unique challenge due to strict data confidentiality and privacy regulations. These challenges often hinder the ability of both academics and practitioners to conduct collaborative research effectively. The emergence of generative models, particularly diffusion models, capable of synthesizing data mimicking the underlying distributions of real-world data presents a compelling solution. This work introduces Financial Tabular Diffusion (FinDiff), a diffusion model designed to generate real-world mixed-type financial tabular data for a variety of downstream tasks, for example, economic scenario modeling, stress tests, and fraud detection. The model uses embedding encodings to model mixed modality financial data, comprising both categorical and numeric attributes. The performance of FinDiff in generating synthetic tabular financial data is evaluated against state-of-the-art baseline models using three real-world financial datasets (including two publicly available datasets and one proprietary dataset). Empirical results demonstrate that FinDiff excels in generating synthetic tabular financial data with high fidelity, privacy, and utility.",
+   "authors": [
+    "Timur Sattarov",
+    "Marco Schreyer",
+    "Damian Borth"
+   ],
+   "url": "https://doi.org/10.1145/3604237.3626876"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4400375396",
+   "doi": "https://doi.org/10.1145/3742435",
+   "title": "Diffusion Models for Tabular Data Imputation and Synthetic Data Generation",
+   "year": 2025,
+   "venue": "ACM Transactions on Knowledge Discovery from Data",
+   "cited_by": 77,
+   "abstract": "Data imputation and data generation have important applications across many domains where incomplete or missing data can hinder accurate analysis and decision-making. Diffusion models have emerged as powerful generative models capable of capturing complex data distributions across various data modalities such as image, audio, and time series. Recently, they have been also adapted to generate tabular data. In this article, we propose a diffusion model for tabular data that introduces three key enhancements: (1) a conditioning attention mechanism, (2) an encoder–decoder transformer as the denoising network, and (3) dynamic masking. The conditioning attention mechanism is designed to improve the model’s ability to capture the relationship between the condition and synthetic data. The transformer layers help model interactions within the condition (encoder) or synthetic data (decoder), while dynamic masking enables our model to efficiently handle both missing data imputation and synthetic data generation tasks within a unified framework. We conduct a comprehensive evaluation by comparing the performance of diffusion models with transformer conditioning against state-of-the-art techniques such as Variational Autoencoders, Generative Adversarial Networks, and Diffusion Models, on benchmark datasets. Our evaluation focuses on the assessment of the generated samples with respect to three important criteria, namely: (1) machine learning efficiency, (2) statistical similarity, and (3) privacy risk mitigation. For the task of data imputation, we consider the efficiency of the generated samples across different levels of missing features. The results demonstrate average superior machine learning efficiency and statistical accuracy compared to the baselines, while maintaining privacy risks at a comparable level, particularly showing increased performance in datasets with a large number of features. By conditioning the data generation on a desired target variable, the model can mitigate systemic biases, generate augmented datasets to address data imbalance issues, and improve data quality for subsequent analysis. This has significant implications for domains such as healthcare and finance, where accurate, unbiased, and privacy-preserving data are critical for informed decision-making and fair model outcomes.",
+   "authors": [
+    "Mario Villaizán-Vallelado",
+    "Matteo Salvatori",
+    "Carlos Segura",
+    "Ioannis Arapakis"
+   ],
+   "url": "https://doi.org/10.1145/3742435"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7128640161",
+   "doi": "https://doi.org/10.1109/access.2026.3663975",
+   "title": "Tabular Data Adapters: Pseudo-Labeling Unlabeled Private Tabular Data for Outlier Detection",
+   "year": 2026,
+   "venue": "IEEE Access",
+   "cited_by": 3,
+   "abstract": "The remarkable success of Deep Learning approaches is often demonstrated on large public datasets. However, when applying such approaches to internal, private datasets, one frequently faces challenges arising from structural differences in the datasets, domain shift, and the lack of labels. This leads practitioners to face a cold-start problem: they cannot determine which model or configuration is reliable without labels. Alternatives such as manual annotation, heuristic thresholding, or blindly applying models are either costly or unreliable. In this work, we introduce Tabular Data Adapters (TDA), a method for generating pseudo-labels for unlabeled tabular data in outlier detection (OD) tasks. By identifying statistically similar public datasets and transforming private data (based on a shared autoencoder) into a format compatible with state-of-the-art public models, our approach enables the generation of weak labels. These labels provide a starting point for training, tuning, and calibrating OD models in label-scarce scenarios. It can thereby help to mitigate the cold start problem of labeling by basing on existing outlier detection models for public datasets. In experiments on 50 tabular datasets across different domains, we demonstrate that our method is able to provide more accurate annotations than baseline approaches while reducing computational time. Our approach offers a scalable, efficient, and cost-effective solution to bridge the gap between public research models and real-world industrial applications.",
+   "authors": [
+    "Dayananda Herurkar",
+    "Jörn Hees",
+    "Vesselin Tzvetkov",
+    "Andreas R. Dengel"
+   ],
+   "url": "https://doi.org/10.1109/access.2026.3663975"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4408444355",
+   "doi": "https://doi.org/10.1016/j.is.2025.102549",
+   "title": "The effects of data quality on machine learning performance on tabular data",
+   "year": 2025,
+   "venue": "Information Systems",
+   "cited_by": 767,
+   "abstract": "Modern artificial intelligence (AI) applications require large quantities of training and test data. This need creates critical challenges not only concerning the availability of such data, but also regarding its quality. For example, incomplete, erroneous, or inappropriate training data can lead to unreliable models that produce ultimately poor decisions. Trustworthy AI applications require high-quality training and test data along many quality dimensions, such as accuracy, completeness, and consistency. We explore empirically the relationship between six data quality dimensions and the performance of 19 popular machine learning algorithms covering the tasks of classification, regression, and clustering, with the goal of explaining their performance in terms of data quality. Our experiments distinguish three scenarios based on the AI pipeline steps that were fed with polluted data: polluted training data, test data, or both. We conclude the paper with an extensive discussion of our observations.",
+   "authors": [
+    "Sedir Mohammed",
+    "Lukas Budach",
+    "Moritz Feuerpfeil",
+    "Nina Ihde",
+    "Andrea Nathansen",
+    "Nele Sina Noack",
+    "Hendrik Patzlaff",
+    "Felix Naumann"
+   ],
+   "url": "https://doi.org/10.1016/j.is.2025.102549"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7128723349",
+   "doi": "https://doi.org/10.48550/arxiv.2602.11139",
+   "title": "TabICLv2: A better, faster, scalable, and open tabular foundation model",
+   "year": 2026,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 330,
+   "abstract": "Tabular foundation models, such as TabPFNv2 and TabICL, have recently dethroned gradient-boosted trees at the top of predictive benchmarks, demonstrating the value of in-context learning for tabular data. We introduce TabICLv2, a new state-of-the-art foundation model for regression and classification built on three pillars: (1) a novel synthetic data generation engine designed for high pretraining diversity; (2) various architectural innovations, including a new scalable softmax in attention improving generalization to larger datasets without prohibitive long-sequence pretraining; and (3) optimized pretraining protocols, notably replacing AdamW with the Muon optimizer. On the TabArena and TALENT benchmarks, TabICLv2 without any tuning surpasses the performance of the current state of the art, RealTabPFN-2.5 (hyperparameter-tuned, ensembled, and fine-tuned on real data). With only moderate pretraining compute, TabICLv2 generalizes effectively to million-scale datasets under 50 GB GPU memory while being markedly faster than RealTabPFN-2.5. We provide extensive ablation studies to quantify these contributions and foster open research by releasing code for inference, pretraining, and synthetic data generation at https://github.com/soda-inria/tabicl.",
+   "authors": [
+    "Jingang Qu",
+    "David Holzmüller",
+    "Gael P. Varoquaux",
+    "Marine Le Morvan"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2602.11139"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7235259228",
+   "doi": "https://doi.org/10.48550/arxiv.2611.18598",
+   "title": "Not All Data Leakage Is Equal: A Controlled Benchmark of Evaluation Inflation in Tabular Classification",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Data leakage is widely recognized as a threat to trustworthy machine-learning evaluation, yet the phrase covers mechanisms with very different statistical consequences. We present a controlled empirical benchmark that measures the inflation in held-out ROC-AUC caused by five common leakage mechanisms: global standardization, global median imputation, duplicate contamination, supervised feature selection before splitting, and target encoding before splitting. The benchmark spans six public datasets and two synthetic stress tests, three model families, and five repeated stratified train/test splits, yielding 600 paired clean-versus-leaked comparisons. To avoid pseudo-replication, inference is performed on dataset-level effects with cluster bootstrap confidence intervals and Holm-corrected one-sided Wilcoxon tests. Label-dependent or direct data-reuse mechanisms produced systematic optimism: global target encoding increased ROC-AUC by 2.42 percentage points on average (95% cluster-bootstrap CI 0.62--4.89), global supervised feature selection by 1.93 points (0.63--3.39), and duplicate contamination by 1.52 points (0.40--2.80). All three remained significant after multiplicity correction. In contrast, global scaling and global median imputation had near-zero average effects under the i.i.d. settings studied here. A controlled target-encoding stress test further shows that leakage becomes sharply worse as categories become sparse. The results support a severity-aware view of leakage: evaluation pipelines should prevent all held-out-data dependence, but label-dependent transformations and observation reuse deserve especially aggressive auditing.",
+   "authors": [
+    "Ankit Sharma"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2611.18598"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7225784619",
+   "doi": "https://doi.org/10.1002/wics.70078",
+   "title": "A Survey on Tabular Data Synthesis: Generation, Evaluation, and Benchmarking",
+   "year": 2026,
+   "venue": "Wiley Interdisciplinary Reviews Computational Statistics",
+   "cited_by": 0,
+   "abstract": "Tabular data synthesis has attracted growing attention as a means of addressing data scarcity, supporting data sharing, and augmenting datasets for analysis. Recent advances in generative modeling motivate an updated review of how emerging synthesis methods relate to established statistical approaches and how their outputs should be evaluated. This review brings together classical statistical methods, deep generative models, and recent approaches involving large language models (LLMs). We examine their generation mechanisms, modeling assumptions, and limitations, and discuss evaluation from three complementary perspectives: distributional similarity, downstream utility, and privacy. An illustrative benchmark of twelve generator configurations on six datasets complements the review by examining dataset‐ and metric‐dependent behavior under the reported experimental protocol. The comparison highlights the need to interpret similarity and utility scores alongside privacy‐related diagnostics and computational requirements. We also discuss challenges involving mixed data types, rare observations, reproducibility, and responsible deployment. The review identifies open questions about how synthetic data should be generated and validated for particular uses, including when LLMs are useful as direct generators or auxiliary components.",
+   "authors": [
+    "Suyeong Kim",
+    "Donghun Jeong",
+    "Hyeondong Lee",
+    "Joseph H.T. Kim",
+    "Young Min Kim",
+    "Jongho Im"
+   ],
+   "url": "https://doi.org/10.1002/wics.70078"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7167572250",
+   "doi": "https://doi.org/10.48550/arxiv.2607.03926",
+   "title": "TabQueryBench: A Query-Centric Benchmark for Synthetic Tabular Data",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 3,
+   "abstract": "Synthetic tabular data support use cases like data sharing, model development under access restrictions, and rapid prototyping of analytical workflows. Modern generative models are evaluated by their statistical similarity, correlation structure, privacy, and downstream machine-learning utility. However, such evaluations leave a gap: they rarely test the structure that matters for analytical queries. We present TabQueryBench, a query-centric benchmark for evaluating synthetic tabular data with SQL-shaped analytical queries. TabQueryBench distills 12 public query sources into 44 reusable query templates and grounds them to each dataset through a policy-guided template-to-SQL pipeline. Across 49 datasets and 11 generative models, it produces more than 100 executable queries per dataset while preserving cross-model comparability. Our evaluation reveals a substantial gap between conventional and query-centric fidelity. Even the strongest model, RealTabFormer, reaches only 0.76 +/- 0.23 query-centric fidelity compared with 1.00 for real data. Failures are most pronounced for high-cardinality attributes and local or tail queries, while model quality also trades off against generation cost. These results show that synthetic data can appear statistically realistic yet still fail to preserve the analytical behavior of real data, motivating query-centric fidelity as a necessary complement to existing evaluation metrics. We open source TabQueryBench to facilitate research in this direction.",
+   "authors": [
+    "Jialin Zhang",
+    "Fenghao Dong",
+    "Yajie Zhou",
+    "Vyas Sekar",
+    "Liu S"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2607.03926"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7213675697",
+   "doi": "https://doi.org/10.48550/arxiv.2609.20218",
+   "title": "Is It Still Worth Training a Classical Model in the Era of LLMs? A Crossover Benchmark on Tabular Data",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Large language models can label a tabular row from a plain-English description with no training - a capability now shipping in mainstream spreadsheet tools such as Microsoft Copilot in Excel and Anthropic's Claude for Excel - raising a practical question for the many business prediction problems where labels are expensive: should you prompt a frozen LLM, or collect data and train a model - and if so, how much data? We quantify the answer with the labeled-data crossover N*, the training-set size at which a trained classical model's learning curve overtakes a frozen LLM's training-free (and therefore flat) error. Aggregating 126 independent student evaluations of small GPT models under eight prompting configurations across 18 tabular datasets, paired with authoritative power-law learning curves for six classical model families, we find that training wins fast: even given an oracle choice of its best prompt configuration, a trained classical model beats the small frozen LLM using no more labeled data than is already on hand in 86% of cases, and wins by the smallest labeled subset we evaluate in 40%, with the observed crossover at a median of ~6% of the training set. In-context few-shot examples do not behave like training - error versus shot count does not follow a power law - and the same protocol re-run by independent implementers varies with a coefficient of variation of 0.148. A controlled probe indicates the LLM depends on recognizable feature-name semantics, which plausibly makes our crossover a conservative estimate (we do not claim memorization). For a typical business table, the evidence is clear: collect a few hundred labels and train a gradient-boosted model.",
+   "authors": [
+    "Kaihua Ding"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2609.20218"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7126150968",
+   "doi": "https://doi.org/10.1109/tpami.2026.3657217",
+   "title": "Representation Learning for Tabular Data: A Comprehensive Survey",
+   "year": 2026,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 145,
+   "abstract": "Tabular data, structured as rows and columns, is among the most prevalent data types in machine learning classification and regression applications. Models for learning from tabular data have continuously evolved, with Deep Neural Networks (DNNs) recently demonstrating promising results through their capability of representation learning. In this survey, we systematically introduce the field of tabular representation learning, covering the background, challenges, and benchmarks, along with the pros and cons of using DNNs. We organize existing methods into three main categories according to their generalization capabilities: specialized, transferable, and general models. Specialized models focus on tasks where training and evaluation occur within the same data distribution. We introduce a hierarchical taxonomy for specialized models based on the key aspects of tabular data-features, samples, and objectives-and delve into detailed strategies for obtaining high-quality feature- and sample-level representations. Transferable models are pre-trained on one or more datasets and subsequently fine-tuned on downstream tasks, leveraging knowledge acquired from homogeneous or heterogeneous sources, or even cross-modalities such as vision and language. General models, also known as tabular foundation models, extend this concept further, allowing direct application to downstream tasks without additional fine-tuning. We group these general models based on the strategies used to adapt across heterogeneous datasets. Additionally, we explore ensemble methods, which integrate the strengths of multiple tabular models. Finally, we discuss representative extensions of tabular learning, including open-environment tabular machine learning, multimodal learning with tabular data, and tabular understanding tasks.",
+   "authors": [
+    "Junpeng Jiang",
+    "Si-Yang Liu",
+    "Hao-Run Cai",
+    "Qi-Le Zhou",
+    "Han-Jia Ye"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2026.3657217"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4400142077",
+   "doi": "https://doi.org/10.48550/arxiv.2406.19380",
+   "title": "TabReD: Analyzing Pitfalls and Filling the Gaps in Tabular Deep Learning Benchmarks",
+   "year": 2025,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 93,
+   "abstract": "Advances in machine learning research drive progress in real-world applications. To ensure this progress, it is important to understand the potential pitfalls on the way from a novel method's success on academic benchmarks to its practical deployment. In this work, we analyze existing tabular benchmarks and find two common characteristics of tabular data in typical industrial applications that are underrepresented in the datasets usually used for evaluation in the literature. First, in real-world deployment scenarios, distribution of data often changes over time. To account for this distribution drift, time-based train/test splits should be used in evaluation. However, popular tabular datasets often lack timestamp metadata to enable such evaluation. Second, a considerable portion of datasets in production settings stem from extensive data acquisition and feature engineering pipelines. This can have an impact on the absolute and relative number of predictive, uninformative, and correlated features compared to academic datasets. In this work, we aim to understand how recent research advances in tabular deep learning transfer to these underrepresented conditions. To this end, we introduce TabReD -- a collection of eight industry-grade tabular datasets. We reassess a large number of tabular ML models and techniques on TabReD. We demonstrate that evaluation on time-based data splits leads to different methods ranking, compared to evaluation on random splits, which are common in current benchmarks. Furthermore, simple MLP-like architectures and GBDT show the best results on the TabReD datasets, while other methods are less effective in the new setting.",
+   "authors": [
+    "Ivan Rubachev",
+    "Nikolay K. Kartashev",
+    "Yury Gorishniy",
+    "Artem Babenko"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2406.19380"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4407704287",
+   "doi": "https://doi.org/10.1186/s12911-024-02731-9",
+   "title": "How good is your synthetic data? SynthRO, a dashboard to evaluate and benchmark synthetic tabular data",
+   "year": 2025,
+   "venue": "BMC Medical Informatics and Decision Making",
+   "cited_by": 38,
+   "abstract": "BACKGROUND: The exponential growth in patient data collection by healthcare providers, governments, and private industries is yielding large and diverse datasets that offer new insights into critical medical questions. Leveraging extensive computational resources, Machine Learning and Artificial Intelligence are increasingly utilized to address health-related issues, such as predicting outcomes from Electronic Health Records and detecting patterns in multi-omics data. Despite the proliferation of medical devices based on Artificial Intelligence, data accessibility for research is limited due to privacy concerns. Efforts to de-identify data have met challenges in maintaining effectiveness, particularly with large datasets. As an alternative, synthetic data, that replicate main statistical properties of real patient data, are proposed. However, the lack of standardized evaluation metrics complicates the selection of appropriate synthetic data generation methods. Effective evaluation of synthetic data must consider resemblance, utility and privacy, tailored to specific applications. Despite available metrics, benchmarking efforts remain limited, necessitating further research in this area. RESULTS: We present SynthRO (Synthetic data Rank and Order), a user-friendly tool for benchmarking health synthetic tabular data across various contexts. SynthRO offers accessible quality evaluation metrics and automated benchmarking, helping users determine the most suitable synthetic data models for specific use cases by prioritizing metrics and providing consistent quantitative scores. Our dashboard is divided into three main sections: (1) Loading Data section, where users can locally upload real and synthetic datasets; (2) Evaluation section, in which several quality assessments are performed by computing different metrics and measures; (3) Benchmarking section, where users can globally compare synthetic datasets based on quality evaluation. CONCLUSIONS: Synthetic data mitigate concerns about privacy and data accessibility, yet lacks standardized evaluation metrics. SynthRO provides an accessible dashboard helping users select suitable synthetic data models, and it also supports various use cases in healthcare, enhancing prognostic scores and enabling federated learning. SynthRO's accessible GUI and modular structure facilitate effective data evaluation, promoting reliability and fairness. Future developments will include temporal data evaluation, further broadening its applicability.",
+   "authors": [
+    "Gabriele Santangelo",
+    "Giovanna Nicora",
+    "Riccardo Bellazzi",
+    "Arianna Dagliati"
+   ],
+   "url": "https://doi.org/10.1186/s12911-024-02731-9"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7163376789",
+   "doi": "https://doi.org/10.1007/s42421-026-00162-8",
+   "title": "Benchmarking Advanced Tabular AI Models for Classifying SAE Automation Levels in Crash Data",
+   "year": 2026,
+   "venue": "Data Science for Transportation",
+   "cited_by": 3,
+   "abstract": "The growing deployment of vehicles equipped with driver assistance and automated driving systems presents new challenges for crash record classification, as existing police-reported databases vary considerably in the completeness and consistency of automation-level metadata. This study benchmarks five tabular machine learning and deep learning models: random forest, XGBoost, MambaAttention, prior-data fitted network (TabPFN), and TabTransformer for classifying reported SAE automation categories using structured crash records from the Texas CRIS database (2024), comprising 4649 records across assisted driving (SAE Level 1), partial automation (SAE Level 2), and advanced automation (SAE Levels 3–5). The SAE automation label in each record reflects the vehicle’s designed automation capability derived from make, model, and year specifications rather than confirmed system engagement at crash time; the classification task, therefore, addresses SAE-coded vehicle capability identification rather than active automation detection. Records were partitioned at the crash level using GroupShuffleSplit to prevent crash-level data leakage, yielding 3721 training and 928 test records with zero Crash_ID overlap. SMOTE-NC was applied exclusively within the training partition to address the 21:1 class imbalance, interpolating continuous features while assigning categorical values by mode selection to preserve feature integrity. Fivefold stratified cross-validation with SMOTE-NC applied independently within each fold provided robust performance estimates. XGBoost achieved the highest macro-F1 (0.573; 95% CI 0.514–0.633), while TabPFN attained the highest macro-AUC (0.786) and accuracy (82.9%) without requiring task-specific training. MambaAttention achieved a macro-F1 of 0.509 and the highest advanced automation recall among the well-performing models (27.6%; 95% CI 11.1–45.2%), reflecting a trade-off between aggregate accuracy and minority-class sensitivity; this estimate carries substantial uncertainty given only 29 advanced automation test cases. McNemar’s significance tests confirmed that TabPFN and XGBoost form a statistically equivalent performance tier ($$p = 0.082$$ p = 0.082), while MambaAttention’s error profile differs significantly from all other models ($$p < 0.001$$ p < 0.001). TabTransformer exhibited persistent cross-validation instability (macro-F1: $$0.212 \\pm 0.100$$ 0.212 ± 0.100) and near-chance discriminative performance (AUC: 0.550) despite multiple architectural stabilization interventions, constituting a reproducible negative finding for vanilla transformer architectures under extreme tabular class imbalance. Feature contribution analysis using exact TreeSHAP decompositions for XGBoost identified population group, vehicle body style, roadway class, and crash timing as the dominant predictors of reported automation category. Each SAE category exhibits a distinct associative feature profile consistent with the geographic distribution and fleet composition of differently automated vehicles in the dataset. These associations are model-specific and exploratory; demographic features reflecting data collection patterns and geographic fleet distribution should not be interpreted as causal crash mechanisms. The findings demonstrate that tabular machine learning models can classify SAE-coded vehicle capabilities in police-reported crash records with meaningful accuracy, supporting applications in crash database quality assurance, automation-label inference at scale, and the design of automation-stratified safety research.",
+   "authors": [
+    "Shriyank Somvanshi",
+    "Anandi K Dutta",
+    "Subasish Das"
+   ],
+   "url": "https://doi.org/10.1007/s42421-026-00162-8"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7196933538",
+   "doi": "https://doi.org/10.52202/085713-3178",
+   "title": "Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings",
+   "year": 2025,
+   "venue": "neural information processing systems",
+   "cited_by": 10,
+   "abstract": "Deep neural networks often under-perform on tabular data due to their sensitivity to irrelevant features and a spectral bias toward smooth, low-frequency functions. These limitations hinder their ability to capture the sharp, high-frequency signals that often define tabular structure, especially under limited labeled samples. While self-supervised learning (SSL) offers promise in such settings, it remains challenging in tabular domains due to the lack of effective data augmentations. We propose a hybrid autoencoder that combines a neural encoder with an oblivious soft decision tree (OSDT) encoder, each guided by its own stochastic gating network that performs sample-specific feature selection. Together, these structurally different encoders and model-specific gating networks implement model-based augmentation, producing complementary input views tailored to each architecture. The two encoders, trained with a shared decoder and cross-reconstruction loss, learn distinct yet aligned representations that reflect their respective inductive biases. During training, the OSDT encoder (robust to noise and effective at modeling localized, high-frequency structure) guides the neural encoder toward representations more aligned with tabular data. At inference, only the neural encoder is used, preserving flexibility and SSL compatibility. Spectral analysis highlights the distinct inductive biases of each encoder. Our method achieves consistent gains in low-label classification and regression across diverse tabular datasets, outperforming deep and tree-based supervised baselines.",
+   "authors": [
+    "Erel Naor",
+    "Ofir Lindenbaum"
+   ],
+   "url": "https://doi.org/10.52202/085713-3178"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7204123580",
+   "doi": "https://doi.org/10.5281/zenodo.22081807",
+   "title": "Empirical Analysis of Model Selection and Augmentation Limits on Small Tabular Datasets",
+   "year": 2026,
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Machine learning pipelines often fail when applied to small tabular datasets (N <= 150) with high feature-to-sample ratios (P/N >= 0.1). While practitioners frequently default to tree ensembles like Random Forests or oversampling techniques like SMOTE, these methods degrade under severe sample sparsity. In this work, we systematically evaluate model stability across three distinct benchmark datasets using Stratified 5-Fold Cross-Validation. Our experiments show that margin-based classifiers (specifically RBF SVMs) outperform Random Forests by 5.7% in weighted F1-score when P/N = 0.600. Additionally, we show that standard SMOTE oversampling introduces label noise in sparse feature spaces, whereas local Gaussian jittering maintains boundary stability. We synthesize these findings into a practical Data Geometry Scanner that inspects basic dataset properties to recommend suitable model families prior to training.",
+   "authors": [
+    "Anantdeep Singh"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.22081807"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4224022798",
+   "doi": "https://doi.org/10.1016/j.neucom.2022.04.053",
+   "title": "Synthetic data generation for tabular health records: A systematic review",
+   "year": 2022,
+   "venue": "Neurocomputing",
+   "cited_by": 476,
+   "abstract": "",
+   "authors": [
+    "Mikel Hernandez",
+    "Gorka Epelde",
+    "Ane Alberdi",
+    "Rodrigo Cilla",
+    "Debbie Rankin"
+   ],
+   "url": "https://doi.org/10.1016/j.neucom.2022.04.053"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4415797679",
+   "doi": "https://doi.org/10.52202/079017-1435",
+   "title": "Large Scale Transfer Learning for Tabular Data via Language Modeling",
+   "year": 2024,
+   "venue": "neural information processing systems",
+   "cited_by": 132,
+   "abstract": "Tabular data -- structured, heterogeneous, spreadsheet-style data with rows and columns -- is widely used in practice across many domains. However, while recent foundation models have reduced the need for developing task-specific datasets and predictors in domains such as language modeling and computer vision, this transfer learning paradigm has not had similar impact in the tabular domain. In this work, we seek to narrow this gap and present TabuLa-8B, a language model for tabular prediction. We define a process for extracting a large, high-quality training dataset from the TabLib corpus, proposing methods for tabular data filtering and quality control. Using the resulting dataset, which comprises over 2.1B rows from over 4M unique tables, we fine-tune a Llama 3-8B large language model (LLM) for tabular data prediction (classification and binned regression) using a novel packing and attention scheme for tabular prediction. Through evaluation across a test suite of 329 datasets, we find that TabuLa-8B has zero-shot accuracy on unseen tables that is over 15 percentage points (pp) higher than random guessing, a feat that is not possible with existing state-of-the-art tabular prediction models (e.g. XGBoost, TabPFN). In the few-shot setting (1-32 shots), without any fine-tuning on the target datasets, TabuLa-8B is 5-15 pp more accurate than XGBoost and TabPFN models that are explicitly trained on equal, or even up to 16x more data. We release our model, code, and data along with the publication of this paper.",
+   "authors": [
+    "Josh Gardner",
+    "Juan Carlos Perdomo",
+    "Ludwig Schmidt"
+   ],
+   "url": "https://doi.org/10.52202/079017-1435"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3179164182",
+   "doi": "https://doi.org/10.3389/fdata.2021.693674",
+   "title": "A Benchmark for Data Imputation Methods",
+   "year": 2021,
+   "venue": "Frontiers in Big Data",
+   "cited_by": 346,
+   "abstract": "With the increasing importance and complexity of data pipelines, data quality became one of the key challenges in modern software applications. The importance of data quality has been recognized beyond the field of data engineering and database management systems (DBMSs). Also, for machine learning (ML) applications, high data quality standards are crucial to ensure robust predictive performance and responsible usage of automated decision making. One of the most frequent data quality problems is missing values. Incomplete datasets can break data pipelines and can have a devastating impact on downstream ML applications when not detected. While statisticians and, more recently, ML researchers have introduced a variety of approaches to impute missing values, comprehensive benchmarks comparing classical and modern imputation approaches under fair and realistic conditions are underrepresented. Here, we aim to fill this gap. We conduct a comprehensive suite of experiments on a large number of datasets with heterogeneous data and realistic missingness conditions, comparing both novel deep learning approaches and classical ML imputation methods when either only test or train and test data are affected by missing data. Each imputation method is evaluated regarding the imputation quality and the impact imputation has on a downstream ML task. Our results provide valuable insights into the performance of a variety of imputation methods under realistic conditions. We hope that our results help researchers and engineers to guide their data preprocessing method selection for automated data quality improvement.",
+   "authors": [
+    "Sebastian Jäger",
+    "Arndt Allhorn",
+    "Felix Bießmann"
+   ],
+   "url": "https://doi.org/10.3389/fdata.2021.693674"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7221133317",
+   "doi": "https://doi.org/10.5281/zenodo.23265423",
+   "title": "Benchmarking synthetic data quality: A comparative implementation of classic and modern generative models for tabular data",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 0,
+   "abstract": "As data privacy regulations increasingly restrict access to sensitive enterprise databases, synthetic data generation has emerged as a critical privacy-enhancing technology. While the transition from classical statistical modeling to deep learning architectures – specifically Tabular Diffusion and Large Language Models (LLMs) – promises superior predictive utility, it introduces opaque, undocumented risks regarding verbatim training data memorization, mode collapse, and attribute inference vulnerabilities. This thesis presents a comprehensive empirical benchmark of five distinct generative paradigms: SDV (Gaussian Copula), TabDiff(Continuous Diffusion), GReaT and TabuLa (Task-Specific LLMs), and Apertus (General-Purpose Sovereign LLM). The architectures were evaluated across datasets of varying dimensionalities and scales. Predictive utility was measured using a downstream Train-Synthetic-Test-Real (TSTR) evaluation, while empirical privacy risks were quantified using the Anonymeter framework and SDMetrics to measure Membership Inference Attacks, Attribute Inference Attacks, and exact row memorization. The results empirically validate the existence of a ”Generative Trilemma,” proving that the simultaneous maximization of statistical fidelity, machine learning utility, and training data privacy is mathematically highly improbable. Continuous diffusion models (TabDiff) achieved near-perfect utility retention (>99%) but suffered from severe Attribute Inference risks due to flawless continuous density estimation. Conversely, task-specific LLMs (TabuLa) maintained high utility but exhibited overfitting on small datasets, memorizing over 33% of records in constrained environments. Ultimately, this research demonstrates that modern tabular synthesis cannot be deployed as a universal silver bullet. Industry practitioners must treat synthetic generation as a deliberate exercise in risk management, selecting architectures based on the dataset’s structural complexity, scale, and the specific regulatory privacy mandate.",
+   "authors": [
+    "Lars Soler"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.23265423"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4414848304",
+   "doi": "https://doi.org/10.48550/arxiv.2502.17119",
+   "title": "Diffusion and Flow Matching Models for Tabular Data: A Survey",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 29,
+   "abstract": "Deep generative models have made rapid progress in image, text, audio, and video generation, and are increasingly being applied to structured records. For tabular data, however, generative modeling remains difficult: a dataset may contain numerical and categorical attributes, missing values, sensitive fields, imbalanced categories, complex feature dependencies, and domain constraints. Earlier tabular data modeling methods based on GANs or VAEs have achieved useful results, but they can suffer from unstable training, mode collapse, weak modeling of multimodal distributions, and fragile handling of mixed-type features. Diffusion models have therefore attracted growing interest because their noising-and-denoising formulation provides a flexible and stable way to model complex data distributions, and has been adapted to tabular synthesis, missing-value imputation, trustworthy data generation, and anomaly detection. Flow matching offers a closely related route by learning transport vector fields along probability paths, often with more direct control over path design and sampling efficiency. Despite this progress, the literature on diffusion and flow matching models for tabular data remains difficult to compare because methods target different tasks and rely on different representations, objectives, evaluation protocols, and domain assumptions. To the best of our knowledge, this is the first survey dedicated specifically to diffusion and flow matching models for tabular data. We review work from June 2015 to May 2026, organize it around data-engineering challenges, tasks, design choices, and evaluation dimensions, and discuss open problems in scalability, feature dependency modeling, privacy, fairness, benchmarking, and constraint-aware generation. We maintain updates in a GitHub repository.",
+   "authors": [
+    "Zhong Li",
+    "Qi Huang",
+    "Lincen Yang",
+    "Jiayang Shi",
+    "Yang Zhao",
+    "Bas van Stein",
+    "Thomas H.W. Bäck",
+    "Matthijs van Leeuwen"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2502.17119"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7214963093",
+   "doi": "https://doi.org/10.48550/arxiv.2609.37959",
+   "title": "TabFM: A Zero-Shot Foundation Model for Tabular Data",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 35,
+   "abstract": "Tabular machine learning typically relies on per-dataset workflows, fitting tree ensembles or running AutoML searches from scratch for every task. We present TabFM, a 400M-parameter tabular foundation model that formulates supervised tabular prediction as in-context learning. TabFM produces calibrated zero-shot predictions in a single forward pass without task-specific tuning. Trained entirely on synthetic tables generated from structural causal models, TabFM learns general tabular representations that transfer zero-shot to real-world tasks. Across all 51 benchmark datasets in TabArena (38 classification and 13 regression), zero-shot TabFM ranks first among default tabular foundation models and outperforms tuned AutoML pipelines. Two extensions over the same frozen weights improve performance further on both tracks: multi-view feature expansion with ensembling and post-hoc calibration (TabFM+), and LLM-guided, dataset-specific data processing and feature engineering (TabFM-Auto).",
+   "authors": [
+    "Weihao Kong",
+    "Erez Louidor Ilan",
+    "Shuxin Nie",
+    "Taman Narayan",
+    "Rajat Sen",
+    "Yichen Zhou",
+    "Deqing Fu",
+    "Samet Oymak"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2609.37959"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4389519939",
+   "doi": "https://doi.org/10.18653/v1/2023.findings-emnlp.354",
+   "title": "MuG: A Multimodal Classification Benchmark on Game Data with Tabular, Textual, and Visual Fields",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "cited_by": 15,
+   "abstract": "Previous research has demonstrated the advantages of integrating data from multiple sources over traditional unimodal data, leading to the emergence of numerous novel multimodal applications. We propose a multimodal classification benchmark MuG with eight datasets that allows researchers to evaluate and improve their models. These datasets are collected from four various genres of games that cover tabular, textual, and visual modalities. We conduct multi-aspect data analysis to provide insights into the benchmark, including label balance ratios, percentages of missing features, distributions of data within each modality, and the correlations between labels and input modalities. We further present experimental results obtained by several state-of-the-art unimodal classifiers and multimodal classifiers, which demonstrate the challenging and multimodal-dependent properties of the benchmark. MuG is released at https://github.com/lujiaying/MUG-Bench with the data, tutorials, and implemented baselines.",
+   "authors": [
+    "Jiaying Lu",
+    "Yongchen Qian",
+    "Shifan Zhao",
+    "Yuanzhe Xi",
+    "Carl Yang"
+   ],
+   "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.354"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7203642142",
+   "doi": "https://doi.org/10.48550/arxiv.2608.14496",
+   "title": "Generating Benchmark Health Data Using a Tabular Diffusion Transformer",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Cross-Tabular Data Generation (CTDG) seeks to learn a generative model from multiple heterogeneous tables and produce new synthetic tabular datasets. However, existing synthetic tabular data generation methods are largely restricted to single-input-table scenarios and struggle to effectively handle multiple heterogeneous tables with diverse feature sets. To address this limitation, we propose a two-stage framework for cross-tabular data generation. In the first stage, each heterogeneous raw table is transformed into a standardized statistical table with the same set of columns across all tables. Each statistical table captures the marginal distributions of the original columns and the pairwise correlations among them. In the second stage, a diffusion transformer model is trained to capture structural patterns across these homogeneous statistical tables and to generate synthetic statistical tables. Synthetic raw tables are subsequently reconstructed from the generated statistical tables via multivariate Gaussian sampling followed by an inverse probability integral transform. This two-stage CTDG framework enables the learning of a unified generative model from multiple heterogeneous tables and supports the generation of an unlimited number of realistic synthetic heterogeneous tables. Experimental results demonstrate high fidelity in the learned statistical representations and a favorable fidelity-diversity trade-off in the generated synthetic data, validating the effectiveness of the proposed approach.",
+   "authors": [
+    "Hao Yan",
+    "Lisa Pilgram",
+    "Dan Liu",
+    "Linglong Kong",
+    "Fida Kamal Dankar",
+    "Khaled El Emam"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2608.14496"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7169772333",
+   "doi": "https://doi.org/10.1145/3799682.3841108",
+   "title": "Seq2Synth: Benchmarking Temporal Fidelity in Synthetic Sequential Tabular Data",
+   "year": 2026,
+   "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+   "cited_by": 5,
+   "abstract": "Synthetic sequential tabular data are increasingly used for privacy-preserving data sharing and research, yet conventional tabular metrics often overlook temporal structure. Existing single-table and relational evaluation protocols largely collapse records into static distributions, leaving key temporal properties insufficiently evaluated. We introduce Seq2Synth, a unified benchmark for assessing these properties. Its taxonomy characterizes temporal and schema properties to determine applicable evaluations, covering timestamp, cross-sectional, longitudinal, and structural fidelity, alongside trajectory-aware utility and privacy. Across seven core datasets from a 13-dataset benchmark and eight generators, models with near-perfect static fidelity still violate basic temporal constraints, producing duplicate timestamps, irregular intervals, and incomplete observation grids. Moreover, static and temporal-aware rankings diverge substantially, showing that temporal fidelity must be evaluated directly rather than inferred from static or relational scores. Project page and online appendices are available at: https://seq2synth.github.io/.",
+   "authors": [
+    "Kiwan Kwon",
+    "Kangmin Kim",
+    "Hojin Lee",
+    "Yeseong Jung",
+    "Hyeongwoo Kong",
+    "Vamsi K. Potluru",
+    "Saerom Park",
+    "Yongjae Lee"
+   ],
+   "url": "https://doi.org/10.1145/3799682.3841108"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7213516543",
+   "doi": "https://doi.org/10.48550/arxiv.2609.18130",
+   "title": "Benchmarking Tabular Foundation Models as Surrogates in Expensive Evolutionary Optimization",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "abstract": "Surrogate-assisted evolutionary algorithms (SAEAs) are effective approaches for solving expensive optimization problems (EOPs), where surrogate models are used to reduce the number of expensive evaluations and can substantially influence optimization performance. In recent years, tabular foundation models have attracted increasing attention, and the Tabular Prior-data Fitted Network (TabPFN) has been explored as a surrogate model for EOPs, showing promising predictive and optimization performance. Motivated by its potential application in SAEAs, this work presents an empirical investigation of TabPFNv2 as a surrogate model in evolutionary optimization. Specifically, we evaluate its performance in both offline and online SAEA settings across various problem scenarios, including single-objective, multi-objective, constrained, combinatorial, mixed-variable, and engineering optimization problems. We also compare TabPFNv2 with conventional surrogate models to examine its predictive and optimization performance under different settings. The experimental results indicate that the effectiveness of TabPFNv2 is problem dependent, and it does not consistently outperform conventional surrogate models across all considered scenarios. Based on these observations, we discuss its applicability and limitations in different optimization settings and highlight several practical considerations for incorporating it into SAEAs.",
+   "authors": [
+    "Lu Han",
+    "Jin Wang",
+    "Yuchen Li",
+    "Haoran Gu",
+    "Shulei Liu",
+    "Ziyang Shi",
+    "Wenao Lu",
+    "Handing Wang"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2609.18130"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4304700981",
+   "doi": "https://doi.org/10.48550/arxiv.2210.04018",
+   "title": "STaSy: Score-based Tabular data Synthesis",
+   "year": 2023,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 110,
+   "abstract": "Tabular data synthesis is a long-standing research topic in machine learning. Many different methods have been proposed over the past decades, ranging from statistical methods to deep generative methods. However, it has not always been successful due to the complicated nature of real-world tabular data. In this paper, we present a new model named Score-based Tabular data Synthesis (STaSy) and its training strategy based on the paradigm of score-based generative modeling. Despite the fact that score-based generative models have resolved many issues in generative models, there still exists room for improvement in tabular data synthesis. Our proposed training strategy includes a self-paced learning technique and a fine-tuning strategy, which further increases the sampling quality and diversity by stabilizing the denoising score matching training. Furthermore, we also conduct rigorous experimental studies in terms of the generative task trilemma: sampling quality, diversity, and time. In our experiments with 15 benchmark tabular datasets and 7 baselines, our method outperforms existing methods in terms of task-dependant evaluations and diversity. Code is available at https://github.com/JayoungKim408/STaSy.",
+   "authors": [
+    "Kim, Jayoung",
+    "Chaejeong Lee",
+    "Noseong Park"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2210.04018"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7160981103",
+   "doi": "https://doi.org/10.48550/arxiv.2605.12292",
+   "title": "STRABLE: Benchmarking Tabular Machine Learning with Strings",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 14,
+   "abstract": "Benchmarking tabular learning has revealed the benefit of dedicated architectures, pushing the state of the art. But real-world tables often contain string entries, beyond numbers, and these settings have been understudied due to a lack of a solid benchmarking suite. They lead to new research questions: Are dedicated learners needed, with end-to-end modeling of strings and numbers? Or does it suffice to encode strings as numbers, as with a categorical encoding? And if so, do the resulting tables resemble numerical tabular data, calling for the same learners? To enable these studies, we contribute STRABLE, a benchmarking corpus of 108 tables, all real-world learning problems with strings and numbers across diverse application fields. We run the first large-scale empirical study of tabular learning with strings, evaluating 445 pipelines. These pipelines span end-to-end architectures and modular pipelines, where strings are first encoded, then post-processed, and finally passed to a tabular learner. We find that, because most tables in the wild are categorical-dominant, advanced tabular learners paired with simple string embeddings achieve good predictions at low computational cost. On free-text-dominant tables, large LLM encoders become competitive. Their performance also appears sensitive to post-processing, with differences across LLM families. Finally, we show that STRABLE is a good set of tables to study \"string tabular\" learning as it leads to generalizable pipeline rankings that are close to the oracle rankings. We thus establish STRABLE as a foundation for research on tabular learning with strings, an important yet understudied area.",
+   "authors": [
+    "Gioia Blayer",
+    "Myung Jun Kim",
+    "Aimee Coelho",
+    "Lennart Purucker",
+    "Alan Arazi",
+    "Eilam Shapira",
+    "Roi Reichart",
+    "Frank Hutter"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2605.12292"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4399657644",
+   "doi": "https://doi.org/10.1145/3770855.3817519",
+   "title": "Causality for Tabular Data Synthesis: A High-Order Structure Causal Benchmark Framework",
+   "year": 2026,
+   "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+   "cited_by": 11,
+   "abstract": "Existing evaluations of tabular synthesis models rely primarily on low-order statistics and downstream task performance, leaving multivariate causal relationships that go beyond pairwise correlations largely unmeasured. We argue that a systematic evaluation on high-order structural information is a crucial first step in addressing this issue in tabular data synthesis. In this paper, we present high-order structural causal information as a natural form of prior knowledge and introduce a benchmark framework to evaluate tabular synthesis models. This framework allows us to generate benchmark datasets through a flexible range of data generation processes, allowing for the training of tabular synthesis models using these datasets for further evaluation. We propose multiple benchmark tasks, high-order metrics, and causal inference tasks as downstream tasks for evaluating the quality of synthetic data generated by the trained models. Our experiments demonstrate the effectiveness of the benchmark framework in evaluating the model's ability to capture high-order structural causal information. Furthermore, our benchmarking results provide an initial assessment of state-of-the-art tabular synthesis models. These results reveal significant gaps between ideal and actual performance and highlight how baseline methods differ. We position the framework as a controlled diagnostic benchmark for causal fidelity, complementing existing low-order and downstream evaluations. We open source the benchmark framework, including both code and data along with documentation, to support further research in this area.",
+   "authors": [
+    "Zineb Senane",
+    "Axel Karlsson",
+    "Lele Cao",
+    "Oleg Smirnov",
+    "Cheng Zhang",
+    "Sahar Asadi",
+    "Hedvig Kjellström",
+    "Gustav Eje Henter"
+   ],
+   "url": "https://doi.org/10.1145/3770855.3817519"
+  }
+ ]
+}

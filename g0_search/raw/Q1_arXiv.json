@@ -1,0 +1,45 @@
+{
+ "query": "noisy validation model selection tabular label noise",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=all%3Anoisy+AND+all%3Avalidation+AND+all%3Amodel+AND+all%3Aselection+AND+all%3Atabular+AND+all%3Alabel+AND+all%3Anoise+AND+%28cat%3Acs.LG+OR+cat%3Astat.ML+OR+cat%3Acs.AI%29&start=0&max_results=50&sortBy=relevance",
+  "count": 1,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2510.16211v3",
+    "doi": "10.1016/j.ins.2026.124574",
+    "title": "Benchmarking noisy label detection methods",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Label noise is a common problem in real-world datasets, affecting both model training and validation. Clean data are essential for achieving strong performance and ensuring reliable evaluation. While various techniques have been proposed to detect noisy labels (or label errors), there is no clear consensus on optimal approaches. We perform a comprehensive benchmark of detection methods by decomposing them into three fundamental components: gathering strategy (in-sample vs out-of-sample), label disagreement measure, and aggregation method. This decomposition can be applied to many existing detection methods, and enables systematic comparison across diverse approaches. To fairly compare methods, we propose a unified benchmark task: detecting a fraction of training samples equal to the dataset's noise rate. We also introduce a novel metric: the false negative rate at this fixed operating point. Our evaluation spans vision and tabular datasets under both synthetic and real-world noise conditions. We identify that in-sample gathering using average probability aggregation combined with the logit margin as the label disagreement measure achieves the best results across most scenarios. Our findings provide practical guidance for designing new detection methods and selecting techniques for specific applications.",
+    "authors": [
+     "Henrique Pickler",
+     "Jorge K. S. Kamassury",
+     "Danilo Silva"
+    ],
+    "url": "http://arxiv.org/abs/2510.16211v3",
+    "arxiv": "2510.16211v3"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2510.16211v3",
+   "doi": "10.1016/j.ins.2026.124574",
+   "title": "Benchmarking noisy label detection methods",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Label noise is a common problem in real-world datasets, affecting both model training and validation. Clean data are essential for achieving strong performance and ensuring reliable evaluation. While various techniques have been proposed to detect noisy labels (or label errors), there is no clear consensus on optimal approaches. We perform a comprehensive benchmark of detection methods by decomposing them into three fundamental components: gathering strategy (in-sample vs out-of-sample), label disagreement measure, and aggregation method. This decomposition can be applied to many existing detection methods, and enables systematic comparison across diverse approaches. To fairly compare methods, we propose a unified benchmark task: detecting a fraction of training samples equal to the dataset's noise rate. We also introduce a novel metric: the false negative rate at this fixed operating point. Our evaluation spans vision and tabular datasets under both synthetic and real-world noise conditions. We identify that in-sample gathering using average probability aggregation combined with the logit margin as the label disagreement measure achieves the best results across most scenarios. Our findings provide practical guidance for designing new detection methods and selecting techniques for specific applications.",
+   "authors": [
+    "Henrique Pickler",
+    "Jorge K. S. Kamassury",
+    "Danilo Silva"
+   ],
+   "url": "http://arxiv.org/abs/2510.16211v3",
+   "arxiv": "2510.16211v3"
+  }
+ ]
+}

@@ -1,0 +1,1717 @@
+{
+ "query": "confident learning label errors model selection",
+ "meta": {
+  "url": "https://api.openalex.org/works?search=confident+learning+label+errors+model+selection&per-page=50&mailto=peerjcs.audit%40example.org",
+  "count": 150746,
+  "items": [
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4393147490",
+    "doi": "https://doi.org/10.1609/aaai.v38i15.29634",
+    "title": "Mitigating Label Bias in Machine Learning: Fairness through Confident Learning",
+    "year": 2024,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 20,
+    "abstract": "Discrimination can occur when the underlying unbiased labels are overwritten by an agent with potential bias, resulting in biased datasets that unfairly harm specific groups and cause classifiers to inherit these biases. In this paper, we demonstrate that despite only having access to the biased labels, it is possible to eliminate bias by filtering the fairest instances within the framework of confident learning. In the context of confident learning, low self-confidence usually indicates potential label errors; however, this is not always the case. Instances, particularly those from underrepresented groups, might exhibit low confidence scores for reasons other than labeling errors. To address this limitation, our approach employs truncation of the confidence score and extends the confidence interval of the probabilistic threshold. Additionally, we incorporate with co-teaching paradigm for providing a more robust and reliable selection of fair instances and effectively mitigating the adverse effects of biased labels. Through extensive experimentation and evaluation of various datasets, we demonstrate the efficacy of our approach in promoting fairness and reducing the impact of label bias in machine learning models.",
+    "authors": [
+     "Yixuan Zhang",
+     "Boyu Li",
+     "Zenan Ling",
+     "Feng Zhou"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v38i15.29634"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3146670357",
+    "doi": "https://doi.org/10.48550/arxiv.2103.14749",
+    "title": "Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks",
+    "year": 2021,
+    "venue": "arXiv",
+    "cited_by": 1174,
+    "abstract": "We identify label errors in the test sets of 10 of the most commonly-used computer vision, natural language, and audio datasets, and subsequently study the potential for these label errors to affect benchmark results. Errors in test sets are numerous and widespread: we estimate an average of at least 3.3% errors across the 10 datasets, where for example label errors comprise at least 6% of the ImageNet validation set. Putative label errors are identified using confident learning algorithms and then human-validated via crowdsourcing (51% of the algorithmically-flagged candidates are indeed erroneously labeled, on average across the datasets). Traditionally, machine learning practitioners choose which model to deploy based on test accuracy - our findings advise caution here, proposing that judging models over correctly labeled test sets may be more useful, especially for noisy real-world datasets. Surprisingly, we find that lower capacity models may be practically more useful than higher capacity models in real-world datasets with high proportions of erroneously labeled data. For example, on ImageNet with corrected labels: ResNet-18 outperforms ResNet-50 if the prevalence of originally mislabeled test examples increases by just 6%. On CIFAR-10 with corrected labels: VGG-11 outperforms VGG-19 if the prevalence of originally mislabeled test examples increases by just 5%. Test set errors across the 10 datasets can be viewed at https://labelerrors.com and all label errors can be reproduced by https://github.com/cleanlab/label-errors.",
+    "authors": [
+     "Curtis G. Northcutt",
+     "Anish Athalye",
+     "Jonas Weylin Mueller"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2103.14749"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4402704591",
+    "doi": "https://doi.org/10.1109/cvpr52733.2024.01842",
+    "title": "CroSel: Cross Selection of Confident Pseudo Labels for Partial-Label Learning",
+    "year": 2024,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 42,
+    "abstract": "Partial-label learning (PLL) is an important weakly supervised learning problem, which allows each training example to have a candidate label set instead of a single ground-truth label. Identification-based methods have been widely explored to tackle label ambiguity issues in PLL, which regard the true label as a latent variable to be identified. However, identifying the true labels accurately and completely remains challenging, causing noise in pseudo labels during model training. In this paper, we propose a new method called CroSel, which leverages historical predictions from the model to identify true labels for most training examples. First, we introduce a cross selection strategy, which enables two deep models to select true labels of partially labeled data for each other. Besides, we propose a novel consistency regularization term called comix to avoid sample waste and tiny noise caused by false selection. In this way, CroSel can pick out the true labels of most examples with high precision. Extensive experiments demonstrate the superiority of CroSel, which consistently outperforms previous state-of-the-art methods on benchmark datasets. Additionally, our method achieves over 90% accuracy and quantity for selecting true labels on CIFAR-type datasets under various settings.",
+    "authors": [
+     "Shiyu Tian",
+     "Hongxin Wei",
+     "Yiqun Wang",
+     "Lei Feng"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52733.2024.01842"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4388593448",
+    "doi": "https://doi.org/10.1145/3625343.3625363",
+    "title": "Dual Confident Learning-based Network for Hyperspectral Image Classification with Noisy Labels",
+    "year": 2023,
+    "venue": "Asia Conference on Artificial Intelligence, Machine Learning and Robotics (AIMLR)",
+    "cited_by": 1,
+    "abstract": "Hyperspectral Image (HSI) classification is currently receiving widespread attention and research. However, due to environmental disturbances during data acquisition, lack of professional knowledge during annotation, and human errors, the presence of noisy labels often makes the classification task difficult. We propose a novel training approach to address the problem of HSI with noisy labels. Specifically, a new sample selection strategy is designed in this paper to identify high-confidence labeled samples and eliminate low-confidence labeled samples in order to mitigate their adverse effects. In order to avoid confirmation bias, we simultaneously train two independent networks. Each network sends the high-confidence labeled samples it selects to the other network. In order to improve the robustness of the model, refinement process is performed on both high confidence samples selected from confident learning and randomly selected unlabeled samples.",
+    "authors": [
+     "Zhaokui Li",
+     "Xu Huo",
+     "Yan Wang",
+     "Zihui Jiang",
+     "Ke Xin Bi",
+     "Fengyuan Yang"
+    ],
+    "url": "https://doi.org/10.1145/3625343.3625363"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2611425310",
+    "doi": "https://doi.org/10.48550/arxiv.1705.01936",
+    "title": "Learning with Confident Examples: Rank Pruning for Robust Classification with Noisy Labels",
+    "year": 2017,
+    "venue": "Uncertainty in Artificial Intelligence",
+    "cited_by": 173,
+    "abstract": "Noisy PN learning is the problem of binary classification when training examples may be mislabeled (flipped) uniformly with noise rate rho1 for positive examples and rho0 for negative examples. We propose Rank Pruning (RP) to solve noisy PN learning and the open problem of estimating the noise rates, i.e. the fraction of wrong positive and negative labels. Unlike prior solutions, RP is time-efficient and general, requiring O(T) for any unrestricted choice of probabilistic classifier with T fitting time. We prove RP has consistent noise estimation and equivalent expected risk as learning with uncorrupted labels in ideal conditions, and derive closed-form solutions when conditions are non-ideal. RP achieves state-of-the-art noise estimation and F1, error, and AUC-PR for both MNIST and CIFAR datasets, regardless of the amount of noise and performs similarly impressively when a large portion of training examples are noise drawn from a third distribution. To highlight, RP with a CNN classifier can predict if an MNIST digit is a \"one\"or \"not\" with only 0.25% error, and 0.46 error across all digits, even when 50% of positive examples are mislabeled and 50% of observed positive labels are mislabeled negative examples.",
+    "authors": [
+     "Curtis G. Northcutt",
+     "Tailin Wu",
+     "Isaac L. Chuang"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1705.01936"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3118860896",
+    "doi": "https://doi.org/10.48550/arxiv.2101.06329",
+    "title": "In Defense of Pseudo-Labeling: An Uncertainty-Aware Pseudo-label Selection Framework for Semi-Supervised Learning",
+    "year": 2021,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 840,
+    "abstract": "The recent research in semi-supervised learning (SSL) is mostly dominated by consistency regularization based methods which achieve strong performance. However, they heavily rely on domain-specific data augmentations, which are not easy to generate for all data modalities. Pseudo-labeling (PL) is a general SSL approach that does not have this constraint but performs relatively poorly in its original formulation. We argue that PL underperforms due to the erroneous high confidence predictions from poorly calibrated models; these predictions generate many incorrect pseudo-labels, leading to noisy training. We propose an uncertainty-aware pseudo-label selection (UPS) framework which improves pseudo labeling accuracy by drastically reducing the amount of noise encountered in the training process. Furthermore, UPS generalizes the pseudo-labeling process, allowing for the creation of negative pseudo-labels; these negative pseudo-labels can be used for multi-label classification as well as negative learning to improve the single-label classification. We achieve strong performance when compared to recent SSL methods on the CIFAR-10 and CIFAR-100 datasets. Also, we demonstrate the versatility of our method on the video dataset UCF-101 and the multi-label dataset Pascal VOC.",
+    "authors": [
+     "Mamshad Nayeem Rizve",
+     "Kevin Duarte",
+     "Yogesh Singh Rawat",
+     "Mubarak A. Shah"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2101.06329"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4409983021",
+    "doi": "https://doi.org/10.1137/1.9781611978520.9",
+    "title": "Learning Confident Classifiers in the Presence of Label Noise",
+    "year": 2025,
+    "venue": "Society for Industrial and Applied Mathematics eBooks",
+    "cited_by": 4,
+    "abstract": "The success of Deep Neural Network (DNN) models significantly depends on the quality of provided annotations. In medical image segmentation, for example, having multiple expert annotations for each data point is standard to minimize subjective annotation bias. Then, the goal of estimation is to filter out the label noise and recover the ground-truth masks, which are not explicitly given. This paper proposes a probabilistic model for noisy observations that allows us to build confident classification and segmentation models. We explicitly model label noise to accomplish this and introduce a new information-based regularization that pushes the network to recover the ground-truth labels. In addition, we adjust the loss function for the segmentation task by prioritizing learning in high-confidence regions where all the annotators agree on labeling. We evaluate the proposed method on a series of classification tasks such as noisy versions of MNIST, CIFAR-10, and Fashion-MNIST datasets, as well as CIFAR-10N, a real-world dataset with noisy human annotations. Additionally, for the segmentation task, we consider several medical imaging datasets, such as LIDC and RIGA, that reflect real-world inter-variability among multiple annotators. Our experiments show that our algorithm outperforms state-of-the-art solutions for the considered classification and segmentation problems.",
+    "authors": [
+     "Asma Ahmed Hashmi",
+     "Aigerim Zhumabayeva",
+     "Nikita Kotelevskii",
+     "Artem Agafonov",
+     "Mohammad K. Yaqub",
+     "Maxim E. Panov",
+     "Martin Takáč"
+    ],
+    "url": "https://doi.org/10.1137/1.9781611978520.9"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4409363740",
+    "doi": "https://doi.org/10.1609/aaai.v39i18.34119",
+    "title": "Addressing Multi-Label Learning with Partial Labels: From Sample Selection to Label Selection",
+    "year": 2025,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 16,
+    "abstract": "Multi-label Learning with Partial Labels (ML-PL) learns from training data, where each sample is annotated with part of positive labels while leaving the rest of positive labels unannotated. Existing methods mainly focus on extending multi-label losses to estimate unannotated labels, further inducing a missing-robust network. However, training with single network could lead to confirmation bias (i.e., the model tends to confirm its mistakes). To tackle this issue, we propose a novel learning paradigm termed Co-Label Selection (CLS), where two networks feed forward all data and cooperate in a co-training manner for critical label selection. Different from traditional co-training based methods that networks select confident samples for each other, we start from a new perspective that two networks are encouraged to remove false-negative labels while keep training samples reserved. Meanwhile, considering the extreme positive-negative label imbalance in ML-PL that leads the model to focus on negative labels, we enforce the model to concentrate on positive labels by abandoning non-informative negative labels to alleviate such issue. By shifting the cooperation strategy from \"Sample Selection'' to \"Label Selection'', CLS avoids directly dropping samples and reserves training data in most extent, thus enhancing the utilization of supervised signals and the generalization of the learning model. Empirical results performed on various multi-label datasets demonstrate that our CLS is significantly superior to other state-of-the-art methods.",
+    "authors": [
+     "Gengyu Lyu",
+     "Boliang Sun",
+     "Xiang Bo Deng",
+     "Songhe Feng"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v39i18.34119"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7133219248",
+    "doi": "https://doi.org/10.52202/068431-1269",
+    "title": "Confident Adaptive Language Modeling",
+    "year": 2022,
+    "venue": "neural information processing systems",
+    "cited_by": 792,
+    "abstract": "Recent advances in Transformer-based large language models (LLMs) have led to significant performance improvements across many tasks. These gains come with a drastic increase in the models' size, potentially leading to slow and costly use at inference time. In practice, however, the series of generations made by LLMs is composed of varying levels of difficulty. While certain predictions truly benefit from the models' full capacity, other continuations are more trivial and can be solved with reduced compute. In this work, we introduce Confident Adaptive Language Modeling (CALM), a framework for dynamically allocating different amounts of compute per input and generation timestep. Early exit decoding involves several challenges that we address here, such as: (1) what confidence measure to use; (2) connecting sequence-level constraints to local per-token exit decisions; and (3) attending back to missing hidden representations due to early exits in previous tokens. Through theoretical analysis and empirical experiments on three diverse text generation tasks, we demonstrate the efficacy of our framework in reducing compute -- potential speedup of up to $\\times 3$ -- while provably maintaining high performance.",
+    "authors": [
+     "Tal Schuster",
+     "Adam Fisch",
+     "Jai Gupta",
+     "Mostafa Dehghani",
+     "Dara Bahri",
+     "Vinh Tran",
+     "Yi Tay",
+     "Donald Metzler"
+    ],
+    "url": "https://doi.org/10.52202/068431-1269"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2116815574",
+    "doi": "https://doi.org/10.1111/j.1467-9868.2011.01034.x",
+    "title": "Variable Selection with Error Control: Another Look at Stability Selection",
+    "year": 2012,
+    "venue": "Journal of the Royal Statistical Society Series B (Statistical Methodology)",
+    "cited_by": 471,
+    "abstract": "Summary Stability selection was recently introduced by Meinshausen and Bühlmann as a very general technique designed to improve the performance of a variable selection algorithm. It is based on aggregating the results of applying a selection procedure to subsamples of the data. We introduce a variant, called complementary pairs stability selection, and derive bounds both on the expected number of variables included by complementary pairs stability selection that have low selection probability under the original procedure, and on the expected number of high selection probability variables that are excluded. These results require no (e.g. exchangeability) assumptions on the underlying model or on the quality of the original selection procedure. Under reasonable shape restrictions, the bounds can be further tightened, yielding improved error control, and therefore increasing the applicability of the methodology.",
+    "authors": [
+     "Rajen D. Shah",
+     "Richard J. Samworth"
+    ],
+    "url": "https://doi.org/10.1111/j.1467-9868.2011.01034.x"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2896803982",
+    "doi": "https://doi.org/10.48550/arxiv.1810.04327",
+    "title": "Complementary-Label Learning for Arbitrary Losses and Models",
+    "year": 2019,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 108,
+    "abstract": "In contrast to the standard classification paradigm where the true class is given to each training pattern, complementary-label learning only uses training patterns each equipped with a complementary label, which only specifies one of the classes that the pattern does not belong to. The goal of this paper is to derive a novel framework of complementary-label learning with an unbiased estimator of the classification risk, for arbitrary losses and models---all existing methods have failed to achieve this goal. Not only is this beneficial for the learning stage, it also makes model/hyper-parameter selection (through cross-validation) possible without the need of any ordinarily labeled validation data, while using any linear/non-linear models or convex/non-convex loss functions. We further improve the risk estimator by a non-negative correction and gradient ascent trick, and demonstrate its superiority through experiments.",
+    "authors": [
+     "Ishida, Takashi",
+     "Niu, Gang",
+     "Aditya Krishna Menon",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1810.04327"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3185072956",
+    "doi": "https://doi.org/10.48550/arxiv.2107.11003",
+    "title": "Model Selection for Offline Reinforcement Learning: Practical Considerations for Healthcare Settings",
+    "year": 2021,
+    "venue": "Proceedings of Machine Learning Research",
+    "cited_by": 146,
+    "abstract": "Reinforcement learning (RL) can be used to learn treatment policies and aid decision making in healthcare. However, given the need for generalization over complex state/action spaces, the incorporation of function approximators (e.g., deep neural networks) requires model selection to reduce overfitting and improve policy performance at deployment. Yet a standard validation pipeline for model selection requires running a learned policy in the actual environment, which is often infeasible in a healthcare setting. In this work, we investigate a model selection pipeline for offline RL that relies on off-policy evaluation (OPE) as a proxy for validation performance. We present an in-depth analysis of popular OPE methods, highlighting the additional hyperparameters and computational requirements (fitting/inference of auxiliary models) when used to rank a set of candidate policies. We compare the utility of different OPE methods as part of the model selection pipeline in the context of learning to treat patients with sepsis. Among all the OPE methods we considered, fitted Q evaluation (FQE) consistently leads to the best validation ranking, but at a high computational cost. To balance this trade-off between accuracy of ranking and computational efficiency, we propose a simple two-stage approach to accelerate model selection by avoiding potentially unnecessary computation. Our work serves as a practical guide for offline RL model selection and can help RL practitioners select policies using real-world datasets. To facilitate reproducibility and future extensions, the code accompanying this paper is available online.",
+    "authors": [
+     "Shengpu Tang",
+     "Jenna Wiens"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2107.11003"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4385767972",
+    "doi": "https://doi.org/10.24963/ijcai.2023/450",
+    "title": "CTW: Confident Time-Warping for Time-Series Label-Noise Learning",
+    "year": 2023,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "cited_by": 22,
+    "abstract": "Noisy labels seriously degrade the generalization ability of Deep Neural Networks (DNNs) in various classification tasks. Existing studies on label-noise learning mainly focus on computer vision, while time series also suffer from the same issue. Directly applying the methods from computer vision to time series may reduce the temporal dependency due to different data characteristics. How to make use of the properties of time series to enable DNNs to learn robust representations in the presence of noisy labels has not been fully explored. To this end, this paper proposes a method that expands the distribution of Confident instances by Time-Warping (CTW) to learn robust representations of time series. Specifically, since applying the augmentation method to all data may introduce extra mislabeled data, we select confident instances to implement Time-Warping. In addition, we normalize the distribution of the training loss of each class to eliminate the model's selection preference for instances of different classes, alleviating the class imbalance caused by sample selection. Extensive experimental results show that CTW achieves state-of-the-art performance on the UCR datasets when dealing with different types of noise. Besides, the t-SNE visualization of our method verifies that augmenting confident data improves the generalization ability. Our code is available at https://github.com/qianlima-lab/CTW.",
+    "authors": [
+     "Peitian Ma",
+     "Zhen Liu",
+     "Junhao Zheng",
+     "Linghao Wang",
+     "Qianli Ma"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2023/450"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W1507048260",
+    "doi": "https://doi.org/10.1006/jcss.2001.1795",
+    "title": "Adaptive and Self-Confident On-Line Learning Algorithms",
+    "year": 2002,
+    "venue": "Journal of Computer and System Sciences",
+    "cited_by": 340,
+    "abstract": "",
+    "authors": [
+     "Peter L. Auer",
+     "Nicolò Cesa‐Bianchi",
+     "Claudio Gentile"
+    ],
+    "url": "https://doi.org/10.1006/jcss.2001.1795"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4402671586",
+    "doi": "https://doi.org/10.18653/v1/2024.acl-long.456",
+    "title": "Label-Efficient Model Selection for Text Generation",
+    "year": 2024,
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "cited_by": 24,
+    "abstract": "Model selection for a given target task can be costly, as it may entail extensive annotation of the quality of outputs of different models. We introduce DiffUse, an efficient method to make an informed decision between candidate text generation models based on preference annotations. DiffUse reduces the required amount of annotations, thus saving valuable time and resources in performing evaluation. DiffUse intelligently selects instances by clustering embeddings that represent the semantic differences between model outputs. Thus, it is able to identify a subset of examples that are more informative for preference decisions. Our method is model-agnostic, and can be applied to any text generation model for selecting between models, prompts and configurations. Moreover, we propose a practical iterative approach for dynamically determining how many instances to annotate. In a series of experiments over hundreds of model pairs, we demonstrate that DiffUse can dramatically reduce the required number of annotations – by up to 75% – while maintaining high evaluation reliability.",
+    "authors": [
+     "Shir Ashury-Tahan",
+     "Ariel Gera",
+     "Benjamin Sznajder",
+     "Leshem Choshen",
+     "Liat Ein‐Dor",
+     "Eyal Shnarch"
+    ],
+    "url": "https://doi.org/10.18653/v1/2024.acl-long.456"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2592362528",
+    "doi": "https://doi.org/10.48550/arxiv.1703.00854",
+    "title": "Learning the Structure of Generative Models without Labeled Data",
+    "year": 2017,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 205,
+    "abstract": "Curating labeled training data has become the primary bottleneck in machine learning. Recent frameworks address this bottleneck with generative models to synthesize labels at scale from weak supervision sources. The generative model's dependency structure directly affects the quality of the estimated labels, but selecting a structure automatically without any labeled data is a distinct challenge. We propose a structure estimation method that maximizes the ℓ 1-regularized marginal pseudolikelihood of the observed data. Our analysis shows that the amount of unlabeled data required to identify the true structure scales sublinearly in the number of possible dependencies for a broad class of models. Simulations show that our method is 100× faster than a maximum likelihood approach and selects 1/4 as many extraneous dependencies. We also show that our method provides an average of 1.5 F1 points of improvement over existing, user-developed information extraction applications on real-world data such as PubMed journal abstracts.",
+    "authors": [
+     "Stephen H. Bach",
+     "Bryan Dawei He",
+     "Alexander J. Ratner",
+     "Christopher Ré"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1703.00854"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4313135270",
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.00041",
+    "title": "Selective-Supervised Contrastive Learning with Noisy Labels",
+    "year": 2022,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 376,
+    "abstract": "Deep networks have strong capacities of embedding data into latent representations and finishing following tasks. However, the capacities largely come from high-quality annotated labels, which are expensive to collect. Noisy labels are more affordable, but result in corrupted representations, leading to poor generalization performance. To learn robust representations and handle noisy labels, we propose selective-supervised contrastive learning (Sel-CL) in this paper. Specifically, Sel-CL extend supervised contrastive learning (Sup-CL), which is powerful in representation learning, but is degraded when there are noisy labels. Sel-CL tackles the direct cause of the problem of Sup-CL. That is, as Sup-CL works in a pair-wise manner, noisy pairs built by noisy labels mislead representation learning. To alleviate the issue, we select confident pairs out of noisy ones for Sup-CL without knowing noise rates. In the selection process, by measuring the agreement between learned representations and given labels, we first identify confident examples that are exploited to build confident pairs. Then, the representation similarity distribution in the built confident pairs is exploited to identify more confident pairs out of noisy pairs. All obtained confident pairs are finally used for Sup-CL to enhance representations. Experiments on multiple noisy datasets demonstrate the robustness of the learned representations by our method, following the state-of-the-art performance. Source codes are available at https://github.com/ShikunLi/Sel-Cl.",
+    "authors": [
+     "Shikun Li",
+     "Xiaobo Xia",
+     "Shiming Ge",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52688.2022.00041"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2623331213",
+    "doi": null,
+    "title": "Machine learning for aerial image labeling",
+    "year": 2013,
+    "venue": "TSpace (University of Toronto)",
+    "cited_by": 1259,
+    "abstract": "Information extracted from aerial photographs has found applications in a wide range of areas including urban planning, crop and forest management, disaster relief, and climate modeling. At present, much of the extraction is still performed by human experts, making the process slow, costly, and error prone. The goal of this thesis is to develop methods for automatically extracting the locations of objects such as roads, buildings, and trees directly from aerial images. We investigate the use of machine learning methods trained on aligned aerial images and possibly outdated maps for labeling the pixels of an aerial image with semantic labels. We show how deep neural networks implemented on modern GPUs can be used to efficiently learn highly discriminative image features. We then introduce new loss functions for training neural networks that are partially robust to incomplete and poorly registered target maps. Finally, we propose two ways of improving the predictions of our system by introducing structure into the outputs of the neural networks. We evaluate our system on the largest and most-challenging road and building detection datasets considered in the literature and show that it works reliably under a wide variety of conditions. Furthermore, we are releasing the first large-scale road and building detection datasets to the public in order to facilitate future comparisons with other methods.",
+    "authors": [
+     "Geoffrey E. Hinton",
+     "Volodymyr Mnih"
+    ],
+    "url": "https://openalex.org/W2623331213"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2793165286",
+    "doi": "https://doi.org/10.48550/arxiv.1803.04765",
+    "title": "Deep k-Nearest Neighbors: Towards Confident, Interpretable and Robust Deep Learning",
+    "year": 2018,
+    "venue": "arXiv",
+    "cited_by": 742,
+    "abstract": "Deep neural networks (DNNs) enable innovative applications of machine learning like image recognition, machine translation, or malware detection. However, deep learning is often criticized for its lack of robustness in adversarial settings (e.g., vulnerability to adversarial inputs) and general inability to rationalize its predictions. In this work, we exploit the structure of deep learning to enable new learning-based inference and decision strategies that achieve desirable properties such as robustness and interpretability. We take a first step in this direction and introduce the Deep k-Nearest Neighbors (DkNN). This hybrid classifier combines the k-nearest neighbors algorithm with representations of the data learned by each layer of the DNN: a test input is compared to its neighboring training points according to the distance that separates them in the representations. We show the labels of these neighboring points afford confidence estimates for inputs outside the model's training manifold, including on malicious inputs like adversarial examples--and therein provides protections against inputs that are outside the models understanding. This is because the nearest neighbors can be used to estimate the nonconformity of, i.e., the lack of support for, a prediction in the training data. The neighbors also constitute human-interpretable explanations of predictions. We evaluate the DkNN algorithm on several datasets, and show the confidence estimates accurately identify inputs outside the model, and that the explanations provided by nearest neighbors are intuitive and useful in understanding model failures.",
+    "authors": [
+     "Nicolas Papernot",
+     "Patrick Drew McDaniel"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1803.04765"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3111056211",
+    "doi": "https://doi.org/10.1609/aaai.v35i8.16852",
+    "title": "Curriculum Labeling: Revisiting Pseudo-Labeling for Semi-Supervised Learning",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 445,
+    "abstract": "In this paper we revisit the idea of pseudo-labeling in the context of semi-supervised learning where a learning algorithm has access to a small set of labeled samples and a large set of unlabeled samples. Pseudo-labeling works by applying pseudo-labels to samples in the unlabeled set by using a model trained on combination of the labeled samples and any previously pseudo-labeled samples, and iteratively repeating this process in a self-training cycle. Current methods seem to have abandoned this approach in favor of consistency regularization methods that train models under a combination of different styles of self-supervised losses on the unlabeled samples and standard supervised losses on the labeled samples. We empirically demonstrate that pseudo-labeling can in fact be competitive with the state-of-the-art, while being more resilient to out-of-distribution samples in the unlabeled set. We identify two key factors that allow pseudo-labeling to achieve such remarkable results (1) applying curriculum learning principles and (2) avoiding concept drift by restarting model parameters before each self-training cycle. We obtain 94.91% accuracy on CIFAR-10 using only 4,000 labeled samples, and 68.87% top-1 accuracy on Imagenet-ILSVRC using only 10% of the labeled samples.",
+    "authors": [
+     "Paola Cascante-Bonilla",
+     "Fuwen Tan",
+     "Yanjun Qi",
+     "Vicente Ordóñez"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i8.16852"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4380318831",
+    "doi": "https://doi.org/10.1117/12.2663911",
+    "title": "Confident federated learning to tackle label flipped data poisoning attacks",
+    "year": 2023,
+    "venue": "Artificial Intelligence and Machine Learning for Multi-Domain Operations Applications",
+    "cited_by": 7,
+    "abstract": "Federated Learning (FL) enables collaborative model building among a large number of participants without revealing the sensitive data to the central server. However, because of its distributed nature, FL has limited control over the local data and corresponding training process. Therefore, it is susceptible to data poisoning attacks where malicious workers use malicious training data to train the model. Furthermore, attackers on the worker side can easily manipulate local data by swapping the labels of training instances to initiate data poisoning attacks. And local workers under such attacks carry incorrect information to the server, poison the global model, and cause misclassifications. So, detecting and preventing poisonous training samples from local training is crucial in federated training. To address it, we propose a federated learning framework, namely Confident Federated Learning to prevent data poisoning attacks on local workers. Here, we first validate the label quality of training samples by characterizing and identifying label errors in the training data and then exclude the detected mislabeled samples from the local training. To this aim, we experiment with our proposed approach on MNIST, Fashion-MNIST, and CIFAR-10 dataset and experimental results validated the robustness of the proposed framework against the data poisoning attacks by successfully detecting the mislabeled samples with above 85% accuracy.",
+    "authors": [
+     "Pretom Roy Ovi",
+     "Aryya Gangopadhyay",
+     "Robert F. Erbacher",
+     "Carl Busart"
+    ],
+    "url": "https://doi.org/10.1117/12.2663911"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4384155620",
+    "doi": "https://doi.org/10.1145/3597926.3598037",
+    "title": "Understanding and Tackling Label Errors in Deep Learning-Based Vulnerability Detection (Experience Paper)",
+    "year": 2023,
+    "venue": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+    "cited_by": 40,
+    "abstract": "Software system complexity and security vulnerability diversity are plausible sources of the persistent challenges in software vulnerability research. Applying deep learning methods for automatic vulnerability detection has been proven an effective means to complement traditional detection approaches. Unfortunately, lacking well-qualified benchmark datasets could critically restrict the effectiveness of deep learning-based vulnerability detection techniques. Specifically, the long-term existence of erroneous labels in the existing vulnerability datasets may lead to inaccurate, biased, and even flawed results. In this paper, we aim to obtain an in-depth understanding and explanation of the label error causes. To this end, we systematically analyze the diversified datasets used by state-of-the-art learning-based vulnerability detection approaches, and examine their techniques for collecting vulnerable source code datasets. We find that label errors heavily impact the mainstream vulnerability detection models, with a worst-case average F1 drop of 20.7%. As mitigation, we introduce two approaches to dataset denoising, which will enhance the model performance by an average of 10.4%. Leveraging dataset denoising methods, we provide a feasible solution to obtain high-quality labeled datasets.",
+    "authors": [
+     "Xu Nie",
+     "Ningke Li",
+     "Kailong Wang",
+     "Shangguang Wang",
+     "Xiapu Luo",
+     "Haoyu Wang"
+    ],
+    "url": "https://doi.org/10.1145/3597926.3598037"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7252854941",
+    "doi": "https://doi.org/10.48550/arxiv.2612.28197",
+    "title": "Reliable Model Selection for Positive-Unlabeled Learning, Under Label Bias and Class Imbalance",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Model selection in Positive-Unlabeled (PU) learning requires evaluating classifiers on a validation set where only a subset of positive examples are labeled and all negatives are unobserved. This area of research is highly unaddressed, especially in challenging settings with label bias and severe class imbalance. Standard measures are unreliable in such settings because they make the following unrealistic assumptions: (a) treat unlabeled examples as negatives, (b) assume that positives are labeled uniformly at random, or (c) ignore the class imbalance in the data. In this work, we introduce \\emph{Proxy Average Precision} (\\PAP{}), an inverse-probability-weighted (IPW) adaptation of Average Precision that corrects for label bias under realistic Selected At Random (SAR) assumptions. We first demonstrate on a synthetic dataset that standard Average Precision and other measures suggested in the literature do not distinguish a well-calibrated model from a biased one under SAR, while $\\PAP$ does. Further, real-world experiments across twelve benchmark datasets, different hidden-positive ratios, and using ten different classifiers, confirm that $\\PAP$ more reliably identifies the best-performing classifier than competing measures.",
+    "authors": [
+     "Elias Zavitsanos",
+     "Konstantinos Bougiatiotis",
+     "Andreas Sideras\\textsuperscript",
+     "Γεώργιος Παλιούρας"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2612.28197"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4415593456",
+    "doi": "https://doi.org/10.1109/ojcoms.2025.3625534",
+    "title": "Network Traffic Classification Using Self-Supervised Learning and Confident Learning",
+    "year": 2025,
+    "venue": "IEEE Open Journal of the Communications Society",
+    "cited_by": 10,
+    "abstract": "Network traffic classification (NTC) is vital for efficient network management, security, and performance optimization, particularly with 5G/6G technologies. Traditional methods, such as deep packet inspection (DPI) and port-based identification, struggle with the rise of encrypted traffic and dynamic port allocations. Supervised learning methods provide viable alternatives but rely on large labeled datasets, which are difficult to acquire given the diversity and volume of network traffic. Meanwhile, unsupervised learning methods, while less reliant on labeled data, often exhibit lower accuracy. To address these limitations, we propose a novel framework that first leverages Self-Supervised Learning (SSL) with techniques such as autoencoders (AE) or Tabular Contrastive Learning (TabCL) to generate pseudolabels from extensive unlabeled datasets, addressing the challenge of limited labeled data. We then apply traffic-adapted Confident Learning (CL) to refine these pseudo-labels, enhancing classification precision by mitigating the impact of noise. Our proposed framework offers a generalizable solution that minimizes the need for extensive labeled data while delivering high accuracy. Extensive simulations and evaluations using three datasets (ISCX VPN-nonVPN, self-generated dataset, and UCDavis–X;QUIC) demonstrate that our method achieves superior accuracy compared to state-of-the-art techniques in classifying network traffic.",
+    "authors": [
+     "Ehsan Eslami",
+     "Walaa Hamouda"
+    ],
+    "url": "https://doi.org/10.1109/ojcoms.2025.3625534"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2779282916",
+    "doi": null,
+    "title": "A Theory of Model Selection in Reinforcement Learning",
+    "year": 2017,
+    "venue": "Deep Blue (University of Michigan)",
+    "cited_by": 5,
+    "abstract": "Reinforcement Learning (RL) is a machine learning paradigm where an agent learns to accomplish sequential decision-making tasks from experience. Applications of RL are found in robotics and control, dialog systems, medical treatment, etc. Despite the generality of the framework, most empirical successes of RL to-date are restricted to simulated environments, where hyperparameters are tuned by trial and error using large amounts of data. In contrast, collecting data with active intervention in the real world can be costly, time-consuming, and sometimes unsafe. Choosing the hyperparameters and understanding their effects in face of these data limitations, i.e., model selection, is an important yet open direction that we need to study to enable such applications of RL, which is the main theme of this thesis. More concretely, this thesis presents theoretical results that improve our understanding of 3 hyperparameters in RL: planning horizon, state representation (abstraction), and reward function. The 1st part of the thesis focuses on the interplay between planning horizon and limited amount of data, and establishes a formal explanation for how a long planning horizon can cause overfitting. The 2nd part considers the problem of choosing the right state abstraction using limited batch data; I show that cross-validation type methods require importance sampling and suffer from exponential variance, and a novel regularization-based algorithm enjoys an oracle-like property. The 3rd part investigates reward misspecification and tries to resolve it by leveraging expert demonstrations, which is inspired by AI safety concerns and bears close connections to inverse reinforcement learning. A recurring theme of the thesis is the deployment of formulations and techniques from other machine learning theory (mostly statistical learning theory): the planning horizon work explains the overfitting phenomenon by making a formal analogy to empirical risk minimization and by proving planning loss bounds that are similar to generalization error bounds; the main result in the abstraction selection work takes the form of an oracle inequality, which is a concept from structural risk minimization for model selection in supervised learning; the inverse RL work provides a mistake-bound type analysis under arbitrarily chosen environments, which can be viewed as a form of no-regret learning. Overall, by borrowing ideas from mature theories of machine learning, we can develop analogies for RL that allow us to better understand the impact of hyperparameters, and develop algorithms that automatically set them in an effective manner.",
+    "authors": [
+     "Nan Jiang"
+    ],
+    "url": "https://openalex.org/W2779282916"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4401718082",
+    "doi": "https://doi.org/10.34133/plantphenomics.0251",
+    "title": "Phenotyping Alfalfa (Medicago sativa L.) Root Structure Architecture via Integrating Confident Machine Learning with ResNet-18",
+    "year": 2024,
+    "venue": "Plant Phenomics",
+    "cited_by": 22,
+    "abstract": "Background: Root system architecture (RSA) is of growing interest in implementing plant improvements with belowground root traits. Modern computing technology applied to images offers new pathways forward to plant trait improvements and selection through RSA analysis (using images to discern/classify root types and traits). However, a major stumbling block to image-based RSA phenotyping is image label noise, which reduces the accuracies of models that take images as direct inputs. To address the label noise problem, this study utilized an artificial intelligence model capable of classifying the RSA of alfalfa (Medicago sativa L.) directly from images and coupled it with downstream label improvement methods. Images were compared with different model outputs with manual root classifications, and confident machine learning (CL) and reactive machine learning (RL) methods were tested to minimize the effects of subjective labeling to improve labeling and prediction accuracies. Results: The CL algorithm modestly improved the Random Forest model's overall prediction accuracy of the Minnesota dataset (1%) while larger gains in accuracy were observed with the ResNet-18 model results. The ResNet-18 cross-population prediction accuracy was improved (~8% to 13%) with CL compared to the original/preprocessed datasets. Training and testing data combinations with the highest accuracies (86%) resulted from the CL- and/or RL-corrected datasets for predicting taproot RSAs. Similarly, the highest accuracies achieved for the intermediate RSA class resulted from corrected data combinations. The highest overall accuracy (~75%) using the ResNet-18 model involved CL on a pooled dataset containing images from both sample locations. Conclusions: ResNet-18 DNN prediction accuracies of alfalfa RSA image labels are increased when CL and RL are employed. By increasing the dataset to reduce overfitting while concurrently finding and correcting image label errors, it is demonstrated here that accuracy increases by as much as ~11% to 13% can be achieved with semi-automated, computer-assisted preprocessing and data cleaning (CL/RL).",
+    "authors": [
+     "Brandon J. Weihs",
+     "Zhou Tang",
+     "Zezhong Tian",
+     "Deborah Jo Heuschele",
+     "Aftab Siddique",
+     "Thomas H Terrill",
+     "Zhou Zhang",
+     "Larry M. York"
+    ],
+    "url": "https://doi.org/10.34133/plantphenomics.0251"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4408788704",
+    "doi": "https://doi.org/10.36227/techrxiv.174285687.71966152/v1",
+    "title": "A Comprehensive Review of Machine Learning Models: Principles, Applications, and Optimal Model Selection",
+    "year": 2025,
+    "venue": "TechRxiv",
+    "cited_by": 32,
+    "abstract": "Machine Learning (ML) continues to evolve rapidly, with revolutionary advancements emerging daily. Its pervasive impact extends across multiple sectors, including healthcare, finance, security, and business management, where it extracts value from previously untapped data reservoirs. Despite the burgeoning growth, there remains a significant void in the literature that concisely details the principles of ML algorithms and offers assistance for optimal model selection tailored for a given scenario. This paper fills this gap by providing an exhaustive review of supervised and unsupervised ML models. Through an in depth analysis encompassing algorithmic intricacies, applications, strengths, weaknesses, ideal case scenarios, pitfalls, essential preprocessing requirements, and suitability (SWiPES), this research provides an understanding of the intricate landscape of ML models. A critical contribution is the provision of strategic visualizations that succinctly encapsulate the SWiPES of each model, aiding in the swift identification of the most fitting model for a given real world scenario. Furthermore, this paper provides a practical blueprint, a compass for researchers, practitioners, and ML enthusiasts, facilitating them to make informed decisions about the most appropriate model based on specific problem domains and dataset characteristics. This research intends to be the definitive ML review, unlocking the potential for precision and insight in navigating the complicated landscape of machine learning.",
+    "authors": [
+     "Amna Faisal",
+     "Noor Zaman Jhanjhi",
+     "Humaira Ashraf",
+     "Sayan Kumar Ray",
+     "Farzeen Ashfaq"
+    ],
+    "url": "https://doi.org/10.36227/techrxiv.174285687.71966152/v1"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2165968176",
+    "doi": "https://doi.org/10.3115/1699510.1699522",
+    "title": "Active learning by labeling features",
+    "year": 2009,
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "cited_by": 185,
+    "abstract": "Methods that learn from prior information about input features such as generalized expectation (GE) have been used to train accurate models with very little effort. In this paper, we propose an active learning approach in which the machine solicits \"labels\" on features rather than instances. In both simulated and real user experiments on two sequence labeling tasks we show that our active learning method outperforms passive learning with features as well as traditional active learning with instances. Preliminary experiments suggest that novel interfaces which intelligently solicit labels on multiple features facilitate more efficient annotation.",
+    "authors": [
+     "Gregory Druck",
+     "Burr Settles",
+     "Andrew McCallum"
+    ],
+    "url": "https://doi.org/10.3115/1699510.1699522"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4389671604",
+    "doi": "https://doi.org/10.1016/j.patcog.2023.110203",
+    "title": "Prototype Guided Pseudo Labeling and Perturbation-based Active Learning for domain adaptive semantic segmentation",
+    "year": 2023,
+    "venue": "Pattern Recognition",
+    "cited_by": 25,
+    "abstract": "",
+    "authors": [
+     "Junkun Peng",
+     "Mingjie Sun",
+     "Eng Gee Lim",
+     "Qiufeng Wang",
+     "Jimin Xiao"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2023.110203"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4221158158",
+    "doi": "https://doi.org/10.48550/arxiv.2201.10836",
+    "title": "PARS: Pseudo-Label Aware Robust Sample Selection for Learning with Noisy Labels",
+    "year": 2022,
+    "venue": "arXiv",
+    "cited_by": 16,
+    "abstract": "Acquiring accurate labels on large-scale datasets is both time consuming and expensive. To reduce the dependency of deep learning models on learning from clean labeled data, several recent research efforts are focused on learning with noisy labels. These methods typically fall into three design categories to learn a noise robust model: sample selection approaches, noise robust loss functions, or label correction methods. In this paper, we propose PARS: Pseudo-Label Aware Robust Sample Selection, a hybrid approach that combines the best from all three worlds in a joint-training framework to achieve robustness to noisy labels. Specifically, PARS exploits all training samples using both the raw/noisy labels and estimated/refurbished pseudo-labels via self-training, divides samples into an ambiguous and a noisy subset via loss analysis, and designs label-dependent noise-aware loss functions for both sets of filtered labels. Results show that PARS significantly outperforms the state of the art on extensive studies on the noisy CIFAR-10 and CIFAR-100 datasets, particularly on challenging high-noise and low-resource settings. In particular, PARS achieved an absolute 12% improvement in test accuracy on the CIFAR-100 dataset with 90% symmetric label noise, and an absolute 27% improvement in test accuracy when only 1/5 of the noisy labels are available during training as an additional restriction. On a real-world noisy dataset, Clothing1M, PARS achieves competitive results to the state of the art.",
+    "authors": [
+     "Arushi Goel",
+     "Yunlong Jiao",
+     "Jordan Massiah"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2201.10836"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4389252434",
+    "doi": "https://doi.org/10.1109/tpami.2023.3338268",
+    "title": "Knockoffs-SPR: Clean Sample Selection in Learning With Noisy Labels",
+    "year": 2023,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 28,
+    "abstract": "A noisy training set usually leads to the degradation of the generalization and robustness of neural networks. In this article, we propose a novel theoretically guaranteed clean sample selection framework for learning with noisy labels. Specifically, we first present a Scalable Penalized Regression (SPR) method, to model the linear relation between network features and one-hot labels. In SPR, the clean data are identified by the zero mean-shift parameters solved in the regression model. We theoretically show that SPR can recover clean data under some conditions. Under general scenarios, the conditions may be no longer satisfied; and some noisy data are falsely selected as clean data. To solve this problem, we propose a data-adaptive method for Scalable Penalized Regression with Knockoff filters (Knockoffs-SPR), which is provable to control the False-Selection-Rate (FSR) in the selected clean data. To improve the efficiency, we further present a split algorithm that divides the whole training set into small pieces that can be solved in parallel to make the framework scalable to large datasets. While Knockoffs-SPR can be regarded as a sample selection module for a standard supervised training pipeline, we further combine it with a semi-supervised algorithm to exploit the support of noisy data as unlabeled data. Experimental results on several benchmark datasets and real-world noisy datasets show the effectiveness of our framework and validate the theoretical results of Knockoffs-SPR.",
+    "authors": [
+     "Yikai Wang",
+     "Yanwei Fu",
+     "Xinwei Sun"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2023.3338268"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4387460392",
+    "doi": "https://doi.org/10.1145/3626242",
+    "title": "Labeling Chaos to Learning Harmony: Federated Learning with Noisy Labels",
+    "year": 2024,
+    "venue": "ACM Transactions on Intelligent Systems and Technology",
+    "cited_by": 58,
+    "abstract": "Federated Learning (FL) is a distributed machine learning paradigm that enables learning models from decentralized private datasets where the labeling effort is entrusted to the clients. While most existing FL approaches assume high-quality labels are readily available on users’ devices, in reality, label noise can naturally occur in FL and is closely related to clients’ characteristics. Due to scarcity of available data and significant label noise variations among clients in FL, existing state-of-the-art centralized approaches exhibit unsatisfactory performance, whereas prior FL studies rely on excessive on-device computational schemes or additional clean data available on the server. We propose FedLN, a framework to deal with label noise across different FL training stages, namely FL initialization, on-device model training, and server model aggregation, able to accommodate the diverse computational capabilities of devices in an FL system. Specifically, FedLN computes per-client noise level estimation in a single federated round and improves the models’ performance by either correcting or mitigating the effect of noisy samples. Our evaluation on various publicly available vision and audio datasets demonstrates a 22% improvement on average compared to other existing methods for a label noise level of 60%. We further validate the efficiency of FedLN in human-annotated real-world noisy datasets and report a 4.8% increase on average in models’ recognition performance, highlighting that FedLN can be useful for improving FL services provided to everyday users.",
+    "authors": [
+     "Vasileios Tsouvalas",
+     "Aaqib Saeed",
+     "Tanır Özçelebi",
+     "Nirvana Meratnia"
+    ],
+    "url": "https://doi.org/10.1145/3626242"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4417452899",
+    "doi": "https://doi.org/10.1287/ijds.2025.0105",
+    "title": "Active Learning with Imperfect Labels: Optimal Labeler Assignment and Sample Selection",
+    "year": 2026,
+    "venue": "INFORMS Journal on Data Science",
+    "cited_by": 2,
+    "abstract": "Active learning (AL) is commonly used in applications where labeling data are expensive or time consuming. In practice, however, labels are often noisy because of varying labeler expertise and annotation uncertainty, especially for complex or ambiguous samples. Learning from such imperfectly labeled data can degrade classifier performance. We propose an AL framework that explicitly accounts for label noise by optimally assigning labelers and selecting samples to minimize labeling error. Our approach, which is called optimal labeler assignment and sampling (OLAS), uses a noise model that depends on both labeler accuracy and model uncertainty to guide these decisions. We develop two tractable optimization formulations: one for assigning samples to labelers to minimize worst-case noise and another for selecting samples while controlling overall label noise. Theoretical results provide closed-form solutions under mild conditions. Empirical evaluations on benchmark data sets and a real-world warranty claim classification problem show that OLAS achieves the highest or near-highest classification accuracy among existing AL strategies across most settings using only a single label per sample.",
+    "authors": [
+     "Pouya Ahadi",
+     "Blair A. Winograd",
+     "Camille Zaug",
+     "Karunesh Arora",
+     "Lijun Wang",
+     "Kamran Paynabar"
+    ],
+    "url": "https://doi.org/10.1287/ijds.2025.0105"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7216168749",
+    "doi": null,
+    "title": "Enhancing the Performance of Machine Learning Classifiers through Data Cleaning with Ensemble Confident Learning",
+    "year": 2025,
+    "venue": "Journal of Information and Data Management",
+    "cited_by": 0,
+    "abstract": "Model-centric techniques, such as hyper parameter optimization and regularization, are commonly used in the literature to enhance the performance of Machine Learning Classifiers. However, when dealing with noisy data, Data-Centric approaches show promising potential. Thus, in this paper a new method is proposed: the Ensemble Confident Learning (ECL), which enhances the Confident Learning technique with the use of multiple learners to improve the selection of instances with biased labels. This method was applied for a case study of Species Distribution Modeling in the Amazon using Classifiers to estimate the probability of species occurrence based on environmental conditions. Compared to Confident Learning, ECL showed an improvement of 20% in Recall and 3.5% in ROC-AUC for Logistic Regression.",
+    "authors": [
+     "Renato Okabayashi Miyaji",
+     "Felipe Valencia de Almeida",
+     "Pedro Luiz Pizzigatti Corrêa"
+    ],
+    "url": "https://openalex.org/W7216168749"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4285263469",
+    "doi": "https://doi.org/10.18653/v1/2022.insights-1.19",
+    "title": "Label Errors in BANKING77",
+    "year": 2022,
+    "venue": "Workshop on Insights from Negative Results in NLP (Insights)",
+    "cited_by": 19,
+    "abstract": "We investigate potential label errors present in the popular BANKING77 dataset and the associated negative impacts on intent classification methods. Motivated by our own negative results when constructing an intent classifier, we applied two automated approaches to identify potential label errors in the dataset. We found that over 1,400 (14%) of the 10,003 training utterances may have been incorrectly labelled. In a simple experiment, we found that by removing the utterances with potential errors, our intent classifier saw an increase of 4.5% and 8% for the F1-Score and Adjusted Rand Index, respectively, in supervised and unsupervised classification. This paper serves as a warning of the potential of noisy labels in popular NLP datasets. Further study is needed to fully identify the breadth and depth of label errors in BANKING77 and other datasets.",
+    "authors": [
+     "Cecilia Ying",
+     "Stephen Thomas"
+    ],
+    "url": "https://doi.org/10.18653/v1/2022.insights-1.19"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4387389915",
+    "doi": "https://doi.org/10.48550/arxiv.2310.02533",
+    "title": "Quantifying and mitigating the impact of label errors on model disparity metrics",
+    "year": 2023,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 21,
+    "abstract": "Errors in labels obtained via human annotation adversely affect a model's performance. Existing approaches propose ways to mitigate the effect of label error on a model's downstream accuracy, yet little is known about its impact on a model's disparity metrics. Here we study the effect of label error on a model's disparity metrics. We empirically characterize how varying levels of label error, in both training and test data, affect these disparity metrics. We find that group calibration and other metrics are sensitive to train-time and test-time label error -- particularly for minority groups. This disparate effect persists even for models trained with noise-aware algorithms. To mitigate the impact of training-time label error, we present an approach to estimate the influence of a training input's label on a model's group disparity metric. We empirically assess the proposed approach on a variety of datasets and find significant improvement, compared to alternative approaches, in identifying training inputs that improve a model's disparity metric. We complement the approach with an automatic relabel-and-finetune scheme that produces updated models with, provably, improved group calibration error.",
+    "authors": [
+     "Julius Adebayo",
+     "Melissa A. Hall",
+     "Bowen Yu",
+     "Bobbie Chern"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2310.02533"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4390415020",
+    "doi": "https://doi.org/10.1016/j.neucom.2023.127190",
+    "title": "Uncertainty-aware pseudo-label filtering for source-free unsupervised domain adaptation",
+    "year": 2023,
+    "venue": "Neurocomputing",
+    "cited_by": 40,
+    "abstract": "",
+    "authors": [
+     "Xi Chen",
+     "Haosen Yang",
+     "Huicong Zhang",
+     "Hongxun Yao",
+     "Xiatian Zhu"
+    ],
+    "url": "https://doi.org/10.1016/j.neucom.2023.127190"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3039616371",
+    "doi": "https://doi.org/10.1007/978-3-030-58607-2_16",
+    "title": "SCAN: Learning to Classify Images Without Labels",
+    "year": 2020,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 874,
+    "abstract": "",
+    "authors": [
+     "Wouter Van Gansbeke",
+     "Simon Vandenhende",
+     "Stamatios Georgoulis",
+     "Marc Proesmans",
+     "Luc Van Gool"
+    ],
+    "url": "https://doi.org/10.1007/978-3-030-58607-2_16"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7241816121",
+    "doi": "https://doi.org/10.1109/cvpr54509.2026.02989",
+    "title": "Debiased Sample Selection for Learning with Noisy Labels",
+    "year": 2026,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 2,
+    "abstract": "Existing methods for learning with noisy labels (LNL) predominantly rely on the small-loss trick, assuming that low-loss samples are more likely to be correctly labeled. While effective, this strategy suffers from two overlooked confirmation biases: (1) Class-level confirmation bias: samples from easy-to-learn classes tend to have lower losses, leading to over-selection of easy samples while ignore hard ones; (2) Instance-level confirmation bias: mislabeled samples with spuriously low loss are mistakenly treated as clean, forcing the model to memorize wrong labels. Both biases accumulate over training and degrade performance. To mitigate these issues, we propose Marginal Distribution Adjustment (MDA) and Candidate Class Selection (CCS). MDA dynamically reshapes the model's predicted class distribution toward uniformity, ensuring more fair sample selection across classes. CCS leverages training dynamics to identify likely true labels and removes them from the classification task, preventing memorization of incorrect annotations while converting weakly related labels into useful supervision. Both MDA and CCS are plug-and-play modules. Extensive experiments show that integrating MDA and CCS into either existing sample selectors or advanced LNL pipeline consistently enhances performance on both CIFAR-10/100 with synthetic noise and real-world datasets (CIFAR-N, Clothing1M, WebVision), demonstrating their broad applicability in LNL methods. The code is available at https://github.com/Aliinton/DSS.",
+    "authors": [
+     "Weiran Pan",
+     "Wei Wei",
+     "Wenfeng xie"
+    ],
+    "url": "https://doi.org/10.1109/cvpr54509.2026.02989"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2936604471",
+    "doi": "https://doi.org/10.1109/cvpr.2019.00521",
+    "title": "Label Propagation for Deep Semi-Supervised Learning",
+    "year": 2019,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 926,
+    "abstract": "Semi-supervised learning is becoming increasingly important because it can combine data carefully labeled by humans with abundant unlabeled data to train deep neural networks. Classic methods on semi-supervised learning that have focused on transductive learning have not been fully exploited in the inductive framework followed by modern deep learning. The same holds for the manifold assumption-that similar examples should get the same prediction. In this work, we employ a transductive label propagation method that is based on the manifold assumption to make predictions on the entire dataset and use these predictions to generate pseudo-labels for the unlabeled data and train a deep neural network. At the core of the transductive method lies a nearest neighbor graph of the dataset that we create based on the embeddings of the same network. Therefore our learning process iterates between these two steps. We improve performance on several datasets especially in the few labels regime and show that our work is complementary to current state of the art.",
+    "authors": [
+     "Ahmet İşcen",
+     "Giorgos Tolias",
+     "Yannis S. Avrithis",
+     "Ondřej Chum"
+    ],
+    "url": "https://doi.org/10.1109/cvpr.2019.00521"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2038151181",
+    "doi": "https://doi.org/10.1088/1742-5468/2014/05/p05007",
+    "title": "Model selection for degree-corrected block models",
+    "year": 2014,
+    "venue": "Journal of Statistical Mechanics: Theory and Experiment",
+    "cited_by": 145,
+    "abstract": "The proliferation of models for networks raises challenging problems of model selection: the data are sparse and globally dependent, and models are typically high-dimensional and have large numbers of latent variables. Together, these issues mean that the usual model-selection criteria do not work properly for networks. We illustrate these challenges, and show one way to resolve them, by considering the key network-analysis problem of dividing a graph into communities or blocks of nodes with homogeneous patterns of links to the rest of the network. The standard tool for undertaking this is the stochastic block model, under which the probability of a link between two nodes is a function solely of the blocks to which they belong. This imposes a homogeneous degree distribution within each block; this can be unrealistic, so degree-corrected block models add a parameter for each node, modulating its overall degree. The choice between ordinary and degree-corrected block models matters because they make very different inferences about communities. We present the first principled and tractable approach to model selection between standard and degree-corrected block models, based on new large-graph asymptotics for the distribution of log-likelihood ratios under the stochastic block model, finding substantial departures from classical results for sparse graphs. We also develop linear-time approximations for log-likelihoods under both the stochastic block model and the degree-corrected model, using belief propagation. Applications to simulated and real networks show excellent agreement with our approximations. Our results thus both solve the practical problem of deciding on degree correction and point to a general approach to model selection in network analysis.",
+    "authors": [
+     "Xiaoran Yan",
+     "Cosma Rohilla Shalizi",
+     "Jacob E Jensen",
+     "Florent Krząkała",
+     "Cristopher Moore",
+     "Lenka Zdeborová",
+     "Pan Zhang",
+     "Yaojia Zhu"
+    ],
+    "url": "https://doi.org/10.1088/1742-5468/2014/05/p05007"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4320855741",
+    "doi": "https://doi.org/10.48550/arxiv.2206.05880",
+    "title": "Confident Sinkhorn Allocation for Pseudo-Labeling",
+    "year": 2022,
+    "venue": "arXiv",
+    "cited_by": 4,
+    "abstract": "Semi-supervised learning is a critical tool in reducing machine learning's dependence on labeled data. It has been successfully applied to structured data, such as images and natural language, by exploiting the inherent spatial and semantic structure therein with pretrained models or data augmentation. These methods are not applicable, however, when the data does not have the appropriate structure, or invariances. Due to their simplicity, pseudo-labeling (PL) methods can be widely used without any domain assumptions. However, the greedy mechanism in PL is sensitive to a threshold and can perform poorly if wrong assignments are made due to overconfidence. This paper studies theoretically the role of uncertainty to pseudo-labeling and proposes Confident Sinkhorn Allocation (CSA), which identifies the best pseudo-label allocation via optimal transport to only samples with high confidence scores. CSA outperforms the current state-of-the-art in this practically important area of semi-supervised learning. Additionally, we propose to use the Integral Probability Metrics to extend and improve the existing PACBayes bound which relies on the Kullback-Leibler (KL) divergence, for ensemble models. Our code is publicly available at https://github.com/amzn/confident-sinkhorn-allocation.",
+    "authors": [
+     "Vu H. H. Nguyen",
+     "Hisham Husain",
+     "Sachin Farfade",
+     "Anton van den Hengel"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2206.05880"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7133243624",
+    "doi": "https://doi.org/10.52202/075280-2903",
+    "title": "Label-Retrieval-Augmented Diffusion Models for Learning from Noisy Labels",
+    "year": 2023,
+    "venue": "neural information processing systems",
+    "cited_by": 49,
+    "abstract": "Learning from noisy labels is an important and long-standing problem in machine learning for real applications. One of the main research lines focuses on learning a label corrector to purify potential noisy labels. However, these methods typically rely on strict assumptions and are limited to certain types of label noise. In this paper, we reformulate the label-noise problem from a generative-model perspective, $\\textit{i.e.}$, labels are generated by gradually refining an initial random guess. This new perspective immediately enables existing powerful diffusion models to seamlessly learn the stochastic generative process. Once the generative uncertainty is modeled, we can perform classification inference using maximum likelihood estimation of labels. To mitigate the impact of noisy labels, we propose the $\\textbf{L}$abel-$\\textbf{R}$etrieval-$\\textbf{A}$ugmented (LRA) diffusion model, which leverages neighbor consistency to effectively construct pseudo-clean labels for diffusion training. Our model is flexible and general, allowing easy incorporation of different types of conditional information, $\\textit{e.g.}$, use of pre-trained models, to further boost model performance. Extensive experiments are conducted for evaluation. Our model achieves new state-of-the-art (SOTA) results on all the standard real-world benchmark datasets. Remarkably, by incorporating conditional information from the powerful CLIP model, our method can boost the current SOTA accuracy by 10-20 absolute points in many cases.",
+    "authors": [
+     "Jian Chen",
+     "Ruiyi Zhang",
+     "Tong Yu",
+     "Rohan Sharma",
+     "Zhiqiang Xu",
+     "Tong Sun",
+     "Changyou Chen"
+    ],
+    "url": "https://doi.org/10.52202/075280-2903"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4386075521",
+    "doi": "https://doi.org/10.1109/cvpr52729.2023.01122",
+    "title": "Twin Contrastive Learning with Noisy Labels",
+    "year": 2023,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 194,
+    "abstract": "Learning from noisy data is a challenging task that sig-nificantly degenerates the model performance. In this paper, we present TCL, a novel twin contrastive learning model to learn robust representations and handle noisy labels for classification. Specifically, we construct a Gaussian mixture model (GMM) over the representations by injecting the supervised model predictions into GMM to link label- free latent variables in GMM with label-noisy annotations. Then, TCL detects the examples with wrong labels as the out- of-distribution examples by another two-component GMM, taking into account the data distribution. We further propose a cross-supervision with an entropy regularization loss that bootstraps the true targets from model predictions to handle the noisy labels. As a result, TCL can learn discriminative representations aligned with estimated labels through mixup and contrastive learning. Extensive experimental results on several standard benchmarks and real-world datasets demonstrate the superior performance of TCL. In particular, TCL achieves 7.5% improvements on CIFAR-10 with 90% noisy label-an extremely noisy scenario. The source code is available at https://github.com/Hzzone/TCL.",
+    "authors": [
+     "Zhizhong Huang",
+     "Junping Zhang",
+     "Hongming Shan"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52729.2023.01122"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3182543254",
+    "doi": "https://doi.org/10.1145/3531146.3533240",
+    "title": "The Spotlight: A General Method for Discovering Systematic Errors in Deep Learning Models",
+    "year": 2022,
+    "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+    "cited_by": 121,
+    "abstract": "Supervised learning models often make systematic errors on rare subsets of the data. When these subsets correspond to explicit labels in the data (e.g., gender, race) such poor performance can be identified straightforwardly. This paper introduces a method for discovering systematic errors that do not correspond to such explicitly labelled subgroups. The key idea is that similar inputs tend to have similar representations in the final hidden layer of a neural network. We leverage this structure by “shining a spotlight” on this representation space to find contiguous regions in which the model performs poorly. We show that the Spotlight surfaces semantically meaningful areas of weakness in a wide variety of existing models spanning computer vision, NLP, and recommender systems, and we verify its performance through quantitative experiments.",
+    "authors": [
+     "Greg d'Eon",
+     "Jason d’Eon",
+     "James R. Wright",
+     "Kevin Leyton‐Brown"
+    ],
+    "url": "https://doi.org/10.1145/3531146.3533240"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4391271974",
+    "doi": "https://doi.org/10.48550/arxiv.2401.13360",
+    "title": "Understanding and Mitigating the Bias in Sample Selection for Learning with Noisy Labels",
+    "year": 2024,
+    "venue": "arXiv",
+    "cited_by": 11,
+    "abstract": "Learning with noisy labels aims to ensure model generalization given a label-corrupted training set. The sample selection strategy achieves promising performance by selecting a label-reliable subset for model training. In this paper, we empirically reveal that existing sample selection methods suffer from both data and training bias that are represented as imbalanced selected sets and accumulation errors in practice, respectively. However, only the training bias was handled in previous studies. To address this limitation, we propose a noIse-Tolerant Expert Model (ITEM) for debiased learning in sample selection. Specifically, to mitigate the training bias, we design a robust network architecture that integrates with multiple experts. Compared with the prevailing double-branch network, our network exhibits better performance of selection and prediction by ensembling these experts while training with fewer parameters. Meanwhile, to mitigate the data bias, we propose a mixed sampling strategy based on two weight-based data samplers. By training on the mixture of two class-discriminative mini-batches, the model mitigates the effect of the imbalanced training set while avoiding sparse representations that are easily caused by sampling strategies. Extensive experiments and analyses demonstrate the effectiveness of ITEM. Our code is available at this url \\href{https://github.com/1998v7/ITEM}{ITEM}.",
+    "authors": [
+     "Qi Wei",
+     "Lei Feng",
+     "Haobo Wang",
+     "Bo An"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2401.13360"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2076365336",
+    "doi": "https://doi.org/10.1109/tkde.2014.2339860",
+    "title": "A Reconstruction Error Based Framework for Multi-Label and Multi-View Learning",
+    "year": 2014,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "cited_by": 44,
+    "abstract": "A significant challenge to make learning techniques more suitable for general purpose use is to move beyond i) complete supervision, ii) low dimensional data, iii) a single label and single view per instance. Solving these challenges allows working with complex learning problems that are typically high dimensional with multiple (but possibly incomplete) labelings and views. While other work has addressed each of these problems separately, in this paper we show how to address them together, namelysemi-supervised dimension reduction for multi-label and multi-view learning(SSDR-MML), which performs optimization for dimension reduction and label inference in semi-supervised setting. The proposed framework is designed to handle both multi-label and multi-view learningsettings, and can be easily extended to many useful applications. Our formulation has a number of advantages. We explicitly model the information combining mechanism as a data structure (a weight/nearest-neighbor matrix) which allows investigating fundamentalquestions in multi-label and multi-view learning. We address one such question by presenting a general measure to quantify thesuccess of simultaneous learning of multiple labels or views. We empirically demonstrate the usefulness of our SSDR-MML approach, and show that it can outperform many state-of-the-art baseline methods.",
+    "authors": [
+     "Buyue Qian",
+     "Xiang Wang",
+     "Jieping Ye",
+     "Ian A. K. Davidson"
+    ],
+    "url": "https://doi.org/10.1109/tkde.2014.2339860"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7215783065",
+    "doi": "https://doi.org/10.15353/jcvis.v9i1.10007",
+    "title": "The Effects of Label Errors in Training Data on Model Performance and Overfitting",
+    "year": 2024,
+    "venue": "Journal of Computational Vision and Imaging Systems",
+    "cited_by": 2,
+    "abstract": "Training data used in machine learning applications are often assumed to be perfect, i.e., do not contain any errors; however, this is almost never the case and may lead to limitations in the resulting model performance. In this paper, the effects of the presence of label errors in training data are studied quantitatively and in relation to model overfitting. By artificially creating label errors, it is observed that a constrained (small) CNN model exhibits remarkable generalizability --- retaining high accuracy even when most data are mislabelled! Test accuracy catastrophically falls only for unrealistically high label error rates, at a point related to the number of classes present in the data. These preliminary experiments pave the road towards further studies of model robustness, possibly offering a quantitative method through which to compare models.",
+    "authors": [
+     "Nicholas Pellegrino",
+     "Nolen Zhao",
+     "Paul Fieguth"
+    ],
+    "url": "https://doi.org/10.15353/jcvis.v9i1.10007"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7204076558",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10101757/v1",
+    "title": "Singular model selection for trustworthy label-free classifier evaluation",
+    "year": 2026,
+    "venue": "Research Square",
+    "cited_by": 0,
+    "abstract": "Trustworthy deployment of a machine learning classifier requires honest uncertainty about its measured performance, including the common case where that performance is estimated without ground-truth labels by pooling several imperfect raters or models. We show that this label-free evaluation problem is singular by construction: the latent-class likelihood it relies on has a degenerate Fisher information, so the classical justification of the Akaike and Bayesian information criteria, and of likelihood-ratio asymptotics, silently fails, and the effective model complexity is governed by the real log-canonical threshold rather than by the Euclidean parameter count. The resulting trustworthiness failure is measurable: in the weak signal, low prevalence regime, the Bayesian information criterion systematically under-selects the latent structure and collapses it to a single class, at which point the reported per-rater accuracies drift toward the marginal base rate and cease to be interpretable. Two criteria built for singular models, the singular and the widely applicable Bayesian information criteria, restore honest complexity control and recover the structure where the classical criterion fails; we close the circularity objection on the learning coefficient by thermodynamic integration in the singular regime itself. A conditional-dependence analysis delimits validity: selecting the number of classes is singular, whereas modeling dependence is a regular extension, and the recovery guarantee holds only once dependence is specified. We instantiate the method on two real label-free evaluations with no reference standard, a clinical panel of seven raters and a crowd-sourced machine-learning dataset, and on a controlled synthetic machine learning-rater study; in each, the classical criterion under-counts the latent structure while the singular criteria recover it. This is the same generative structure that underlies recent latent-variable approaches to evaluating large language models without labels.",
+    "authors": [
+     "Vincent Looten"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-10101757/v1"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2153603270",
+    "doi": "https://doi.org/10.1109/cvpr.2009.5206667",
+    "title": "Learning from ambiguously labeled images",
+    "year": 2009,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 188,
+    "abstract": "In many image and video collections, we have access only to partially labeled data. For example, personal photo collections often contain several faces per image and a caption that only specifies who is in the picture, but not which name matches which face. Similarly, movie screenplays can tell us who is in the scene, but not when and where they are on the screen. We formulate the learning problem in this setting as partially-supervised multiclass classification where each instance is labeled ambiguously with more than one label. We show theoretically that effective learning is possible under reasonable assumptions even when all the data is weakly labeled. Motivated by the analysis, we propose a general convex learning formulation based on minimization of a surrogate loss appropriate for the ambiguous label setting. We apply our framework to identifying faces culled from Web news sources and to naming characters in TV series and movies. We experiment on a very large dataset consisting of 100 hours of video, and in particular achieve 6% error for character naming on 16 episodes of LOST.",
+    "authors": [
+     "Timothée Cour",
+     "Benjamin Sapp",
+     "Chris Jordan",
+     "Ben Taskar"
+    ],
+    "url": "https://doi.org/10.1109/cvpr.2009.5206667"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4393147490",
+   "doi": "https://doi.org/10.1609/aaai.v38i15.29634",
+   "title": "Mitigating Label Bias in Machine Learning: Fairness through Confident Learning",
+   "year": 2024,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 20,
+   "abstract": "Discrimination can occur when the underlying unbiased labels are overwritten by an agent with potential bias, resulting in biased datasets that unfairly harm specific groups and cause classifiers to inherit these biases. In this paper, we demonstrate that despite only having access to the biased labels, it is possible to eliminate bias by filtering the fairest instances within the framework of confident learning. In the context of confident learning, low self-confidence usually indicates potential label errors; however, this is not always the case. Instances, particularly those from underrepresented groups, might exhibit low confidence scores for reasons other than labeling errors. To address this limitation, our approach employs truncation of the confidence score and extends the confidence interval of the probabilistic threshold. Additionally, we incorporate with co-teaching paradigm for providing a more robust and reliable selection of fair instances and effectively mitigating the adverse effects of biased labels. Through extensive experimentation and evaluation of various datasets, we demonstrate the efficacy of our approach in promoting fairness and reducing the impact of label bias in machine learning models.",
+   "authors": [
+    "Yixuan Zhang",
+    "Boyu Li",
+    "Zenan Ling",
+    "Feng Zhou"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v38i15.29634"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3146670357",
+   "doi": "https://doi.org/10.48550/arxiv.2103.14749",
+   "title": "Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 1174,
+   "abstract": "We identify label errors in the test sets of 10 of the most commonly-used computer vision, natural language, and audio datasets, and subsequently study the potential for these label errors to affect benchmark results. Errors in test sets are numerous and widespread: we estimate an average of at least 3.3% errors across the 10 datasets, where for example label errors comprise at least 6% of the ImageNet validation set. Putative label errors are identified using confident learning algorithms and then human-validated via crowdsourcing (51% of the algorithmically-flagged candidates are indeed erroneously labeled, on average across the datasets). Traditionally, machine learning practitioners choose which model to deploy based on test accuracy - our findings advise caution here, proposing that judging models over correctly labeled test sets may be more useful, especially for noisy real-world datasets. Surprisingly, we find that lower capacity models may be practically more useful than higher capacity models in real-world datasets with high proportions of erroneously labeled data. For example, on ImageNet with corrected labels: ResNet-18 outperforms ResNet-50 if the prevalence of originally mislabeled test examples increases by just 6%. On CIFAR-10 with corrected labels: VGG-11 outperforms VGG-19 if the prevalence of originally mislabeled test examples increases by just 5%. Test set errors across the 10 datasets can be viewed at https://labelerrors.com and all label errors can be reproduced by https://github.com/cleanlab/label-errors.",
+   "authors": [
+    "Curtis G. Northcutt",
+    "Anish Athalye",
+    "Jonas Weylin Mueller"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2103.14749"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4402704591",
+   "doi": "https://doi.org/10.1109/cvpr52733.2024.01842",
+   "title": "CroSel: Cross Selection of Confident Pseudo Labels for Partial-Label Learning",
+   "year": 2024,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 42,
+   "abstract": "Partial-label learning (PLL) is an important weakly supervised learning problem, which allows each training example to have a candidate label set instead of a single ground-truth label. Identification-based methods have been widely explored to tackle label ambiguity issues in PLL, which regard the true label as a latent variable to be identified. However, identifying the true labels accurately and completely remains challenging, causing noise in pseudo labels during model training. In this paper, we propose a new method called CroSel, which leverages historical predictions from the model to identify true labels for most training examples. First, we introduce a cross selection strategy, which enables two deep models to select true labels of partially labeled data for each other. Besides, we propose a novel consistency regularization term called comix to avoid sample waste and tiny noise caused by false selection. In this way, CroSel can pick out the true labels of most examples with high precision. Extensive experiments demonstrate the superiority of CroSel, which consistently outperforms previous state-of-the-art methods on benchmark datasets. Additionally, our method achieves over 90% accuracy and quantity for selecting true labels on CIFAR-type datasets under various settings.",
+   "authors": [
+    "Shiyu Tian",
+    "Hongxin Wei",
+    "Yiqun Wang",
+    "Lei Feng"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52733.2024.01842"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4388593448",
+   "doi": "https://doi.org/10.1145/3625343.3625363",
+   "title": "Dual Confident Learning-based Network for Hyperspectral Image Classification with Noisy Labels",
+   "year": 2023,
+   "venue": "Asia Conference on Artificial Intelligence, Machine Learning and Robotics (AIMLR)",
+   "cited_by": 1,
+   "abstract": "Hyperspectral Image (HSI) classification is currently receiving widespread attention and research. However, due to environmental disturbances during data acquisition, lack of professional knowledge during annotation, and human errors, the presence of noisy labels often makes the classification task difficult. We propose a novel training approach to address the problem of HSI with noisy labels. Specifically, a new sample selection strategy is designed in this paper to identify high-confidence labeled samples and eliminate low-confidence labeled samples in order to mitigate their adverse effects. In order to avoid confirmation bias, we simultaneously train two independent networks. Each network sends the high-confidence labeled samples it selects to the other network. In order to improve the robustness of the model, refinement process is performed on both high confidence samples selected from confident learning and randomly selected unlabeled samples.",
+   "authors": [
+    "Zhaokui Li",
+    "Xu Huo",
+    "Yan Wang",
+    "Zihui Jiang",
+    "Ke Xin Bi",
+    "Fengyuan Yang"
+   ],
+   "url": "https://doi.org/10.1145/3625343.3625363"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2611425310",
+   "doi": "https://doi.org/10.48550/arxiv.1705.01936",
+   "title": "Learning with Confident Examples: Rank Pruning for Robust Classification with Noisy Labels",
+   "year": 2017,
+   "venue": "Uncertainty in Artificial Intelligence",
+   "cited_by": 173,
+   "abstract": "Noisy PN learning is the problem of binary classification when training examples may be mislabeled (flipped) uniformly with noise rate rho1 for positive examples and rho0 for negative examples. We propose Rank Pruning (RP) to solve noisy PN learning and the open problem of estimating the noise rates, i.e. the fraction of wrong positive and negative labels. Unlike prior solutions, RP is time-efficient and general, requiring O(T) for any unrestricted choice of probabilistic classifier with T fitting time. We prove RP has consistent noise estimation and equivalent expected risk as learning with uncorrupted labels in ideal conditions, and derive closed-form solutions when conditions are non-ideal. RP achieves state-of-the-art noise estimation and F1, error, and AUC-PR for both MNIST and CIFAR datasets, regardless of the amount of noise and performs similarly impressively when a large portion of training examples are noise drawn from a third distribution. To highlight, RP with a CNN classifier can predict if an MNIST digit is a \"one\"or \"not\" with only 0.25% error, and 0.46 error across all digits, even when 50% of positive examples are mislabeled and 50% of observed positive labels are mislabeled negative examples.",
+   "authors": [
+    "Curtis G. Northcutt",
+    "Tailin Wu",
+    "Isaac L. Chuang"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1705.01936"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3118860896",
+   "doi": "https://doi.org/10.48550/arxiv.2101.06329",
+   "title": "In Defense of Pseudo-Labeling: An Uncertainty-Aware Pseudo-label Selection Framework for Semi-Supervised Learning",
+   "year": 2021,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 840,
+   "abstract": "The recent research in semi-supervised learning (SSL) is mostly dominated by consistency regularization based methods which achieve strong performance. However, they heavily rely on domain-specific data augmentations, which are not easy to generate for all data modalities. Pseudo-labeling (PL) is a general SSL approach that does not have this constraint but performs relatively poorly in its original formulation. We argue that PL underperforms due to the erroneous high confidence predictions from poorly calibrated models; these predictions generate many incorrect pseudo-labels, leading to noisy training. We propose an uncertainty-aware pseudo-label selection (UPS) framework which improves pseudo labeling accuracy by drastically reducing the amount of noise encountered in the training process. Furthermore, UPS generalizes the pseudo-labeling process, allowing for the creation of negative pseudo-labels; these negative pseudo-labels can be used for multi-label classification as well as negative learning to improve the single-label classification. We achieve strong performance when compared to recent SSL methods on the CIFAR-10 and CIFAR-100 datasets. Also, we demonstrate the versatility of our method on the video dataset UCF-101 and the multi-label dataset Pascal VOC.",
+   "authors": [
+    "Mamshad Nayeem Rizve",
+    "Kevin Duarte",
+    "Yogesh Singh Rawat",
+    "Mubarak A. Shah"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2101.06329"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4409983021",
+   "doi": "https://doi.org/10.1137/1.9781611978520.9",
+   "title": "Learning Confident Classifiers in the Presence of Label Noise",
+   "year": 2025,
+   "venue": "Society for Industrial and Applied Mathematics eBooks",
+   "cited_by": 4,
+   "abstract": "The success of Deep Neural Network (DNN) models significantly depends on the quality of provided annotations. In medical image segmentation, for example, having multiple expert annotations for each data point is standard to minimize subjective annotation bias. Then, the goal of estimation is to filter out the label noise and recover the ground-truth masks, which are not explicitly given. This paper proposes a probabilistic model for noisy observations that allows us to build confident classification and segmentation models. We explicitly model label noise to accomplish this and introduce a new information-based regularization that pushes the network to recover the ground-truth labels. In addition, we adjust the loss function for the segmentation task by prioritizing learning in high-confidence regions where all the annotators agree on labeling. We evaluate the proposed method on a series of classification tasks such as noisy versions of MNIST, CIFAR-10, and Fashion-MNIST datasets, as well as CIFAR-10N, a real-world dataset with noisy human annotations. Additionally, for the segmentation task, we consider several medical imaging datasets, such as LIDC and RIGA, that reflect real-world inter-variability among multiple annotators. Our experiments show that our algorithm outperforms state-of-the-art solutions for the considered classification and segmentation problems.",
+   "authors": [
+    "Asma Ahmed Hashmi",
+    "Aigerim Zhumabayeva",
+    "Nikita Kotelevskii",
+    "Artem Agafonov",
+    "Mohammad K. Yaqub",
+    "Maxim E. Panov",
+    "Martin Takáč"
+   ],
+   "url": "https://doi.org/10.1137/1.9781611978520.9"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4409363740",
+   "doi": "https://doi.org/10.1609/aaai.v39i18.34119",
+   "title": "Addressing Multi-Label Learning with Partial Labels: From Sample Selection to Label Selection",
+   "year": 2025,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 16,
+   "abstract": "Multi-label Learning with Partial Labels (ML-PL) learns from training data, where each sample is annotated with part of positive labels while leaving the rest of positive labels unannotated. Existing methods mainly focus on extending multi-label losses to estimate unannotated labels, further inducing a missing-robust network. However, training with single network could lead to confirmation bias (i.e., the model tends to confirm its mistakes). To tackle this issue, we propose a novel learning paradigm termed Co-Label Selection (CLS), where two networks feed forward all data and cooperate in a co-training manner for critical label selection. Different from traditional co-training based methods that networks select confident samples for each other, we start from a new perspective that two networks are encouraged to remove false-negative labels while keep training samples reserved. Meanwhile, considering the extreme positive-negative label imbalance in ML-PL that leads the model to focus on negative labels, we enforce the model to concentrate on positive labels by abandoning non-informative negative labels to alleviate such issue. By shifting the cooperation strategy from \"Sample Selection'' to \"Label Selection'', CLS avoids directly dropping samples and reserves training data in most extent, thus enhancing the utilization of supervised signals and the generalization of the learning model. Empirical results performed on various multi-label datasets demonstrate that our CLS is significantly superior to other state-of-the-art methods.",
+   "authors": [
+    "Gengyu Lyu",
+    "Boliang Sun",
+    "Xiang Bo Deng",
+    "Songhe Feng"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v39i18.34119"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7133219248",
+   "doi": "https://doi.org/10.52202/068431-1269",
+   "title": "Confident Adaptive Language Modeling",
+   "year": 2022,
+   "venue": "neural information processing systems",
+   "cited_by": 792,
+   "abstract": "Recent advances in Transformer-based large language models (LLMs) have led to significant performance improvements across many tasks. These gains come with a drastic increase in the models' size, potentially leading to slow and costly use at inference time. In practice, however, the series of generations made by LLMs is composed of varying levels of difficulty. While certain predictions truly benefit from the models' full capacity, other continuations are more trivial and can be solved with reduced compute. In this work, we introduce Confident Adaptive Language Modeling (CALM), a framework for dynamically allocating different amounts of compute per input and generation timestep. Early exit decoding involves several challenges that we address here, such as: (1) what confidence measure to use; (2) connecting sequence-level constraints to local per-token exit decisions; and (3) attending back to missing hidden representations due to early exits in previous tokens. Through theoretical analysis and empirical experiments on three diverse text generation tasks, we demonstrate the efficacy of our framework in reducing compute -- potential speedup of up to $\\times 3$ -- while provably maintaining high performance.",
+   "authors": [
+    "Tal Schuster",
+    "Adam Fisch",
+    "Jai Gupta",
+    "Mostafa Dehghani",
+    "Dara Bahri",
+    "Vinh Tran",
+    "Yi Tay",
+    "Donald Metzler"
+   ],
+   "url": "https://doi.org/10.52202/068431-1269"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2116815574",
+   "doi": "https://doi.org/10.1111/j.1467-9868.2011.01034.x",
+   "title": "Variable Selection with Error Control: Another Look at Stability Selection",
+   "year": 2012,
+   "venue": "Journal of the Royal Statistical Society Series B (Statistical Methodology)",
+   "cited_by": 471,
+   "abstract": "Summary Stability selection was recently introduced by Meinshausen and Bühlmann as a very general technique designed to improve the performance of a variable selection algorithm. It is based on aggregating the results of applying a selection procedure to subsamples of the data. We introduce a variant, called complementary pairs stability selection, and derive bounds both on the expected number of variables included by complementary pairs stability selection that have low selection probability under the original procedure, and on the expected number of high selection probability variables that are excluded. These results require no (e.g. exchangeability) assumptions on the underlying model or on the quality of the original selection procedure. Under reasonable shape restrictions, the bounds can be further tightened, yielding improved error control, and therefore increasing the applicability of the methodology.",
+   "authors": [
+    "Rajen D. Shah",
+    "Richard J. Samworth"
+   ],
+   "url": "https://doi.org/10.1111/j.1467-9868.2011.01034.x"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2896803982",
+   "doi": "https://doi.org/10.48550/arxiv.1810.04327",
+   "title": "Complementary-Label Learning for Arbitrary Losses and Models",
+   "year": 2019,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 108,
+   "abstract": "In contrast to the standard classification paradigm where the true class is given to each training pattern, complementary-label learning only uses training patterns each equipped with a complementary label, which only specifies one of the classes that the pattern does not belong to. The goal of this paper is to derive a novel framework of complementary-label learning with an unbiased estimator of the classification risk, for arbitrary losses and models---all existing methods have failed to achieve this goal. Not only is this beneficial for the learning stage, it also makes model/hyper-parameter selection (through cross-validation) possible without the need of any ordinarily labeled validation data, while using any linear/non-linear models or convex/non-convex loss functions. We further improve the risk estimator by a non-negative correction and gradient ascent trick, and demonstrate its superiority through experiments.",
+   "authors": [
+    "Ishida, Takashi",
+    "Niu, Gang",
+    "Aditya Krishna Menon",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1810.04327"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3185072956",
+   "doi": "https://doi.org/10.48550/arxiv.2107.11003",
+   "title": "Model Selection for Offline Reinforcement Learning: Practical Considerations for Healthcare Settings",
+   "year": 2021,
+   "venue": "Proceedings of Machine Learning Research",
+   "cited_by": 146,
+   "abstract": "Reinforcement learning (RL) can be used to learn treatment policies and aid decision making in healthcare. However, given the need for generalization over complex state/action spaces, the incorporation of function approximators (e.g., deep neural networks) requires model selection to reduce overfitting and improve policy performance at deployment. Yet a standard validation pipeline for model selection requires running a learned policy in the actual environment, which is often infeasible in a healthcare setting. In this work, we investigate a model selection pipeline for offline RL that relies on off-policy evaluation (OPE) as a proxy for validation performance. We present an in-depth analysis of popular OPE methods, highlighting the additional hyperparameters and computational requirements (fitting/inference of auxiliary models) when used to rank a set of candidate policies. We compare the utility of different OPE methods as part of the model selection pipeline in the context of learning to treat patients with sepsis. Among all the OPE methods we considered, fitted Q evaluation (FQE) consistently leads to the best validation ranking, but at a high computational cost. To balance this trade-off between accuracy of ranking and computational efficiency, we propose a simple two-stage approach to accelerate model selection by avoiding potentially unnecessary computation. Our work serves as a practical guide for offline RL model selection and can help RL practitioners select policies using real-world datasets. To facilitate reproducibility and future extensions, the code accompanying this paper is available online.",
+   "authors": [
+    "Shengpu Tang",
+    "Jenna Wiens"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2107.11003"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4385767972",
+   "doi": "https://doi.org/10.24963/ijcai.2023/450",
+   "title": "CTW: Confident Time-Warping for Time-Series Label-Noise Learning",
+   "year": 2023,
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "cited_by": 22,
+   "abstract": "Noisy labels seriously degrade the generalization ability of Deep Neural Networks (DNNs) in various classification tasks. Existing studies on label-noise learning mainly focus on computer vision, while time series also suffer from the same issue. Directly applying the methods from computer vision to time series may reduce the temporal dependency due to different data characteristics. How to make use of the properties of time series to enable DNNs to learn robust representations in the presence of noisy labels has not been fully explored. To this end, this paper proposes a method that expands the distribution of Confident instances by Time-Warping (CTW) to learn robust representations of time series. Specifically, since applying the augmentation method to all data may introduce extra mislabeled data, we select confident instances to implement Time-Warping. In addition, we normalize the distribution of the training loss of each class to eliminate the model's selection preference for instances of different classes, alleviating the class imbalance caused by sample selection. Extensive experimental results show that CTW achieves state-of-the-art performance on the UCR datasets when dealing with different types of noise. Besides, the t-SNE visualization of our method verifies that augmenting confident data improves the generalization ability. Our code is available at https://github.com/qianlima-lab/CTW.",
+   "authors": [
+    "Peitian Ma",
+    "Zhen Liu",
+    "Junhao Zheng",
+    "Linghao Wang",
+    "Qianli Ma"
+   ],
+   "url": "https://doi.org/10.24963/ijcai.2023/450"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W1507048260",
+   "doi": "https://doi.org/10.1006/jcss.2001.1795",
+   "title": "Adaptive and Self-Confident On-Line Learning Algorithms",
+   "year": 2002,
+   "venue": "Journal of Computer and System Sciences",
+   "cited_by": 340,
+   "abstract": "",
+   "authors": [
+    "Peter L. Auer",
+    "Nicolò Cesa‐Bianchi",
+    "Claudio Gentile"
+   ],
+   "url": "https://doi.org/10.1006/jcss.2001.1795"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4402671586",
+   "doi": "https://doi.org/10.18653/v1/2024.acl-long.456",
+   "title": "Label-Efficient Model Selection for Text Generation",
+   "year": 2024,
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "cited_by": 24,
+   "abstract": "Model selection for a given target task can be costly, as it may entail extensive annotation of the quality of outputs of different models. We introduce DiffUse, an efficient method to make an informed decision between candidate text generation models based on preference annotations. DiffUse reduces the required amount of annotations, thus saving valuable time and resources in performing evaluation. DiffUse intelligently selects instances by clustering embeddings that represent the semantic differences between model outputs. Thus, it is able to identify a subset of examples that are more informative for preference decisions. Our method is model-agnostic, and can be applied to any text generation model for selecting between models, prompts and configurations. Moreover, we propose a practical iterative approach for dynamically determining how many instances to annotate. In a series of experiments over hundreds of model pairs, we demonstrate that DiffUse can dramatically reduce the required number of annotations – by up to 75% – while maintaining high evaluation reliability.",
+   "authors": [
+    "Shir Ashury-Tahan",
+    "Ariel Gera",
+    "Benjamin Sznajder",
+    "Leshem Choshen",
+    "Liat Ein‐Dor",
+    "Eyal Shnarch"
+   ],
+   "url": "https://doi.org/10.18653/v1/2024.acl-long.456"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2592362528",
+   "doi": "https://doi.org/10.48550/arxiv.1703.00854",
+   "title": "Learning the Structure of Generative Models without Labeled Data",
+   "year": 2017,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 205,
+   "abstract": "Curating labeled training data has become the primary bottleneck in machine learning. Recent frameworks address this bottleneck with generative models to synthesize labels at scale from weak supervision sources. The generative model's dependency structure directly affects the quality of the estimated labels, but selecting a structure automatically without any labeled data is a distinct challenge. We propose a structure estimation method that maximizes the ℓ 1-regularized marginal pseudolikelihood of the observed data. Our analysis shows that the amount of unlabeled data required to identify the true structure scales sublinearly in the number of possible dependencies for a broad class of models. Simulations show that our method is 100× faster than a maximum likelihood approach and selects 1/4 as many extraneous dependencies. We also show that our method provides an average of 1.5 F1 points of improvement over existing, user-developed information extraction applications on real-world data such as PubMed journal abstracts.",
+   "authors": [
+    "Stephen H. Bach",
+    "Bryan Dawei He",
+    "Alexander J. Ratner",
+    "Christopher Ré"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1703.00854"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4313135270",
+   "doi": "https://doi.org/10.1109/cvpr52688.2022.00041",
+   "title": "Selective-Supervised Contrastive Learning with Noisy Labels",
+   "year": 2022,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 376,
+   "abstract": "Deep networks have strong capacities of embedding data into latent representations and finishing following tasks. However, the capacities largely come from high-quality annotated labels, which are expensive to collect. Noisy labels are more affordable, but result in corrupted representations, leading to poor generalization performance. To learn robust representations and handle noisy labels, we propose selective-supervised contrastive learning (Sel-CL) in this paper. Specifically, Sel-CL extend supervised contrastive learning (Sup-CL), which is powerful in representation learning, but is degraded when there are noisy labels. Sel-CL tackles the direct cause of the problem of Sup-CL. That is, as Sup-CL works in a pair-wise manner, noisy pairs built by noisy labels mislead representation learning. To alleviate the issue, we select confident pairs out of noisy ones for Sup-CL without knowing noise rates. In the selection process, by measuring the agreement between learned representations and given labels, we first identify confident examples that are exploited to build confident pairs. Then, the representation similarity distribution in the built confident pairs is exploited to identify more confident pairs out of noisy pairs. All obtained confident pairs are finally used for Sup-CL to enhance representations. Experiments on multiple noisy datasets demonstrate the robustness of the learned representations by our method, following the state-of-the-art performance. Source codes are available at https://github.com/ShikunLi/Sel-Cl.",
+   "authors": [
+    "Shikun Li",
+    "Xiaobo Xia",
+    "Shiming Ge",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52688.2022.00041"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2623331213",
+   "doi": null,
+   "title": "Machine learning for aerial image labeling",
+   "year": 2013,
+   "venue": "TSpace (University of Toronto)",
+   "cited_by": 1259,
+   "abstract": "Information extracted from aerial photographs has found applications in a wide range of areas including urban planning, crop and forest management, disaster relief, and climate modeling. At present, much of the extraction is still performed by human experts, making the process slow, costly, and error prone. The goal of this thesis is to develop methods for automatically extracting the locations of objects such as roads, buildings, and trees directly from aerial images. We investigate the use of machine learning methods trained on aligned aerial images and possibly outdated maps for labeling the pixels of an aerial image with semantic labels. We show how deep neural networks implemented on modern GPUs can be used to efficiently learn highly discriminative image features. We then introduce new loss functions for training neural networks that are partially robust to incomplete and poorly registered target maps. Finally, we propose two ways of improving the predictions of our system by introducing structure into the outputs of the neural networks. We evaluate our system on the largest and most-challenging road and building detection datasets considered in the literature and show that it works reliably under a wide variety of conditions. Furthermore, we are releasing the first large-scale road and building detection datasets to the public in order to facilitate future comparisons with other methods.",
+   "authors": [
+    "Geoffrey E. Hinton",
+    "Volodymyr Mnih"
+   ],
+   "url": "https://openalex.org/W2623331213"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2793165286",
+   "doi": "https://doi.org/10.48550/arxiv.1803.04765",
+   "title": "Deep k-Nearest Neighbors: Towards Confident, Interpretable and Robust Deep Learning",
+   "year": 2018,
+   "venue": "arXiv",
+   "cited_by": 742,
+   "abstract": "Deep neural networks (DNNs) enable innovative applications of machine learning like image recognition, machine translation, or malware detection. However, deep learning is often criticized for its lack of robustness in adversarial settings (e.g., vulnerability to adversarial inputs) and general inability to rationalize its predictions. In this work, we exploit the structure of deep learning to enable new learning-based inference and decision strategies that achieve desirable properties such as robustness and interpretability. We take a first step in this direction and introduce the Deep k-Nearest Neighbors (DkNN). This hybrid classifier combines the k-nearest neighbors algorithm with representations of the data learned by each layer of the DNN: a test input is compared to its neighboring training points according to the distance that separates them in the representations. We show the labels of these neighboring points afford confidence estimates for inputs outside the model's training manifold, including on malicious inputs like adversarial examples--and therein provides protections against inputs that are outside the models understanding. This is because the nearest neighbors can be used to estimate the nonconformity of, i.e., the lack of support for, a prediction in the training data. The neighbors also constitute human-interpretable explanations of predictions. We evaluate the DkNN algorithm on several datasets, and show the confidence estimates accurately identify inputs outside the model, and that the explanations provided by nearest neighbors are intuitive and useful in understanding model failures.",
+   "authors": [
+    "Nicolas Papernot",
+    "Patrick Drew McDaniel"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1803.04765"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3111056211",
+   "doi": "https://doi.org/10.1609/aaai.v35i8.16852",
+   "title": "Curriculum Labeling: Revisiting Pseudo-Labeling for Semi-Supervised Learning",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 445,
+   "abstract": "In this paper we revisit the idea of pseudo-labeling in the context of semi-supervised learning where a learning algorithm has access to a small set of labeled samples and a large set of unlabeled samples. Pseudo-labeling works by applying pseudo-labels to samples in the unlabeled set by using a model trained on combination of the labeled samples and any previously pseudo-labeled samples, and iteratively repeating this process in a self-training cycle. Current methods seem to have abandoned this approach in favor of consistency regularization methods that train models under a combination of different styles of self-supervised losses on the unlabeled samples and standard supervised losses on the labeled samples. We empirically demonstrate that pseudo-labeling can in fact be competitive with the state-of-the-art, while being more resilient to out-of-distribution samples in the unlabeled set. We identify two key factors that allow pseudo-labeling to achieve such remarkable results (1) applying curriculum learning principles and (2) avoiding concept drift by restarting model parameters before each self-training cycle. We obtain 94.91% accuracy on CIFAR-10 using only 4,000 labeled samples, and 68.87% top-1 accuracy on Imagenet-ILSVRC using only 10% of the labeled samples.",
+   "authors": [
+    "Paola Cascante-Bonilla",
+    "Fuwen Tan",
+    "Yanjun Qi",
+    "Vicente Ordóñez"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i8.16852"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4380318831",
+   "doi": "https://doi.org/10.1117/12.2663911",
+   "title": "Confident federated learning to tackle label flipped data poisoning attacks",
+   "year": 2023,
+   "venue": "Artificial Intelligence and Machine Learning for Multi-Domain Operations Applications",
+   "cited_by": 7,
+   "abstract": "Federated Learning (FL) enables collaborative model building among a large number of participants without revealing the sensitive data to the central server. However, because of its distributed nature, FL has limited control over the local data and corresponding training process. Therefore, it is susceptible to data poisoning attacks where malicious workers use malicious training data to train the model. Furthermore, attackers on the worker side can easily manipulate local data by swapping the labels of training instances to initiate data poisoning attacks. And local workers under such attacks carry incorrect information to the server, poison the global model, and cause misclassifications. So, detecting and preventing poisonous training samples from local training is crucial in federated training. To address it, we propose a federated learning framework, namely Confident Federated Learning to prevent data poisoning attacks on local workers. Here, we first validate the label quality of training samples by characterizing and identifying label errors in the training data and then exclude the detected mislabeled samples from the local training. To this aim, we experiment with our proposed approach on MNIST, Fashion-MNIST, and CIFAR-10 dataset and experimental results validated the robustness of the proposed framework against the data poisoning attacks by successfully detecting the mislabeled samples with above 85% accuracy.",
+   "authors": [
+    "Pretom Roy Ovi",
+    "Aryya Gangopadhyay",
+    "Robert F. Erbacher",
+    "Carl Busart"
+   ],
+   "url": "https://doi.org/10.1117/12.2663911"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4384155620",
+   "doi": "https://doi.org/10.1145/3597926.3598037",
+   "title": "Understanding and Tackling Label Errors in Deep Learning-Based Vulnerability Detection (Experience Paper)",
+   "year": 2023,
+   "venue": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "cited_by": 40,
+   "abstract": "Software system complexity and security vulnerability diversity are plausible sources of the persistent challenges in software vulnerability research. Applying deep learning methods for automatic vulnerability detection has been proven an effective means to complement traditional detection approaches. Unfortunately, lacking well-qualified benchmark datasets could critically restrict the effectiveness of deep learning-based vulnerability detection techniques. Specifically, the long-term existence of erroneous labels in the existing vulnerability datasets may lead to inaccurate, biased, and even flawed results. In this paper, we aim to obtain an in-depth understanding and explanation of the label error causes. To this end, we systematically analyze the diversified datasets used by state-of-the-art learning-based vulnerability detection approaches, and examine their techniques for collecting vulnerable source code datasets. We find that label errors heavily impact the mainstream vulnerability detection models, with a worst-case average F1 drop of 20.7%. As mitigation, we introduce two approaches to dataset denoising, which will enhance the model performance by an average of 10.4%. Leveraging dataset denoising methods, we provide a feasible solution to obtain high-quality labeled datasets.",
+   "authors": [
+    "Xu Nie",
+    "Ningke Li",
+    "Kailong Wang",
+    "Shangguang Wang",
+    "Xiapu Luo",
+    "Haoyu Wang"
+   ],
+   "url": "https://doi.org/10.1145/3597926.3598037"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7252854941",
+   "doi": "https://doi.org/10.48550/arxiv.2612.28197",
+   "title": "Reliable Model Selection for Positive-Unlabeled Learning, Under Label Bias and Class Imbalance",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Model selection in Positive-Unlabeled (PU) learning requires evaluating classifiers on a validation set where only a subset of positive examples are labeled and all negatives are unobserved. This area of research is highly unaddressed, especially in challenging settings with label bias and severe class imbalance. Standard measures are unreliable in such settings because they make the following unrealistic assumptions: (a) treat unlabeled examples as negatives, (b) assume that positives are labeled uniformly at random, or (c) ignore the class imbalance in the data. In this work, we introduce \\emph{Proxy Average Precision} (\\PAP{}), an inverse-probability-weighted (IPW) adaptation of Average Precision that corrects for label bias under realistic Selected At Random (SAR) assumptions. We first demonstrate on a synthetic dataset that standard Average Precision and other measures suggested in the literature do not distinguish a well-calibrated model from a biased one under SAR, while $\\PAP$ does. Further, real-world experiments across twelve benchmark datasets, different hidden-positive ratios, and using ten different classifiers, confirm that $\\PAP$ more reliably identifies the best-performing classifier than competing measures.",
+   "authors": [
+    "Elias Zavitsanos",
+    "Konstantinos Bougiatiotis",
+    "Andreas Sideras\\textsuperscript",
+    "Γεώργιος Παλιούρας"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2612.28197"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4415593456",
+   "doi": "https://doi.org/10.1109/ojcoms.2025.3625534",
+   "title": "Network Traffic Classification Using Self-Supervised Learning and Confident Learning",
+   "year": 2025,
+   "venue": "IEEE Open Journal of the Communications Society",
+   "cited_by": 10,
+   "abstract": "Network traffic classification (NTC) is vital for efficient network management, security, and performance optimization, particularly with 5G/6G technologies. Traditional methods, such as deep packet inspection (DPI) and port-based identification, struggle with the rise of encrypted traffic and dynamic port allocations. Supervised learning methods provide viable alternatives but rely on large labeled datasets, which are difficult to acquire given the diversity and volume of network traffic. Meanwhile, unsupervised learning methods, while less reliant on labeled data, often exhibit lower accuracy. To address these limitations, we propose a novel framework that first leverages Self-Supervised Learning (SSL) with techniques such as autoencoders (AE) or Tabular Contrastive Learning (TabCL) to generate pseudolabels from extensive unlabeled datasets, addressing the challenge of limited labeled data. We then apply traffic-adapted Confident Learning (CL) to refine these pseudo-labels, enhancing classification precision by mitigating the impact of noise. Our proposed framework offers a generalizable solution that minimizes the need for extensive labeled data while delivering high accuracy. Extensive simulations and evaluations using three datasets (ISCX VPN-nonVPN, self-generated dataset, and UCDavis–X;QUIC) demonstrate that our method achieves superior accuracy compared to state-of-the-art techniques in classifying network traffic.",
+   "authors": [
+    "Ehsan Eslami",
+    "Walaa Hamouda"
+   ],
+   "url": "https://doi.org/10.1109/ojcoms.2025.3625534"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2779282916",
+   "doi": null,
+   "title": "A Theory of Model Selection in Reinforcement Learning",
+   "year": 2017,
+   "venue": "Deep Blue (University of Michigan)",
+   "cited_by": 5,
+   "abstract": "Reinforcement Learning (RL) is a machine learning paradigm where an agent learns to accomplish sequential decision-making tasks from experience. Applications of RL are found in robotics and control, dialog systems, medical treatment, etc. Despite the generality of the framework, most empirical successes of RL to-date are restricted to simulated environments, where hyperparameters are tuned by trial and error using large amounts of data. In contrast, collecting data with active intervention in the real world can be costly, time-consuming, and sometimes unsafe. Choosing the hyperparameters and understanding their effects in face of these data limitations, i.e., model selection, is an important yet open direction that we need to study to enable such applications of RL, which is the main theme of this thesis. More concretely, this thesis presents theoretical results that improve our understanding of 3 hyperparameters in RL: planning horizon, state representation (abstraction), and reward function. The 1st part of the thesis focuses on the interplay between planning horizon and limited amount of data, and establishes a formal explanation for how a long planning horizon can cause overfitting. The 2nd part considers the problem of choosing the right state abstraction using limited batch data; I show that cross-validation type methods require importance sampling and suffer from exponential variance, and a novel regularization-based algorithm enjoys an oracle-like property. The 3rd part investigates reward misspecification and tries to resolve it by leveraging expert demonstrations, which is inspired by AI safety concerns and bears close connections to inverse reinforcement learning. A recurring theme of the thesis is the deployment of formulations and techniques from other machine learning theory (mostly statistical learning theory): the planning horizon work explains the overfitting phenomenon by making a formal analogy to empirical risk minimization and by proving planning loss bounds that are similar to generalization error bounds; the main result in the abstraction selection work takes the form of an oracle inequality, which is a concept from structural risk minimization for model selection in supervised learning; the inverse RL work provides a mistake-bound type analysis under arbitrarily chosen environments, which can be viewed as a form of no-regret learning. Overall, by borrowing ideas from mature theories of machine learning, we can develop analogies for RL that allow us to better understand the impact of hyperparameters, and develop algorithms that automatically set them in an effective manner.",
+   "authors": [
+    "Nan Jiang"
+   ],
+   "url": "https://openalex.org/W2779282916"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4401718082",
+   "doi": "https://doi.org/10.34133/plantphenomics.0251",
+   "title": "Phenotyping Alfalfa (Medicago sativa L.) Root Structure Architecture via Integrating Confident Machine Learning with ResNet-18",
+   "year": 2024,
+   "venue": "Plant Phenomics",
+   "cited_by": 22,
+   "abstract": "Background: Root system architecture (RSA) is of growing interest in implementing plant improvements with belowground root traits. Modern computing technology applied to images offers new pathways forward to plant trait improvements and selection through RSA analysis (using images to discern/classify root types and traits). However, a major stumbling block to image-based RSA phenotyping is image label noise, which reduces the accuracies of models that take images as direct inputs. To address the label noise problem, this study utilized an artificial intelligence model capable of classifying the RSA of alfalfa (Medicago sativa L.) directly from images and coupled it with downstream label improvement methods. Images were compared with different model outputs with manual root classifications, and confident machine learning (CL) and reactive machine learning (RL) methods were tested to minimize the effects of subjective labeling to improve labeling and prediction accuracies. Results: The CL algorithm modestly improved the Random Forest model's overall prediction accuracy of the Minnesota dataset (1%) while larger gains in accuracy were observed with the ResNet-18 model results. The ResNet-18 cross-population prediction accuracy was improved (~8% to 13%) with CL compared to the original/preprocessed datasets. Training and testing data combinations with the highest accuracies (86%) resulted from the CL- and/or RL-corrected datasets for predicting taproot RSAs. Similarly, the highest accuracies achieved for the intermediate RSA class resulted from corrected data combinations. The highest overall accuracy (~75%) using the ResNet-18 model involved CL on a pooled dataset containing images from both sample locations. Conclusions: ResNet-18 DNN prediction accuracies of alfalfa RSA image labels are increased when CL and RL are employed. By increasing the dataset to reduce overfitting while concurrently finding and correcting image label errors, it is demonstrated here that accuracy increases by as much as ~11% to 13% can be achieved with semi-automated, computer-assisted preprocessing and data cleaning (CL/RL).",
+   "authors": [
+    "Brandon J. Weihs",
+    "Zhou Tang",
+    "Zezhong Tian",
+    "Deborah Jo Heuschele",
+    "Aftab Siddique",
+    "Thomas H Terrill",
+    "Zhou Zhang",
+    "Larry M. York"
+   ],
+   "url": "https://doi.org/10.34133/plantphenomics.0251"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4408788704",
+   "doi": "https://doi.org/10.36227/techrxiv.174285687.71966152/v1",
+   "title": "A Comprehensive Review of Machine Learning Models: Principles, Applications, and Optimal Model Selection",
+   "year": 2025,
+   "venue": "TechRxiv",
+   "cited_by": 32,
+   "abstract": "Machine Learning (ML) continues to evolve rapidly, with revolutionary advancements emerging daily. Its pervasive impact extends across multiple sectors, including healthcare, finance, security, and business management, where it extracts value from previously untapped data reservoirs. Despite the burgeoning growth, there remains a significant void in the literature that concisely details the principles of ML algorithms and offers assistance for optimal model selection tailored for a given scenario. This paper fills this gap by providing an exhaustive review of supervised and unsupervised ML models. Through an in depth analysis encompassing algorithmic intricacies, applications, strengths, weaknesses, ideal case scenarios, pitfalls, essential preprocessing requirements, and suitability (SWiPES), this research provides an understanding of the intricate landscape of ML models. A critical contribution is the provision of strategic visualizations that succinctly encapsulate the SWiPES of each model, aiding in the swift identification of the most fitting model for a given real world scenario. Furthermore, this paper provides a practical blueprint, a compass for researchers, practitioners, and ML enthusiasts, facilitating them to make informed decisions about the most appropriate model based on specific problem domains and dataset characteristics. This research intends to be the definitive ML review, unlocking the potential for precision and insight in navigating the complicated landscape of machine learning.",
+   "authors": [
+    "Amna Faisal",
+    "Noor Zaman Jhanjhi",
+    "Humaira Ashraf",
+    "Sayan Kumar Ray",
+    "Farzeen Ashfaq"
+   ],
+   "url": "https://doi.org/10.36227/techrxiv.174285687.71966152/v1"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2165968176",
+   "doi": "https://doi.org/10.3115/1699510.1699522",
+   "title": "Active learning by labeling features",
+   "year": 2009,
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "cited_by": 185,
+   "abstract": "Methods that learn from prior information about input features such as generalized expectation (GE) have been used to train accurate models with very little effort. In this paper, we propose an active learning approach in which the machine solicits \"labels\" on features rather than instances. In both simulated and real user experiments on two sequence labeling tasks we show that our active learning method outperforms passive learning with features as well as traditional active learning with instances. Preliminary experiments suggest that novel interfaces which intelligently solicit labels on multiple features facilitate more efficient annotation.",
+   "authors": [
+    "Gregory Druck",
+    "Burr Settles",
+    "Andrew McCallum"
+   ],
+   "url": "https://doi.org/10.3115/1699510.1699522"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4389671604",
+   "doi": "https://doi.org/10.1016/j.patcog.2023.110203",
+   "title": "Prototype Guided Pseudo Labeling and Perturbation-based Active Learning for domain adaptive semantic segmentation",
+   "year": 2023,
+   "venue": "Pattern Recognition",
+   "cited_by": 25,
+   "abstract": "",
+   "authors": [
+    "Junkun Peng",
+    "Mingjie Sun",
+    "Eng Gee Lim",
+    "Qiufeng Wang",
+    "Jimin Xiao"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2023.110203"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4221158158",
+   "doi": "https://doi.org/10.48550/arxiv.2201.10836",
+   "title": "PARS: Pseudo-Label Aware Robust Sample Selection for Learning with Noisy Labels",
+   "year": 2022,
+   "venue": "arXiv",
+   "cited_by": 16,
+   "abstract": "Acquiring accurate labels on large-scale datasets is both time consuming and expensive. To reduce the dependency of deep learning models on learning from clean labeled data, several recent research efforts are focused on learning with noisy labels. These methods typically fall into three design categories to learn a noise robust model: sample selection approaches, noise robust loss functions, or label correction methods. In this paper, we propose PARS: Pseudo-Label Aware Robust Sample Selection, a hybrid approach that combines the best from all three worlds in a joint-training framework to achieve robustness to noisy labels. Specifically, PARS exploits all training samples using both the raw/noisy labels and estimated/refurbished pseudo-labels via self-training, divides samples into an ambiguous and a noisy subset via loss analysis, and designs label-dependent noise-aware loss functions for both sets of filtered labels. Results show that PARS significantly outperforms the state of the art on extensive studies on the noisy CIFAR-10 and CIFAR-100 datasets, particularly on challenging high-noise and low-resource settings. In particular, PARS achieved an absolute 12% improvement in test accuracy on the CIFAR-100 dataset with 90% symmetric label noise, and an absolute 27% improvement in test accuracy when only 1/5 of the noisy labels are available during training as an additional restriction. On a real-world noisy dataset, Clothing1M, PARS achieves competitive results to the state of the art.",
+   "authors": [
+    "Arushi Goel",
+    "Yunlong Jiao",
+    "Jordan Massiah"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2201.10836"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4389252434",
+   "doi": "https://doi.org/10.1109/tpami.2023.3338268",
+   "title": "Knockoffs-SPR: Clean Sample Selection in Learning With Noisy Labels",
+   "year": 2023,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 28,
+   "abstract": "A noisy training set usually leads to the degradation of the generalization and robustness of neural networks. In this article, we propose a novel theoretically guaranteed clean sample selection framework for learning with noisy labels. Specifically, we first present a Scalable Penalized Regression (SPR) method, to model the linear relation between network features and one-hot labels. In SPR, the clean data are identified by the zero mean-shift parameters solved in the regression model. We theoretically show that SPR can recover clean data under some conditions. Under general scenarios, the conditions may be no longer satisfied; and some noisy data are falsely selected as clean data. To solve this problem, we propose a data-adaptive method for Scalable Penalized Regression with Knockoff filters (Knockoffs-SPR), which is provable to control the False-Selection-Rate (FSR) in the selected clean data. To improve the efficiency, we further present a split algorithm that divides the whole training set into small pieces that can be solved in parallel to make the framework scalable to large datasets. While Knockoffs-SPR can be regarded as a sample selection module for a standard supervised training pipeline, we further combine it with a semi-supervised algorithm to exploit the support of noisy data as unlabeled data. Experimental results on several benchmark datasets and real-world noisy datasets show the effectiveness of our framework and validate the theoretical results of Knockoffs-SPR.",
+   "authors": [
+    "Yikai Wang",
+    "Yanwei Fu",
+    "Xinwei Sun"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2023.3338268"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4387460392",
+   "doi": "https://doi.org/10.1145/3626242",
+   "title": "Labeling Chaos to Learning Harmony: Federated Learning with Noisy Labels",
+   "year": 2024,
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "cited_by": 58,
+   "abstract": "Federated Learning (FL) is a distributed machine learning paradigm that enables learning models from decentralized private datasets where the labeling effort is entrusted to the clients. While most existing FL approaches assume high-quality labels are readily available on users’ devices, in reality, label noise can naturally occur in FL and is closely related to clients’ characteristics. Due to scarcity of available data and significant label noise variations among clients in FL, existing state-of-the-art centralized approaches exhibit unsatisfactory performance, whereas prior FL studies rely on excessive on-device computational schemes or additional clean data available on the server. We propose FedLN, a framework to deal with label noise across different FL training stages, namely FL initialization, on-device model training, and server model aggregation, able to accommodate the diverse computational capabilities of devices in an FL system. Specifically, FedLN computes per-client noise level estimation in a single federated round and improves the models’ performance by either correcting or mitigating the effect of noisy samples. Our evaluation on various publicly available vision and audio datasets demonstrates a 22% improvement on average compared to other existing methods for a label noise level of 60%. We further validate the efficiency of FedLN in human-annotated real-world noisy datasets and report a 4.8% increase on average in models’ recognition performance, highlighting that FedLN can be useful for improving FL services provided to everyday users.",
+   "authors": [
+    "Vasileios Tsouvalas",
+    "Aaqib Saeed",
+    "Tanır Özçelebi",
+    "Nirvana Meratnia"
+   ],
+   "url": "https://doi.org/10.1145/3626242"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4417452899",
+   "doi": "https://doi.org/10.1287/ijds.2025.0105",
+   "title": "Active Learning with Imperfect Labels: Optimal Labeler Assignment and Sample Selection",
+   "year": 2026,
+   "venue": "INFORMS Journal on Data Science",
+   "cited_by": 2,
+   "abstract": "Active learning (AL) is commonly used in applications where labeling data are expensive or time consuming. In practice, however, labels are often noisy because of varying labeler expertise and annotation uncertainty, especially for complex or ambiguous samples. Learning from such imperfectly labeled data can degrade classifier performance. We propose an AL framework that explicitly accounts for label noise by optimally assigning labelers and selecting samples to minimize labeling error. Our approach, which is called optimal labeler assignment and sampling (OLAS), uses a noise model that depends on both labeler accuracy and model uncertainty to guide these decisions. We develop two tractable optimization formulations: one for assigning samples to labelers to minimize worst-case noise and another for selecting samples while controlling overall label noise. Theoretical results provide closed-form solutions under mild conditions. Empirical evaluations on benchmark data sets and a real-world warranty claim classification problem show that OLAS achieves the highest or near-highest classification accuracy among existing AL strategies across most settings using only a single label per sample.",
+   "authors": [
+    "Pouya Ahadi",
+    "Blair A. Winograd",
+    "Camille Zaug",
+    "Karunesh Arora",
+    "Lijun Wang",
+    "Kamran Paynabar"
+   ],
+   "url": "https://doi.org/10.1287/ijds.2025.0105"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7216168749",
+   "doi": null,
+   "title": "Enhancing the Performance of Machine Learning Classifiers through Data Cleaning with Ensemble Confident Learning",
+   "year": 2025,
+   "venue": "Journal of Information and Data Management",
+   "cited_by": 0,
+   "abstract": "Model-centric techniques, such as hyper parameter optimization and regularization, are commonly used in the literature to enhance the performance of Machine Learning Classifiers. However, when dealing with noisy data, Data-Centric approaches show promising potential. Thus, in this paper a new method is proposed: the Ensemble Confident Learning (ECL), which enhances the Confident Learning technique with the use of multiple learners to improve the selection of instances with biased labels. This method was applied for a case study of Species Distribution Modeling in the Amazon using Classifiers to estimate the probability of species occurrence based on environmental conditions. Compared to Confident Learning, ECL showed an improvement of 20% in Recall and 3.5% in ROC-AUC for Logistic Regression.",
+   "authors": [
+    "Renato Okabayashi Miyaji",
+    "Felipe Valencia de Almeida",
+    "Pedro Luiz Pizzigatti Corrêa"
+   ],
+   "url": "https://openalex.org/W7216168749"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4285263469",
+   "doi": "https://doi.org/10.18653/v1/2022.insights-1.19",
+   "title": "Label Errors in BANKING77",
+   "year": 2022,
+   "venue": "Workshop on Insights from Negative Results in NLP (Insights)",
+   "cited_by": 19,
+   "abstract": "We investigate potential label errors present in the popular BANKING77 dataset and the associated negative impacts on intent classification methods. Motivated by our own negative results when constructing an intent classifier, we applied two automated approaches to identify potential label errors in the dataset. We found that over 1,400 (14%) of the 10,003 training utterances may have been incorrectly labelled. In a simple experiment, we found that by removing the utterances with potential errors, our intent classifier saw an increase of 4.5% and 8% for the F1-Score and Adjusted Rand Index, respectively, in supervised and unsupervised classification. This paper serves as a warning of the potential of noisy labels in popular NLP datasets. Further study is needed to fully identify the breadth and depth of label errors in BANKING77 and other datasets.",
+   "authors": [
+    "Cecilia Ying",
+    "Stephen Thomas"
+   ],
+   "url": "https://doi.org/10.18653/v1/2022.insights-1.19"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4387389915",
+   "doi": "https://doi.org/10.48550/arxiv.2310.02533",
+   "title": "Quantifying and mitigating the impact of label errors on model disparity metrics",
+   "year": 2023,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 21,
+   "abstract": "Errors in labels obtained via human annotation adversely affect a model's performance. Existing approaches propose ways to mitigate the effect of label error on a model's downstream accuracy, yet little is known about its impact on a model's disparity metrics. Here we study the effect of label error on a model's disparity metrics. We empirically characterize how varying levels of label error, in both training and test data, affect these disparity metrics. We find that group calibration and other metrics are sensitive to train-time and test-time label error -- particularly for minority groups. This disparate effect persists even for models trained with noise-aware algorithms. To mitigate the impact of training-time label error, we present an approach to estimate the influence of a training input's label on a model's group disparity metric. We empirically assess the proposed approach on a variety of datasets and find significant improvement, compared to alternative approaches, in identifying training inputs that improve a model's disparity metric. We complement the approach with an automatic relabel-and-finetune scheme that produces updated models with, provably, improved group calibration error.",
+   "authors": [
+    "Julius Adebayo",
+    "Melissa A. Hall",
+    "Bowen Yu",
+    "Bobbie Chern"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2310.02533"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4390415020",
+   "doi": "https://doi.org/10.1016/j.neucom.2023.127190",
+   "title": "Uncertainty-aware pseudo-label filtering for source-free unsupervised domain adaptation",
+   "year": 2023,
+   "venue": "Neurocomputing",
+   "cited_by": 40,
+   "abstract": "",
+   "authors": [
+    "Xi Chen",
+    "Haosen Yang",
+    "Huicong Zhang",
+    "Hongxun Yao",
+    "Xiatian Zhu"
+   ],
+   "url": "https://doi.org/10.1016/j.neucom.2023.127190"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3039616371",
+   "doi": "https://doi.org/10.1007/978-3-030-58607-2_16",
+   "title": "SCAN: Learning to Classify Images Without Labels",
+   "year": 2020,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 874,
+   "abstract": "",
+   "authors": [
+    "Wouter Van Gansbeke",
+    "Simon Vandenhende",
+    "Stamatios Georgoulis",
+    "Marc Proesmans",
+    "Luc Van Gool"
+   ],
+   "url": "https://doi.org/10.1007/978-3-030-58607-2_16"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7241816121",
+   "doi": "https://doi.org/10.1109/cvpr54509.2026.02989",
+   "title": "Debiased Sample Selection for Learning with Noisy Labels",
+   "year": 2026,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 2,
+   "abstract": "Existing methods for learning with noisy labels (LNL) predominantly rely on the small-loss trick, assuming that low-loss samples are more likely to be correctly labeled. While effective, this strategy suffers from two overlooked confirmation biases: (1) Class-level confirmation bias: samples from easy-to-learn classes tend to have lower losses, leading to over-selection of easy samples while ignore hard ones; (2) Instance-level confirmation bias: mislabeled samples with spuriously low loss are mistakenly treated as clean, forcing the model to memorize wrong labels. Both biases accumulate over training and degrade performance. To mitigate these issues, we propose Marginal Distribution Adjustment (MDA) and Candidate Class Selection (CCS). MDA dynamically reshapes the model's predicted class distribution toward uniformity, ensuring more fair sample selection across classes. CCS leverages training dynamics to identify likely true labels and removes them from the classification task, preventing memorization of incorrect annotations while converting weakly related labels into useful supervision. Both MDA and CCS are plug-and-play modules. Extensive experiments show that integrating MDA and CCS into either existing sample selectors or advanced LNL pipeline consistently enhances performance on both CIFAR-10/100 with synthetic noise and real-world datasets (CIFAR-N, Clothing1M, WebVision), demonstrating their broad applicability in LNL methods. The code is available at https://github.com/Aliinton/DSS.",
+   "authors": [
+    "Weiran Pan",
+    "Wei Wei",
+    "Wenfeng xie"
+   ],
+   "url": "https://doi.org/10.1109/cvpr54509.2026.02989"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2936604471",
+   "doi": "https://doi.org/10.1109/cvpr.2019.00521",
+   "title": "Label Propagation for Deep Semi-Supervised Learning",
+   "year": 2019,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 926,
+   "abstract": "Semi-supervised learning is becoming increasingly important because it can combine data carefully labeled by humans with abundant unlabeled data to train deep neural networks. Classic methods on semi-supervised learning that have focused on transductive learning have not been fully exploited in the inductive framework followed by modern deep learning. The same holds for the manifold assumption-that similar examples should get the same prediction. In this work, we employ a transductive label propagation method that is based on the manifold assumption to make predictions on the entire dataset and use these predictions to generate pseudo-labels for the unlabeled data and train a deep neural network. At the core of the transductive method lies a nearest neighbor graph of the dataset that we create based on the embeddings of the same network. Therefore our learning process iterates between these two steps. We improve performance on several datasets especially in the few labels regime and show that our work is complementary to current state of the art.",
+   "authors": [
+    "Ahmet İşcen",
+    "Giorgos Tolias",
+    "Yannis S. Avrithis",
+    "Ondřej Chum"
+   ],
+   "url": "https://doi.org/10.1109/cvpr.2019.00521"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2038151181",
+   "doi": "https://doi.org/10.1088/1742-5468/2014/05/p05007",
+   "title": "Model selection for degree-corrected block models",
+   "year": 2014,
+   "venue": "Journal of Statistical Mechanics: Theory and Experiment",
+   "cited_by": 145,
+   "abstract": "The proliferation of models for networks raises challenging problems of model selection: the data are sparse and globally dependent, and models are typically high-dimensional and have large numbers of latent variables. Together, these issues mean that the usual model-selection criteria do not work properly for networks. We illustrate these challenges, and show one way to resolve them, by considering the key network-analysis problem of dividing a graph into communities or blocks of nodes with homogeneous patterns of links to the rest of the network. The standard tool for undertaking this is the stochastic block model, under which the probability of a link between two nodes is a function solely of the blocks to which they belong. This imposes a homogeneous degree distribution within each block; this can be unrealistic, so degree-corrected block models add a parameter for each node, modulating its overall degree. The choice between ordinary and degree-corrected block models matters because they make very different inferences about communities. We present the first principled and tractable approach to model selection between standard and degree-corrected block models, based on new large-graph asymptotics for the distribution of log-likelihood ratios under the stochastic block model, finding substantial departures from classical results for sparse graphs. We also develop linear-time approximations for log-likelihoods under both the stochastic block model and the degree-corrected model, using belief propagation. Applications to simulated and real networks show excellent agreement with our approximations. Our results thus both solve the practical problem of deciding on degree correction and point to a general approach to model selection in network analysis.",
+   "authors": [
+    "Xiaoran Yan",
+    "Cosma Rohilla Shalizi",
+    "Jacob E Jensen",
+    "Florent Krząkała",
+    "Cristopher Moore",
+    "Lenka Zdeborová",
+    "Pan Zhang",
+    "Yaojia Zhu"
+   ],
+   "url": "https://doi.org/10.1088/1742-5468/2014/05/p05007"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4320855741",
+   "doi": "https://doi.org/10.48550/arxiv.2206.05880",
+   "title": "Confident Sinkhorn Allocation for Pseudo-Labeling",
+   "year": 2022,
+   "venue": "arXiv",
+   "cited_by": 4,
+   "abstract": "Semi-supervised learning is a critical tool in reducing machine learning's dependence on labeled data. It has been successfully applied to structured data, such as images and natural language, by exploiting the inherent spatial and semantic structure therein with pretrained models or data augmentation. These methods are not applicable, however, when the data does not have the appropriate structure, or invariances. Due to their simplicity, pseudo-labeling (PL) methods can be widely used without any domain assumptions. However, the greedy mechanism in PL is sensitive to a threshold and can perform poorly if wrong assignments are made due to overconfidence. This paper studies theoretically the role of uncertainty to pseudo-labeling and proposes Confident Sinkhorn Allocation (CSA), which identifies the best pseudo-label allocation via optimal transport to only samples with high confidence scores. CSA outperforms the current state-of-the-art in this practically important area of semi-supervised learning. Additionally, we propose to use the Integral Probability Metrics to extend and improve the existing PACBayes bound which relies on the Kullback-Leibler (KL) divergence, for ensemble models. Our code is publicly available at https://github.com/amzn/confident-sinkhorn-allocation.",
+   "authors": [
+    "Vu H. H. Nguyen",
+    "Hisham Husain",
+    "Sachin Farfade",
+    "Anton van den Hengel"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2206.05880"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7133243624",
+   "doi": "https://doi.org/10.52202/075280-2903",
+   "title": "Label-Retrieval-Augmented Diffusion Models for Learning from Noisy Labels",
+   "year": 2023,
+   "venue": "neural information processing systems",
+   "cited_by": 49,
+   "abstract": "Learning from noisy labels is an important and long-standing problem in machine learning for real applications. One of the main research lines focuses on learning a label corrector to purify potential noisy labels. However, these methods typically rely on strict assumptions and are limited to certain types of label noise. In this paper, we reformulate the label-noise problem from a generative-model perspective, $\\textit{i.e.}$, labels are generated by gradually refining an initial random guess. This new perspective immediately enables existing powerful diffusion models to seamlessly learn the stochastic generative process. Once the generative uncertainty is modeled, we can perform classification inference using maximum likelihood estimation of labels. To mitigate the impact of noisy labels, we propose the $\\textbf{L}$abel-$\\textbf{R}$etrieval-$\\textbf{A}$ugmented (LRA) diffusion model, which leverages neighbor consistency to effectively construct pseudo-clean labels for diffusion training. Our model is flexible and general, allowing easy incorporation of different types of conditional information, $\\textit{e.g.}$, use of pre-trained models, to further boost model performance. Extensive experiments are conducted for evaluation. Our model achieves new state-of-the-art (SOTA) results on all the standard real-world benchmark datasets. Remarkably, by incorporating conditional information from the powerful CLIP model, our method can boost the current SOTA accuracy by 10-20 absolute points in many cases.",
+   "authors": [
+    "Jian Chen",
+    "Ruiyi Zhang",
+    "Tong Yu",
+    "Rohan Sharma",
+    "Zhiqiang Xu",
+    "Tong Sun",
+    "Changyou Chen"
+   ],
+   "url": "https://doi.org/10.52202/075280-2903"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4386075521",
+   "doi": "https://doi.org/10.1109/cvpr52729.2023.01122",
+   "title": "Twin Contrastive Learning with Noisy Labels",
+   "year": 2023,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 194,
+   "abstract": "Learning from noisy data is a challenging task that sig-nificantly degenerates the model performance. In this paper, we present TCL, a novel twin contrastive learning model to learn robust representations and handle noisy labels for classification. Specifically, we construct a Gaussian mixture model (GMM) over the representations by injecting the supervised model predictions into GMM to link label- free latent variables in GMM with label-noisy annotations. Then, TCL detects the examples with wrong labels as the out- of-distribution examples by another two-component GMM, taking into account the data distribution. We further propose a cross-supervision with an entropy regularization loss that bootstraps the true targets from model predictions to handle the noisy labels. As a result, TCL can learn discriminative representations aligned with estimated labels through mixup and contrastive learning. Extensive experimental results on several standard benchmarks and real-world datasets demonstrate the superior performance of TCL. In particular, TCL achieves 7.5% improvements on CIFAR-10 with 90% noisy label-an extremely noisy scenario. The source code is available at https://github.com/Hzzone/TCL.",
+   "authors": [
+    "Zhizhong Huang",
+    "Junping Zhang",
+    "Hongming Shan"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52729.2023.01122"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3182543254",
+   "doi": "https://doi.org/10.1145/3531146.3533240",
+   "title": "The Spotlight: A General Method for Discovering Systematic Errors in Deep Learning Models",
+   "year": 2022,
+   "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+   "cited_by": 121,
+   "abstract": "Supervised learning models often make systematic errors on rare subsets of the data. When these subsets correspond to explicit labels in the data (e.g., gender, race) such poor performance can be identified straightforwardly. This paper introduces a method for discovering systematic errors that do not correspond to such explicitly labelled subgroups. The key idea is that similar inputs tend to have similar representations in the final hidden layer of a neural network. We leverage this structure by “shining a spotlight” on this representation space to find contiguous regions in which the model performs poorly. We show that the Spotlight surfaces semantically meaningful areas of weakness in a wide variety of existing models spanning computer vision, NLP, and recommender systems, and we verify its performance through quantitative experiments.",
+   "authors": [
+    "Greg d'Eon",
+    "Jason d’Eon",
+    "James R. Wright",
+    "Kevin Leyton‐Brown"
+   ],
+   "url": "https://doi.org/10.1145/3531146.3533240"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4391271974",
+   "doi": "https://doi.org/10.48550/arxiv.2401.13360",
+   "title": "Understanding and Mitigating the Bias in Sample Selection for Learning with Noisy Labels",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 11,
+   "abstract": "Learning with noisy labels aims to ensure model generalization given a label-corrupted training set. The sample selection strategy achieves promising performance by selecting a label-reliable subset for model training. In this paper, we empirically reveal that existing sample selection methods suffer from both data and training bias that are represented as imbalanced selected sets and accumulation errors in practice, respectively. However, only the training bias was handled in previous studies. To address this limitation, we propose a noIse-Tolerant Expert Model (ITEM) for debiased learning in sample selection. Specifically, to mitigate the training bias, we design a robust network architecture that integrates with multiple experts. Compared with the prevailing double-branch network, our network exhibits better performance of selection and prediction by ensembling these experts while training with fewer parameters. Meanwhile, to mitigate the data bias, we propose a mixed sampling strategy based on two weight-based data samplers. By training on the mixture of two class-discriminative mini-batches, the model mitigates the effect of the imbalanced training set while avoiding sparse representations that are easily caused by sampling strategies. Extensive experiments and analyses demonstrate the effectiveness of ITEM. Our code is available at this url \\href{https://github.com/1998v7/ITEM}{ITEM}.",
+   "authors": [
+    "Qi Wei",
+    "Lei Feng",
+    "Haobo Wang",
+    "Bo An"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2401.13360"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2076365336",
+   "doi": "https://doi.org/10.1109/tkde.2014.2339860",
+   "title": "A Reconstruction Error Based Framework for Multi-Label and Multi-View Learning",
+   "year": 2014,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "cited_by": 44,
+   "abstract": "A significant challenge to make learning techniques more suitable for general purpose use is to move beyond i) complete supervision, ii) low dimensional data, iii) a single label and single view per instance. Solving these challenges allows working with complex learning problems that are typically high dimensional with multiple (but possibly incomplete) labelings and views. While other work has addressed each of these problems separately, in this paper we show how to address them together, namelysemi-supervised dimension reduction for multi-label and multi-view learning(SSDR-MML), which performs optimization for dimension reduction and label inference in semi-supervised setting. The proposed framework is designed to handle both multi-label and multi-view learningsettings, and can be easily extended to many useful applications. Our formulation has a number of advantages. We explicitly model the information combining mechanism as a data structure (a weight/nearest-neighbor matrix) which allows investigating fundamentalquestions in multi-label and multi-view learning. We address one such question by presenting a general measure to quantify thesuccess of simultaneous learning of multiple labels or views. We empirically demonstrate the usefulness of our SSDR-MML approach, and show that it can outperform many state-of-the-art baseline methods.",
+   "authors": [
+    "Buyue Qian",
+    "Xiang Wang",
+    "Jieping Ye",
+    "Ian A. K. Davidson"
+   ],
+   "url": "https://doi.org/10.1109/tkde.2014.2339860"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7215783065",
+   "doi": "https://doi.org/10.15353/jcvis.v9i1.10007",
+   "title": "The Effects of Label Errors in Training Data on Model Performance and Overfitting",
+   "year": 2024,
+   "venue": "Journal of Computational Vision and Imaging Systems",
+   "cited_by": 2,
+   "abstract": "Training data used in machine learning applications are often assumed to be perfect, i.e., do not contain any errors; however, this is almost never the case and may lead to limitations in the resulting model performance. In this paper, the effects of the presence of label errors in training data are studied quantitatively and in relation to model overfitting. By artificially creating label errors, it is observed that a constrained (small) CNN model exhibits remarkable generalizability --- retaining high accuracy even when most data are mislabelled! Test accuracy catastrophically falls only for unrealistically high label error rates, at a point related to the number of classes present in the data. These preliminary experiments pave the road towards further studies of model robustness, possibly offering a quantitative method through which to compare models.",
+   "authors": [
+    "Nicholas Pellegrino",
+    "Nolen Zhao",
+    "Paul Fieguth"
+   ],
+   "url": "https://doi.org/10.15353/jcvis.v9i1.10007"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7204076558",
+   "doi": "https://doi.org/10.21203/rs.3.rs-10101757/v1",
+   "title": "Singular model selection for trustworthy label-free classifier evaluation",
+   "year": 2026,
+   "venue": "Research Square",
+   "cited_by": 0,
+   "abstract": "Trustworthy deployment of a machine learning classifier requires honest uncertainty about its measured performance, including the common case where that performance is estimated without ground-truth labels by pooling several imperfect raters or models. We show that this label-free evaluation problem is singular by construction: the latent-class likelihood it relies on has a degenerate Fisher information, so the classical justification of the Akaike and Bayesian information criteria, and of likelihood-ratio asymptotics, silently fails, and the effective model complexity is governed by the real log-canonical threshold rather than by the Euclidean parameter count. The resulting trustworthiness failure is measurable: in the weak signal, low prevalence regime, the Bayesian information criterion systematically under-selects the latent structure and collapses it to a single class, at which point the reported per-rater accuracies drift toward the marginal base rate and cease to be interpretable. Two criteria built for singular models, the singular and the widely applicable Bayesian information criteria, restore honest complexity control and recover the structure where the classical criterion fails; we close the circularity objection on the learning coefficient by thermodynamic integration in the singular regime itself. A conditional-dependence analysis delimits validity: selecting the number of classes is singular, whereas modeling dependence is a regular extension, and the recovery guarantee holds only once dependence is specified. We instantiate the method on two real label-free evaluations with no reference standard, a clinical panel of seven raters and a crowd-sourced machine-learning dataset, and on a controlled synthetic machine learning-rater study; in each, the classical criterion under-counts the latent structure while the singular criteria recover it. This is the same generative structure that underlies recent latent-variable approaches to evaluating large language models without labels.",
+   "authors": [
+    "Vincent Looten"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-10101757/v1"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2153603270",
+   "doi": "https://doi.org/10.1109/cvpr.2009.5206667",
+   "title": "Learning from ambiguously labeled images",
+   "year": 2009,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 188,
+   "abstract": "In many image and video collections, we have access only to partially labeled data. For example, personal photo collections often contain several faces per image and a caption that only specifies who is in the picture, but not which name matches which face. Similarly, movie screenplays can tell us who is in the scene, but not when and where they are on the screen. We formulate the learning problem in this setting as partially-supervised multiclass classification where each instance is labeled ambiguously with more than one label. We show theoretically that effective learning is possible under reasonable assumptions even when all the data is weakly labeled. Motivated by the analysis, we propose a general convex learning formulation based on minimization of a surrogate loss appropriate for the ambiguous label setting. We apply our framework to identifying faces culled from Web news sources and to naming characters in TV series and movies. We experiment on a very large dataset consisting of 100 hours of video, and in particular achieve 6% error for character naming on 16 episodes of LOST.",
+   "authors": [
+    "Timothée Cour",
+    "Benjamin Sapp",
+    "Chris Jordan",
+    "Ben Taskar"
+   ],
+   "url": "https://doi.org/10.1109/cvpr.2009.5206667"
+  }
+ ]
+}

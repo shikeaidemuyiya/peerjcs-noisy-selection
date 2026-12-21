@@ -1,0 +1,895 @@
+{
+ "query": "(\"label noise\" OR \"noisy labels\") AND (\"model selection\" OR \"hyperparameter\")",
+ "meta": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22label+noise%22+OR+%22noisy+labels%22%29+AND+%28%22model+selection%22+OR+%22hyperparameter%22%29&format=json&pageSize=25&resultType=core",
+  "count": 1304,
+  "items": [
+   {
+    "source": "EuropePMC",
+    "id": "43088679",
+    "doi": "10.3390/e28111279",
+    "title": "Surprise-Annealed Dual-Tail Loss for Robust Noisy Labels Learning.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Overparameterized deep neural networks (DNNs) rely heavily on high-quality labels, while conventional cross entropy (CE) tends to overfit incorrect annotations under label noise, leading to degraded generalization performance. Robust loss functions alleviate this issue by reducing sensitivity to noisy labels. However, strict symmetric losses often exhibit limited fitting capability, while full normalization may alter the optimization properties of the original loss. To address these limitations, we propose surprise-annealed dual-tail loss (SADT), a bounded multiclass classification objective constructed from predictive surprise. Specifically, SADT retains the original predictive surprise in the active score construction when the predicted probability is at least the chance level, progressively compresses moderate surprise through an inverse hyperbolic sine branch, and bounds the extreme tail using an arctangent branch. By combining a normalized active score with a log balanced passive score, SADT achieves an exact constant class sum. Theoretically, we establish its boundedness and prove that it preserves clean risk minimizers under uniform symmetric label noise with a corruption rate below ( C  - 1)/ C . For class conditional and instance-dependent noise, we derive conditional robustness guarantees and an excess risk bound. Experiments show that SADT improves accuracy over NCE + NNCE by 2.64% and 3.16% on CIFAR-10 with 80% symmetric noise and WebVision, respectively, while showing weaker performance on Clothing1M. These results demonstrate the effectiveness of SADT under several challenging noise conditions while revealing its limitations in learning from difficult clean samples.",
+    "authors": [
+     "Zhang Q",
+     "Chen Y",
+     "Yuan Y",
+     "Jin G"
+    ],
+    "url": "https://doi.org/10.3390/e28111279"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42335163",
+    "doi": "10.1371/journal.pone.0352191",
+    "title": "Bayesian Uncertainty-aware Deep Learning with noisy labels: Tackling annotation ambiguity in EEG seizure detection.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Deep learning is advancing EEG processing for automated epileptic seizure detection and onset zone localization, yet its performance relies heavily on high-quality annotated training data. However, scalp EEG is susceptible to high noise levels, which in turn leads to imprecise annotations of the seizure timing and characteristics. This \"label noise\" presents a significant challenge in model training and generalization. In this paper, we introduce Bayesian UncertaiNty-aware Deep Learning (BUNDL), a novel algorithm that informs a deep learning model of label ambiguities, thereby enhancing the robustness of seizure detection systems. By integrating domain knowledge into an underlying Bayesian framework, we derive a novel KL-divergence-based loss function that capitalizes on uncertainty to better learn seizure characteristics from scalp EEG. Thus, BUNDL offers a straightforward and model-agnostic method for training deep neural networks with noisy training labels that does not add any parameters to existing architectures. Additionally, we explore the impact of improved detection system on the task of automated onset zone localization. We validate BUNDL using a comprehensive simulated EEG dataset and two publicly available datasets collected by Temple University Hospital (TUH) and Boston Children's Hospital (CHB-MIT). Results show that BUNDL consistently identifies noisy labels and improves the robustness of three base models under various label noise conditions. We also conduct ablation experiments on uncertainty quantification, evaluate cross-site generalizability to Siena EEG dataset, and quantify computational cost of all methods. Furthermore, we demonstrate that BUNDL improves seizure onset zone localization accuracy. Ultimately, BUNDL presents as a reliable method that can be seamlessly integrated with existing deep models used in clinical practice, enabling the training of trustworthy models for epilepsy evaluation.",
+    "authors": [
+     "M Shama D",
+     "Venkataraman A"
+    ],
+    "url": "https://doi.org/10.1371/journal.pone.0352191"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "41807482",
+    "doi": "10.1038/s41598-026-37070-4",
+    "title": "Interpretation drift in explainable AI under label noise.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 2,
+    "abstract": "The comprehensibility and human interpretation of classification models are crucial in many applications, such as decision support systems and knowledge discovery, where explanations drive action. However, the presence of class label noise, widespread in real-life data, can significantly impact the performance and interpretability of data models. This study addresses the problem of interpretability robustness by examining the impact of class label noise on rule-learning models – the models extensively used for discovering transparent, human-readable interpretations of hidden data patterns and decision logic. Our empirical results demonstrate that while model performance may remain stable under increasing label noise, the consistency of explainable model rules suffers significantly. As a result, we uncover a novel and critical phenomenon – interpretation drift – where model explanations change substantially under label noise, even when predictive performance remains stable. This phenomenon can directly impact AI-informed decisions, but is not detectable through conventional performance metrics and therefore poses significant risks in real-world applications reliant on AI explanations. Our findings emphasize the need for standardized, interpretability-aware robustness metrics in the development of trustworthy explainable AI.",
+    "authors": [
+     "Raikovskaia A",
+     "Rakhimzhanov N",
+     "Pianykh OS"
+    ],
+    "url": "https://doi.org/10.1038/s41598-026-37070-4"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42649644",
+    "doi": "10.3390/e28080849",
+    "title": "CANNE: CLIP-Based ANNE Selection for Noisy-Label Learning.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Learning with noisy labels (LNL) remains challenging, especially when the identification of clean samples relies heavily on the predictions of the model being trained. In such cases, early-stage selection errors may be reinforced during iterative optimization, leading to unreliable supervision. To alleviate this issue, a two-stage framework, termed CANNE, is proposed by combining Contrastive Language-Image Pre-training (CLIP)-based conservative offline cleaning with Adaptive Nearest Neighbors and eigenvector-based sample selection (ANNE)-based online refinement. Specifically, a high-confidence clean seed set is first constructed using two complementary probability sources derived from frozen CLIP representations and reliability criteria, including class-wise loss modeling and prediction consistency. This seed set is then used as a set of reliable anchors during the subsequent ANNE training process, where online feature- and neighborhood-based refinement further recovers and adjusts sample partitions. In this way, CANNE uses external vision-language priors to provide conservative and persistent guidance while preserving the adaptive recovery ability of online noisy-label learning. Experimental results on CIFAR-10, CIFAR-100, Animal-10N, and Mini-WebVision, together with additional evaluation under open-set noise, show that the proposed method achieves competitive performance across diverse noisy-label settings. In particular, CANNE achieves 96.6% and 96.3% best accuracies on CIFAR-10 under 80% and 90% symmetric noise, respectively, and 81.0% and 79.0% on CIFAR-100 under 20% and 50% symmetric noise. Additional repeated-run, threshold-sensitivity, and runtime analyses further indicate that the CLIP-based seed set provides stable guidance with only moderate computational overhead.",
+    "authors": [
+     "Jin G",
+     "Zhang Q",
+     "Huang L",
+     "Yuan Y",
+     "Qiao Y",
+     "Yu",
+     "Ye M",
+     "Zhu Y"
+    ],
+    "url": "https://doi.org/10.3390/e28080849"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "40614156",
+    "doi": "10.1109/tmi.2025.3585880",
+    "title": "Mutualistic Multi-Network Noisy Label Learning (MMNNLL) Method and Its Application to Transdiagnostic Classification of Bipolar Disorder and Schizophrenia.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 1,
+    "abstract": "The subjective nature of diagnosing mental disorders complicates achieving accurate diagnoses. The complex relationship among disorders further exacerbates this issue, particularly in clinical practice where conditions like bipolar disorder (BP) and schizophrenia (SZ) can present similar clinical symptoms and cognitive impairments. To address these challenges, this paper proposes a mutualistic multi-network noisy label learning (MMNNLL) method, which aims to enhance diagnostic accuracy by leveraging neuroimaging data under the presence of potential clinical diagnosis bias or errors. MMNNLL effectively utilizes multiple deep neural networks (DNNs) for learning from data with noisy labels by maximizing the consistency among DNNs in identifying and utilizing samples with clean and noisy labels. Experimental results on public CIFAR-10 and PathMNIST datasets demonstrate the effectiveness of our method in classifying independent test data across various types and levels of label noise. Additionally, our MMNNLL method significantly outperforms state-of-the-art noisy label learning methods. When applied to brain functional connectivity data from BP and SZ patients, our method identifies two biotypes that show more pronounced group differences, and improved classification accuracy compared to the original clinical categories, using both traditional machine learning and advanced deep learning techniques. In summary, our method effectively addresses the possible inaccuracy in nosology of mental disorders and achieves transdiagnostic classification through robust noisy label learning via multi-network collaboration and competition.",
+    "authors": [
+     "Du Y",
+     "Wang Z",
+     "Niu J",
+     "Wang Y",
+     "Pearlson GD",
+     "Calhoun VD"
+    ],
+    "url": "https://doi.org/10.1109/tmi.2025.3585880"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "41946810",
+    "doi": "10.1038/s41598-026-45988-y",
+    "title": "Mitigating label noise in network intrusion detection via graph-based sample selection and purification.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Machine learning has achieved notable progress in malicious traffic detection, yet its effectiveness highly depends on data that are sufficiently large and reliably labeled. In practice, many datasets are produced by automated labeling pipelines, which inevitably introduce label noise and, in turn, undermine detection performance. Consequently, maintaining robust and generalizable detection under label noise has become a central challenge in network intrusion detection. Existing approaches often emphasize intrinsic model robustness. However, noise can reshape the distribution of hard examples and bias the optimization objective, which may yield unstable decision boundaries and further degrade performance. In this paper, we propose a data-centric relabeling framework [Formula: see text] , comprising two components: Normal Sample Discovery (NSD) via graph propagation and Malicious Sample Screening (MSS) with dual networks. NSD proceeds in three steps: (1) confident-sample selection; (2) K-NN graph construction; and (3) label propagation. We first select high-confidence samples and assume their labels are correct, build a graph over all samples, and propagate labels from the confident subset to the full graph; samples that remain uncertain after propagation are forwarded to MSS for second-stage annotation. NSD aims to recover the majority of correctly labeled instances; these instances act as reliable anchors that guide MSS in labeling the remaining uncertain samples, thereby reducing label noise and stabilizing training. We evaluate [Formula: see text] on CIC-IDS2017 and DoHBrw-2020. Under 40% label noise, [Formula: see text] attains F1 scores of 0.81 and 0.98, respectively, yielding 17.39% and 11.36% relative improvements over state-of-the-art baselines.",
+    "authors": [
+     "Zhao R",
+     "Ding J",
+     "Dong Q",
+     "Cheng H"
+    ],
+    "url": "https://doi.org/10.1038/s41598-026-45988-y"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "41644716",
+    "doi": "10.1038/s41598-026-37935-8",
+    "title": "Correcting noisy labels via comparative distillation: a domain adaptation approach.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Addressing the challenge of noisy labels in large datasets, this paper introduces a novel domain adaptation method leveraging comparative distillation model training. By transferring knowledge from a source domain model to a target domain, we construct a class correlation matrix and obtain a noise transfer matrix through network training. This matrix is used to correct noisy labels, enhancing the model’s generalization and robustness. The singular value decomposition of the noise transfer matrix constrains its training, while Tsallis entropy smooths the model’s output probabilities. Experimental results on the Office-31 and Office-Home datasets demonstrate significant improvements in classification accuracy, showcasing the effectiveness of our approach.",
+    "authors": [
+     "Feng Y",
+     "Liu J",
+     "Zhong H"
+    ],
+    "url": "https://doi.org/10.1038/s41598-026-37935-8"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42194261",
+    "doi": "10.3390/bioengineering13050503",
+    "title": "Automatic Grade Classification in Prostate Histopathological Images Using EfficientNet and Ordinal Focal Loss.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "The automatic classification of ISUP (International Society of Urological Pathology) grade groups in prostate histopathological images remains challenging due to the high similarity between adjacent classes, class imbalance, and label noise. In this work, we propose a deep learning pipeline based on EfficientNet convolutional neural networks combined with a hybrid loss function that integrates ordinal regression and Focal Loss to better capture the ordered nature of ISUP grades. A noise-filtering strategy based on the entropy of predictions from multiple EfficientNet models was first applied to identify and remove high-uncertainty samples from the training set. The problem was then reformulated as an ordinal regression task to explicitly model the hierarchical relationship among grades. Experiments conducted on the PANDA dataset demonstrate that removing noisy samples improved performance from κ=0.826 to κ=0.833. Incorporating ordinal loss further increased performance to κ=0.851. The best configuration, combining ordinal regression and Focal Loss, achieved κ=0.857 and an accuracy of 0.669, while reducing severe misclassifications and concentrating errors among adjacent classes. These results indicate that explicitly modeling ordinal structure and mitigating label noise are effective strategies for improving prostate cancer grading systems.",
+    "authors": [
+     "Rodrigues WVS",
+     "Luz A",
+     "Lima Araújo JD",
+     "Diniz J",
+     "Filho AO"
+    ],
+    "url": "https://doi.org/10.3390/bioengineering13050503"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "40383725",
+    "doi": "10.1038/s41598-025-02395-z",
+    "title": "Robust two stages federated learning for sensor based human activity recognition with label noise.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 1,
+    "abstract": "Federated learning is widely used for collaborative training of human activity recognition models across multiple devices with limited local data. However, label noise caused by human and time constraints during data annotation is common and severely limits model performance. Existing studies mainly address this through client selection and sample filtering, but still face key limitations: (1) insufficient granularity in client quality evaluation; (2) aggregation methods ignoring data quality differences; (3) client drift under non-IID data distribution. To overcome these challenges of complex label noise and feature drift, this paper proposes LN-FHAR, a two-stage federated learning framework with label noise robustness. This framework effectively mitigates the coupling problem of noise and data heterogeneity by assessing client data quality and designing differentiated training strategies. In the client selection stage, clients are graded based on class-level loss analysis and a Gaussian Mixture Model. In the noise-robust training stage, reliable neighbors are introduced to collaboratively filter clean samples, and prototype regularization is employed to constrain the consistency between local models and global feature representations. Additionally, a data-aware aggregation method is designed, which assigns weights based on both the quality and quantity of client data, reducing the negative impact of noisy clients. Experimental results demonstrate that LN-FHAR has robustness and generalization ability in complex noise environments.",
+    "authors": [
+     "Sun H",
+     "Yao J",
+     "Li X",
+     "Liu Y",
+     "Gu H"
+    ],
+    "url": "https://doi.org/10.1038/s41598-025-02395-z"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "41095077",
+    "doi": "10.3390/s25196255",
+    "title": "MLG-STPM: Meta-Learning Guided STPM for Robust Industrial Anomaly Detection Under Label Noise.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Industrial image anomaly detection (IAD) is crucial for quality control, but its performance often degrades when training data contain label noise. To circumvent the reliance on potentially flawed labels, unsupervised methods that learn from the data distribution itself have become a mainstream approach. Among various unsupervised techniques, student-teacher frameworks have emerged as a highly effective paradigm. Student-Teacher Feature Pyramid Matching (STPM) is a powerful method within this paradigm, yet it is susceptible to such noise. Inspired by STPM and aiming to solve this issue, this paper introduces Meta-Learning Guided STPM (MLG-STPM), a novel framework that enhances STPM's robustness by incorporating a guidance mechanism inspired by meta-learning. This guidance is achieved through an Evolving Meta-Set (EMS), which dynamically maintains a small high-confidence subset of training samples identified by their low disagreement between student and teacher networks. By training the student network on a combination of the current batch and the EMS, MLG-STPM effectively mitigates the impact of noisy labels without requiring an external clean dataset or complex re-weighting schemes. Comprehensive experiments on the MVTec AD and VisA benchmark datasets with synthetic label noise (0% to 20%) demonstrate that MLG-STPM significantly improves anomaly detection and localization performance compared to the original STPM, especially under higher noise conditions, and achieves competitive results against other relevant approaches.",
+    "authors": [
+     "Huang YH",
+     "Lo SL",
+     "Chen ZQ",
+     "Wang JK"
+    ],
+    "url": "https://doi.org/10.3390/s25196255"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42855822",
+    "doi": "10.14814/phy2.71127",
+    "title": "Ensemble-based label adjudication (EBLA): A method for validating continuous physiological measures against observer-dependent reference standards.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 1,
+    "abstract": "Comparing a novel physiological measure against an observer-dependent reference standard creates uncertainty when results disagree because errors may arise from either method. We propose ensemble-based label adjudication (EBLA), a computational framework that uses agreement between two imperfect instruments to create a high-confidence training set for adjudicating discordant observations. EBLA was validated using the Wisconsin Breast Cancer Dataset (n = 569) with simulated label noise (10%-30%). Five classifiers were trained on concordant cases using stratified 5-fold cross-validation. In the primary 15%/15% noise scenario, majority-vote EBLA improved accuracy from 0.85 to 0.97, sensitivity from 0.87 to 0.98, and specificity from 0.84 to 0.97. Supermajority and unanimity thresholds did not improve accuracy and excluded 1.4% and 2.5% of cases. EBLA consistently outperformed Cleanlab across all noise conditions. Application to 281 paired Mechanical Ventilation Respiratory Distress Observation Scale (MV-RDOS) assessments and inspiratory effort measurements (PmusPTP) from 45 mechanically ventilated patients increased accuracy from 0.81 to 0.86, primarily by improving specificity from 0.88 to 0.94. EBLA provides a transparent, interpretable framework for sensitivity analysis when validating physiological measurements against imperfect observer-dependent reference standards.",
+    "authors": [
+     "Gutierrez G",
+     "Papa F"
+    ],
+    "url": "https://doi.org/10.14814/phy2.71127"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "40063174",
+    "doi": "10.1007/s10278-025-01466-x",
+    "title": "Robust Automatic Grading of Blunt Liver Trauma in Contrast-Enhanced Ultrasound Using Label-Noise-Resistant Models.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Recently, contrast-enhanced ultrasound (CEUS) has presented a potential value in the diagnosis of liver trauma, the leading cause of death in blunt abdominal trauma. However, the inherent speckle noise and the complicated visual characteristics of blunt liver trauma in CEUS images make the diagnosis highly dependent on the expertise of radiologists, which is subjective and time-consuming. Moreover, the intra- and inter-observer variance inevitably influences the accuracy of diagnosis using CEUS. In this study, we propose a Label-Noisy-Resistant CNN-Transformer Hybrid Architecture (LNRHA) for CUES liver trauma classification. Firstly, a CNN-Transformer-based Self-Contextual Dual Transformer (SCDT) module, a shared feature encoder followed by the dual-perspective Transformer-based modules, is developed to perceive the semantics of trauma lesions from neighbor-contextual and self-attention perspectives. Moreover, to mitigate the annotation noise due to intra- and inter-observer variance, we design a Confidence-Based Label Filter (CLF) module to distinguish potential label noise data based on the ensemble of the SCDT. The uncertainty of the detected noisy data is gradually penalized using a newly designed loss function, making full use of all the data while avoiding overfitting to misleading information, thus improving the classification performance. Extensive experimental results on an in-house liver trauma CEUS dataset show that our network architecture can achieve promising performance. Significantly, the experimental results of our LNRHA method on label noise data also outperform most state-of-the-art classification methods, suggesting its effectiveness in diagnosing liver trauma.",
+    "authors": [
+     "Zhang T",
+     "Li R",
+     "Zhong Z",
+     "Zhang X",
+     "Liu T",
+     "Zhou GQ",
+     "Lv F"
+    ],
+    "url": "https://doi.org/10.1007/s10278-025-01466-x"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "40665520",
+    "doi": "10.1002/mp.17952",
+    "title": "Adversarial training with misaligned label correction for carotid segmentation from simultaneous non-contrast angiography and intraplaque hemorrhage MRI.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 1,
+    "abstract": " Background Simultaneous non-contrast angiography and intraplaque hemorrhage (SNAP) imaging allows multi-contrast MR images with large longitudinal coverage to be acquired in a single scan. With vessel wall boundaries available, vulnerable plaque components can be detected automatically from SNAP images. However, since SNAP imaging has not been previously used for vessel wall identification, vessel wall boundaries were required to be segmented from conventional multi-contrast MRI first before registering to SNAP images. This registration process is not only time-consuming but also prone to errors, potentially compromising subsequent plaque component analysis. Purpose We aim to develop a model that directly segments the vessel wall from SNAP images, thereby eliminating the need for registration from another modality. The proposed model mitigates label noise arising from boundary misregistration. Methods The proposed framework has a student-mean teacher architecture, trained in two phases: (i) a warm-up phase, in which the model was trained by well-registered manual segmentations and minimizes Dice loss between predictions and manual labels and (ii) a fine-tuning phase, in which the model was trained by both well-registered and misaligned manual segmentations. This phase involves adversarial training with the fast gradient sign method (FGSM) and a novel surrogate label generator. The generator produced surrogate ground truth boundaries for each misaligned image by computing a weighted sum of the manual segmentation and the pseudo-label, generated through selective hardening of predicted probabilities from the student and mean teacher models. The sum of the adversarial training loss and the Dice loss between the manual and predicted segmentations was minimized to obtain the final segmentation result. During inference, the averaged probability maps from the student and mean teacher models were used to assign voxels to their most probable class. This study utilized 129 image volumes (1474 axial slices), of which 74 volumes (810 axial slices) were well-registered and 55 volumes (664 axial slices) were misaligned. Training involved 110 volumes (55 well-registered and 55 misaligned), while validation and testing sets comprised 9 and 10 well-registered volumes, respectively. Results The proposed method outperformed existing noisy label learning methods when trained by the same set of misaligned segmentations. Results demonstrate our method's superiority with Dice similarity coefficient of 73.51±11.08%$73.51\\pm 11.08\\%$ , 90.76±10.21%$90.76\\pm 10.21\\%$ , and 90.10±10.38%$90.10\\pm 10.38\\%$ for the vessel wall, lumen, and outer wall segmentations, respectively. Conclusion The proposed segmentation framework effectively integrates noisy and reliable labels to produce accurate vessel wall segmentations directly from SNAP images. By eliminating the need for manual segmentation and inter-modality registration, this approach facilitates more detailed plaque component analysis with reduced interslice distance across a longer arterial segment.",
+    "authors": [
+     "Zhang W",
+     "Lin M",
+     "Chan KL",
+     "Chen H",
+     "Chiu B"
+    ],
+    "url": "https://doi.org/10.1002/mp.17952"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42645949",
+    "doi": "10.3390/jimaging12080350",
+    "title": "Frequency-Guided Expert Modulation for Noisy-Label Facial Expression Recognition.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Facial expression recognition in the wild is challenged by both noisy supervision and degraded visual evidence: subtle expression cues must be interpreted under blur, contrast changes, image noise, and annotator disagreement. Existing noisy-label FER methods mainly regulate samples, labels, or attention, while frequency information is rarely used to adapt the semantic representation itself. We propose Frequency-Guided Expert Modulation (FARM-FER), which treats local and global frequency descriptors as a control signal rather than an additional classifier input. A joint Haar-DWT and radial-FFT context guides soft routing among nonlinear experts and channel-wise affine recalibration of the semantic feature, while a learned gate combines the two corrections before a lightweight classifier predicts the expression from the refined representation. Across RAF-DB, FER+, and AffectNet under symmetric label noise, with additional evaluations under class-dependent label noise on RAF-DB and native crowd-label ambiguity on FER+, FARM-FER consistently improves matched baselines. At 30% symmetric noise, FARM-FER reaches 89.18% accuracy on RAF-DB, with a 1.6% performance gain over the matched Swin-Tiny baseline; the gains also hold in a controlled ResNet18 reimplementation and in class-sensitive AffectNet evaluation. Measured cost analyses show only modest parameter and FLOP overhead, supporting a lightweight yet effective design in terms of model size and arithmetic cost for noisy-label FER.",
+    "authors": [
+     "Zhang M",
+     "Lou M",
+     "Chen L"
+    ],
+    "url": "https://doi.org/10.3390/jimaging12080350"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42336933",
+    "doi": "10.1038/s41598-026-58711-8",
+    "title": "Hypertuned boosting approach with Local Binary Pattern and Pivot Distribution Count method feature extractor for glaucoma identification.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Glaucoma, the second largest cause of irreversible blindness worldwide, causes significant damage to the optic nerve. Early diagnosis of glaucoma is crucial since without it, there will be continuous deterioration of vision. Manual detection of glaucoma based on fundus images is a tedious and potentially inaccurate process, making it important to develop computer-aided glaucoma detection systems. This paper introduces a hybrid approach to glaucoma detection that involves the use of Local Binary Pattern (LBP) and Pivot Distribution Count (PDC) feature extraction methods for the analysis of retinal fundus images. LBP is a technique that involves the extraction of texture-based features, whereas PDC is a feature extraction algorithm that involves the extraction of white-pixel intensity and fractal dimension from retinal fundus images. In this study, features were extracted and classified using different machine learning algorithms such as SVM, Decision Trees (DT), Random Forest (RF), KNN, Adaboost, Gradient Boosting, XGboost, Light Gradient Boosting Machine, and CatBoost. Moreover, grid search cross validation, randomized search cross validation, genetic algorithm, and Bayesian optimization were also applied to optimize the performance of LightGBM and Catboost classifiers. The proposed Hybrid LBP-PDC method provided maximum classification accuracy of 97.55% using the CatBoost and LightGBM classifiers. Moreover, we have developed a robust and efficient methodology for the automatic glaucoma screening using the retinal fundus image analysis.",
+    "authors": [
+     "Majhi SK",
+     "Soni S",
+     "Misra A",
+     "Pradhan R",
+     "Mahapatra A"
+    ],
+    "url": "https://doi.org/10.1038/s41598-026-58711-8"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "41433191",
+    "doi": "10.1111/cas.70288",
+    "title": "Label Noise in Pathological Segmentation Is Overlooked, Leading to Potential Overestimation of Artificial Intelligence.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 1,
+    "abstract": "Artificial intelligence (AI) has transformed medical imaging, notably in radiology and endoscopy. Semantic segmentation, a pixel-level technique crucial for delineating pathological features, has become pivotal in digital pathology. Pathology segmentation AI models are often trained using annotations generated by pathologists. Despite the meticulous care typically exercised, pathologist-generated annotations often contain label noise whose types and effects on model training remain underexplored. This study combined a survey of public datasets with the synthesis of artificial label noise to evaluate its effects on pathology segmentation models. Using publicly available datasets and a breast cancer semantic segmentation dataset, modules were developed to simulate four types of artificial label noise at varying intensity levels. These datasets were used to train deep learning models and their performance was evaluated. The results indicated that models were highly susceptible to overfitting label noise, particularly boundary-dependent noise, such as dilation and shrinkage. Discrepancies were identified between apparent performance scores obtained under real-world conditions and true performance scores derived using clean test data. This overestimation risk was most pronounced for datasets containing boundary-altering noise. Furthermore, random noise combinations further degraded generalization. This study underscores the critical importance of addressing label noise in pathology datasets. It is proposed that future efforts focus on developing standardized methods for quantifying and mitigating label noise, along with creating robust benchmarks using noise-inclusive datasets. Enhancing annotation quality and addressing label noise can improve the reliability and generalizability of AI in pathology, facilitating broader clinical adoption.",
+    "authors": [
+     "Harada K",
+     "Nomura Y",
+     "Komura D",
+     "Ishikawa S",
+     "Sakashita S"
+    ],
+    "url": "https://doi.org/10.1111/cas.70288"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "39636882",
+    "doi": "10.1371/journal.pone.0309841",
+    "title": "An improved sample selection framework for learning with noisy labels.",
+    "year": "2024",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Deep neural networks have powerful memory capabilities, yet they frequently suffer from overfitting to noisy labels, leading to a decline in classification and generalization performance. To address this issue, sample selection methods that filter out potentially clean labels have been proposed. However, there is a significant gap in size between the filtered, possibly clean subset and the unlabeled subset, which becomes particularly pronounced at high-noise rates. Consequently, this results in underutilizing label-free samples in sample selection methods, leaving room for performance improvement. This study introduces an enhanced sample selection framework with an oversampling strategy (SOS) to overcome this limitation. This framework leverages the valuable information contained in label-free instances to enhance model performance by combining an SOS with state-of-the-art sample selection methods. We validate the effectiveness of SOS through extensive experiments conducted on both synthetic noisy datasets and real-world datasets such as CIFAR, WebVision, and Clothing1M. The source code for SOS will be made available at https://github.com/LanXiaoPang613/SOS.",
+    "authors": [
+     "Zhang Q",
+     "Zhu Y",
+     "Yang M",
+     "Jin G",
+     "Zhu Y",
+     "Lu Y",
+     "Zou Y",
+     "Chen Q"
+    ],
+    "url": "https://doi.org/10.1371/journal.pone.0309841"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42441471",
+    "doi": "10.1109/tpami.2026.3712551",
+    "title": "Early Stopping Without Validation Data in Weakly Supervised Learning.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Early stopping is a fundamental technique for mitigating overfitting in machine learning and is especially critical in many weakly supervised learning scenarios. Conventional early stopping, however, needs a sufficiently sized and representative validation set. This creates a trade-off: dedicating more data for validation can diminish the training set and limit model performance, while an insufficient validation set may lead to sub-optimal model selection. This challenge is particularly serious in many weakly supervised learning scenarios where validation data may be entirely unavailable or unreliable. In this paper, we propose Label Wave, which does not require validation data for selecting the desired model across various weakly supervised learning paradigms, including learning with noisy labels (LNL), positive-unlabeled learning, and unlabeled-unlabeled learning. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model excessively fits misleading patterns. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model transitions from fitting reliable patterns to misleading ones. Extensive experiments further provide large-scale evaluation for LNL across diverse noise conditions, model families, optimizers, and data modalities. Label Wave selects near-oracle checkpoints (test-accuracy oracle gaps: 0.15-0.93 percentage points in controlled sweeps and 1.90 percentage points on 71 tabular tasks) and boosts 7 LNL methods by 1.98/2.86 percentage points over 10%/20% hold-out validation.",
+    "authors": [
+     "Yuan S",
+     "Li M",
+     "Feng L",
+     "Han B",
+     "Niu G",
+     "Sugiyama M",
+     "Liu T"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2026.3712551"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42257593",
+    "doi": "10.1063/5.0304564",
+    "title": "The implicit regularizing effect of stochastic resetting in deep learning analysis of anomalous diffusion.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Here, we investigate whether stochastic resetting, a technique that periodically reverts training to beneficial checkpoints, recently explored in the context of deep learning with noisy labels, can improve the decoding of anomalous diffusion trajectories, a task made challenging by noise and limited trajectory lengths, which often render subtle differences between diffusion processes indistinguishable. First, we find that incorporating stochastic resets of neural network parameters improves the validation loss across different hyperparameters and noise levels, confirming its applicability in trajectory decoding tasks. Second, we find that the relative benefit of resetting increases with trajectory length, and we offer a mechanistic explanation supported by minibatch-gradient ensemble diagnostics that links this observation to the underlying optimization dynamics. Furthermore, we observe that there exists an optimal resetting probability that yields the best performance, highlighting the importance of tuning this hyperparameter. Building on this insight, we introduce time-varying resetting mechanisms that dynamically adjust the resetting probability during training. Our results show that these mechanisms often match or surpass the performance of the best fixed-resetting probabilities and offer a solid basis for designing effective dynamic resetting strategies for regularization.",
+    "authors": [
+     "Jolakoski P",
+     "Basnarkov L",
+     "Sandev T",
+     "Tang Y",
+     "Kocarev L"
+    ],
+    "url": "https://doi.org/10.1063/5.0304564"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "PPR1214958",
+    "doi": "10.64898/2026.04.10.717768",
+    "title": "found: Inferring cell-level perturbation from structured label noise in single-cell data",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Recent work by Goeva  et al . introduced HiDDEN, a method for refining batch-level labels to infer cell-level perturbation without prior knowledge of affected populations, addressing the mismatch between sample-level labels and heterogeneous perturbation effects across cells.  Here, we present  found , a Python and R implementation of HiDDEN, supporting pipeline customization, by-factor grouping, hyperparameter selection, and visualization. Through benchmarking across diverse datasets, we show that performance depends strongly on modeling choices, particularly regression, grouping, and embedding dimensionality.  found provides a practical, flexible, and accessible framework for robust cell-level perturbation analysis.",
+    "authors": [
+     "Afanasiev E",
+     "Goeva A"
+    ],
+    "url": "https://doi.org/10.64898/2026.04.10.717768"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "42783478",
+    "doi": "10.3390/jpm16090447",
+    "title": "AI-Enabled Digital Phenotyping for Personalized Risk Stratification in Internet Gaming Disorder: A Privacy-Preserving Simulation Study.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": " Background/Objectives : Assessment of Internet Gaming Disorder (IGD) relies on retrospective self-reports and clinical interviews, which may be affected by recall and social desirability biases and may be insensitive to behavioral change. This study evaluated an artificial intelligence (AI)-enabled, privacy-preserving digital phenotyping framework for personalized IGD risk stratification under controlled simulation assumptions.  Methods : A synthetic dataset of 1000 virtual user profiles was generated with a 20% elevated-risk prevalence and 5% balanced stochastic label noise. Four aggregated telemetry features were modeled: average session duration, sessions per week, Late-Night Index, and application-switching rate. Random Forest, Logistic Regression, and Gradient Boosting classifiers were evaluated using a stratified 80:20 hold-out split, five-fold cross-validation, playtime-only baselines, label-noise sensitivity analysis, and 200 synthetic realizations.  Results : The primary Random Forest model achieved a balanced accuracy of 0.850, a sensitivity of 0.800, a specificity of 0.900, an area under the receiver operating characteristic curve (ROC-AUC) of 0.909, an average precision (AP) of 0.779, and a Brier score of 0.089. As an internal consistency check under the pre-specified synthetic signal structure, all-feature models showed higher performance than playtime-only baselines, and feature importance analyses recovered the encoded signal hierarchy. Performance declined with increasing label noise. Across 200 realizations, mean ROC-AUC values for the three all-feature models ranged from 0.888 to 0.904, with overlapping empirical 95% intervals.  Conclusions : The framework demonstrates the methodological feasibility of transforming aggregated telemetry into interpretable risk signals while avoiding content-level monitoring. These findings are hypothesis-generating and do not establish clinical validity or diagnostic performance. Longitudinal validation in clinically characterized cohorts is required before deployment.",
+    "authors": [
+     "Kranas A",
+     "Paxinou E",
+     "Bazakidis I",
+     "Koufopoulou C",
+     "Koufopoulos P",
+     "Feretzakis G",
+     "Verykios VS"
+    ],
+    "url": "https://doi.org/10.3390/jpm16090447"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "PPR885203",
+    "doi": "10.21203/rs.3.rs-4638344/v1",
+    "title": "MtL-NFW: A Meta-Learning Framework for Automated Noise Filter Selection and Hyperparameter Optimization in Auto-ML",
+    "year": "2024",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": " Abstract    The extensive implementation of machine learning (ML) has transformed data analysis and decision-making processes. However, the process of choosing suitable ML algorithms for a specific task remains challenging, commonly referred to as the Algorithm Selection Problem (ASP) in academic literature. Automated machine learning (Auto-ML) tackles algorithm selection and hyperparameter adjustments by automating these processes, hence decreasing the required time and expertise. The current study is focused on the automated selection of noise filters for the task of classifying data with noisy labels. Class label noise, resulting from erroneous data labels, has a greater effect on the learning process compared to attribute-level noise. The existing Auto-ML approaches for selecting suitable noise filters overlook hyperparameter adjustment, which is important for the effectiveness of noise filters. Instead, it relies on computationally demanding techniques such as grid search. In addition, the current Auto-ML algorithms utilize random noise imputation techniques in their methodologies that are not 1 able to adequately capture the complex noise distributions typically present in real-world datasets. In order to overcome these limitations, we propose the introduction of Meta-learning for Noise-Filter Workflow Selection (MtL-NFW), an innovative framework that automate and integrate adequate hyperparameter selection along with noise filter for a certain task. This eliminates the need to rely on manual and computationally intensive methods for hyperparameters settings. Our second contribution is to leverage and employ the Neighbor-wise noise imputation technique to our framework, that induce noise based on proximity to class boundaries, generating more robust meta-training data. Our framework evaluates 114 classification datasets with six noise filtering algorithms and Random Forest as the base classifier, extracting six groups of meta-features and generating a meta-knowledge base of 51,642 configurations. XGBoost trained as meta-learner, predicts and recommends optimal noise filter and hyperparameter combinations for new datasets. Empirical validation on 114 OpenML datasets shows that MtL-NFW significantly improves the accuracy and robustness of noise filter recommendations, outperforming four state-of-the-art Auto-ML methods. ",
+    "authors": [
+     "Khan I",
+     "Zhang X",
+     "Kumar R",
+     "Alhashmi SM",
+     "Ali R"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-4638344/v1"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "39331550",
+    "doi": "10.1109/tnnls.2024.3457029",
+    "title": "Improve Noise Tolerance of Robust Loss via Noise-Awareness.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 2,
+    "abstract": "Robust loss minimization is an important strategy for handling robust learning issue on noisy labels. Current approaches for designing robust losses involve the introduction of noise-robust factors, i.e., hyperparameters, to control the trade-off between noise robustness and learnability. However, finding suitable hyperparameters for different datasets with noisy labels is a challenging and time-consuming task. Moreover, existing robust loss methods usually assume that all training samples share common hyperparameters, which are independent of instances. This limits the ability of these methods to distinguish the individual noise properties of different samples and overlooks the varying contributions of diverse training samples in helping models understand underlying patterns. To address above issues, we propose to assemble robust loss with instance-dependent hyperparameters to improve their noise tolerance with theoretical guarantee. To achieve setting such instance-dependent hyperparameters for robust loss, we propose a meta-learning method which is capable of adaptively learning a hyperparameter prediction function, called noise-aware-robust-loss-adjuster (NARL-Adjuster). Through mutual amelioration between hyperparameter prediction function and classifier parameters in our method, both of them can be simultaneously finely ameliorated and coordinated to attain solutions with good generalization capability. Four SOTA robust loss functions are attempted to be integrated with our algorithm, and comprehensive experiments substantiate the general availability and effectiveness of the proposed method in both its noise tolerance and performance. Meanwhile, the explicit parameterized structure makes the meta-learned prediction function ready to be transferrable and plug-and-play to unseen datasets with noisy labels. Specifically, we transfer our meta-learned NARL-Adjuster to unseen tasks, including several real noisy datasets, and achieve better performance compared with conventional hyperparameter tuning strategy, even with carefully tuned hyperparameters.",
+    "authors": [
+     "Ding K",
+     "Shu J",
+     "Meng D",
+     "Xu Z"
+    ],
+    "url": "https://doi.org/10.1109/tnnls.2024.3457029"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "43061230",
+    "doi": "10.1016/j.phro.2026.101120",
+    "title": "Bayesian deep learning framework to address multi-rater annotation uncertainty in prostate cancer magnetic resonance imaging segmentation.",
+    "year": "2026",
+    "venue": null,
+    "cited_by": 0,
+    "abstract": " Background and purpose Accurate prostate segmentation in magnetic resonance imaging is critical for prostate cancer radiotherapy, but manual annotation is time-consuming and exhibits high inter-rater variability. This study proposes a Bayesian deep learning framework that improves prostate segmentation under annotation noise and inter-rater variability while providing uncertainty estimation. Materials and methods Using the prostate cancer imaging dataset (140 subjects), simulated prostate annotations modeled boundary ambiguity, annotator subjectivity, and annotation tool-related artifacts across three scenarios: single rater with distinct simulated annotations (S1), majority-vote consensus from three raters (S2), and multi-annotation of all rater masks with majority voting (S3). The framework used Flipout convolutional layers for uncertainty estimation, trained with a combined Kullback-Leibler divergence and Focal Tversky loss. Bayesian learning was implemented first in a standard U-Net and then in nnU-Net to evaluate generalization across backbones. Comparisons included deterministic counterparts, Swin UNETR, and variants with Monte Carlo Dropout, Label Smoothing, and Test-Time Augmentation. Results Bayesian U-Net achieved Dice Similarity Coefficients of 0.730, 0.782, and 0.780 in S1, S2, and S3, respectively, and the lowest Expected Calibration Error in S1 (0.065). Bayesian nnU-Net achieved the highest Dice Similarity Coefficients among nnU-Net-based methods in all scenarios (0.879, 0.903, and 0.900) and the lowest Expected Calibration Error in all scenarios. Predictive uncertainty was consistently higher in incorrectly than in correctly segmented voxels. Conclusions Bayesian learning improved segmentation robustness under multi-rater noisy labels, across both U-Net and nnU-Net while providing voxel-wise uncertainty estimates and may support clinical decision-making and enhance treatment accuracy.",
+    "authors": [
+     "Liang X",
+     "Kabir T",
+     "Tammisetti VS",
+     "Giancardo L",
+     "Shams S"
+    ],
+    "url": "https://doi.org/10.1016/j.phro.2026.101120"
+   },
+   {
+    "source": "EuropePMC",
+    "id": "39779934",
+    "doi": "10.1038/s41598-025-85679-8",
+    "title": "Learning with noisy labels via clean aware sharpness aware minimization.",
+    "year": "2025",
+    "venue": null,
+    "cited_by": 3,
+    "abstract": "Noise label learning has attracted considerable attention owing to its ability to leverage large amounts of inexpensive and imprecise data. Sharpness aware minimization (SAM) has shown effective improvements in the generalization performance in the presence of noisy labels by introducing adversarial weight perturbations in the model parameter space. However, our experimental observations have shown that the SAM generalization bottleneck primarily stems from the difficulty of finding the correct adversarial perturbation amidst the noisy data. To address this problem, a theoretical analysis of the mismatch in the direction of the parameter perturbation between noise and clean samples during the training process was conducted. Based on these analyses, a clean aware sharpness aware minimization algorithm known as CA-SAM is proposed. CA-SAM dynamically divides the training data into possible likely clean and noisy datasets based on the historical model output and uses likely clean samples to determine the direction of the parameter perturbation. By searching for flat minima in the loss landscape, the objective was to restrict the gradient perturbation direction of noisy samples to align them while preserving the clean samples. By conducting comprehensive experiments and scrutinizing benchmark datasets containing diverse noise patterns and levels, it is demonstrated that our CA-SAM outperforms certain innovative approaches by a substantial margin.",
+    "authors": [
+     "Huang B",
+     "Xie Y",
+     "Xu C"
+    ],
+    "url": "https://doi.org/10.1038/s41598-025-85679-8"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "EuropePMC",
+   "id": "43088679",
+   "doi": "10.3390/e28111279",
+   "title": "Surprise-Annealed Dual-Tail Loss for Robust Noisy Labels Learning.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Overparameterized deep neural networks (DNNs) rely heavily on high-quality labels, while conventional cross entropy (CE) tends to overfit incorrect annotations under label noise, leading to degraded generalization performance. Robust loss functions alleviate this issue by reducing sensitivity to noisy labels. However, strict symmetric losses often exhibit limited fitting capability, while full normalization may alter the optimization properties of the original loss. To address these limitations, we propose surprise-annealed dual-tail loss (SADT), a bounded multiclass classification objective constructed from predictive surprise. Specifically, SADT retains the original predictive surprise in the active score construction when the predicted probability is at least the chance level, progressively compresses moderate surprise through an inverse hyperbolic sine branch, and bounds the extreme tail using an arctangent branch. By combining a normalized active score with a log balanced passive score, SADT achieves an exact constant class sum. Theoretically, we establish its boundedness and prove that it preserves clean risk minimizers under uniform symmetric label noise with a corruption rate below ( C  - 1)/ C . For class conditional and instance-dependent noise, we derive conditional robustness guarantees and an excess risk bound. Experiments show that SADT improves accuracy over NCE + NNCE by 2.64% and 3.16% on CIFAR-10 with 80% symmetric noise and WebVision, respectively, while showing weaker performance on Clothing1M. These results demonstrate the effectiveness of SADT under several challenging noise conditions while revealing its limitations in learning from difficult clean samples.",
+   "authors": [
+    "Zhang Q",
+    "Chen Y",
+    "Yuan Y",
+    "Jin G"
+   ],
+   "url": "https://doi.org/10.3390/e28111279"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42335163",
+   "doi": "10.1371/journal.pone.0352191",
+   "title": "Bayesian Uncertainty-aware Deep Learning with noisy labels: Tackling annotation ambiguity in EEG seizure detection.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Deep learning is advancing EEG processing for automated epileptic seizure detection and onset zone localization, yet its performance relies heavily on high-quality annotated training data. However, scalp EEG is susceptible to high noise levels, which in turn leads to imprecise annotations of the seizure timing and characteristics. This \"label noise\" presents a significant challenge in model training and generalization. In this paper, we introduce Bayesian UncertaiNty-aware Deep Learning (BUNDL), a novel algorithm that informs a deep learning model of label ambiguities, thereby enhancing the robustness of seizure detection systems. By integrating domain knowledge into an underlying Bayesian framework, we derive a novel KL-divergence-based loss function that capitalizes on uncertainty to better learn seizure characteristics from scalp EEG. Thus, BUNDL offers a straightforward and model-agnostic method for training deep neural networks with noisy training labels that does not add any parameters to existing architectures. Additionally, we explore the impact of improved detection system on the task of automated onset zone localization. We validate BUNDL using a comprehensive simulated EEG dataset and two publicly available datasets collected by Temple University Hospital (TUH) and Boston Children's Hospital (CHB-MIT). Results show that BUNDL consistently identifies noisy labels and improves the robustness of three base models under various label noise conditions. We also conduct ablation experiments on uncertainty quantification, evaluate cross-site generalizability to Siena EEG dataset, and quantify computational cost of all methods. Furthermore, we demonstrate that BUNDL improves seizure onset zone localization accuracy. Ultimately, BUNDL presents as a reliable method that can be seamlessly integrated with existing deep models used in clinical practice, enabling the training of trustworthy models for epilepsy evaluation.",
+   "authors": [
+    "M Shama D",
+    "Venkataraman A"
+   ],
+   "url": "https://doi.org/10.1371/journal.pone.0352191"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "41807482",
+   "doi": "10.1038/s41598-026-37070-4",
+   "title": "Interpretation drift in explainable AI under label noise.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 2,
+   "abstract": "The comprehensibility and human interpretation of classification models are crucial in many applications, such as decision support systems and knowledge discovery, where explanations drive action. However, the presence of class label noise, widespread in real-life data, can significantly impact the performance and interpretability of data models. This study addresses the problem of interpretability robustness by examining the impact of class label noise on rule-learning models – the models extensively used for discovering transparent, human-readable interpretations of hidden data patterns and decision logic. Our empirical results demonstrate that while model performance may remain stable under increasing label noise, the consistency of explainable model rules suffers significantly. As a result, we uncover a novel and critical phenomenon – interpretation drift – where model explanations change substantially under label noise, even when predictive performance remains stable. This phenomenon can directly impact AI-informed decisions, but is not detectable through conventional performance metrics and therefore poses significant risks in real-world applications reliant on AI explanations. Our findings emphasize the need for standardized, interpretability-aware robustness metrics in the development of trustworthy explainable AI.",
+   "authors": [
+    "Raikovskaia A",
+    "Rakhimzhanov N",
+    "Pianykh OS"
+   ],
+   "url": "https://doi.org/10.1038/s41598-026-37070-4"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42649644",
+   "doi": "10.3390/e28080849",
+   "title": "CANNE: CLIP-Based ANNE Selection for Noisy-Label Learning.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Learning with noisy labels (LNL) remains challenging, especially when the identification of clean samples relies heavily on the predictions of the model being trained. In such cases, early-stage selection errors may be reinforced during iterative optimization, leading to unreliable supervision. To alleviate this issue, a two-stage framework, termed CANNE, is proposed by combining Contrastive Language-Image Pre-training (CLIP)-based conservative offline cleaning with Adaptive Nearest Neighbors and eigenvector-based sample selection (ANNE)-based online refinement. Specifically, a high-confidence clean seed set is first constructed using two complementary probability sources derived from frozen CLIP representations and reliability criteria, including class-wise loss modeling and prediction consistency. This seed set is then used as a set of reliable anchors during the subsequent ANNE training process, where online feature- and neighborhood-based refinement further recovers and adjusts sample partitions. In this way, CANNE uses external vision-language priors to provide conservative and persistent guidance while preserving the adaptive recovery ability of online noisy-label learning. Experimental results on CIFAR-10, CIFAR-100, Animal-10N, and Mini-WebVision, together with additional evaluation under open-set noise, show that the proposed method achieves competitive performance across diverse noisy-label settings. In particular, CANNE achieves 96.6% and 96.3% best accuracies on CIFAR-10 under 80% and 90% symmetric noise, respectively, and 81.0% and 79.0% on CIFAR-100 under 20% and 50% symmetric noise. Additional repeated-run, threshold-sensitivity, and runtime analyses further indicate that the CLIP-based seed set provides stable guidance with only moderate computational overhead.",
+   "authors": [
+    "Jin G",
+    "Zhang Q",
+    "Huang L",
+    "Yuan Y",
+    "Qiao Y",
+    "Yu",
+    "Ye M",
+    "Zhu Y"
+   ],
+   "url": "https://doi.org/10.3390/e28080849"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "40614156",
+   "doi": "10.1109/tmi.2025.3585880",
+   "title": "Mutualistic Multi-Network Noisy Label Learning (MMNNLL) Method and Its Application to Transdiagnostic Classification of Bipolar Disorder and Schizophrenia.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 1,
+   "abstract": "The subjective nature of diagnosing mental disorders complicates achieving accurate diagnoses. The complex relationship among disorders further exacerbates this issue, particularly in clinical practice where conditions like bipolar disorder (BP) and schizophrenia (SZ) can present similar clinical symptoms and cognitive impairments. To address these challenges, this paper proposes a mutualistic multi-network noisy label learning (MMNNLL) method, which aims to enhance diagnostic accuracy by leveraging neuroimaging data under the presence of potential clinical diagnosis bias or errors. MMNNLL effectively utilizes multiple deep neural networks (DNNs) for learning from data with noisy labels by maximizing the consistency among DNNs in identifying and utilizing samples with clean and noisy labels. Experimental results on public CIFAR-10 and PathMNIST datasets demonstrate the effectiveness of our method in classifying independent test data across various types and levels of label noise. Additionally, our MMNNLL method significantly outperforms state-of-the-art noisy label learning methods. When applied to brain functional connectivity data from BP and SZ patients, our method identifies two biotypes that show more pronounced group differences, and improved classification accuracy compared to the original clinical categories, using both traditional machine learning and advanced deep learning techniques. In summary, our method effectively addresses the possible inaccuracy in nosology of mental disorders and achieves transdiagnostic classification through robust noisy label learning via multi-network collaboration and competition.",
+   "authors": [
+    "Du Y",
+    "Wang Z",
+    "Niu J",
+    "Wang Y",
+    "Pearlson GD",
+    "Calhoun VD"
+   ],
+   "url": "https://doi.org/10.1109/tmi.2025.3585880"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "41946810",
+   "doi": "10.1038/s41598-026-45988-y",
+   "title": "Mitigating label noise in network intrusion detection via graph-based sample selection and purification.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Machine learning has achieved notable progress in malicious traffic detection, yet its effectiveness highly depends on data that are sufficiently large and reliably labeled. In practice, many datasets are produced by automated labeling pipelines, which inevitably introduce label noise and, in turn, undermine detection performance. Consequently, maintaining robust and generalizable detection under label noise has become a central challenge in network intrusion detection. Existing approaches often emphasize intrinsic model robustness. However, noise can reshape the distribution of hard examples and bias the optimization objective, which may yield unstable decision boundaries and further degrade performance. In this paper, we propose a data-centric relabeling framework [Formula: see text] , comprising two components: Normal Sample Discovery (NSD) via graph propagation and Malicious Sample Screening (MSS) with dual networks. NSD proceeds in three steps: (1) confident-sample selection; (2) K-NN graph construction; and (3) label propagation. We first select high-confidence samples and assume their labels are correct, build a graph over all samples, and propagate labels from the confident subset to the full graph; samples that remain uncertain after propagation are forwarded to MSS for second-stage annotation. NSD aims to recover the majority of correctly labeled instances; these instances act as reliable anchors that guide MSS in labeling the remaining uncertain samples, thereby reducing label noise and stabilizing training. We evaluate [Formula: see text] on CIC-IDS2017 and DoHBrw-2020. Under 40% label noise, [Formula: see text] attains F1 scores of 0.81 and 0.98, respectively, yielding 17.39% and 11.36% relative improvements over state-of-the-art baselines.",
+   "authors": [
+    "Zhao R",
+    "Ding J",
+    "Dong Q",
+    "Cheng H"
+   ],
+   "url": "https://doi.org/10.1038/s41598-026-45988-y"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "41644716",
+   "doi": "10.1038/s41598-026-37935-8",
+   "title": "Correcting noisy labels via comparative distillation: a domain adaptation approach.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Addressing the challenge of noisy labels in large datasets, this paper introduces a novel domain adaptation method leveraging comparative distillation model training. By transferring knowledge from a source domain model to a target domain, we construct a class correlation matrix and obtain a noise transfer matrix through network training. This matrix is used to correct noisy labels, enhancing the model’s generalization and robustness. The singular value decomposition of the noise transfer matrix constrains its training, while Tsallis entropy smooths the model’s output probabilities. Experimental results on the Office-31 and Office-Home datasets demonstrate significant improvements in classification accuracy, showcasing the effectiveness of our approach.",
+   "authors": [
+    "Feng Y",
+    "Liu J",
+    "Zhong H"
+   ],
+   "url": "https://doi.org/10.1038/s41598-026-37935-8"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42194261",
+   "doi": "10.3390/bioengineering13050503",
+   "title": "Automatic Grade Classification in Prostate Histopathological Images Using EfficientNet and Ordinal Focal Loss.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "The automatic classification of ISUP (International Society of Urological Pathology) grade groups in prostate histopathological images remains challenging due to the high similarity between adjacent classes, class imbalance, and label noise. In this work, we propose a deep learning pipeline based on EfficientNet convolutional neural networks combined with a hybrid loss function that integrates ordinal regression and Focal Loss to better capture the ordered nature of ISUP grades. A noise-filtering strategy based on the entropy of predictions from multiple EfficientNet models was first applied to identify and remove high-uncertainty samples from the training set. The problem was then reformulated as an ordinal regression task to explicitly model the hierarchical relationship among grades. Experiments conducted on the PANDA dataset demonstrate that removing noisy samples improved performance from κ=0.826 to κ=0.833. Incorporating ordinal loss further increased performance to κ=0.851. The best configuration, combining ordinal regression and Focal Loss, achieved κ=0.857 and an accuracy of 0.669, while reducing severe misclassifications and concentrating errors among adjacent classes. These results indicate that explicitly modeling ordinal structure and mitigating label noise are effective strategies for improving prostate cancer grading systems.",
+   "authors": [
+    "Rodrigues WVS",
+    "Luz A",
+    "Lima Araújo JD",
+    "Diniz J",
+    "Filho AO"
+   ],
+   "url": "https://doi.org/10.3390/bioengineering13050503"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "40383725",
+   "doi": "10.1038/s41598-025-02395-z",
+   "title": "Robust two stages federated learning for sensor based human activity recognition with label noise.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 1,
+   "abstract": "Federated learning is widely used for collaborative training of human activity recognition models across multiple devices with limited local data. However, label noise caused by human and time constraints during data annotation is common and severely limits model performance. Existing studies mainly address this through client selection and sample filtering, but still face key limitations: (1) insufficient granularity in client quality evaluation; (2) aggregation methods ignoring data quality differences; (3) client drift under non-IID data distribution. To overcome these challenges of complex label noise and feature drift, this paper proposes LN-FHAR, a two-stage federated learning framework with label noise robustness. This framework effectively mitigates the coupling problem of noise and data heterogeneity by assessing client data quality and designing differentiated training strategies. In the client selection stage, clients are graded based on class-level loss analysis and a Gaussian Mixture Model. In the noise-robust training stage, reliable neighbors are introduced to collaboratively filter clean samples, and prototype regularization is employed to constrain the consistency between local models and global feature representations. Additionally, a data-aware aggregation method is designed, which assigns weights based on both the quality and quantity of client data, reducing the negative impact of noisy clients. Experimental results demonstrate that LN-FHAR has robustness and generalization ability in complex noise environments.",
+   "authors": [
+    "Sun H",
+    "Yao J",
+    "Li X",
+    "Liu Y",
+    "Gu H"
+   ],
+   "url": "https://doi.org/10.1038/s41598-025-02395-z"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "41095077",
+   "doi": "10.3390/s25196255",
+   "title": "MLG-STPM: Meta-Learning Guided STPM for Robust Industrial Anomaly Detection Under Label Noise.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Industrial image anomaly detection (IAD) is crucial for quality control, but its performance often degrades when training data contain label noise. To circumvent the reliance on potentially flawed labels, unsupervised methods that learn from the data distribution itself have become a mainstream approach. Among various unsupervised techniques, student-teacher frameworks have emerged as a highly effective paradigm. Student-Teacher Feature Pyramid Matching (STPM) is a powerful method within this paradigm, yet it is susceptible to such noise. Inspired by STPM and aiming to solve this issue, this paper introduces Meta-Learning Guided STPM (MLG-STPM), a novel framework that enhances STPM's robustness by incorporating a guidance mechanism inspired by meta-learning. This guidance is achieved through an Evolving Meta-Set (EMS), which dynamically maintains a small high-confidence subset of training samples identified by their low disagreement between student and teacher networks. By training the student network on a combination of the current batch and the EMS, MLG-STPM effectively mitigates the impact of noisy labels without requiring an external clean dataset or complex re-weighting schemes. Comprehensive experiments on the MVTec AD and VisA benchmark datasets with synthetic label noise (0% to 20%) demonstrate that MLG-STPM significantly improves anomaly detection and localization performance compared to the original STPM, especially under higher noise conditions, and achieves competitive results against other relevant approaches.",
+   "authors": [
+    "Huang YH",
+    "Lo SL",
+    "Chen ZQ",
+    "Wang JK"
+   ],
+   "url": "https://doi.org/10.3390/s25196255"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42855822",
+   "doi": "10.14814/phy2.71127",
+   "title": "Ensemble-based label adjudication (EBLA): A method for validating continuous physiological measures against observer-dependent reference standards.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 1,
+   "abstract": "Comparing a novel physiological measure against an observer-dependent reference standard creates uncertainty when results disagree because errors may arise from either method. We propose ensemble-based label adjudication (EBLA), a computational framework that uses agreement between two imperfect instruments to create a high-confidence training set for adjudicating discordant observations. EBLA was validated using the Wisconsin Breast Cancer Dataset (n = 569) with simulated label noise (10%-30%). Five classifiers were trained on concordant cases using stratified 5-fold cross-validation. In the primary 15%/15% noise scenario, majority-vote EBLA improved accuracy from 0.85 to 0.97, sensitivity from 0.87 to 0.98, and specificity from 0.84 to 0.97. Supermajority and unanimity thresholds did not improve accuracy and excluded 1.4% and 2.5% of cases. EBLA consistently outperformed Cleanlab across all noise conditions. Application to 281 paired Mechanical Ventilation Respiratory Distress Observation Scale (MV-RDOS) assessments and inspiratory effort measurements (PmusPTP) from 45 mechanically ventilated patients increased accuracy from 0.81 to 0.86, primarily by improving specificity from 0.88 to 0.94. EBLA provides a transparent, interpretable framework for sensitivity analysis when validating physiological measurements against imperfect observer-dependent reference standards.",
+   "authors": [
+    "Gutierrez G",
+    "Papa F"
+   ],
+   "url": "https://doi.org/10.14814/phy2.71127"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "40063174",
+   "doi": "10.1007/s10278-025-01466-x",
+   "title": "Robust Automatic Grading of Blunt Liver Trauma in Contrast-Enhanced Ultrasound Using Label-Noise-Resistant Models.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Recently, contrast-enhanced ultrasound (CEUS) has presented a potential value in the diagnosis of liver trauma, the leading cause of death in blunt abdominal trauma. However, the inherent speckle noise and the complicated visual characteristics of blunt liver trauma in CEUS images make the diagnosis highly dependent on the expertise of radiologists, which is subjective and time-consuming. Moreover, the intra- and inter-observer variance inevitably influences the accuracy of diagnosis using CEUS. In this study, we propose a Label-Noisy-Resistant CNN-Transformer Hybrid Architecture (LNRHA) for CUES liver trauma classification. Firstly, a CNN-Transformer-based Self-Contextual Dual Transformer (SCDT) module, a shared feature encoder followed by the dual-perspective Transformer-based modules, is developed to perceive the semantics of trauma lesions from neighbor-contextual and self-attention perspectives. Moreover, to mitigate the annotation noise due to intra- and inter-observer variance, we design a Confidence-Based Label Filter (CLF) module to distinguish potential label noise data based on the ensemble of the SCDT. The uncertainty of the detected noisy data is gradually penalized using a newly designed loss function, making full use of all the data while avoiding overfitting to misleading information, thus improving the classification performance. Extensive experimental results on an in-house liver trauma CEUS dataset show that our network architecture can achieve promising performance. Significantly, the experimental results of our LNRHA method on label noise data also outperform most state-of-the-art classification methods, suggesting its effectiveness in diagnosing liver trauma.",
+   "authors": [
+    "Zhang T",
+    "Li R",
+    "Zhong Z",
+    "Zhang X",
+    "Liu T",
+    "Zhou GQ",
+    "Lv F"
+   ],
+   "url": "https://doi.org/10.1007/s10278-025-01466-x"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "40665520",
+   "doi": "10.1002/mp.17952",
+   "title": "Adversarial training with misaligned label correction for carotid segmentation from simultaneous non-contrast angiography and intraplaque hemorrhage MRI.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 1,
+   "abstract": " Background Simultaneous non-contrast angiography and intraplaque hemorrhage (SNAP) imaging allows multi-contrast MR images with large longitudinal coverage to be acquired in a single scan. With vessel wall boundaries available, vulnerable plaque components can be detected automatically from SNAP images. However, since SNAP imaging has not been previously used for vessel wall identification, vessel wall boundaries were required to be segmented from conventional multi-contrast MRI first before registering to SNAP images. This registration process is not only time-consuming but also prone to errors, potentially compromising subsequent plaque component analysis. Purpose We aim to develop a model that directly segments the vessel wall from SNAP images, thereby eliminating the need for registration from another modality. The proposed model mitigates label noise arising from boundary misregistration. Methods The proposed framework has a student-mean teacher architecture, trained in two phases: (i) a warm-up phase, in which the model was trained by well-registered manual segmentations and minimizes Dice loss between predictions and manual labels and (ii) a fine-tuning phase, in which the model was trained by both well-registered and misaligned manual segmentations. This phase involves adversarial training with the fast gradient sign method (FGSM) and a novel surrogate label generator. The generator produced surrogate ground truth boundaries for each misaligned image by computing a weighted sum of the manual segmentation and the pseudo-label, generated through selective hardening of predicted probabilities from the student and mean teacher models. The sum of the adversarial training loss and the Dice loss between the manual and predicted segmentations was minimized to obtain the final segmentation result. During inference, the averaged probability maps from the student and mean teacher models were used to assign voxels to their most probable class. This study utilized 129 image volumes (1474 axial slices), of which 74 volumes (810 axial slices) were well-registered and 55 volumes (664 axial slices) were misaligned. Training involved 110 volumes (55 well-registered and 55 misaligned), while validation and testing sets comprised 9 and 10 well-registered volumes, respectively. Results The proposed method outperformed existing noisy label learning methods when trained by the same set of misaligned segmentations. Results demonstrate our method's superiority with Dice similarity coefficient of 73.51±11.08%$73.51\\pm 11.08\\%$ , 90.76±10.21%$90.76\\pm 10.21\\%$ , and 90.10±10.38%$90.10\\pm 10.38\\%$ for the vessel wall, lumen, and outer wall segmentations, respectively. Conclusion The proposed segmentation framework effectively integrates noisy and reliable labels to produce accurate vessel wall segmentations directly from SNAP images. By eliminating the need for manual segmentation and inter-modality registration, this approach facilitates more detailed plaque component analysis with reduced interslice distance across a longer arterial segment.",
+   "authors": [
+    "Zhang W",
+    "Lin M",
+    "Chan KL",
+    "Chen H",
+    "Chiu B"
+   ],
+   "url": "https://doi.org/10.1002/mp.17952"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42645949",
+   "doi": "10.3390/jimaging12080350",
+   "title": "Frequency-Guided Expert Modulation for Noisy-Label Facial Expression Recognition.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Facial expression recognition in the wild is challenged by both noisy supervision and degraded visual evidence: subtle expression cues must be interpreted under blur, contrast changes, image noise, and annotator disagreement. Existing noisy-label FER methods mainly regulate samples, labels, or attention, while frequency information is rarely used to adapt the semantic representation itself. We propose Frequency-Guided Expert Modulation (FARM-FER), which treats local and global frequency descriptors as a control signal rather than an additional classifier input. A joint Haar-DWT and radial-FFT context guides soft routing among nonlinear experts and channel-wise affine recalibration of the semantic feature, while a learned gate combines the two corrections before a lightweight classifier predicts the expression from the refined representation. Across RAF-DB, FER+, and AffectNet under symmetric label noise, with additional evaluations under class-dependent label noise on RAF-DB and native crowd-label ambiguity on FER+, FARM-FER consistently improves matched baselines. At 30% symmetric noise, FARM-FER reaches 89.18% accuracy on RAF-DB, with a 1.6% performance gain over the matched Swin-Tiny baseline; the gains also hold in a controlled ResNet18 reimplementation and in class-sensitive AffectNet evaluation. Measured cost analyses show only modest parameter and FLOP overhead, supporting a lightweight yet effective design in terms of model size and arithmetic cost for noisy-label FER.",
+   "authors": [
+    "Zhang M",
+    "Lou M",
+    "Chen L"
+   ],
+   "url": "https://doi.org/10.3390/jimaging12080350"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42336933",
+   "doi": "10.1038/s41598-026-58711-8",
+   "title": "Hypertuned boosting approach with Local Binary Pattern and Pivot Distribution Count method feature extractor for glaucoma identification.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Glaucoma, the second largest cause of irreversible blindness worldwide, causes significant damage to the optic nerve. Early diagnosis of glaucoma is crucial since without it, there will be continuous deterioration of vision. Manual detection of glaucoma based on fundus images is a tedious and potentially inaccurate process, making it important to develop computer-aided glaucoma detection systems. This paper introduces a hybrid approach to glaucoma detection that involves the use of Local Binary Pattern (LBP) and Pivot Distribution Count (PDC) feature extraction methods for the analysis of retinal fundus images. LBP is a technique that involves the extraction of texture-based features, whereas PDC is a feature extraction algorithm that involves the extraction of white-pixel intensity and fractal dimension from retinal fundus images. In this study, features were extracted and classified using different machine learning algorithms such as SVM, Decision Trees (DT), Random Forest (RF), KNN, Adaboost, Gradient Boosting, XGboost, Light Gradient Boosting Machine, and CatBoost. Moreover, grid search cross validation, randomized search cross validation, genetic algorithm, and Bayesian optimization were also applied to optimize the performance of LightGBM and Catboost classifiers. The proposed Hybrid LBP-PDC method provided maximum classification accuracy of 97.55% using the CatBoost and LightGBM classifiers. Moreover, we have developed a robust and efficient methodology for the automatic glaucoma screening using the retinal fundus image analysis.",
+   "authors": [
+    "Majhi SK",
+    "Soni S",
+    "Misra A",
+    "Pradhan R",
+    "Mahapatra A"
+   ],
+   "url": "https://doi.org/10.1038/s41598-026-58711-8"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "41433191",
+   "doi": "10.1111/cas.70288",
+   "title": "Label Noise in Pathological Segmentation Is Overlooked, Leading to Potential Overestimation of Artificial Intelligence.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 1,
+   "abstract": "Artificial intelligence (AI) has transformed medical imaging, notably in radiology and endoscopy. Semantic segmentation, a pixel-level technique crucial for delineating pathological features, has become pivotal in digital pathology. Pathology segmentation AI models are often trained using annotations generated by pathologists. Despite the meticulous care typically exercised, pathologist-generated annotations often contain label noise whose types and effects on model training remain underexplored. This study combined a survey of public datasets with the synthesis of artificial label noise to evaluate its effects on pathology segmentation models. Using publicly available datasets and a breast cancer semantic segmentation dataset, modules were developed to simulate four types of artificial label noise at varying intensity levels. These datasets were used to train deep learning models and their performance was evaluated. The results indicated that models were highly susceptible to overfitting label noise, particularly boundary-dependent noise, such as dilation and shrinkage. Discrepancies were identified between apparent performance scores obtained under real-world conditions and true performance scores derived using clean test data. This overestimation risk was most pronounced for datasets containing boundary-altering noise. Furthermore, random noise combinations further degraded generalization. This study underscores the critical importance of addressing label noise in pathology datasets. It is proposed that future efforts focus on developing standardized methods for quantifying and mitigating label noise, along with creating robust benchmarks using noise-inclusive datasets. Enhancing annotation quality and addressing label noise can improve the reliability and generalizability of AI in pathology, facilitating broader clinical adoption.",
+   "authors": [
+    "Harada K",
+    "Nomura Y",
+    "Komura D",
+    "Ishikawa S",
+    "Sakashita S"
+   ],
+   "url": "https://doi.org/10.1111/cas.70288"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "39636882",
+   "doi": "10.1371/journal.pone.0309841",
+   "title": "An improved sample selection framework for learning with noisy labels.",
+   "year": "2024",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Deep neural networks have powerful memory capabilities, yet they frequently suffer from overfitting to noisy labels, leading to a decline in classification and generalization performance. To address this issue, sample selection methods that filter out potentially clean labels have been proposed. However, there is a significant gap in size between the filtered, possibly clean subset and the unlabeled subset, which becomes particularly pronounced at high-noise rates. Consequently, this results in underutilizing label-free samples in sample selection methods, leaving room for performance improvement. This study introduces an enhanced sample selection framework with an oversampling strategy (SOS) to overcome this limitation. This framework leverages the valuable information contained in label-free instances to enhance model performance by combining an SOS with state-of-the-art sample selection methods. We validate the effectiveness of SOS through extensive experiments conducted on both synthetic noisy datasets and real-world datasets such as CIFAR, WebVision, and Clothing1M. The source code for SOS will be made available at https://github.com/LanXiaoPang613/SOS.",
+   "authors": [
+    "Zhang Q",
+    "Zhu Y",
+    "Yang M",
+    "Jin G",
+    "Zhu Y",
+    "Lu Y",
+    "Zou Y",
+    "Chen Q"
+   ],
+   "url": "https://doi.org/10.1371/journal.pone.0309841"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42441471",
+   "doi": "10.1109/tpami.2026.3712551",
+   "title": "Early Stopping Without Validation Data in Weakly Supervised Learning.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Early stopping is a fundamental technique for mitigating overfitting in machine learning and is especially critical in many weakly supervised learning scenarios. Conventional early stopping, however, needs a sufficiently sized and representative validation set. This creates a trade-off: dedicating more data for validation can diminish the training set and limit model performance, while an insufficient validation set may lead to sub-optimal model selection. This challenge is particularly serious in many weakly supervised learning scenarios where validation data may be entirely unavailable or unreliable. In this paper, we propose Label Wave, which does not require validation data for selecting the desired model across various weakly supervised learning paradigms, including learning with noisy labels (LNL), positive-unlabeled learning, and unlabeled-unlabeled learning. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model excessively fits misleading patterns. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model transitions from fitting reliable patterns to misleading ones. Extensive experiments further provide large-scale evaluation for LNL across diverse noise conditions, model families, optimizers, and data modalities. Label Wave selects near-oracle checkpoints (test-accuracy oracle gaps: 0.15-0.93 percentage points in controlled sweeps and 1.90 percentage points on 71 tabular tasks) and boosts 7 LNL methods by 1.98/2.86 percentage points over 10%/20% hold-out validation.",
+   "authors": [
+    "Yuan S",
+    "Li M",
+    "Feng L",
+    "Han B",
+    "Niu G",
+    "Sugiyama M",
+    "Liu T"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2026.3712551"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42257593",
+   "doi": "10.1063/5.0304564",
+   "title": "The implicit regularizing effect of stochastic resetting in deep learning analysis of anomalous diffusion.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Here, we investigate whether stochastic resetting, a technique that periodically reverts training to beneficial checkpoints, recently explored in the context of deep learning with noisy labels, can improve the decoding of anomalous diffusion trajectories, a task made challenging by noise and limited trajectory lengths, which often render subtle differences between diffusion processes indistinguishable. First, we find that incorporating stochastic resets of neural network parameters improves the validation loss across different hyperparameters and noise levels, confirming its applicability in trajectory decoding tasks. Second, we find that the relative benefit of resetting increases with trajectory length, and we offer a mechanistic explanation supported by minibatch-gradient ensemble diagnostics that links this observation to the underlying optimization dynamics. Furthermore, we observe that there exists an optimal resetting probability that yields the best performance, highlighting the importance of tuning this hyperparameter. Building on this insight, we introduce time-varying resetting mechanisms that dynamically adjust the resetting probability during training. Our results show that these mechanisms often match or surpass the performance of the best fixed-resetting probabilities and offer a solid basis for designing effective dynamic resetting strategies for regularization.",
+   "authors": [
+    "Jolakoski P",
+    "Basnarkov L",
+    "Sandev T",
+    "Tang Y",
+    "Kocarev L"
+   ],
+   "url": "https://doi.org/10.1063/5.0304564"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "PPR1214958",
+   "doi": "10.64898/2026.04.10.717768",
+   "title": "found: Inferring cell-level perturbation from structured label noise in single-cell data",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Recent work by Goeva  et al . introduced HiDDEN, a method for refining batch-level labels to infer cell-level perturbation without prior knowledge of affected populations, addressing the mismatch between sample-level labels and heterogeneous perturbation effects across cells.  Here, we present  found , a Python and R implementation of HiDDEN, supporting pipeline customization, by-factor grouping, hyperparameter selection, and visualization. Through benchmarking across diverse datasets, we show that performance depends strongly on modeling choices, particularly regression, grouping, and embedding dimensionality.  found provides a practical, flexible, and accessible framework for robust cell-level perturbation analysis.",
+   "authors": [
+    "Afanasiev E",
+    "Goeva A"
+   ],
+   "url": "https://doi.org/10.64898/2026.04.10.717768"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "42783478",
+   "doi": "10.3390/jpm16090447",
+   "title": "AI-Enabled Digital Phenotyping for Personalized Risk Stratification in Internet Gaming Disorder: A Privacy-Preserving Simulation Study.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": " Background/Objectives : Assessment of Internet Gaming Disorder (IGD) relies on retrospective self-reports and clinical interviews, which may be affected by recall and social desirability biases and may be insensitive to behavioral change. This study evaluated an artificial intelligence (AI)-enabled, privacy-preserving digital phenotyping framework for personalized IGD risk stratification under controlled simulation assumptions.  Methods : A synthetic dataset of 1000 virtual user profiles was generated with a 20% elevated-risk prevalence and 5% balanced stochastic label noise. Four aggregated telemetry features were modeled: average session duration, sessions per week, Late-Night Index, and application-switching rate. Random Forest, Logistic Regression, and Gradient Boosting classifiers were evaluated using a stratified 80:20 hold-out split, five-fold cross-validation, playtime-only baselines, label-noise sensitivity analysis, and 200 synthetic realizations.  Results : The primary Random Forest model achieved a balanced accuracy of 0.850, a sensitivity of 0.800, a specificity of 0.900, an area under the receiver operating characteristic curve (ROC-AUC) of 0.909, an average precision (AP) of 0.779, and a Brier score of 0.089. As an internal consistency check under the pre-specified synthetic signal structure, all-feature models showed higher performance than playtime-only baselines, and feature importance analyses recovered the encoded signal hierarchy. Performance declined with increasing label noise. Across 200 realizations, mean ROC-AUC values for the three all-feature models ranged from 0.888 to 0.904, with overlapping empirical 95% intervals.  Conclusions : The framework demonstrates the methodological feasibility of transforming aggregated telemetry into interpretable risk signals while avoiding content-level monitoring. These findings are hypothesis-generating and do not establish clinical validity or diagnostic performance. Longitudinal validation in clinically characterized cohorts is required before deployment.",
+   "authors": [
+    "Kranas A",
+    "Paxinou E",
+    "Bazakidis I",
+    "Koufopoulou C",
+    "Koufopoulos P",
+    "Feretzakis G",
+    "Verykios VS"
+   ],
+   "url": "https://doi.org/10.3390/jpm16090447"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "PPR885203",
+   "doi": "10.21203/rs.3.rs-4638344/v1",
+   "title": "MtL-NFW: A Meta-Learning Framework for Automated Noise Filter Selection and Hyperparameter Optimization in Auto-ML",
+   "year": "2024",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": " Abstract    The extensive implementation of machine learning (ML) has transformed data analysis and decision-making processes. However, the process of choosing suitable ML algorithms for a specific task remains challenging, commonly referred to as the Algorithm Selection Problem (ASP) in academic literature. Automated machine learning (Auto-ML) tackles algorithm selection and hyperparameter adjustments by automating these processes, hence decreasing the required time and expertise. The current study is focused on the automated selection of noise filters for the task of classifying data with noisy labels. Class label noise, resulting from erroneous data labels, has a greater effect on the learning process compared to attribute-level noise. The existing Auto-ML approaches for selecting suitable noise filters overlook hyperparameter adjustment, which is important for the effectiveness of noise filters. Instead, it relies on computationally demanding techniques such as grid search. In addition, the current Auto-ML algorithms utilize random noise imputation techniques in their methodologies that are not 1 able to adequately capture the complex noise distributions typically present in real-world datasets. In order to overcome these limitations, we propose the introduction of Meta-learning for Noise-Filter Workflow Selection (MtL-NFW), an innovative framework that automate and integrate adequate hyperparameter selection along with noise filter for a certain task. This eliminates the need to rely on manual and computationally intensive methods for hyperparameters settings. Our second contribution is to leverage and employ the Neighbor-wise noise imputation technique to our framework, that induce noise based on proximity to class boundaries, generating more robust meta-training data. Our framework evaluates 114 classification datasets with six noise filtering algorithms and Random Forest as the base classifier, extracting six groups of meta-features and generating a meta-knowledge base of 51,642 configurations. XGBoost trained as meta-learner, predicts and recommends optimal noise filter and hyperparameter combinations for new datasets. Empirical validation on 114 OpenML datasets shows that MtL-NFW significantly improves the accuracy and robustness of noise filter recommendations, outperforming four state-of-the-art Auto-ML methods. ",
+   "authors": [
+    "Khan I",
+    "Zhang X",
+    "Kumar R",
+    "Alhashmi SM",
+    "Ali R"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-4638344/v1"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "39331550",
+   "doi": "10.1109/tnnls.2024.3457029",
+   "title": "Improve Noise Tolerance of Robust Loss via Noise-Awareness.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 2,
+   "abstract": "Robust loss minimization is an important strategy for handling robust learning issue on noisy labels. Current approaches for designing robust losses involve the introduction of noise-robust factors, i.e., hyperparameters, to control the trade-off between noise robustness and learnability. However, finding suitable hyperparameters for different datasets with noisy labels is a challenging and time-consuming task. Moreover, existing robust loss methods usually assume that all training samples share common hyperparameters, which are independent of instances. This limits the ability of these methods to distinguish the individual noise properties of different samples and overlooks the varying contributions of diverse training samples in helping models understand underlying patterns. To address above issues, we propose to assemble robust loss with instance-dependent hyperparameters to improve their noise tolerance with theoretical guarantee. To achieve setting such instance-dependent hyperparameters for robust loss, we propose a meta-learning method which is capable of adaptively learning a hyperparameter prediction function, called noise-aware-robust-loss-adjuster (NARL-Adjuster). Through mutual amelioration between hyperparameter prediction function and classifier parameters in our method, both of them can be simultaneously finely ameliorated and coordinated to attain solutions with good generalization capability. Four SOTA robust loss functions are attempted to be integrated with our algorithm, and comprehensive experiments substantiate the general availability and effectiveness of the proposed method in both its noise tolerance and performance. Meanwhile, the explicit parameterized structure makes the meta-learned prediction function ready to be transferrable and plug-and-play to unseen datasets with noisy labels. Specifically, we transfer our meta-learned NARL-Adjuster to unseen tasks, including several real noisy datasets, and achieve better performance compared with conventional hyperparameter tuning strategy, even with carefully tuned hyperparameters.",
+   "authors": [
+    "Ding K",
+    "Shu J",
+    "Meng D",
+    "Xu Z"
+   ],
+   "url": "https://doi.org/10.1109/tnnls.2024.3457029"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "43061230",
+   "doi": "10.1016/j.phro.2026.101120",
+   "title": "Bayesian deep learning framework to address multi-rater annotation uncertainty in prostate cancer magnetic resonance imaging segmentation.",
+   "year": "2026",
+   "venue": null,
+   "cited_by": 0,
+   "abstract": " Background and purpose Accurate prostate segmentation in magnetic resonance imaging is critical for prostate cancer radiotherapy, but manual annotation is time-consuming and exhibits high inter-rater variability. This study proposes a Bayesian deep learning framework that improves prostate segmentation under annotation noise and inter-rater variability while providing uncertainty estimation. Materials and methods Using the prostate cancer imaging dataset (140 subjects), simulated prostate annotations modeled boundary ambiguity, annotator subjectivity, and annotation tool-related artifacts across three scenarios: single rater with distinct simulated annotations (S1), majority-vote consensus from three raters (S2), and multi-annotation of all rater masks with majority voting (S3). The framework used Flipout convolutional layers for uncertainty estimation, trained with a combined Kullback-Leibler divergence and Focal Tversky loss. Bayesian learning was implemented first in a standard U-Net and then in nnU-Net to evaluate generalization across backbones. Comparisons included deterministic counterparts, Swin UNETR, and variants with Monte Carlo Dropout, Label Smoothing, and Test-Time Augmentation. Results Bayesian U-Net achieved Dice Similarity Coefficients of 0.730, 0.782, and 0.780 in S1, S2, and S3, respectively, and the lowest Expected Calibration Error in S1 (0.065). Bayesian nnU-Net achieved the highest Dice Similarity Coefficients among nnU-Net-based methods in all scenarios (0.879, 0.903, and 0.900) and the lowest Expected Calibration Error in all scenarios. Predictive uncertainty was consistently higher in incorrectly than in correctly segmented voxels. Conclusions Bayesian learning improved segmentation robustness under multi-rater noisy labels, across both U-Net and nnU-Net while providing voxel-wise uncertainty estimates and may support clinical decision-making and enhance treatment accuracy.",
+   "authors": [
+    "Liang X",
+    "Kabir T",
+    "Tammisetti VS",
+    "Giancardo L",
+    "Shams S"
+   ],
+   "url": "https://doi.org/10.1016/j.phro.2026.101120"
+  },
+  {
+   "source": "EuropePMC",
+   "id": "39779934",
+   "doi": "10.1038/s41598-025-85679-8",
+   "title": "Learning with noisy labels via clean aware sharpness aware minimization.",
+   "year": "2025",
+   "venue": null,
+   "cited_by": 3,
+   "abstract": "Noise label learning has attracted considerable attention owing to its ability to leverage large amounts of inexpensive and imprecise data. Sharpness aware minimization (SAM) has shown effective improvements in the generalization performance in the presence of noisy labels by introducing adversarial weight perturbations in the model parameter space. However, our experimental observations have shown that the SAM generalization bottleneck primarily stems from the difficulty of finding the correct adversarial perturbation amidst the noisy data. To address this problem, a theoretical analysis of the mismatch in the direction of the parameter perturbation between noise and clean samples during the training process was conducted. Based on these analyses, a clean aware sharpness aware minimization algorithm known as CA-SAM is proposed. CA-SAM dynamically divides the training data into possible likely clean and noisy datasets based on the historical model output and uses likely clean samples to determine the direction of the parameter perturbation. By searching for flat minima in the loss landscape, the objective was to restrict the gradient perturbation direction of noisy samples to align them while preserving the clean samples. By conducting comprehensive experiments and scrutinizing benchmark datasets containing diverse noise patterns and levels, it is demonstrated that our CA-SAM outperforms certain innovative approaches by a substantial margin.",
+   "authors": [
+    "Huang B",
+    "Xie Y",
+    "Xu C"
+   ],
+   "url": "https://doi.org/10.1038/s41598-025-85679-8"
+  }
+ ]
+}

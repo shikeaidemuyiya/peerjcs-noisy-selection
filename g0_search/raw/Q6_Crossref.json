@@ -1,0 +1,1289 @@
+{
+ "query": "confident learning label errors model selection",
+ "meta": {
+  "url": "https://api.crossref.org/works?query.bibliographic=confident+learning+label+errors+model+selection&rows=40&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cis-referenced-by-count%2Cabstract%2Cauthor",
+  "count": 6448884,
+  "items": [
+   {
+    "source": "Crossref",
+    "id": "10.32614/cran.package.labelnoise",
+    "doi": "https://doi.org/10.32614/cran.package.labelnoise",
+    "title": "labelnoise: Find Label Errors in Classification Data with Confident Learning",
+    "year": 2026,
+    "venue": "CRAN: Contributed Packages",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Ridson Al Farizal P"
+    ],
+    "url": "https://doi.org/10.32614/cran.package.labelnoise"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5253190",
+    "doi": "https://doi.org/10.2139/ssrn.5253190",
+    "title": "Label Distribution Learning Via Deep Confident Learning",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Shuning Sun",
+     "Zhuoran Zheng"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5253190"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/cvpr52733.2024.01842",
+    "doi": "https://doi.org/10.1109/cvpr52733.2024.01842",
+    "title": "CroSel: Cross Selection of Confident Pseudo Labels for Partial-Label Learning",
+    "year": 2024,
+    "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "cited_by": 19,
+    "abstract": "",
+    "authors": [
+     "Shiyu Tian",
+     "Hongxin Wei",
+     "Yiqun Wang",
+     "Lei Feng"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52733.2024.01842"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5481626",
+    "doi": "https://doi.org/10.2139/ssrn.5481626",
+    "title": "Confident Learning for Automated Detection of Student Programming Errors in Scientific Computing Tasks",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Ismail Bouacha",
+     "abderrahmance kefali",
+     "safia bekhouche"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5481626"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.31234/osf.io/2kqyf",
+    "doi": "https://doi.org/10.31234/osf.io/2kqyf",
+    "title": "Learning to be confident: How agents learn confidence based on prediction errors",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Decision confidence should normatively reflect the posterior probability of making a correct choice, conditional on relevant information. However, how individuals learn to calibrate their sense of confidence to that probability remains unknown. The standard approach to estimate any quantity is to use trial-by trial samples of that quantity to train a function approximator (such as a neural network) based on the prediction errors (quantity minus prediction of the quantity). We tested whether humans learn about confidence using this principle in a perceptual decision-making experiment where participants repeatedly alternated between two manipulated feedback regimes (negative vs positive) every few blocks of trials. As anticipated, confidence ratings tracked feedback, with confidence gradually increasing when participants received overall positive feedback (and thus positive prediction errors), and decreasing when receiving negative feedback (and thus negative prediction errors). These feedback-induced dynamic changes were specific to confidence, as objective performance was unaffected by the manipulation. We propose a single-layer neural network model for confidence which updates the computation of confidence based on trial-level prediction errors, and demonstrate that it provides a good fit to the behavioral data. Taken together, these results show that the computation of confidence is dynamic: humans constantly update how they compute confidence based on prediction errors (feedback minus prediction), in a statistically efficient manner.",
+    "authors": [
+     "Pierre Le Denmat",
+     "Kobe Desender",
+     "Tom Verguts"
+    ],
+    "url": "https://doi.org/10.31234/osf.io/2kqyf"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/diagnostics15141735",
+    "doi": "https://doi.org/10.3390/diagnostics15141735",
+    "title": "Confident Learning-Based Label Correction for Retinal Image Segmentation",
+    "year": 2025,
+    "venue": "Diagnostics",
+    "cited_by": 5,
+    "abstract": "Background/Objectives: In automatic medical image analysis, particularly for diabetic retinopathy, the accuracy of labeled data is crucial, as label noise can significantly complicate the analysis and lead to diagnostic errors. To tackle the issue of label noise in retinal image segmentation, an innovative label correction framework is introduced that combines Confident Learning (CL) with a human-in-the-loop re-annotation process to meticulously detect and rectify pixel-level labeling inaccuracies. Methods: Two CL-oriented strategies are assessed: Confident Joint Analysis (CJA) employing DeeplabV3+ with a ResNet-50 architecture, and Prune by Noise Rate (PBNR) utilizing ResNet-18. These methodologies are implemented on four publicly available retinal image datasets: HRF, STARE, DRIVE, and CHASE_DB1. After the models have been trained on the original labeled datasets, label noise is quantified, and amendments are executed on suspected misclassified pixels prior to the assessment of model performance. Results: The reduction in label noise yielded consistent advancements in accuracy, Intersection over Union (IoU), and weighted IoU across all the datasets. The segmentation of tiny structures, such as the fovea, demonstrated a significant enhancement following refinement. The Mean Boundary F1 Score (MeanBFScore) remained invariant, signifying the maintenance of boundary integrity. CJA and PBNR demonstrated strengths under different conditions, producing variations in performance that were dependent on the noise level and dataset characteristics. CL-based label correction techniques, when amalgamated with human refinement, could significantly enhance the segmentation accuracy and evaluation robustness for Accuracy, IoU, and MeanBFScore, achieving values of 0.9156, 0.8037, and 0.9856, respectively, with regard to the original ground truth, reflecting increases of 4.05%, 9.95%, and 1.28% respectively. Conclusions: This methodology represents a feasible and scalable solution to the challenge of label noise in medical image analysis, holding particular significance for real-world clinical applications.",
+    "authors": [
+     "Tanatorn Pethmunee",
+     "Supaporn Kansomkeat",
+     "Patama Bhurayanontachai",
+     "Sathit Intajag"
+    ],
+    "url": "https://doi.org/10.3390/diagnostics15141735"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tbdata.2026.3738323",
+    "doi": "https://doi.org/10.1109/tbdata.2026.3738323",
+    "title": "Label Distribution Learning via Deep Confident Learning",
+    "year": 2026,
+    "venue": "IEEE Transactions on Big Data",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Pu Wang",
+     "Liubing Hu",
+     "Dianjie Lu",
+     "Guijuan Zhang",
+     "Zhuoran Zheng"
+    ],
+    "url": "https://doi.org/10.1109/tbdata.2026.3738323"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.36227/techrxiv.171470462.24905388/v1",
+    "doi": "https://doi.org/10.36227/techrxiv.171470462.24905388/v1",
+    "title": "Multi-label learning with label-specific feature selection via local positive and negative correlation",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "High dimension data increasingly emerged in many application areas. Feature selection methods are widely studied to solve the issues, playing a crucial role in eliminating redundant or irrelevent feature. Previous feature selection algorithms seldom consider the fact that each label might be determinded by its specific features,which has its own characteristics. Meanwhile, they often neglect mutual exclusion among labels, named \"negative label correlations\" and assume labels share global correlation in exploring label correlation. To address the above problem, we propose a novel algorithm called \"Multi-label learning with label-specific feature selection via local positive and negative correlation\" (LLCPN-MIFS). Multiple datasets manifest that the effectiveness of the proposed method.",
+    "authors": [
+     "Xia Shuxin"
+    ],
+    "url": "https://doi.org/10.36227/techrxiv.171470462.24905388/v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.cognition.2025.106332",
+    "doi": "https://doi.org/10.1016/j.cognition.2025.106332",
+    "title": "Learning to be confident: How agents learn confidence based on prediction errors",
+    "year": 2026,
+    "venue": "Cognition",
+    "cited_by": 5,
+    "abstract": "",
+    "authors": [
+     "Pierre Le Denmat",
+     "Kobe Desender",
+     "Tom Verguts"
+    ],
+    "url": "https://doi.org/10.1016/j.cognition.2025.106332"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.6362/supp-5",
+    "doi": "https://doi.org/10.7717/peerj.6362/supp-5",
+    "title": "Supplemental Information 5: Model selection for the mixed effects model of Argos locations errors.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.6362/supp-5"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/icmla66185.2025.00014",
+    "doi": "https://doi.org/10.1109/icmla66185.2025.00014",
+    "title": "Out-of-the-Box Uncertainty: Reducing Confident Errors with Dirichlet Classifiers",
+    "year": 2025,
+    "venue": "2025 International Conference on Machine Learning and Applications (ICMLA)",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Courtney Franzen",
+     "Farhad Pourkamali-Anaraki"
+    ],
+    "url": "https://doi.org/10.1109/icmla66185.2025.00014"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5077338",
+    "doi": "https://doi.org/10.2139/ssrn.5077338",
+    "title": "Coordinate Descent for Top-K Multi-Label Feature Selection with Pseudo-Label Learning and Manifold Learning",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Li Ruijia",
+     "Yingcang Ma",
+     "Hong Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5077338"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.neunet.2022.07.002",
+    "doi": "https://doi.org/10.1016/j.neunet.2022.07.002",
+    "title": "Reward prediction errors, not sensory prediction errors, play a major role in model selection in human reinforcement learning",
+    "year": 2022,
+    "venue": "Neural Networks",
+    "cited_by": 7,
+    "abstract": "",
+    "authors": [
+     "Yihao Wu",
+     "Masahiko Morita",
+     "Jun Izawa"
+    ],
+    "url": "https://doi.org/10.1016/j.neunet.2022.07.002"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/math12243964",
+    "doi": "https://doi.org/10.3390/math12243964",
+    "title": "Reduced Forgetfulness in Continual Learning for Named Entity Recognition Through Confident Soft-Label Imitation",
+    "year": 2024,
+    "venue": "Mathematics",
+    "cited_by": 1,
+    "abstract": "Continual Learning for Named Entity Recognition (CL-NER) is a crucial task in recognizing emerging concepts when constructing real-world natural language processing applications. It involves sequentially updating an existing NER model with new entity types while retaining previously learned information. However, current CL methods are struggling with a major challenge called catastrophic forgetting. Owing to the semantic shift of the non-entity type, the issue is further intensified in NER. Most existing CL-NER methods rely on knowledge distillation through the output probabilities of previously learned entities, resulting in excessive stability (recognition of old entities) at the expense of plasticity (recognition of new entities). Some recent works further extend these methods by improving the distinction between old entities and non-entity types. Although these methods result in overall performance improvements, the preserved knowledge does not necessarily ensure the retention of task-related information for the oldest entities, which can lead to significant performance drops. To address this issue while maintaining overall performance, we propose a method called Confident Soft-Label Imitation (ConSOLI) for continual learning in NER. Inspired by methods that balance stability and plasticity, ConSOLI incorporates a soft-label distillation process and confident soft-label imitation learning. The former helps to gather the task-related knowledge in the old model and the latter further preserves the knowledge from diluting in the step-wise continual learning process. Moreover, ConSOLI demonstrates significant improvements in recognizing the oldest entity types, achieving Micro-F1 and Macro-F1 scores of up to 8.72 and 9.72, respectively, thus addressing the challenge of catastrophic forgetting in CL-NER.",
+    "authors": [
+     "Huan Zhang",
+     "Long Zhou",
+     "Miaomiao Gu"
+    ],
+    "url": "https://doi.org/10.3390/math12243964"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tnnls.2017.2664100",
+    "doi": "https://doi.org/10.1109/tnnls.2017.2664100",
+    "title": "A Confident Information First Principle for Parameter Reduction and Model Selection of Boltzmann Machines",
+    "year": 2018,
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+    "cited_by": 6,
+    "abstract": "",
+    "authors": [
+     "Xiaozhao Zhao",
+     "Yuexian Hou",
+     "Dawei Song",
+     "Wenjie Li"
+    ],
+    "url": "https://doi.org/10.1109/tnnls.2017.2664100"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1609/aaai.v38i15.29634",
+    "doi": "https://doi.org/10.1609/aaai.v38i15.29634",
+    "title": "Mitigating Label Bias in Machine Learning: Fairness through Confident Learning",
+    "year": 2024,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 9,
+    "abstract": "Discrimination can occur when the underlying unbiased labels are overwritten by an agent with potential bias, resulting in biased datasets that unfairly harm specific groups and cause classifiers to inherit these biases. In this paper, we demonstrate that despite only having access to the biased labels, it is possible to eliminate bias by filtering the fairest instances within the framework of confident learning. In the context of confident learning, low self-confidence usually indicates potential label errors; however, this is not always the case. Instances, particularly those from underrepresented groups, might exhibit low confidence scores for reasons other than labeling errors. To address this limitation, our approach employs truncation of the confidence score and extends the confidence interval of the probabilistic threshold. Additionally, we incorporate with co-teaching paradigm for providing a more robust and reliable selection of fair instances and effectively mitigating the adverse effects of biased labels. Through extensive experimentation and evaluation of various datasets, we demonstrate the efficacy of our approach in promoting fairness and reducing the impact of label bias in machine learning models.",
+    "authors": [
+     "Yixuan Zhang",
+     "Boyu Li",
+     "Zenan Ling",
+     "Feng Zhou"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v38i15.29634"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4025950",
+    "doi": "https://doi.org/10.2139/ssrn.4025950",
+    "title": "Low-Rank Learning for Feature Selection in Multi-Label Classification",
+    "year": 2022,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Considering several research areas such as data mining, pattern recognition, and machine learning, it is difficult to handle high-dimensional data sets because of time consumption, large memory, and inefficient algorithms. Therefore, the feature selection method is widely used to address these problems. Several conventional feature selection methods have selected features by calculating the relationship between features and labels using some measures such as a mutual information. However, it is difficult to calculate mutual information because it requires to joint probability from a high-dimensional dataset. Therefore, only few features can be considered, and a global search cannot be used. Moreover, calculating the correlation among labels using mutual information is limited because of insufficient label sets. In this study, we propose a feature selection method for multi-label classification based on low-rank learning. Unlike conventional methods, which use restricted search space, the proposed method considers a low-rank space from the entire feature space provided and the relationship between features and labels simultaneously. Therefore, we design a regression-based objective function using a nuclear norm and propose an efficient algorithm based on the gradient descent method to solve the optimization problem. The proposed method shows a better performance than the existing feature selection methods. This is based on the results of the multi-label classification experiments with four datasets and five multi-label classification performances.",
+    "authors": [
+     "Hyunki Lim"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4025950"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/app12146842",
+    "doi": "https://doi.org/10.3390/app12146842",
+    "title": "Combating Label Noise in Image Data Using MultiNET Flexible Confident Learning",
+    "year": 2022,
+    "venue": "Applied Sciences",
+    "cited_by": 5,
+    "abstract": "Deep neural networks (DNNs) have been used successfully for many image classification problems. One of the most important factors that determines the final efficiency of a DNN is the correct construction of the training set. Erroneously labeled training images can degrade the final accuracy and additionally lead to unpredictable model behavior, reducing reliability. In this paper, we propose MultiNET, a novel method for the automatic detection of noisy labels within image datasets. MultiNET is an adaptation of the current state-of-the-art confident learning method. In contrast to the original, our method aggregates the outputs of multiple DNNs and allows for the adjustment of detection sensitivity. We conduct an exhaustive evaluation, incorporating four widely used datasets (CIFAR10, CIFAR100, MNIST, and GTSRB), eight state-of-the-art DNN architectures, and a variety of noise scenarios. Our results demonstrate that MultiNET significantly outperforms the confident learning method.",
+    "authors": [
+     "Adam Popowicz",
+     "Krystian Radlak",
+     "Slawomir Lasota",
+     "Karolina Szczepankiewicz",
+     "Michal Szczepankiewicz"
+    ],
+    "url": "https://doi.org/10.3390/app12146842"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/prml56267.2022.9882222",
+    "doi": "https://doi.org/10.1109/prml56267.2022.9882222",
+    "title": "Consistent Relative Confidence and Label-Free Model Selection for Convolutional Neural Networks",
+    "year": 2022,
+    "venue": "2022 3rd International Conference on Pattern Recognition and Machine Learning (PRML)",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Bin Liu"
+    ],
+    "url": "https://doi.org/10.1109/prml56267.2022.9882222"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5242699",
+    "doi": "https://doi.org/10.2139/ssrn.5242699",
+    "title": "Coordinate Descent for Top-K Multi-Label Feature Selection with Pseudo-Label Learning and Manifold Learning",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Li Ruijia",
+     "Yingcang Ma",
+     "Hong Chen",
+     "Xiaofei Yang",
+     "Zhiwei Xing"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5242699"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.eswa.2025.127312",
+    "doi": "https://doi.org/10.1016/j.eswa.2025.127312",
+    "title": "Joint spatial feature adaption and confident pseudo-label selection for cross-subject motor imagery EEG signals classification",
+    "year": 2025,
+    "venue": "Expert Systems with Applications",
+    "cited_by": 8,
+    "abstract": "",
+    "authors": [
+     "Siqi Yang",
+     "Zhihua Huang",
+     "Tian-jian Luo"
+    ],
+    "url": "https://doi.org/10.1016/j.eswa.2025.127312"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4390627",
+    "doi": "https://doi.org/10.2139/ssrn.4390627",
+    "title": "Random Forest Feature Selection for Partial Label Learning",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Xianran Sun",
+     "Jing Chai"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4390627"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5242690",
+    "doi": "https://doi.org/10.2139/ssrn.5242690",
+    "title": "Coordinate Descent for Top-K Multi-Label Feature Selection with Pseudo-Label Learning and Manifold Learning",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Li Ruijia",
+     "Yingcang Ma",
+     "Hong Chen",
+     "Xiaofei Yang",
+     "Zhiwei Xing"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5242690"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1117/12.2663911",
+    "doi": "https://doi.org/10.1117/12.2663911",
+    "title": "Confident federated learning to tackle label flipped data poisoning attacks",
+    "year": 2023,
+    "venue": "Artificial Intelligence and Machine Learning for Multi-Domain Operations Applications V",
+    "cited_by": 4,
+    "abstract": "",
+    "authors": [
+     "Pretom Roy Ovi",
+     "Aryya Gangopadhyay",
+     "Robert F. Erbacher",
+     "Carl Busart"
+    ],
+    "url": "https://doi.org/10.1117/12.2663911"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1142/9789812834355_0012",
+    "doi": "https://doi.org/10.1142/9789812834355_0012",
+    "title": "Over-Confident Anti-Creationists versus Over-Confident Creationists",
+    "year": 2008,
+    "venue": "Divine Action and Natural Selection",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "RICHARD GORDON"
+    ],
+    "url": "https://doi.org/10.1142/9789812834355_0012"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21203/rs.3.rs-10101757/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10101757/v1",
+    "title": "Singular model selection for trustworthy label-free classifier evaluation",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Abstract \n                 Trustworthy deployment of a machine learning classifier requires honest uncertainty about its measured performance, including the common case where that performance is estimated without ground-truth labels by pooling several imperfect raters or models. We show that this label-free evaluation problem is singular by construction: the latent-class likelihood it relies on has a degenerate Fisher information, so the classical justification of the Akaike and Bayesian information criteria, and of likelihood-ratio asymptotics, silently fails, and the effective model complexity is governed by the real log-canonical threshold rather than by the Euclidean parameter count. The resulting trustworthiness failure is measurable: in the weak signal, low prevalence regime, the Bayesian information criterion systematically under-selects the latent structure and collapses it to a single class, at which point the reported per-rater accuracies drift toward the marginal base rate and cease to be interpretable. Two criteria built for singular models, the singular and the widely applicable Bayesian information criteria, restore honest complexity control and recover the structure where the classical criterion fails; we close the circularity objection on the learning coefficient by thermodynamic integration in the singular regime itself. A conditional-dependence analysis delimits validity: selecting the number of classes is singular, whereas modeling dependence is a regular extension, and the recovery guarantee holds only once dependence is specified. We instantiate the method on two real label-free evaluations with no reference standard, a clinical panel of seven raters and a crowd-sourced machine-learning dataset, and on a controlled synthetic machine learning-rater study; in each, the classical criterion under-counts the latent structure while the singular criteria recover it. This is the same generative structure that underlies recent latent-variable approaches to evaluating large language models without labels.",
+    "authors": [
+     "Vincent Looten"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-10101757/v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.56065/icebm2026.48",
+    "doi": "https://doi.org/10.56065/icebm2026.48",
+    "title": "Navigating Confident Errors: AI Hallucination, Methodological Review and Verification Safeguards in Regulatory Compliance",
+    "year": 2026,
+    "venue": "INTERNATIONAL CONFERENCE ON ECONOMICS, BUSINESS AND MANAGEMENT",
+    "cited_by": 0,
+    "abstract": "Background and aim: Confident but incorrect AI outputs pose underexamined risks in industry-specific compliance contexts. This study examines AI reliability in interpreting product-conformity regulation and in reviewing a market-performance measurement framework.\nScope: Four selected incidents in the ceramic tile industry.\nMethods: A qualitative multi-case study examined outputs from ChatGPT, Claude, Gemini and Undermind on harmonised-standard citation, the legal basis for QR code requirements, reference handling and index review. The cases were retrospective and not administered uniformly.\nResults: ChatGPT recommended a non-harmonised standard edition, cited an inapplicable article of Regulation (EU) 2024/3110, presented a digital product passport link as a current requirement and added an author absent from a source, correcting the regulatory errors only after challenge. Claude and Gemini, consulted later, identified the harmonised edition. Undermind reportedly flagged a circularity in an indicator proposed by ChatGPT; the author’s revised indicator was not independently validated.\nConclusions: AI reliability appeared task dependent. The findings are illustrative and not generalisable.\nOriginality: A classification of AI errors and a verification framework derived from the cases.\nPractical implications: A verified register of relied-on standards, advisory AI monitoring of official sources, and expert verification of AI output before use.",
+    "authors": [
+     "Victoria Vlaikova"
+    ],
+    "url": "https://doi.org/10.56065/icebm2026.48"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/978-3-642-23808-6_23",
+    "doi": "https://doi.org/10.1007/978-3-642-23808-6_23",
+    "title": "Learning from Label Proportions by Optimizing Cluster Model Selection",
+    "year": 2011,
+    "venue": "Lecture Notes in Computer Science",
+    "cited_by": 33,
+    "abstract": "",
+    "authors": [
+     "Marco Stolpe",
+     "Katharina Morik"
+    ],
+    "url": "https://doi.org/10.1007/978-3-642-23808-6_23"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/pdgc.2018.8745769",
+    "doi": "https://doi.org/10.1109/pdgc.2018.8745769",
+    "title": "Hybridized Active Learning Model Based On Most Certain and Uncertain Label Selection",
+    "year": 2018,
+    "venue": "2018 Fifth International Conference on Parallel, Distributed and Grid Computing (PDGC)",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Simranjeet Kaur",
+     "Anshu Singla"
+    ],
+    "url": "https://doi.org/10.1109/pdgc.2018.8745769"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.neucom.2026.136014",
+    "doi": "https://doi.org/10.1016/j.neucom.2026.136014",
+    "title": "Discriminative label-guided multi-label feature selection via positive-negative label learning",
+    "year": 2026,
+    "venue": "Neurocomputing",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Yonghao Li",
+     "Xiang Li",
+     "Xiaoou Huang",
+     "Tianyi Xie",
+     "Ping Zhang",
+     "Wanfu Gao"
+    ],
+    "url": "https://doi.org/10.1016/j.neucom.2026.136014"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.24963/ijcai.2023/450",
+    "doi": "https://doi.org/10.24963/ijcai.2023/450",
+    "title": "CTW: Confident Time-Warping for Time-Series Label-Noise Learning",
+    "year": 2023,
+    "venue": "Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence",
+    "cited_by": 16,
+    "abstract": "Noisy labels seriously degrade the generalization ability of Deep Neural Networks (DNNs) in various classification tasks. Existing studies on label-noise learning mainly focus on computer vision, while time series also suffer from the same issue. Directly applying the methods from computer vision to time series may reduce the temporal dependency due to different data characteristics. How to make use of the properties of time series to enable DNNs to learn robust representations in the presence of noisy labels has not been fully explored. To this end, this paper proposes a method that expands the distribution of Confident instances by Time-Warping (CTW) to learn robust representations of time series. Specifically, since applying the augmentation method to all data may introduce extra mislabeled data, we select confident instances to implement Time-Warping. In addition, we normalize the distribution of the training loss of each class to eliminate the model's selection preference for instances of different classes, alleviating the class imbalance caused by sample selection. Extensive experimental results show that CTW achieves state-of-the-art performance on the UCR datasets when dealing with different types of noise. Besides, the t-SNE visualization of our method verifies that augmenting confident data improves the generalization ability. Our code is available at https://github.com/qianlima-lab/CTW.",
+    "authors": [
+     "Peitian Ma",
+     "Zhen Liu",
+     "Junhao Zheng",
+     "Linghao Wang",
+     "Qianli Ma"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2023/450"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/978-3-030-59710-8_70",
+    "doi": "https://doi.org/10.1007/978-3-030-59710-8_70",
+    "title": "Characterizing Label Errors: Confident Learning for Noisy-Labeled Image Segmentation",
+    "year": 2020,
+    "venue": "Lecture Notes in Computer Science",
+    "cited_by": 36,
+    "abstract": "",
+    "authors": [
+     "Minqing Zhang",
+     "Jiantao Gao",
+     "Zhen Lyu",
+     "Weibing Zhao",
+     "Qin Wang",
+     "Weizhen Ding",
+     "Sheng Wang",
+     "Zhen Li"
+    ],
+    "url": "https://doi.org/10.1007/978-3-030-59710-8_70"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2024.111281",
+    "doi": "https://doi.org/10.1016/j.patcog.2024.111281",
+    "title": "Integrating label confidence-based feature selection for partial multi-label learning",
+    "year": 2025,
+    "venue": "Pattern Recognition",
+    "cited_by": 33,
+    "abstract": "",
+    "authors": [
+     "Qingqi Han",
+     "Liang Hu",
+     "Wanfu Gao"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2024.111281"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/icpr.2016.7900205",
+    "doi": "https://doi.org/10.1109/icpr.2016.7900205",
+    "title": "True-negative label selection for large-scale multi-label learning",
+    "year": 2016,
+    "venue": "2016 23rd International Conference on Pattern Recognition (ICPR)",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "Atsushi Kanehira",
+     "Andrew Shin",
+     "Tatsuya Harada"
+    ],
+    "url": "https://doi.org/10.1109/icpr.2016.7900205"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.neucom.2025.131640",
+    "doi": "https://doi.org/10.1016/j.neucom.2025.131640",
+    "title": "Coordinate descent for top-k multi-label feature selection with pseudo-label learning and manifold learning",
+    "year": 2025,
+    "venue": "Neurocomputing",
+    "cited_by": 8,
+    "abstract": "",
+    "authors": [
+     "Ruijia Li",
+     "Yingcang Ma",
+     "Hong Chen",
+     "Xiaofei Yang",
+     "Zhiwei Xing"
+    ],
+    "url": "https://doi.org/10.1016/j.neucom.2025.131640"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.5006/c2023-19108",
+    "doi": "https://doi.org/10.5006/c2023-19108",
+    "title": "Mechanistic Model as a Bias to Machine Learning Algorithm for Confident Prediction of Corrosion",
+    "year": 2023,
+    "venue": "CONFERENCE 2023",
+    "cited_by": 0,
+    "abstract": "Abstract \n                Bayesian network is employed to estimate a risk-based life cycle cost of corrosion for assets. It has been highly recognized that inclusion of mechanistic models to a Bayesian network can increase the confidence in estimation of corrosion rates. However, coefficients of mechanistic models are often unknown, especially when complex rate processes are involved, which discourages the usage of the model. A methodology is proposed here, to introduce a mechanistic model as a bias to a regressive machine learning (ML) algorithm. No attempts have been made to obtain phenomenological coefficients of the mechanistic model. Instead, a methodology is proposed to obtain a highly tuned parameter vector for a ML algorithm from a learning set of corrosion rate data.",
+    "authors": [
+     "Ishan Patel",
+     "Gheorghe Bota"
+    ],
+    "url": "https://doi.org/10.5006/c2023-19108"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5134752",
+    "doi": "https://doi.org/10.2139/ssrn.5134752",
+    "title": "Robust Noisy Label Learning Via Consistent Sparse Regularization and Joint Sample Selection",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Ruirui Li",
+     "Can Zhang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5134752"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3233/jifs-201825",
+    "doi": "https://doi.org/10.3233/jifs-201825",
+    "title": "Confident sequence learning: A sequence class-label noise filtering technique to improve scene digit recognition",
+    "year": 2021,
+    "venue": "Journal of Intelligent &amp; Fuzzy Systems",
+    "cited_by": 1,
+    "abstract": "Reading digits from natural images is a challenging computer vision task central to a variety of emerging applications. However, the increased scalability and complexity of datasets or complex applications bring about inevitable label noise. Because the label noise in the scene digit recognition dataset is sequence-like, most existing methods cannot deal with label noise in scene digit recognition. We propose a novel sequence class-label noise filter called Confident Sequence Learning. Confident Sequence Learning consists of two critical parts: the sequence-like confidence segmentation algorithm and the Confident Learning method. The sequence-like confidence segmentation algorithms slice the sequence-like labels and the sequence-like predicted probabilities, reorganize them in the form of the independent stochastic process and the white noise process. The Confident Learning method estimates the joint distribution between observed labels and latent labels using the segmented labels and probabilities. The TRDG dataset and SVHN dataset experiments showed that the confident sequence learning could find label errors with high accuracy and significantly improve the VGG-Attn and the TPS-ResNet-Attn model’s performance in the presence of synthetic sequence class-label noise.",
+    "authors": [
+     "Haiqing Liu",
+     "Daoxing Li",
+     "Yuancheng Li"
+    ],
+    "url": "https://doi.org/10.3233/jifs-201825"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4825353",
+    "doi": "https://doi.org/10.2139/ssrn.4825353",
+    "title": "Esm4ao: A Confident Learning and Protein Language Model Based Predictor for Antioxidative Peptides Screening",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Ruihao Zhang",
+     "Yonghui Li",
+     "Yang Li",
+     "Hui Zhang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4825353"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.neucom.2015.12.106",
+    "doi": "https://doi.org/10.1016/j.neucom.2015.12.106",
+    "title": "A generalised label noise model for classification in the presence of annotation errors",
+    "year": 2016,
+    "venue": "Neurocomputing",
+    "cited_by": 30,
+    "abstract": "",
+    "authors": [
+     "Jakramate Bootkrajang"
+    ],
+    "url": "https://doi.org/10.1016/j.neucom.2015.12.106"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "Crossref",
+   "id": "10.32614/cran.package.labelnoise",
+   "doi": "https://doi.org/10.32614/cran.package.labelnoise",
+   "title": "labelnoise: Find Label Errors in Classification Data with Confident Learning",
+   "year": 2026,
+   "venue": "CRAN: Contributed Packages",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Ridson Al Farizal P"
+   ],
+   "url": "https://doi.org/10.32614/cran.package.labelnoise"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5253190",
+   "doi": "https://doi.org/10.2139/ssrn.5253190",
+   "title": "Label Distribution Learning Via Deep Confident Learning",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Shuning Sun",
+    "Zhuoran Zheng"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5253190"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/cvpr52733.2024.01842",
+   "doi": "https://doi.org/10.1109/cvpr52733.2024.01842",
+   "title": "CroSel: Cross Selection of Confident Pseudo Labels for Partial-Label Learning",
+   "year": 2024,
+   "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "cited_by": 19,
+   "abstract": "",
+   "authors": [
+    "Shiyu Tian",
+    "Hongxin Wei",
+    "Yiqun Wang",
+    "Lei Feng"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52733.2024.01842"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5481626",
+   "doi": "https://doi.org/10.2139/ssrn.5481626",
+   "title": "Confident Learning for Automated Detection of Student Programming Errors in Scientific Computing Tasks",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Ismail Bouacha",
+    "abderrahmance kefali",
+    "safia bekhouche"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5481626"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.31234/osf.io/2kqyf",
+   "doi": "https://doi.org/10.31234/osf.io/2kqyf",
+   "title": "Learning to be confident: How agents learn confidence based on prediction errors",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Decision confidence should normatively reflect the posterior probability of making a correct choice, conditional on relevant information. However, how individuals learn to calibrate their sense of confidence to that probability remains unknown. The standard approach to estimate any quantity is to use trial-by trial samples of that quantity to train a function approximator (such as a neural network) based on the prediction errors (quantity minus prediction of the quantity). We tested whether humans learn about confidence using this principle in a perceptual decision-making experiment where participants repeatedly alternated between two manipulated feedback regimes (negative vs positive) every few blocks of trials. As anticipated, confidence ratings tracked feedback, with confidence gradually increasing when participants received overall positive feedback (and thus positive prediction errors), and decreasing when receiving negative feedback (and thus negative prediction errors). These feedback-induced dynamic changes were specific to confidence, as objective performance was unaffected by the manipulation. We propose a single-layer neural network model for confidence which updates the computation of confidence based on trial-level prediction errors, and demonstrate that it provides a good fit to the behavioral data. Taken together, these results show that the computation of confidence is dynamic: humans constantly update how they compute confidence based on prediction errors (feedback minus prediction), in a statistically efficient manner.",
+   "authors": [
+    "Pierre Le Denmat",
+    "Kobe Desender",
+    "Tom Verguts"
+   ],
+   "url": "https://doi.org/10.31234/osf.io/2kqyf"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/diagnostics15141735",
+   "doi": "https://doi.org/10.3390/diagnostics15141735",
+   "title": "Confident Learning-Based Label Correction for Retinal Image Segmentation",
+   "year": 2025,
+   "venue": "Diagnostics",
+   "cited_by": 5,
+   "abstract": "Background/Objectives: In automatic medical image analysis, particularly for diabetic retinopathy, the accuracy of labeled data is crucial, as label noise can significantly complicate the analysis and lead to diagnostic errors. To tackle the issue of label noise in retinal image segmentation, an innovative label correction framework is introduced that combines Confident Learning (CL) with a human-in-the-loop re-annotation process to meticulously detect and rectify pixel-level labeling inaccuracies. Methods: Two CL-oriented strategies are assessed: Confident Joint Analysis (CJA) employing DeeplabV3+ with a ResNet-50 architecture, and Prune by Noise Rate (PBNR) utilizing ResNet-18. These methodologies are implemented on four publicly available retinal image datasets: HRF, STARE, DRIVE, and CHASE_DB1. After the models have been trained on the original labeled datasets, label noise is quantified, and amendments are executed on suspected misclassified pixels prior to the assessment of model performance. Results: The reduction in label noise yielded consistent advancements in accuracy, Intersection over Union (IoU), and weighted IoU across all the datasets. The segmentation of tiny structures, such as the fovea, demonstrated a significant enhancement following refinement. The Mean Boundary F1 Score (MeanBFScore) remained invariant, signifying the maintenance of boundary integrity. CJA and PBNR demonstrated strengths under different conditions, producing variations in performance that were dependent on the noise level and dataset characteristics. CL-based label correction techniques, when amalgamated with human refinement, could significantly enhance the segmentation accuracy and evaluation robustness for Accuracy, IoU, and MeanBFScore, achieving values of 0.9156, 0.8037, and 0.9856, respectively, with regard to the original ground truth, reflecting increases of 4.05%, 9.95%, and 1.28% respectively. Conclusions: This methodology represents a feasible and scalable solution to the challenge of label noise in medical image analysis, holding particular significance for real-world clinical applications.",
+   "authors": [
+    "Tanatorn Pethmunee",
+    "Supaporn Kansomkeat",
+    "Patama Bhurayanontachai",
+    "Sathit Intajag"
+   ],
+   "url": "https://doi.org/10.3390/diagnostics15141735"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tbdata.2026.3738323",
+   "doi": "https://doi.org/10.1109/tbdata.2026.3738323",
+   "title": "Label Distribution Learning via Deep Confident Learning",
+   "year": 2026,
+   "venue": "IEEE Transactions on Big Data",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Pu Wang",
+    "Liubing Hu",
+    "Dianjie Lu",
+    "Guijuan Zhang",
+    "Zhuoran Zheng"
+   ],
+   "url": "https://doi.org/10.1109/tbdata.2026.3738323"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.36227/techrxiv.171470462.24905388/v1",
+   "doi": "https://doi.org/10.36227/techrxiv.171470462.24905388/v1",
+   "title": "Multi-label learning with label-specific feature selection via local positive and negative correlation",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "High dimension data increasingly emerged in many application areas. Feature selection methods are widely studied to solve the issues, playing a crucial role in eliminating redundant or irrelevent feature. Previous feature selection algorithms seldom consider the fact that each label might be determinded by its specific features,which has its own characteristics. Meanwhile, they often neglect mutual exclusion among labels, named \"negative label correlations\" and assume labels share global correlation in exploring label correlation. To address the above problem, we propose a novel algorithm called \"Multi-label learning with label-specific feature selection via local positive and negative correlation\" (LLCPN-MIFS). Multiple datasets manifest that the effectiveness of the proposed method.",
+   "authors": [
+    "Xia Shuxin"
+   ],
+   "url": "https://doi.org/10.36227/techrxiv.171470462.24905388/v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.cognition.2025.106332",
+   "doi": "https://doi.org/10.1016/j.cognition.2025.106332",
+   "title": "Learning to be confident: How agents learn confidence based on prediction errors",
+   "year": 2026,
+   "venue": "Cognition",
+   "cited_by": 5,
+   "abstract": "",
+   "authors": [
+    "Pierre Le Denmat",
+    "Kobe Desender",
+    "Tom Verguts"
+   ],
+   "url": "https://doi.org/10.1016/j.cognition.2025.106332"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.6362/supp-5",
+   "doi": "https://doi.org/10.7717/peerj.6362/supp-5",
+   "title": "Supplemental Information 5: Model selection for the mixed effects model of Argos locations errors.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.6362/supp-5"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/icmla66185.2025.00014",
+   "doi": "https://doi.org/10.1109/icmla66185.2025.00014",
+   "title": "Out-of-the-Box Uncertainty: Reducing Confident Errors with Dirichlet Classifiers",
+   "year": 2025,
+   "venue": "2025 International Conference on Machine Learning and Applications (ICMLA)",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Courtney Franzen",
+    "Farhad Pourkamali-Anaraki"
+   ],
+   "url": "https://doi.org/10.1109/icmla66185.2025.00014"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5077338",
+   "doi": "https://doi.org/10.2139/ssrn.5077338",
+   "title": "Coordinate Descent for Top-K Multi-Label Feature Selection with Pseudo-Label Learning and Manifold Learning",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Li Ruijia",
+    "Yingcang Ma",
+    "Hong Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5077338"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.neunet.2022.07.002",
+   "doi": "https://doi.org/10.1016/j.neunet.2022.07.002",
+   "title": "Reward prediction errors, not sensory prediction errors, play a major role in model selection in human reinforcement learning",
+   "year": 2022,
+   "venue": "Neural Networks",
+   "cited_by": 7,
+   "abstract": "",
+   "authors": [
+    "Yihao Wu",
+    "Masahiko Morita",
+    "Jun Izawa"
+   ],
+   "url": "https://doi.org/10.1016/j.neunet.2022.07.002"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/math12243964",
+   "doi": "https://doi.org/10.3390/math12243964",
+   "title": "Reduced Forgetfulness in Continual Learning for Named Entity Recognition Through Confident Soft-Label Imitation",
+   "year": 2024,
+   "venue": "Mathematics",
+   "cited_by": 1,
+   "abstract": "Continual Learning for Named Entity Recognition (CL-NER) is a crucial task in recognizing emerging concepts when constructing real-world natural language processing applications. It involves sequentially updating an existing NER model with new entity types while retaining previously learned information. However, current CL methods are struggling with a major challenge called catastrophic forgetting. Owing to the semantic shift of the non-entity type, the issue is further intensified in NER. Most existing CL-NER methods rely on knowledge distillation through the output probabilities of previously learned entities, resulting in excessive stability (recognition of old entities) at the expense of plasticity (recognition of new entities). Some recent works further extend these methods by improving the distinction between old entities and non-entity types. Although these methods result in overall performance improvements, the preserved knowledge does not necessarily ensure the retention of task-related information for the oldest entities, which can lead to significant performance drops. To address this issue while maintaining overall performance, we propose a method called Confident Soft-Label Imitation (ConSOLI) for continual learning in NER. Inspired by methods that balance stability and plasticity, ConSOLI incorporates a soft-label distillation process and confident soft-label imitation learning. The former helps to gather the task-related knowledge in the old model and the latter further preserves the knowledge from diluting in the step-wise continual learning process. Moreover, ConSOLI demonstrates significant improvements in recognizing the oldest entity types, achieving Micro-F1 and Macro-F1 scores of up to 8.72 and 9.72, respectively, thus addressing the challenge of catastrophic forgetting in CL-NER.",
+   "authors": [
+    "Huan Zhang",
+    "Long Zhou",
+    "Miaomiao Gu"
+   ],
+   "url": "https://doi.org/10.3390/math12243964"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tnnls.2017.2664100",
+   "doi": "https://doi.org/10.1109/tnnls.2017.2664100",
+   "title": "A Confident Information First Principle for Parameter Reduction and Model Selection of Boltzmann Machines",
+   "year": 2018,
+   "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+   "cited_by": 6,
+   "abstract": "",
+   "authors": [
+    "Xiaozhao Zhao",
+    "Yuexian Hou",
+    "Dawei Song",
+    "Wenjie Li"
+   ],
+   "url": "https://doi.org/10.1109/tnnls.2017.2664100"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1609/aaai.v38i15.29634",
+   "doi": "https://doi.org/10.1609/aaai.v38i15.29634",
+   "title": "Mitigating Label Bias in Machine Learning: Fairness through Confident Learning",
+   "year": 2024,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 9,
+   "abstract": "Discrimination can occur when the underlying unbiased labels are overwritten by an agent with potential bias, resulting in biased datasets that unfairly harm specific groups and cause classifiers to inherit these biases. In this paper, we demonstrate that despite only having access to the biased labels, it is possible to eliminate bias by filtering the fairest instances within the framework of confident learning. In the context of confident learning, low self-confidence usually indicates potential label errors; however, this is not always the case. Instances, particularly those from underrepresented groups, might exhibit low confidence scores for reasons other than labeling errors. To address this limitation, our approach employs truncation of the confidence score and extends the confidence interval of the probabilistic threshold. Additionally, we incorporate with co-teaching paradigm for providing a more robust and reliable selection of fair instances and effectively mitigating the adverse effects of biased labels. Through extensive experimentation and evaluation of various datasets, we demonstrate the efficacy of our approach in promoting fairness and reducing the impact of label bias in machine learning models.",
+   "authors": [
+    "Yixuan Zhang",
+    "Boyu Li",
+    "Zenan Ling",
+    "Feng Zhou"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v38i15.29634"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4025950",
+   "doi": "https://doi.org/10.2139/ssrn.4025950",
+   "title": "Low-Rank Learning for Feature Selection in Multi-Label Classification",
+   "year": 2022,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Considering several research areas such as data mining, pattern recognition, and machine learning, it is difficult to handle high-dimensional data sets because of time consumption, large memory, and inefficient algorithms. Therefore, the feature selection method is widely used to address these problems. Several conventional feature selection methods have selected features by calculating the relationship between features and labels using some measures such as a mutual information. However, it is difficult to calculate mutual information because it requires to joint probability from a high-dimensional dataset. Therefore, only few features can be considered, and a global search cannot be used. Moreover, calculating the correlation among labels using mutual information is limited because of insufficient label sets. In this study, we propose a feature selection method for multi-label classification based on low-rank learning. Unlike conventional methods, which use restricted search space, the proposed method considers a low-rank space from the entire feature space provided and the relationship between features and labels simultaneously. Therefore, we design a regression-based objective function using a nuclear norm and propose an efficient algorithm based on the gradient descent method to solve the optimization problem. The proposed method shows a better performance than the existing feature selection methods. This is based on the results of the multi-label classification experiments with four datasets and five multi-label classification performances.",
+   "authors": [
+    "Hyunki Lim"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4025950"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/app12146842",
+   "doi": "https://doi.org/10.3390/app12146842",
+   "title": "Combating Label Noise in Image Data Using MultiNET Flexible Confident Learning",
+   "year": 2022,
+   "venue": "Applied Sciences",
+   "cited_by": 5,
+   "abstract": "Deep neural networks (DNNs) have been used successfully for many image classification problems. One of the most important factors that determines the final efficiency of a DNN is the correct construction of the training set. Erroneously labeled training images can degrade the final accuracy and additionally lead to unpredictable model behavior, reducing reliability. In this paper, we propose MultiNET, a novel method for the automatic detection of noisy labels within image datasets. MultiNET is an adaptation of the current state-of-the-art confident learning method. In contrast to the original, our method aggregates the outputs of multiple DNNs and allows for the adjustment of detection sensitivity. We conduct an exhaustive evaluation, incorporating four widely used datasets (CIFAR10, CIFAR100, MNIST, and GTSRB), eight state-of-the-art DNN architectures, and a variety of noise scenarios. Our results demonstrate that MultiNET significantly outperforms the confident learning method.",
+   "authors": [
+    "Adam Popowicz",
+    "Krystian Radlak",
+    "Slawomir Lasota",
+    "Karolina Szczepankiewicz",
+    "Michal Szczepankiewicz"
+   ],
+   "url": "https://doi.org/10.3390/app12146842"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/prml56267.2022.9882222",
+   "doi": "https://doi.org/10.1109/prml56267.2022.9882222",
+   "title": "Consistent Relative Confidence and Label-Free Model Selection for Convolutional Neural Networks",
+   "year": 2022,
+   "venue": "2022 3rd International Conference on Pattern Recognition and Machine Learning (PRML)",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Bin Liu"
+   ],
+   "url": "https://doi.org/10.1109/prml56267.2022.9882222"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5242699",
+   "doi": "https://doi.org/10.2139/ssrn.5242699",
+   "title": "Coordinate Descent for Top-K Multi-Label Feature Selection with Pseudo-Label Learning and Manifold Learning",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Li Ruijia",
+    "Yingcang Ma",
+    "Hong Chen",
+    "Xiaofei Yang",
+    "Zhiwei Xing"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5242699"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.eswa.2025.127312",
+   "doi": "https://doi.org/10.1016/j.eswa.2025.127312",
+   "title": "Joint spatial feature adaption and confident pseudo-label selection for cross-subject motor imagery EEG signals classification",
+   "year": 2025,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 8,
+   "abstract": "",
+   "authors": [
+    "Siqi Yang",
+    "Zhihua Huang",
+    "Tian-jian Luo"
+   ],
+   "url": "https://doi.org/10.1016/j.eswa.2025.127312"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4390627",
+   "doi": "https://doi.org/10.2139/ssrn.4390627",
+   "title": "Random Forest Feature Selection for Partial Label Learning",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Xianran Sun",
+    "Jing Chai"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4390627"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5242690",
+   "doi": "https://doi.org/10.2139/ssrn.5242690",
+   "title": "Coordinate Descent for Top-K Multi-Label Feature Selection with Pseudo-Label Learning and Manifold Learning",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Li Ruijia",
+    "Yingcang Ma",
+    "Hong Chen",
+    "Xiaofei Yang",
+    "Zhiwei Xing"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5242690"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1117/12.2663911",
+   "doi": "https://doi.org/10.1117/12.2663911",
+   "title": "Confident federated learning to tackle label flipped data poisoning attacks",
+   "year": 2023,
+   "venue": "Artificial Intelligence and Machine Learning for Multi-Domain Operations Applications V",
+   "cited_by": 4,
+   "abstract": "",
+   "authors": [
+    "Pretom Roy Ovi",
+    "Aryya Gangopadhyay",
+    "Robert F. Erbacher",
+    "Carl Busart"
+   ],
+   "url": "https://doi.org/10.1117/12.2663911"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1142/9789812834355_0012",
+   "doi": "https://doi.org/10.1142/9789812834355_0012",
+   "title": "Over-Confident Anti-Creationists versus Over-Confident Creationists",
+   "year": 2008,
+   "venue": "Divine Action and Natural Selection",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "RICHARD GORDON"
+   ],
+   "url": "https://doi.org/10.1142/9789812834355_0012"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21203/rs.3.rs-10101757/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-10101757/v1",
+   "title": "Singular model selection for trustworthy label-free classifier evaluation",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Abstract \n                 Trustworthy deployment of a machine learning classifier requires honest uncertainty about its measured performance, including the common case where that performance is estimated without ground-truth labels by pooling several imperfect raters or models. We show that this label-free evaluation problem is singular by construction: the latent-class likelihood it relies on has a degenerate Fisher information, so the classical justification of the Akaike and Bayesian information criteria, and of likelihood-ratio asymptotics, silently fails, and the effective model complexity is governed by the real log-canonical threshold rather than by the Euclidean parameter count. The resulting trustworthiness failure is measurable: in the weak signal, low prevalence regime, the Bayesian information criterion systematically under-selects the latent structure and collapses it to a single class, at which point the reported per-rater accuracies drift toward the marginal base rate and cease to be interpretable. Two criteria built for singular models, the singular and the widely applicable Bayesian information criteria, restore honest complexity control and recover the structure where the classical criterion fails; we close the circularity objection on the learning coefficient by thermodynamic integration in the singular regime itself. A conditional-dependence analysis delimits validity: selecting the number of classes is singular, whereas modeling dependence is a regular extension, and the recovery guarantee holds only once dependence is specified. We instantiate the method on two real label-free evaluations with no reference standard, a clinical panel of seven raters and a crowd-sourced machine-learning dataset, and on a controlled synthetic machine learning-rater study; in each, the classical criterion under-counts the latent structure while the singular criteria recover it. This is the same generative structure that underlies recent latent-variable approaches to evaluating large language models without labels.",
+   "authors": [
+    "Vincent Looten"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-10101757/v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.56065/icebm2026.48",
+   "doi": "https://doi.org/10.56065/icebm2026.48",
+   "title": "Navigating Confident Errors: AI Hallucination, Methodological Review and Verification Safeguards in Regulatory Compliance",
+   "year": 2026,
+   "venue": "INTERNATIONAL CONFERENCE ON ECONOMICS, BUSINESS AND MANAGEMENT",
+   "cited_by": 0,
+   "abstract": "Background and aim: Confident but incorrect AI outputs pose underexamined risks in industry-specific compliance contexts. This study examines AI reliability in interpreting product-conformity regulation and in reviewing a market-performance measurement framework.\nScope: Four selected incidents in the ceramic tile industry.\nMethods: A qualitative multi-case study examined outputs from ChatGPT, Claude, Gemini and Undermind on harmonised-standard citation, the legal basis for QR code requirements, reference handling and index review. The cases were retrospective and not administered uniformly.\nResults: ChatGPT recommended a non-harmonised standard edition, cited an inapplicable article of Regulation (EU) 2024/3110, presented a digital product passport link as a current requirement and added an author absent from a source, correcting the regulatory errors only after challenge. Claude and Gemini, consulted later, identified the harmonised edition. Undermind reportedly flagged a circularity in an indicator proposed by ChatGPT; the author’s revised indicator was not independently validated.\nConclusions: AI reliability appeared task dependent. The findings are illustrative and not generalisable.\nOriginality: A classification of AI errors and a verification framework derived from the cases.\nPractical implications: A verified register of relied-on standards, advisory AI monitoring of official sources, and expert verification of AI output before use.",
+   "authors": [
+    "Victoria Vlaikova"
+   ],
+   "url": "https://doi.org/10.56065/icebm2026.48"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/978-3-642-23808-6_23",
+   "doi": "https://doi.org/10.1007/978-3-642-23808-6_23",
+   "title": "Learning from Label Proportions by Optimizing Cluster Model Selection",
+   "year": 2011,
+   "venue": "Lecture Notes in Computer Science",
+   "cited_by": 33,
+   "abstract": "",
+   "authors": [
+    "Marco Stolpe",
+    "Katharina Morik"
+   ],
+   "url": "https://doi.org/10.1007/978-3-642-23808-6_23"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/pdgc.2018.8745769",
+   "doi": "https://doi.org/10.1109/pdgc.2018.8745769",
+   "title": "Hybridized Active Learning Model Based On Most Certain and Uncertain Label Selection",
+   "year": 2018,
+   "venue": "2018 Fifth International Conference on Parallel, Distributed and Grid Computing (PDGC)",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Simranjeet Kaur",
+    "Anshu Singla"
+   ],
+   "url": "https://doi.org/10.1109/pdgc.2018.8745769"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.neucom.2026.136014",
+   "doi": "https://doi.org/10.1016/j.neucom.2026.136014",
+   "title": "Discriminative label-guided multi-label feature selection via positive-negative label learning",
+   "year": 2026,
+   "venue": "Neurocomputing",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Yonghao Li",
+    "Xiang Li",
+    "Xiaoou Huang",
+    "Tianyi Xie",
+    "Ping Zhang",
+    "Wanfu Gao"
+   ],
+   "url": "https://doi.org/10.1016/j.neucom.2026.136014"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.24963/ijcai.2023/450",
+   "doi": "https://doi.org/10.24963/ijcai.2023/450",
+   "title": "CTW: Confident Time-Warping for Time-Series Label-Noise Learning",
+   "year": 2023,
+   "venue": "Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence",
+   "cited_by": 16,
+   "abstract": "Noisy labels seriously degrade the generalization ability of Deep Neural Networks (DNNs) in various classification tasks. Existing studies on label-noise learning mainly focus on computer vision, while time series also suffer from the same issue. Directly applying the methods from computer vision to time series may reduce the temporal dependency due to different data characteristics. How to make use of the properties of time series to enable DNNs to learn robust representations in the presence of noisy labels has not been fully explored. To this end, this paper proposes a method that expands the distribution of Confident instances by Time-Warping (CTW) to learn robust representations of time series. Specifically, since applying the augmentation method to all data may introduce extra mislabeled data, we select confident instances to implement Time-Warping. In addition, we normalize the distribution of the training loss of each class to eliminate the model's selection preference for instances of different classes, alleviating the class imbalance caused by sample selection. Extensive experimental results show that CTW achieves state-of-the-art performance on the UCR datasets when dealing with different types of noise. Besides, the t-SNE visualization of our method verifies that augmenting confident data improves the generalization ability. Our code is available at https://github.com/qianlima-lab/CTW.",
+   "authors": [
+    "Peitian Ma",
+    "Zhen Liu",
+    "Junhao Zheng",
+    "Linghao Wang",
+    "Qianli Ma"
+   ],
+   "url": "https://doi.org/10.24963/ijcai.2023/450"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/978-3-030-59710-8_70",
+   "doi": "https://doi.org/10.1007/978-3-030-59710-8_70",
+   "title": "Characterizing Label Errors: Confident Learning for Noisy-Labeled Image Segmentation",
+   "year": 2020,
+   "venue": "Lecture Notes in Computer Science",
+   "cited_by": 36,
+   "abstract": "",
+   "authors": [
+    "Minqing Zhang",
+    "Jiantao Gao",
+    "Zhen Lyu",
+    "Weibing Zhao",
+    "Qin Wang",
+    "Weizhen Ding",
+    "Sheng Wang",
+    "Zhen Li"
+   ],
+   "url": "https://doi.org/10.1007/978-3-030-59710-8_70"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2024.111281",
+   "doi": "https://doi.org/10.1016/j.patcog.2024.111281",
+   "title": "Integrating label confidence-based feature selection for partial multi-label learning",
+   "year": 2025,
+   "venue": "Pattern Recognition",
+   "cited_by": 33,
+   "abstract": "",
+   "authors": [
+    "Qingqi Han",
+    "Liang Hu",
+    "Wanfu Gao"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2024.111281"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/icpr.2016.7900205",
+   "doi": "https://doi.org/10.1109/icpr.2016.7900205",
+   "title": "True-negative label selection for large-scale multi-label learning",
+   "year": 2016,
+   "venue": "2016 23rd International Conference on Pattern Recognition (ICPR)",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "Atsushi Kanehira",
+    "Andrew Shin",
+    "Tatsuya Harada"
+   ],
+   "url": "https://doi.org/10.1109/icpr.2016.7900205"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.neucom.2025.131640",
+   "doi": "https://doi.org/10.1016/j.neucom.2025.131640",
+   "title": "Coordinate descent for top-k multi-label feature selection with pseudo-label learning and manifold learning",
+   "year": 2025,
+   "venue": "Neurocomputing",
+   "cited_by": 8,
+   "abstract": "",
+   "authors": [
+    "Ruijia Li",
+    "Yingcang Ma",
+    "Hong Chen",
+    "Xiaofei Yang",
+    "Zhiwei Xing"
+   ],
+   "url": "https://doi.org/10.1016/j.neucom.2025.131640"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.5006/c2023-19108",
+   "doi": "https://doi.org/10.5006/c2023-19108",
+   "title": "Mechanistic Model as a Bias to Machine Learning Algorithm for Confident Prediction of Corrosion",
+   "year": 2023,
+   "venue": "CONFERENCE 2023",
+   "cited_by": 0,
+   "abstract": "Abstract \n                Bayesian network is employed to estimate a risk-based life cycle cost of corrosion for assets. It has been highly recognized that inclusion of mechanistic models to a Bayesian network can increase the confidence in estimation of corrosion rates. However, coefficients of mechanistic models are often unknown, especially when complex rate processes are involved, which discourages the usage of the model. A methodology is proposed here, to introduce a mechanistic model as a bias to a regressive machine learning (ML) algorithm. No attempts have been made to obtain phenomenological coefficients of the mechanistic model. Instead, a methodology is proposed to obtain a highly tuned parameter vector for a ML algorithm from a learning set of corrosion rate data.",
+   "authors": [
+    "Ishan Patel",
+    "Gheorghe Bota"
+   ],
+   "url": "https://doi.org/10.5006/c2023-19108"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5134752",
+   "doi": "https://doi.org/10.2139/ssrn.5134752",
+   "title": "Robust Noisy Label Learning Via Consistent Sparse Regularization and Joint Sample Selection",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Ruirui Li",
+    "Can Zhang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5134752"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3233/jifs-201825",
+   "doi": "https://doi.org/10.3233/jifs-201825",
+   "title": "Confident sequence learning: A sequence class-label noise filtering technique to improve scene digit recognition",
+   "year": 2021,
+   "venue": "Journal of Intelligent &amp; Fuzzy Systems",
+   "cited_by": 1,
+   "abstract": "Reading digits from natural images is a challenging computer vision task central to a variety of emerging applications. However, the increased scalability and complexity of datasets or complex applications bring about inevitable label noise. Because the label noise in the scene digit recognition dataset is sequence-like, most existing methods cannot deal with label noise in scene digit recognition. We propose a novel sequence class-label noise filter called Confident Sequence Learning. Confident Sequence Learning consists of two critical parts: the sequence-like confidence segmentation algorithm and the Confident Learning method. The sequence-like confidence segmentation algorithms slice the sequence-like labels and the sequence-like predicted probabilities, reorganize them in the form of the independent stochastic process and the white noise process. The Confident Learning method estimates the joint distribution between observed labels and latent labels using the segmented labels and probabilities. The TRDG dataset and SVHN dataset experiments showed that the confident sequence learning could find label errors with high accuracy and significantly improve the VGG-Attn and the TPS-ResNet-Attn model’s performance in the presence of synthetic sequence class-label noise.",
+   "authors": [
+    "Haiqing Liu",
+    "Daoxing Li",
+    "Yuancheng Li"
+   ],
+   "url": "https://doi.org/10.3233/jifs-201825"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4825353",
+   "doi": "https://doi.org/10.2139/ssrn.4825353",
+   "title": "Esm4ao: A Confident Learning and Protein Language Model Based Predictor for Antioxidative Peptides Screening",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Ruihao Zhang",
+    "Yonghui Li",
+    "Yang Li",
+    "Hui Zhang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4825353"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.neucom.2015.12.106",
+   "doi": "https://doi.org/10.1016/j.neucom.2015.12.106",
+   "title": "A generalised label noise model for classification in the presence of annotation errors",
+   "year": 2016,
+   "venue": "Neurocomputing",
+   "cited_by": 30,
+   "abstract": "",
+   "authors": [
+    "Jakramate Bootkrajang"
+   ],
+   "url": "https://doi.org/10.1016/j.neucom.2015.12.106"
+  }
+ ]
+}

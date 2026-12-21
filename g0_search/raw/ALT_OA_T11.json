@@ -1,0 +1,1665 @@
+{
+ "query": "\"noisy labels\" AND \"early stopping\"",
+ "meta": {
+  "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22noisy+labels%22+AND+%22early+stopping%22&per-page=100&mailto=peerjcs.audit%40example.org&sort=cited_by_count%3Adesc",
+  "count": 49,
+  "items": [
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2925181975",
+    "doi": "https://doi.org/10.48550/arxiv.1903.11680",
+    "title": "Gradient Descent with Early Stopping is Provably Robust to Label Noise for Overparameterized Neural Networks",
+    "year": 2019,
+    "venue": "International Conference on Artificial Intelligence and Statistics",
+    "cited_by": 434,
+    "abstract": "Modern neural networks are typically trained in an over-parameterized regime where the parameters of the model far exceed the size of the training data. Such neural networks in principle have the capacity to (over)fit any set of labels including pure noise. Despite this, somewhat paradoxically, neural network models trained via first-order methods continue to predict well on yet unseen test data. This paper takes a step towards demystifying this phenomena. Under a rich dataset model, we show that gradient descent is provably robust to noise/corruption on a constant fraction of the labels despite overparameterization. In particular, we prove that: (i) In the first few iterations where the updates are still in the vicinity of the initialization gradient descent only fits to the correct labels essentially ignoring the noisy labels. (ii) to start to overfit to the noisy labels network must stray rather far from from the initialization which can only occur after many more iterations. Together, these results show that gradient descent with early stopping is provably robust to label noise and shed light on the empirical robustness of deep networks as well as commonly adopted heuristics to prevent overfitting.",
+    "authors": [
+     "Mingchen Li",
+     "Mahdi Soltanolkotabi",
+     "Samet Oymak"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1903.11680"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3123795136",
+    "doi": null,
+    "title": "Robust early-learning: Hindering the memorization of noisy labels",
+    "year": 2021,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 391,
+    "abstract": "The \\textit{memorization effects} of deep networks show that they will first memorize training data with clean labels and then those with noisy labels. The \\textit{early stopping} method therefore can be exploited for learning with noisy labels. However, the side effect brought by noisy labels will influence the memorization of clean labels before early stopping. In this paper, motivated by the \\textit{lottery ticket hypothesis} which shows that only partial parameters are important for generalization, we find that only partial parameters are important for fitting clean labels and generalize well, which we term as \\textit{critical parameters}; while the other parameters tend to fit noisy labels and cannot generalize well, which we term as \\textit{non-critical parameters}. Based on this, we propose \\textit{robust early-learning} to reduce the side effect of noisy labels before early stopping and thus enhance the memorization of clean labels. Specifically, in each iteration, we divide all parameters into the critical and non-critical ones, and then perform different update rules for different types of parameters. Extensive experiments on benchmark-simulated and real-world label-noise datasets demonstrate the superiority of the proposed method over the state-of-the-art label-noise learning methods.",
+    "authors": [
+     "Xiaobo Xia",
+     "Tongliang Liu",
+     "Bo Han",
+     "Chen Gong",
+     "Nannan Wang",
+     "Zongyuan Ge",
+     "Yi Chang"
+    ],
+    "url": "https://openalex.org/W3123795136"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3173510136",
+    "doi": "https://doi.org/10.48550/arxiv.2106.15853",
+    "title": "Understanding and Improving Early Stopping for Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "neural information processing systems",
+    "cited_by": 353,
+    "abstract": "The memorization effect of deep neural network (DNN) plays a pivotal role in many state-of-the-art label-noise learning methods. To exploit this property, the early stopping trick, which stops the optimization at the early stage of training, is usually adopted. Current methods generally decide the early stopping point by considering a DNN as a whole. However, a DNN can be considered as a composition of a series of layers, and we find that the latter layers in a DNN are much more sensitive to label noise, while their former counterparts are quite robust. Therefore, selecting a stopping point for the whole network may make different DNN layers antagonistically affected each other, thus degrading the final performance. In this paper, we propose to separate a DNN into different parts and progressively train them to address this problem. Instead of the early stopping, which trains a whole DNN all at once, we initially train former DNN layers by optimizing the DNN with a relatively large number of epochs. During training, we progressively train the latter DNN layers by using a smaller number of epochs with the preceding layers fixed to counteract the impact of noisy labels. We term the proposed method as progressive early stopping (PES). Despite its simplicity, compared with the early stopping, PES can help to obtain more promising and stable results. Furthermore, by combining PES with existing approaches on noisy label training, we achieve state-of-the-art performance on image classification benchmarks.",
+    "authors": [
+     "Yingbin Bai",
+     "Erkun Yang",
+     "Bo Han",
+     "Yanhua Yang",
+     "Jiatong Li",
+     "Yinian Mao",
+     "Niu, Gang",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2106.15853"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2977953007",
+    "doi": "https://doi.org/10.48550/arxiv.1905.11368",
+    "title": "Simple and Effective Regularization Methods for Training on Noisily Labeled Data with Generalization Guarantee",
+    "year": 2020,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 142,
+    "abstract": "Over-parameterized deep neural networks trained by simple first-order methods are known to be able to fit any labeling of data. Such over-fitting ability hinders generalization when mislabeled training examples are present. On the other hand, simple regularization methods like early-stopping can often achieve highly nontrivial performance on clean test data in these scenarios, a phenomenon not theoretically understood. This paper proposes and analyzes two simple and intuitive regularization methods: (i) regularization by the distance between the network parameters to initialization, and (ii) adding a trainable auxiliary variable to the network output for each training example. Theoretically, we prove that gradient descent training with either of these two methods leads to a generalization guarantee on the clean data distribution despite being trained using noisy labels. Our generalization analysis relies on the connection between wide neural network and neural tangent kernel (NTK). The generalization bound is independent of the network size, and is comparable to the bound one can get when there is no label noise. Experimental results verify the effectiveness of these methods on noisily labeled datasets.",
+    "authors": [
+     "Wei Hu",
+     "Zhiyuan Li",
+     "Dingli Yu"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1905.11368"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3040157805",
+    "doi": "https://doi.org/10.48550/arxiv.1911.08059",
+    "title": "How does Early Stopping Help Generalization against Label Noise?",
+    "year": 2019,
+    "venue": "arXiv",
+    "cited_by": 104,
+    "abstract": "Noisy labels are very common in real-world training data, which lead to poor generalization on test data because of overfitting to the noisy labels. In this paper, we claim that such overfitting can be avoided by \"early stopping\" training a deep neural network before the noisy labels are severely memorized. Then, we resume training the early stopped network using a \"maximal safe set,\" which maintains a collection of almost certainly true-labeled samples at each epoch since the early stop point. Putting them all together, our novel two-phase training method, called Prestopping, realizes noise-free training under any type of label noise for practical use. Extensive experiments using four image benchmark data sets verify that our method significantly outperforms four state-of-the-art methods in test error by 0.4-8.2 percent points under existence of real-world noise.",
+    "authors": [
+     "Hwanjun Song",
+     "Minseok Kim",
+     "Dongmin Park",
+     "Jae-Gil Lee"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1911.08059"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4391376254",
+    "doi": "https://doi.org/10.48550/arxiv.2401.15604",
+    "title": "Neural Network-Based Score Estimation in Diffusion Models: Optimization and Generalization",
+    "year": 2024,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 72,
+    "abstract": "Diffusion models have become a leading paradigm in generative AI, with score estimation via denoising score matching as a central component. While recent theory provides strong statistical guarantees, it typically relies on algorithm-agnostic assumptions and treats empirical risk minimization as if it were solved exactly. In practice, however, score functions are parameterized by highly nonconvex neural networks and trained by gradient descent (GD), and it remains unclear whether such practical procedures admit rigorous guarantees. We take a first step toward this question by developing a mathematical framework for score estimation with GD-trained neural networks. Our analysis addresses both optimization and generalization. We introduce a parametric formulation that reduces denoising score matching to a regression problem with noisy labels. This setting poses several challenges, including unbounded inputs, vector-valued outputs, and an additional time variable, which prevent a direct application of existing techniques. We show that, with a suitable design, the dynamics of GD-trained networks can be approximated by a sequence of localized kernel regression problems. We also show that prolonged training on noisy labels leads to overfitting, and derive an early-stopping rule adapted to unbounded domains. As a consequence, we establish the first minimax-optimal generalization bounds for GD-trained neural networks in diffusion models. Experiments on the Credit Default dataset further show that our theory-guided training framework achieves performance comparable to heavily tuned heuristic methods for generating high-fidelity financial tabular data.",
+    "authors": [
+     "Yinbin Han",
+     "Meisam Razaviyayn",
+     "Renyuan Xu"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2401.15604"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4225693694",
+    "doi": "https://doi.org/10.48550/arxiv.2203.10036",
+    "title": "On the Generalization Mystery in Deep Learning",
+    "year": 2022,
+    "venue": "arXiv",
+    "cited_by": 66,
+    "abstract": "The generalization mystery in deep learning is the following: Why do over-parameterized neural networks trained with gradient descent (GD) generalize well on real datasets even though they are capable of fitting random datasets of comparable size? Furthermore, from among all solutions that fit the training data, how does GD find one that generalizes well (when such a well-generalizing solution exists)? We argue that the answer to both questions lies in the interaction of the gradients of different examples during training. Intuitively, if the per-example gradients are well-aligned, that is, if they are coherent, then one may expect GD to be (algorithmically) stable, and hence generalize well. We formalize this argument with an easy to compute and interpretable metric for coherence, and show that the metric takes on very different values on real and random datasets for several common vision networks. The theory also explains a number of other phenomena in deep learning, such as why some examples are reliably learned earlier than others, why early stopping works, and why it is possible to learn from noisy labels. Moreover, since the theory provides a causal explanation of how GD finds a well-generalizing solution when one exists, it motivates a class of simple modifications to GD that attenuate memorization and improve generalization. Generalization in deep learning is an extremely broad phenomenon, and therefore, it requires an equally general explanation. We conclude with a survey of alternative lines of attack on this problem, and argue that the proposed approach is the most viable one on this basis.",
+    "authors": [
+     "Satrajit Chatterjee",
+     "Piotr Zieliński"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2203.10036"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4407425060",
+    "doi": "https://doi.org/10.48550/arxiv.2502.07551",
+    "title": "Early Stopping Against Label Noise Without Validation Data",
+    "year": 2024,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 56,
+    "abstract": "Early stopping methods in deep learning face the challenge of balancing the volume of training and validation data, especially in the presence of label noise. Concretely, sparing more data for validation from training data would limit the performance of the learned model, yet insufficient validation data could result in a sub-optimal selection of the desired model. In this paper, we propose a novel early stopping method called Label Wave, which does not require validation data for selecting the desired model in the presence of label noise. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model unduly fits mislabeled data. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model excessively fits mislabeled data. Through extensive experiments, we show both the effectiveness of the Label Wave method across various settings and its capability to enhance the performance of existing methods for learning with noisy labels.",
+    "authors": [
+     "Suqin Yuan",
+     "Lei Feng",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2502.07551"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3173733742",
+    "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 48,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng‐Ann Heng"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2978544343",
+    "doi": "https://doi.org/10.48550/arxiv.1910.01255",
+    "title": "Distillation $\\approx$ Early Stopping? Harvesting Dark Knowledge Utilizing Anisotropic Information Retrieval For Overparameterized Neural Network",
+    "year": 2019,
+    "venue": "arXiv",
+    "cited_by": 44,
+    "abstract": "Distillation is a method to transfer knowledge from one model to another and often achieves higher accuracy with the same capacity. In this paper, we aim to provide a theoretical understanding on what mainly helps with the distillation. Our answer is \"early stopping\". Assuming that the teacher network is overparameterized, we argue that the teacher network is essentially harvesting dark knowledge from the data via early stopping. This can be justified by a new concept, {Anisotropic Information Retrieval (AIR)}, which means that the neural network tends to fit the informative information first and the non-informative information (including noise) later. Motivated by the recent development on theoretically analyzing overparameterized neural networks, we can characterize AIR by the eigenspace of the Neural Tangent Kernel(NTK). AIR facilities a new understanding of distillation. With that, we further utilize distillation to refine noisy labels. We propose a self-distillation algorithm to sequentially distill knowledge from the network in the previous training epoch to avoid memorizing the wrong labels. We also demonstrate, both theoretically and empirically, that self-distillation can benefit from more than just early stopping. Theoretically, we prove convergence of the proposed algorithm to the ground truth labels for randomly initialized overparameterized neural networks in terms of $\\ell_2$ distance, while the previous result was on convergence in $0$-$1$ loss. The theoretical result ensures the learned neural network enjoy a margin on the training data which leads to better generalization. Empirically, we achieve better testing accuracy and entirely avoid early stopping which makes the algorithm more user-friendly.",
+    "authors": [
+     "Bin Dong",
+     "Jikai Hou",
+     "Yiping Lu",
+     "Zhihua Zhang"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1910.01255"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4390872197",
+    "doi": "https://doi.org/10.1109/iccv51070.2023.01533",
+    "title": "PADDLES: Phase-Amplitude Spectrum Disentangled Early Stopping for Learning with Noisy Labels",
+    "year": 2023,
+    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "cited_by": 38,
+    "abstract": "Convolutional Neural Networks (CNNs) are powerful in learning patterns of different vision tasks, but they are sensitive to label noise and may overfit to noisy labels during training. The early stopping strategy averts updating CNNs during the early training phase and is widely employed in the presence of noisy labels. Motivated by biological findings that the amplitude spectrum (AS) and phase spectrum (PS) in the frequency domain play different roles in the animal’s vision system, we observe that PS, which captures more semantic information, can increase the robustness of CNNs to label noise, more so than AS can. We thus propose early stops at different times for AS and PS by disentangling the features of some layer(s) into AS and PS using Discrete Fourier Transform (DFT) during training. Our proposed Phase-AmplituDe DisentangLed Early Stopping (PADDLES) method is shown to be effective on both synthetic and real-world label-noise datasets. PADDLES out-performs other early stopping methods and obtains state-of-the-art performance.",
+    "authors": [
+     "Huaxi Huang",
+     "Hui Suk Kang",
+     "Sheng Liu",
+     "Olivier Salvado",
+     "Thierry Rakotoarivelo",
+     "Dadong Wang",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.1109/iccv51070.2023.01533"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4319300592",
+    "doi": "https://doi.org/10.1109/wacv56688.2023.00531",
+    "title": "Bootstrapping the Relationship Between Images and Their Clean and Noisy Labels",
+    "year": 2023,
+    "venue": "IEEE Winter Conference on Applications of Computer Vision",
+    "cited_by": 31,
+    "abstract": "Many state-of-the-art noisy-label learning methods rely on learning mechanisms that estimate the samples’ clean labels during training and discard their original noisy labels. However, this approach prevents the learning of the relationship between images, noisy labels and clean labels, which has been shown to be useful when dealing with instance-dependent label noise problems. Further-more, methods that do aim to learn this relationship re-quire cleanly annotated subsets of data, as well as distillation or multi-faceted models for training. In this paper, we propose a new training algorithm that relies on a simple model to learn the relationship between clean and noisy labels without the need for a cleanly labelled subset of data. Our algorithm follows a 3-stage process, namely: 1) self-supervised pre-training followed by an early-stopping training of the classifier to confidently predict clean labels for a subset of the training set; 2) use the clean set from stage (1) to bootstrap the relationship between images, noisy labels and clean labels, which we exploit for effective relabelling of the remaining training set using semi-supervised learning; and 3) supervised training of the classifier with all relabelled samples from stage (2). By learning this relationship, we achieve state-of-the-art performance in asymmetric and instance-dependent label noise problems1. Code is available at https://github.com/btsmart/bootstrapping-label-noise.",
+    "authors": [
+     "Brandon Smart",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1109/wacv56688.2023.00531"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4393285799",
+    "doi": "https://doi.org/10.1109/tpami.2024.3382138",
+    "title": "Tackling Noisy Labels With Network Parameter Additive Decomposition",
+    "year": 2024,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 28,
+    "abstract": "Given data with noisy labels, over-parameterized deep networks suffer overfitting mislabeled data, resulting in poor generalization. The memorization effect of deep networks shows that although the networks have the ability to memorize all noisy data, they would first memorize clean training data, and then gradually memorize mislabeled training data. A simple and effective method that exploits the memorization effect to combat noisy labels is early stopping. However, early stopping cannot distinguish the memorization of clean data and mislabeled data, resulting in the network still inevitably overfitting mislabeled data in the early training stage. In this paper, to decouple the memorization of clean data and mislabeled data, and further reduce the side effect of mislabeled data, we perform additive decomposition on network parameters. Namely, all parameters are additively decomposed into two groups, i.e., parameters w are decomposed as w=σ+γ. Afterward, the parameters σ are considered to memorize clean data, while the parameters γ are considered to memorize mislabeled data. Benefiting from the memorization effect, the updates of the parameters σ are encouraged to fully memorize clean data in early training, and then discouraged with the increase of training epochs to reduce interference of mislabeled data. The updates of the parameters γ are the opposite. In testing, only the parameters σ are employed to enhance generalization. Extensive experiments on both simulated and real-world benchmarks confirm the superior performance of our method.",
+    "authors": [
+     "Jingyi Wang",
+     "Xiaobo Xia",
+     "Long Lan",
+     "Xinghao Wu",
+     "Jun Yu",
+     "Wenjing Yang",
+     "Bo Han",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2024.3382138"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3006035290",
+    "doi": "https://doi.org/10.48550/arxiv.2002.06541",
+    "title": "Learning Not to Learn in the Presence of Noisy Labels",
+    "year": 2020,
+    "venue": "arXiv",
+    "cited_by": 24,
+    "abstract": "Learning in the presence of label noise is a challenging yet important task: it is crucial to design models that are robust in the presence of mislabeled datasets. In this paper, we discover that a new class of loss functions called the gambler's loss provides strong robustness to label noise across various levels of corruption. We show that training with this loss function encourages the model to \"abstain\" from learning on the data points with noisy labels, resulting in a simple and effective method to improve robustness and generalization. In addition, we propose two practical extensions of the method: 1) an analytical early stopping criterion to approximately stop training before the memorization of noisy labels, as well as 2) a heuristic for setting hyperparameters which do not require knowledge of the noise corruption rate. We demonstrate the effectiveness of our method by achieving strong results across three image and text classification tasks as compared to existing baselines.",
+    "authors": [
+     "Liu Ziyin",
+     "Blair Chen",
+     "Ru Wang",
+     "Paul Pu Liang",
+     "Ruslan R. Salakhutdinov",
+     "Louis‐Philippe Morency",
+     "Masahito Ueda"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2002.06541"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4385572116",
+    "doi": "https://doi.org/10.18653/v1/2023.acl-industry.38",
+    "title": "SaFER: A Robust and Efficient Framework for Fine-tuning BERT-based Classifier with Noisy Labels",
+    "year": 2023,
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "cited_by": 20,
+    "abstract": "Learning on noisy datasets is a challenging problem when pre-trained language models are applied to real-world text classification tasks. In numerous industrial applications, acquiring task-specific datasets with 100% accurate labels is difficult, thus many datasets are accompanied by label noise at different levels. Previous work has shown that existing noise-handling methods could not improve the peak performance of BERT on noisy datasets, and might even deteriorate it. In this paper, we propose SaFER, a robust and efficient fine-tuning framework for BERT-based text classifiers, combating label noises without access to any clean data for training or validation. Utilizing a label-agnostic early-stopping strategy and self-supervised learning, our proposed framework achieves superior performance in terms of both accuracy and speed on multiple text classification benchmarks. The trained model is finally fully deployed in several industrial biomedical literature mining tasks and demonstrates high effectiveness and efficiency.",
+    "authors": [
+     "Zhenting Qi",
+     "Xiaoyu Tan",
+     "Chao Qu",
+     "Yinghui Xu",
+     "Yuan Qi"
+    ],
+    "url": "https://doi.org/10.18653/v1/2023.acl-industry.38"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3202157745",
+    "doi": "https://doi.org/10.48550/arxiv.2110.03321",
+    "title": "Robustness and Reliability When Training With Noisy Labels",
+    "year": 2022,
+    "venue": "International Conference on Artificial Intelligence and Statistics",
+    "cited_by": 18,
+    "abstract": "Labelling of data for supervised learning can be costly and time-consuming and the risk of incorporating label noise in large data sets is imminent. When training a flexible discriminative model using a strictly proper loss, such noise will inevitably shift the solution towards the conditional distribution over noisy labels. Nevertheless, while deep neural networks have proven capable of fitting random labels, regularisation and the use of robust loss functions empirically mitigate the effects of label noise. However, such observations concern robustness in accuracy, which is insufficient if reliable uncertainty quantification is critical. We demonstrate this by analysing the properties of the conditional distribution over noisy labels for an input-dependent noise model. In addition, we evaluate the set of robust loss functions characterised by noise-insensitive, asymptotic risk minimisers. We find that strictly proper and robust loss functions both offer asymptotic robustness in accuracy, but neither guarantee that the final model is calibrated. Moreover, even with robust loss functions, overfitting is an issue in practice. With these results, we aim to explain observed robustness of common training practices, such as early stopping, to label noise. In addition, we aim to encourage the development of new noise-robust algorithms that not only preserve accuracy but that also ensure reliability.",
+    "authors": [
+     "Amanda Olmin",
+     "Fredrik Lindsten"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2110.03321"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3178485579",
+    "doi": "https://doi.org/10.1007/978-3-030-86520-7_14",
+    "title": "Disparity Between Batches as a Signal for Early Stopping",
+    "year": 2021,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 15,
+    "abstract": "",
+    "authors": [
+     "Mahsa Forouzesh",
+     "Patrick Thiran"
+    ],
+    "url": "https://doi.org/10.1007/978-3-030-86520-7_14"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4401024683",
+    "doi": "https://doi.org/10.24963/ijcai.2024/599",
+    "title": "FedES: Federated Early-Stopping for Hindering Memorizing Heterogeneous Label Noise",
+    "year": 2024,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "cited_by": 14,
+    "abstract": "Federated learning (FL) facilitates collaborative model training across distributed clients while maintaining privacy. Federated noisy label learning (FNLL) is more of a challenge for data inaccessibility and noise heterogeneity. Existing works primarily assume clients are either noisy or clean, which may lack the flexibility to adapt to diverse label noise across different clients, especially when entirely clean or noisy clients are not the majority. To address this, we propose a general noise-robust federated learning framework called Federated Early-Stopping (FedES), which adaptively updates critical parameters of each local model based on their noise rates, thereby avoiding overfitting to noisy labels. FedES is composed of two stages: federated noise estimation and parameter-adaptive local updating \\& global aggregation. We introduce a signed distance based on local and global gradients during a federated round to estimate clients' noise rates without requiring additional information. Based on this measure, we employ various degrees of early-stopping during local updating on the clients, and further, a noise-aware global aggregation is employed to achieve noise-robust learning. Extensive experiments conducted on varying synthetic and real-world label noise demonstrate the superior performance of FedES over the state-of-the-art methods.",
+    "authors": [
+     "Bixiao Zeng",
+     "Xiaodong Yang",
+     "Yiqiang Chen",
+     "Zhiqi Shen",
+     "Hanchao Yu",
+     "Yingwei Zhang"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2024/599"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2990476713",
+    "doi": "https://doi.org/10.1109/access.2019.2954547",
+    "title": "Limited Gradient Descent: Learning With Noisy Labels",
+    "year": 2019,
+    "venue": "IEEE Access",
+    "cited_by": 14,
+    "abstract": "Label noise may affect the generalization of classifiers, and the effective learning of main patterns from samples with noisy labels is an important challenge. Recent studies have shown that deep neural networks tend to prioritize the learning of simple patterns over the memorization of noise patterns. This suggests a possible method to search for the best generalization that learns the main pattern until the noise begins to be memorized. Traditional approaches often employ a clean validation set to find the best stop timing of learning, i.e., early stopping. However, the generalization performance of such methods relies on the quality of validation sets. Further, in practice, a clean validation set is sometimes difficult to obtain. To solve this problem, we propose a method that can estimate the optimal stopping timing without a clean validation set, called limited gradient descent. We modified the labels of a few samples in a noisy dataset to obtain false labels and to create a reverse pattern. By monitoring the learning progress of the noisy and reverse samples, we can determine the stop timing of learning. In this paper, we also theoretically provide some necessary conditions on learning with noisy labels. Experimental results on CIFAR-10 and CIFAR-100 datasets demonstrate that our approach has a comparable generalization performance to methods relying on a clean validation set. Thus, on the noisy Clothing-1M dataset, our approach surpasses methods that rely on a clean validation set.",
+    "authors": [
+     "Yi Jie Sun",
+     "Yan Wen Tian",
+     "Yiping Xu",
+     "Jianxiang Li"
+    ],
+    "url": "https://doi.org/10.1109/access.2019.2954547"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4414581966",
+    "doi": "https://doi.org/10.48550/arxiv.2505.18909",
+    "title": "On the Role of Label Noise in the Feature Learning Process",
+    "year": 2025,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 12,
+    "abstract": "Deep learning with noisy labels presents significant challenges. In this work, we theoretically characterize the role of label noise from a feature learning perspective. Specifically, we consider a signal-noise data distribution, where each sample comprises a label-dependent signal and label-independent noise, and rigorously analyze the training dynamics of a two-layer convolutional neural network under this data setup, along with the presence of label noise. Our analysis identifies two key stages. In Stage I, the model perfectly fits all the clean samples (i.e., samples without label noise) while ignoring the noisy ones (i.e., samples with noisy labels). During this stage, the model learns the signal from the clean samples, which generalizes well on unseen data. In Stage II, as the training loss converges, the gradient in the direction of noise surpasses that of the signal, leading to overfitting on noisy samples. Eventually, the model memorizes the noise present in the noisy samples and degrades its generalization ability. Furthermore, our analysis provides a theoretical basis for two widely used techniques for tackling label noise: early stopping and sample selection. Experiments on both synthetic and real-world setups validate our theory.",
+    "authors": [
+     "Andi Han",
+     "Wei Huang",
+     "Zhou, Zhanpeng",
+     "Gang Niu",
+     "Wuyang Chen",
+     "Junchi Yan",
+     "Akiko Takeda",
+     "Taiji Suzuki"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2505.18909"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4394978572",
+    "doi": "https://doi.org/10.1186/s12859-024-05769-8",
+    "title": "Noisecut: a python package for noise-tolerant classification of binary data using prior knowledge integration and max-cut solutions",
+    "year": 2024,
+    "venue": "BMC Bioinformatics",
+    "cited_by": 12,
+    "abstract": "BACKGROUND: Classification of binary data arises naturally in many clinical applications, such as patient risk stratification through ICD codes. One of the key practical challenges in data classification using machine learning is to avoid overfitting. Overfitting in supervised learning primarily occurs when a model learns random variations from noisy labels in training data rather than the underlying patterns. While traditional methods such as regularization and early stopping have demonstrated effectiveness in interpolation tasks, addressing overfitting in the classification of binary data, in which predictions always amount to extrapolation, demands extrapolation-enhanced strategies. One such approach is hybrid mechanistic/data-driven modeling, which integrates prior knowledge on input features into the learning process, enhancing the model's ability to extrapolate. RESULTS: We present NoiseCut, a Python package for noise-tolerant classification of binary data by employing a hybrid modeling approach that leverages solutions of defined max-cut problems. In a comparative analysis conducted on synthetically generated binary datasets, NoiseCut exhibits better overfitting prevention compared to the early stopping technique employed by different supervised machine learning algorithms. The noise tolerance of NoiseCut stems from a dropout strategy that leverages prior knowledge of input features and is further enhanced by the integration of max-cut problems into the learning process. CONCLUSIONS: NoiseCut is a Python package for the implementation of hybrid modeling for the classification of binary data. It facilitates the integration of mechanistic knowledge on the input features into learning from data in a structured manner and proves to be a valuable classification tool when the available training data is noisy and/or limited in size. This advantage is especially prominent in medical and biomedical applications where data scarcity and noise are common challenges. The codebase, illustrations, and documentation for NoiseCut are accessible for download at https://pypi.org/project/noisecut/ . The implementation detailed in this paper corresponds to the version 0.2.1 release of the software.",
+    "authors": [
+     "Moein E. Samadi",
+     "Hedieh Mirzaieazar",
+     "Alexander Mitsos",
+     "Andreas A. Schuppert"
+    ],
+    "url": "https://doi.org/10.1186/s12859-024-05769-8"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4394860042",
+    "doi": "https://doi.org/10.1016/j.compbiomed.2024.108489",
+    "title": "Sample self-selection using dual teacher networks for pathological image classification with noisy labels",
+    "year": 2024,
+    "venue": "Computers in Biology and Medicine",
+    "cited_by": 10,
+    "abstract": "",
+    "authors": [
+     "Gang Han",
+     "Wenping Guo",
+     "Haibo Zhang",
+     "Jie Jin",
+     "Xingli Gan",
+     "Xiaoming Zhao"
+    ],
+    "url": "https://doi.org/10.1016/j.compbiomed.2024.108489"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7133183847",
+    "doi": "https://doi.org/10.52202/075280-2988",
+    "title": "Subclass-Dominant Label Noise: A Counterexample for the Success of Early Stopping",
+    "year": 2023,
+    "venue": "neural information processing systems",
+    "cited_by": 10,
+    "abstract": "In this paper, we empirically investigate a previously overlooked and widespread type of label noise, subclass-dominant label noise (SDN). Our findings reveal that, during the early stages of training, deep neural networks can rapidly memorize mislabeled examples in SDN. This phenomenon poses challenges in effectively selecting confident examples using conventional early stopping techniques. To address this issue, we delve into the properties of SDN and observe that long-trained representations are superior at capturing the high-level semantics of mislabeled examples, leading to a clustering effect where similar examples are grouped together. Based on this observation, we propose a novel method called NoiseCluster that leverages the geometric structures of long-trained representations to identify and correct SDN. Our experiments demonstrate that NoiseCluster outperforms state-of-the-art baselines on both synthetic and real-world datasets, highlighting the importance of addressing SDN in learning with noisy labels. The code is available at https://github.com/tmllab/2023 NeurIPS SDN.",
+    "authors": [
+     "Yingbin Bai",
+     "Zhongyi Han",
+     "Erkun Yang",
+     "Jun Yu",
+     "Bo Han",
+     "Dadong Wang",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.52202/075280-2988"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4393160313",
+    "doi": "https://doi.org/10.1609/aaai.v38i14.29516",
+    "title": "Robust Loss Functions for Training Decision Trees with Noisy Labels",
+    "year": 2024,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 9,
+    "abstract": "We consider training decision trees using noisily labeled data, focusing on loss functions that can lead to robust learning algorithms. Our contributions are threefold. First, we offer novel theoretical insights on the robustness of many existing loss functions in the context of decision tree learning. We show that some of the losses belong to a class of what we call conservative losses, and the conservative losses lead to an early stopping behavior during training and noise-tolerant predictions during testing. Second, we introduce a framework for constructing robust loss functions, called distribution losses. These losses apply percentile-based penalties based on an assumed margin distribution, and they naturally allow adapting to different noise rates via a robustness parameter. In particular, we introduce a new loss called the negative exponential loss, which leads to an efficient greedy impurity-reduction learning algorithm. Lastly, our experiments on multiple datasets and noise settings validate our theoretical insight and the effectiveness of our adaptive negative exponential loss.",
+    "authors": [
+     "Jonathan Wilton",
+     "Nan Ye"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v38i14.29516"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4306317054",
+    "doi": "https://doi.org/10.1145/3511808.3557366",
+    "title": "Intersection of Parallels as an Early Stopping Criterion",
+    "year": 2022,
+    "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+    "cited_by": 9,
+    "abstract": "A common way to avoid overfitting in supervised learning is early stopping, where a held-out set is used for iterative evaluation during training to find a sweet spot in the number of training steps that gives maximum generalization. However, such a method requires a disjoint validation set, thus part of the labeled data from the training set is usually left out for this purpose, which is not ideal when training data is scarce. Furthermore, when the training labels are noisy, the performance of the model over a validation set may not be an accurate proxy for generalization. In this paper, we propose a method to spot an early stopping point in the training iterations of an overparameterized (NN) without the need for a validation set. We first show that in the overparameterized regime the randomly initialized weights of a linear model converge to the same direction during training. Using this result, we propose to train two parallel instances of a linear model, initialized with different random seeds, and use their intersection as a signal to detect overfitting. In order to detect intersection, we use the cosine distance between the weights of the parallel models during training iterations. Noticing that the final layer of a NN is a linear map of pre-last layer activations to output logits, we build on our criterion for linear models and propose an extension to multi-layer networks, using the new notion of counterfactual weights. We conduct experiments on two areas that early stopping has noticeable impact on preventing overfitting of a NN: (i) learning from noisy labels; and (ii) learning to rank in information retrieval. Our experiments on four widely used datasets confirm the effectiveness of our method for generalization. For a wide range of learning rates, our method, called Cosine-Distance Criterion (CDC), leads to better generalization on average than all the methods that we compare against in almost all of the tested cases.",
+    "authors": [
+     "Ali Vardasbi",
+     "Maarten de Rijke",
+     "Mostafa Dehghani"
+    ],
+    "url": "https://doi.org/10.1145/3511808.3557366"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3173288964",
+    "doi": null,
+    "title": "Nonparametric Regression with Shallow Overparametrized Neural Networks Trained by GD with Early Stopping",
+    "year": 2021,
+    "venue": "Conference on Learning Theory",
+    "cited_by": 8,
+    "abstract": "We explore the ability of overparameterized shallow neural networks to learn Lipschitz regression functions with and without label noise when trained by Gradient Descent (GD). To avoid the problem that in the presence of noisy labels, neural networks trained to nearly zero training error are inconsistent on this class, we propose an early stopping rule that allows us to show optimal rates. This provides an alternative to the result of Hu et al. (2021) who studied the performance of $\\ell_2$-regularized GD for training shallow networks in nonparametric regression which fully relied on the infinite-width network (Neural Tangent Kernel (NTK)) approximation. Here we present a simpler analysis which is based on a partitioning argument of the input space (as in the case of 1-nearest-neighbor rule) coupled with the fact that trained neural networks are smooth with respect to their inputs when trained by GD. In the noise-free case the proof does not rely on any kernelization and can be regarded as a finite-width result. In the case of label noise, by slightly modifying the proof, the noise is controlled using a technique of Yao, Rosasco, and Caponnetto (2007).",
+    "authors": [
+     "Ilja Kuzborskij",
+     "Csaba Szepesvári"
+    ],
+    "url": "https://openalex.org/W3173288964"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4399205875",
+    "doi": "https://doi.org/10.1609/icwsm.v18i1.31307",
+    "title": "SLaNT: A Semi-supervised Label Noise-Tolerant Framework for Text Sentiment Analysis",
+    "year": 2024,
+    "venue": "Proceedings of the International AAAI Conference on Web and Social Media",
+    "cited_by": 6,
+    "abstract": "The exponential growth of user-generated comment data on social media platforms has greatly promoted research on text sentiment analysis. However, the presence of conflicting sentiments within user comments, known as 'user comments with noisy labels', poses a significant challenge to the reliability of sentiment analysis models. Many current approaches address this issue by either discarding noisy samples or assigning small weights to them during training, but these strategies can lead to sample wastage and reduced model robustness. In this paper, we present SLaNT, a novel semi-supervised label noise-tolerant framework specifically designed for text sentiment analysis. SLaNT employs a four-module pipeline that includes Noisy Data Identification, Data Augmentation, Noisy Data Relabeling, and Re-training. Notably, SLaNT introduces an early stopping strategy to efficiently identify noisy samples. Additionally, to mitigate confirmation bias during the relabeling of noisy data, a unique co-relabeling strategy based on ensemble learning is integrated into SLaNT. Experimental results on four text user comment datasets demonstrate that SLaNT significantly outperforms four selected strong baselines.",
+    "authors": [
+     "Bin Cao",
+     "Kai Jiang",
+     "Jing Fan"
+    ],
+    "url": "https://doi.org/10.1609/icwsm.v18i1.31307"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4392904197",
+    "doi": "https://doi.org/10.1109/icassp48485.2024.10446765",
+    "title": "Continuous Review and Timely Correction: Enhancing the Resistance to Noisy Labels via Self-Not-True Distillation",
+    "year": 2024,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "cited_by": 5,
+    "abstract": "Deep neural networks possess substantial learning capacities and robust expressive power, making them prone to overfitting mislabeled data. Fortunately, the memorization effect shows that the networks tend to memorize the clean data first, and then gradually memorize the mislabeled data. Correspondingly, early stopping is proposed and has proven to be effective in mitigating overfitting. However, the networks can still overfit some mislabeled data in the early training stage, resulting in forgotten knowledge of clean data. In addition, early stopping lacks correction of errors caused by mislabeled data. In this paper, we propose that the network should continuously review the knowledge it learned earlier to enhance clean data memorization while timely correcting the incorrect knowledge learned from the mislabeled data. To implement these two ideas, we first introduce self-distillation into training, which employs a teacher network from the previous stage to guide the current network, enhancing clean data memorization. Based on this, we further propose the not-true distillation. Before distilling knowledge from the teacher network, we mask the true class (i.e. label class) in the logits, focusing only on not-true classes to correct the accumulated incorrect knowledge. Extensive experiments on simulated and realworld benchmarks adequately validate the superior performance of our method.",
+    "authors": [
+     "Jingyi Wang",
+     "Da Huang",
+     "Xinghao Wu",
+     "Yuhua Tang",
+     "Long Lan"
+    ],
+    "url": "https://doi.org/10.1109/icassp48485.2024.10446765"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4318147603",
+    "doi": "https://doi.org/10.1109/bigdata55660.2022.10020164",
+    "title": "Peaks Fusion assisted Early-stopping Strategy for Overhead Imagery Segmentation with Noisy Labels",
+    "year": 2022,
+    "venue": "IEEE International Conference on Big Data (BigData)",
+    "cited_by": 5,
+    "abstract": "Automatic label generation systems, which are capable to generate huge amounts of labels with limited human efforts, enjoy lots of potential in the deep learning era. These easy-to-come-by labels inevitably bear label noises due to a lack of human supervision and can bias model training to some inferior solutions. However, models can still learn some plausible features, before they start to overfit on noisy patterns. Inspired by this phenomenon, we propose a new Peaks fusion assisted EArly-Stopping (PEAS) approach for imagery segmentation with noisy labels, which is mainly composed of two parts. First, a fitting based early-stopping criterion is used to detect the turning phase from which models are about to mimic noise details. After that, a peaks fusion strategy is applied to select reliable models in the detection zone to generate final fusion results. Here, validation accuracies are utilized as indicators in model selection. The proposed method was evaluated on New York City dataset whose labels were automatically collected by a rule-based label generation system, thus noisy to some extent due to a lack of human supervision. The experimental results showed that the proposed PEAS method can achieve both promising statistical and visual results when trained with noisy labels.",
+    "authors": [
+     "Chenying Liu",
+     "Conrad M Albrecht",
+     "Yi Tong Wang",
+     "Xiao Xiang Zhu"
+    ],
+    "url": "https://doi.org/10.1109/bigdata55660.2022.10020164"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7129771901",
+    "doi": "https://doi.org/10.48550/arxiv.2602.14029",
+    "title": "Why Self-Training Helps and Hurts: Denoising vs. Signal Forgetting",
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 4,
+    "abstract": "Iterative self-training (self-distillation) repeatedly refits a model on pseudo-labels generated by its own predictions. We study this procedure in overparameterized linear regression: an initial estimator is trained on noisy labels, and each subsequent iterate is trained on fresh covariates with noiseless pseudo-labels from the previous model. In the high-dimensional regime, we derive deterministic-equivalent recursions for the prediction risk and effective noise across iterations, and prove that the empirical quantities concentrate sharply around these limits. The recursion separates two competing forces: a systematic component that grows with iteration due to progressive signal forgetting, and a stochastic component that decays due to denoising via repeated data-dependent projections. Their interaction yields a $U$-shaped test-risk curve and an optimal early-stopping time. In spiked covariance models, iteration further acts as an iteration-dependent spectral filter that preserves strong eigendirections while suppressing weaker ones, inducing an implicit form of soft feature selection distinct from ridge regression. Finally, we propose an iterated generalized cross-validation criterion and prove its uniform consistency for estimating the risk along the self-training trajectory, enabling fully data-driven selection of the stopping time and regularization. Experiments on synthetic covariances validate the theory and illustrate the predicted denoising-forgetting trade-off.",
+    "authors": [
+     "Mingqi Wu",
+     "Archer Yi Yang",
+     "Qiang Sun"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2602.14029"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7117448551",
+    "doi": "https://doi.org/10.1109/tpami.2025.3649111",
+    "title": "Continuous Review and Timely Correction: Enhancing the Resistance to Noisy Labels via Self-Not-True and Class-Wise Distillation",
+    "year": 2025,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 4,
+    "abstract": "Deep neural networks possess remarkable learning capabilities but are vulnerable to overfitting in the presence of mislabeled data. A well-known memorization effect causes networks to first fit clean samples and later memorize noisy labels. Although early stopping can partially alleviate this issue, it cannot prevent the accumulation of incorrect knowledge or recover information lost due to mislabeled inputs. In this paper, we introduce an innovative mechanism for continuous review and timely correction of learned knowledge. Our approach allows the network to repeatedly revisit and reinforce correct information while promptly addressing any inaccuracies stemming from mislabeled data. We present a novel method called self-not-true-distillation (SNTD). This technique employs self-distillation, where the network from previous training iterations acts as a teacher, guiding the current network to review and solidify its understanding of accurate labels. Crucially, SNTD masks the true class label in the logits during this process, concentrating on the non-true classes to correct any erroneous knowledge that may have been acquired. We also recognize that different data classes follow distinct learning trajectories. A single teacher network might struggle to effectively guide the learning of all classes at once, which necessitates selecting different teacher networks for each specific class. Additionally, the influence of the teacher network's guidance varies throughout the training process. To address these challenges, we propose SNTD+, which integrates a class-wise distillation strategy along with a dynamic weight adjustment mechanism. Together, these enhancements significantly bolster SNTD's robustness in tackling complex scenarios characterized by label noise.",
+    "authors": [
+     "Long Lan",
+     "Jingyi Wang",
+     "Xinghao Wu",
+     "Bo Han",
+     "Xinwang Liu"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2025.3649111"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3019093950",
+    "doi": "https://doi.org/10.1109/bigcomp48618.2020.00012",
+    "title": "Analyzing Deep Neural Networks with Noisy Labels",
+    "year": 2020,
+    "venue": "IEEE International Conference on Big Data and Smart Computing (BigComp)",
+    "cited_by": 4,
+    "abstract": "Training deep neural networks (DNNs) with noisy labels is a fundamental problem in achieving generalization in DNNs. Recent studies mainly adopt sample selection in which the samples with small losses are regarded as clean ones, based on the findings that DNNs tend to learn simple and easy patterns first, and then gradually memorize all data. In this paper, we further investigate the sample selection by observing the loss distribution of training samples with clean and noisy labels. In experimental results, we found that the loss distributions with clean and noisy samples are different at the early stage, and gradually converge into similar distributions. Besides, this phenomenon is notably different depending on the datasets and noise types, such as symmetric and pair. Based on these findings, we argue that the sample selection method should consider an early stopping condition in learning DNNs with noisy labels.",
+    "authors": [
+     "Chan Lim",
+     "Sangwoo Han",
+     "Jongwuk Lee"
+    ],
+    "url": "https://doi.org/10.1109/bigcomp48618.2020.00012"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7161248483",
+    "doi": "https://doi.org/10.1109/tcsvt.2026.3693679",
+    "title": "Online Test-Time Adaptation for 3D Human Pose Estimation: A Practical Perspective With Noisy 2D Labels",
+    "year": 2026,
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "cited_by": 3,
+    "abstract": "Online Test-Time Adaptation (OTTA) for 3D human pose estimation aims to adapt models to out-of-distribution videos during inference. We focus on sequential adaptation, a setting where frames arrive individually, requiring immediate adaptation on the current frame to obtain reliable estimations before propagating the updated model to the next. While this setting has been proven to achieve optimal performance under the alignment of 2D projection with ground-truths, it often fails in practical scenarios when only noisy 2D labels are available. Specifically, erroneous updates derived from noisy labels inevitably accumulate across videos, and adapting to one frame leads to model overfitting, particularly on challenging poses. This motivates the key challenge of how to exploit informative yet noisy 2D labels while constraining harmful updates during adaptation. To this end, we propose a unified OTTA framework that stabilizes adaptation at both the video and frame levels. At the video level, rather than directly using the propagated model, a robust initialization is reconstructed for each new video. We reset and initialize the model via a confidence-guided experience replay, suppressing accumulated errors while retaining useful prior knowledge. At the frame level, we design a two-stage optimization to separate model propagation from sufficient 2D alignment. An early-stopping signal indicating feature instability is used to maintain a robust model state for propagation to the next frame, while the 2D alignment continues until convergence to provide predictions. This design enhances the adaptation only on the current frame without sacrificing generalization to future frames. Furthermore, we leverage a temporal prior by augmenting nearby confident frames to regularize adaptation on challenging frames. Experiments demonstrate up to 18.0% improvement in Mean Per Joint Position Error over state-of-the-art methods under noisy 2D labels, advancing OTTA towards practical scenarios.",
+    "authors": [
+     "Qiuxia Lin",
+     "Kerui Gu",
+     "Linlin Yang",
+     "Angela Yao"
+    ],
+    "url": "https://doi.org/10.1109/tcsvt.2026.3693679"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4407072989",
+    "doi": "https://doi.org/10.1007/s11276-025-03903-9",
+    "title": "Co-active: an efficient selective relabeling model for resource constrained edge AI",
+    "year": 2025,
+    "venue": "Wireless Networks",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "Chenyu Hou",
+     "Kai Jiang",
+     "Tiantian Li",
+     "Meng Zhou",
+     "Jun Jiang"
+    ],
+    "url": "https://doi.org/10.1007/s11276-025-03903-9"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4403620919",
+    "doi": "https://doi.org/10.48550/arxiv.2409.06830",
+    "title": "Noisy Early Stopping for Noisy Labels",
+    "year": 2024,
+    "venue": "arXiv",
+    "cited_by": 3,
+    "abstract": "Training neural network classifiers on datasets contaminated with noisy labels significantly increases the risk of overfitting. Thus, effectively implementing Early Stopping in noisy label environments is crucial. Under ideal circumstances, Early Stopping utilises a validation set uncorrupted by label noise to effectively monitor generalisation during training. However, obtaining a noise-free validation dataset can be costly and challenging to obtain. This study establishes that, in many typical learning environments, a noise-free validation set is not necessary for effective Early Stopping. Instead, near-optimal results can be achieved by monitoring accuracy on a noisy dataset - drawn from the same distribution as the noisy training set. Referred to as `Noisy Early Stopping' (NES), this method simplifies and reduces the cost of implementing Early Stopping. We provide theoretical insights into the conditions under which this method is effective and empirically demonstrate its robust performance across standard benchmarks using common loss functions.",
+    "authors": [
+     "William Toner",
+     "Amos J. Storkey"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2409.06830"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3169826769",
+    "doi": "https://doi.org/10.48550/arxiv.2106.02100",
+    "title": "Double Descent Optimization Pattern and Aliasing: Caveats of Noisy Labels",
+    "year": 2021,
+    "venue": "arXiv",
+    "cited_by": 3,
+    "abstract": "Optimization plays a key role in the training of deep neural networks. Deciding when to stop training can have a substantial impact on the performance of the network during inference. Under certain conditions, the generalization error can display a double descent pattern during training: the learning curve is non-monotonic and seemingly diverges before converging again after additional epochs. This optimization pattern can lead to early stopping procedures to stop training before the second convergence and consequently select a suboptimal set of parameters for the network, with worse performance during inference. In this work, in addition to confirming that double descent occurs with small datasets and noisy labels as evidenced by others, we show that noisy labels must be present both in the training and generalization sets to observe a double descent pattern. We also show that the learning rate has an influence on double descent, and study how different optimizers and optimizer parameters influence the apparition of double descent. Finally, we show that increasing the learning rate can create an aliasing effect that masks the double descent pattern without suppressing it. We study this phenomenon through extensive experiments on variants of CIFAR-10 and show that they translate to a real world application: the forecast of seizure events in epileptic patients from continuous electroencephalographic recordings.",
+    "authors": [
+     "Florian Dubost",
+     "Erin Hong",
+     "Max Pike",
+     "Siddharth Sharma",
+     "Siyi Tang",
+     "Nandita Bhaskhar",
+     "Christopher Lee‐Messer",
+     "Daniel L. Rubin"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2106.02100"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3118094271",
+    "doi": "https://doi.org/10.1109/csci51800.2020.00084",
+    "title": "Identifying the Training Stop Point with Noisy Labeled Data",
+    "year": 2020,
+    "venue": "International Conference on Computational Science and Computational Intelligence (CSCI)",
+    "cited_by": 3,
+    "abstract": "Finding an early stopping point at maximum obtainable test accuracy (MOTA) is a challenging problem when training deep neural networks (DNNs) with noisy labeled data. Recent studies assume either that i) a clean validation set is available or ii) the noise ratio is known, or, both. However, often a clean validation set is unavailable, and the noise estimation can be inaccurate. To overcome these issues, we provide a novel training solution, free of these conditions. We analyze the rate of change of the training accuracy under different conditions to identify a training stop region. We further develop a heuristic algorithm (AutoTSP) to find a training stop point (TSP) at or close to MOTA. We validate the robustness of AutoTSP through several experiments on various datasets, noise ratios and architectures.",
+    "authors": [
+     "Sreeram Kamabattula",
+     "Venkat Devarajan",
+     "Babak Namazi",
+     "Ganesh Sankaranarayanan"
+    ],
+    "url": "https://doi.org/10.1109/csci51800.2020.00084"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7172383528",
+    "doi": "https://doi.org/10.1109/wacvw68408.2026.00043",
+    "title": "GraDeCAR-Gradual Denoising by Contrastive Agreement-based Relabeling for Tackling Label Noise in Medical Imaging",
+    "year": 2026,
+    "venue": "IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)",
+    "cited_by": 1,
+    "abstract": "Incorrect or noisy labels pose a major predicament in AIbased medical image classification, a high-stakes prediction task. Noisy labels not only hinder the learning process but also prompt the models to learn misleading features instead of prominent attributes. In this work, we propose Gradual Denoising by Contrastive Agreement-based Relabeling (GraDeCAR), a method designed to progressively clean noisy labels through several complementary strategies. GraDeCAR first identifies a clean subset of samples using early stopping, then trains models with different inductive biases under mixup augmentation to reduce overfitting, and finally uses agreement-based predictions for relabeling. The number of confident samples increases in each round, allowing the models to explore a wider and more reliable feature space. Although the conservative filtering approach utilized in this work limits the influence of noisy labels, contrastive model-guided relabeling steadily improves label quality and overall performance. Our experiments show that GraDeCAR achieves noticeable improvements even under class imbalance and high noise rates, demonstrating its potency. Across all evaluated noise settings and datasets, GraDeCAR yields an average improvement of up to 5% in macro-F1 over state-of-the-art noisy-label learning methods. Github: https://github.com/GayenManish07/GraDeCAR",
+    "authors": [
+     "Manish Gayen",
+     "Samiran Das",
+     "Shubhobrata Bhattacharya"
+    ],
+    "url": "https://doi.org/10.1109/wacvw68408.2026.00043"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4206677161",
+    "doi": "https://doi.org/10.1007/978-3-030-90439-5_26",
+    "title": "Behaviour of Sample Selection Techniques Under Explicit Regularization",
+    "year": 2021,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Lakshya Lakshya"
+    ],
+    "url": "https://doi.org/10.1007/978-3-030-90439-5_26"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7223692667",
+    "doi": "https://doi.org/10.1007/s00521-026-12575-1",
+    "title": "Detecting noisy labels using checkpoint ensembles",
+    "year": 2026,
+    "venue": "Neural Computing and Applications",
+    "cited_by": 0,
+    "abstract": "We are concerned with the problem of identifying samples with noisy labels in a given dataset. Using the predictions of well-generalizing models to flag incorrectly predicted labels as noisy is a known method, but it is generally not considered competitive. At the same time, it has been observed recently that gradient descent fits clean samples first, and the noisy samples are memorized later. Inspired by related theoretical results, we revisit the idea of using the predictions of well-generalizing model checkpoints during training to classify samples as noisy or clean. We offer two key improvements that allow this strikingly simple approach to outperform some well-known methods. Our first method, ES-Prediction, classifies a sample as noisy if the model checkpoint predicts its label incorrectly. Our second method, ES-BGSS, is based on the observation that the sum of the per-sample gradients of the loss with respect to the feature layer bias parameters tends to be negative for clean samples and positive for noisy ones. Both methods are applied to an ensemble of model checkpoints collected around the early stopping point of a standard training run, which reduces the variance of the predictions and improves detection accuracy. Both methods operate in-sample, meaning they evaluate each checkpoint on its own training set and directly exploit the clean priority learning phenomenon. Our approaches only passively observe a normal training run and collect checkpoints. No extra input samples are added, and no pretrained models are used. Through empirical evaluations, we demonstrate that our methods are competitive with other approaches from related work for both detecting noisy samples and for noise-filtered training.",
+    "authors": [
+     "Lea Hergert",
+     "Márk Jelasity"
+    ],
+    "url": "https://doi.org/10.1007/s00521-026-12575-1"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7212108567",
+    "doi": "https://doi.org/10.32628/cseit261253",
+    "title": "Deep Learning for Type 2 Diabetes Prediction: A Benchmarking Study Using the PIMA Indians Diabetes Dataset",
+    "year": 2026,
+    "venue": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+    "cited_by": 0,
+    "abstract": "Type 2 diabetes mellitus (T2DM) is a chronic metabolic disorder with a growing global burden, making early and accurate risk prediction a public-health priority. This study develops and evaluates a deep neural network (DNN) for T2DM prediction using the PIMA Indian Diabetes dataset (768 records and 8 clinical features). Physiologically implausible zero values in glucose, blood pressure, skin thickness, insulin, and body-mass index were treated as missing and replaced using median imputation. Inputs were then standardized before modelling. The proposed regularized multilayer DNN used batch normalization, dropout, early stopping, and stratified 5-fold cross-validation, followed by evaluation on a held-out 20% test set. We evaluated both models using the same data splits on logistic regression, random forest, and support vector machine models. The DNN achieved an accuracy of 77.27%, 67.27% precision, 68.52% recall, 67.89% F1-score, and an AUC of 83.61% on the independent test set. DNN was also the most discriminative on both datasets. Glucose, BMI, diabetes pedigree function, and age were the dominant predictors. The limitations of this work consist of small size of the dataset used and noisy labels. The next step in future research should be aimed at improving the model's explainability, increasing the number of samples in the cohort, and federated learning.",
+    "authors": [
+     "Ramesh Prasad Bhatta",
+     "Akhtar Husain"
+    ],
+    "url": "https://doi.org/10.32628/cseit261253"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7168123872",
+    "doi": "https://doi.org/10.1109/tpami.2026.3712551",
+    "title": "Early Stopping Without Validation Data in Weakly Supervised Learning",
+    "year": 2026,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 0,
+    "abstract": "Early stopping is a fundamental technique for mitigating overfitting in machine learning and is especially critical in many weakly supervised learning scenarios. Conventional early stopping, however, needs a sufficiently sized and representative validation set. This creates a trade-off: dedicating more data for validation can diminish the training set and limit model performance, while an insufficient validation set may lead to sub-optimal model selection. This challenge is particularly serious in many weakly supervised learning scenarios where validation data may be entirely unavailable or unreliable. In this paper, we propose Label Wave, which does not require validation data for selecting the desired model across various weakly supervised learning paradigms, including learning with noisy labels (LNL), positive-unlabeled learning, and unlabeled-unlabeled learning. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model excessively fits misleading patterns. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model transitions from fitting reliable patterns to misleading ones. Extensive experiments further provide large-scale evaluation for LNL across diverse noise conditions, model families, optimizers, and data modalities. Label Wave selects near-oracle checkpoints (test-accuracy oracle gaps: 0.15-0.93 percentage points in controlled sweeps and 1.90 percentage points on 71 tabular tasks) and boosts 7 LNL methods by 1.98/2.86 percentage points over 10%/20% hold-out validation.",
+    "authors": [
+     "Suqin Yuan",
+     "Muyang Li",
+     "Lei Feng",
+     "Bo Han",
+     "Gang Niu",
+     "Masashi Sugiyama",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2026.3712551"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7130506799",
+    "doi": "https://doi.org/10.1093/eurheartjsupp/suag002.029",
+    "title": "Detecting Medical Misinformation for Clinical Decision Support: A Robust Neural Approach with Consistency Regularization",
+    "year": 2026,
+    "venue": "European Heart Journal Supplements",
+    "cited_by": 0,
+    "abstract": "Background The rapid and widespread dissemination of medical misinformation on social media platforms poses a significant threat to public health, leading to treatment delays, vaccine hesitancy, and the adoption of harmful practices. Addressing the challenges of overfitting and prediction instability is crucial when fine-tuning pre-trained language models for Chinese microblog health rumor detection, especially given the short, emotionally charged, and noisy nature of public health surveillance data. Purpose This paper aims to propose a simple yet effective training strategy to enhance model generalization and robustness in detecting Chinese microblog health rumors. By integrating R-Drop consistency regularization with robust loss functions, this study seeks to establish a stronger and more reliable performance baseline for identifying and mitigating the impact of harmful health-related rumors, thereby contributing to a healthier online information ecosystem. Methods We fine-tuned two powerful pre-trained Chinese language models, RoBERTa-wwm-ext and MacBERT, using a large corpus from the public Chinese Emergency Corpus (CED) dataset. Our approach introduced R-Drop consistency regularization, which constrains prediction consistency through dual forward passes with dropout and minimizes symmetric Kullback-Leibler (KL) divergence. To handle noisy labels and class imbalance, we compared standard Cross-Entropy loss against Focal Loss and Symmetric Cross-Entropy (SCE), employing a stable learning rate schedule and early stopping to prevent overfitting. Results The MacBERT model consistently outperformed RoBERTa-wwm-ext in health rumor detection. R-Drop consistency regularization yielded stable and significant improvements across all configurations, enhancing both accuracy and F1-score. The optimal configuration, pairing MacBERT with standard Cross-Entropy loss and R-Drop, achieved a peak test accuracy of 0.9198. Notably, a well-regularized standard Cross-Entropy loss proved more effective for this dataset and task than the specialized robust loss functions. Conclusions This research successfully establishes that integrating R-Drop consistency regularization offers a computationally efficient, easily implementable, and highly effective training paradigm for advancing Chinese microblog health rumor detection. The proposed methodology provides a strong, reproducible, and high-performing baseline, offering valuable guidance for public health authorities and social media platforms in combating medical misinformation and enhancing automated systems for safeguarding public health.",
+    "authors": [
+     "Bingqiang Huo",
+     "Fang Li",
+     "Sudan Xin",
+     "Hongjun Wang"
+    ],
+    "url": "https://doi.org/10.1093/eurheartjsupp/suag002.029"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7161488535",
+    "doi": "https://doi.org/10.55606/jcsr-politama.v3i6.6154",
+    "title": "Analysis of Efficientnet-B0 with Sample Reweighting and Early-Learning Regularization for Food Recognition under Label Noise",
+    "year": 2025,
+    "venue": "Journal of Creative Student Research",
+    "cited_by": 0,
+    "abstract": "Food recognition systems are commonly developed under the assumption that training labels are fully accurate. In real-world applications, however, food image datasets frequently contain noisy annotations caused by incorrect user inputs, weak labeling mechanisms, or automated data collection processes. This study investigates the robustness of supervised food recognition under synthetic label noise using the Food-101 dataset Food-101. The research employs EfficientNet-B0 as a computationally efficient backbone model and compares conventional cross-entropy learning with a robust training approach that integrates two mechanisms: (1) small-loss sample reweighting to reduce the influence of potentially corrupted samples, and (2) an early-learning stopping strategy based on the memorization gap between noisy training accuracy and clean validation accuracy. Symmetric label noise levels of 20% and 40% are introduced only into the training data, while validation and testing datasets remain unaffected. Experimental results on a 20-class subset demonstrate that the proposed approach substantially improves clean test accuracy from 0.6476 to 0.8176 under 20% noise and from 0.5636 to 0.6928 under 40% noise. In addition, probability calibration performance measured by Expected Calibration Error (ECE) is improved from 0.1474 to 0.0813 at the 40% noise setting. Additional experiments on the complete 101-class dataset also reveal consistent performance improvements despite shorter training durations. The findings suggest that combining loss-aware sample weighting with memorization-aware early stopping can provide an efficient and practical solution for building robust and reliable food recognition models in noisy-label environments.",
+    "authors": [
+     "Danang Danang",
+     "Toni Wijanarko Adi Putra"
+    ],
+    "url": "https://doi.org/10.55606/jcsr-politama.v3i6.6154"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7118865246",
+    "doi": "https://doi.org/10.20868/upm.thesis.92220",
+    "title": "Design of Deep Learning Classification Algorithms based on Information and Complexity Metrics",
+    "year": 2025,
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Deep neural networks have achieved extraordinary success in supervised learning, driving major breakthroughs in fields such as computer vision, speech recognition, and natural language processing. Their ability to automatically learn complex patterns from large datasets has made them a cornerstone of modern artificial intelligence. However, their practical deployment still leaves room for improvement. Challenges such as data imbalance, label noise, and overfitting are particularly prevalent in real-world scenarios, especially in time-series applications. Furthermore, although these models can autonomously extract relevant features from raw data, numerous studies have shown that effective feature extraction and preprocessing can still significantly enhance their performance. Moreover, it is not yet fully understood how these models consistently achieve generalization. To address these limitations, this thesis explores how novel information theory divergences and functionals can be systematically integrated into the deep learning pipeline. The work is structured around two complementary contributions: preprocessing of the input data and optimization of the learning process. From a preprocessing perspective, this thesis proposes a novel methodology for transforming non-stationary time-series signals into an ordered sequence of differential entropic, informational, and complexity-based metrics (EICs) to enhance machine learning performance. For inference, the methodology relies on Kernel density estimation, specifically tuned with a new data-driven bandwidth selection method designed for time-series data. The resulting feature extraction approach is evaluated on both synthetic signals and real-world electroencephalographic (EEG) recordings. In particular, its application to seizure detection in scalp-EEG shows that this preprocessing strategy improves the performance of various neural architectures compared to alternative preprocessing methods. On the optimization side, this thesis introduces the Jensen Tsallis divergence loss function to address dataset imbalance. This loss function incorporates a tunable parameter that regulates the penalization of output confidence, effectively acting as a regularizer. This formulation enhances generalization and mitigates overfitting, particularly in scenarios with severe class imbalance. Extensive experiments on diverse benchmark datasets show that this approach consistently outperforms traditional loss functions, especially under highly imbalanced conditions. Also on the optimization side, this thesis addresses the problem of overfitting in the presence of label noise by introducing a novel metric: the Class-Conditional Neuron Pre-Activation Divergence (CND). When exposed to label-noise-polluted datasets, neural networks tend to initially learn well-labeled samples and later overfit noisy labels, thereby reducing their generalization capability. The CND captures this transition from generalization to memorization by analyzing the evolution of class-dependent neuron activations across training epochs. Since it is computed directly on the training dataset, CND can be used as a proxy for early stopping by identifying the point of peak generalization, eliminating the need for a clean validation set. Additionally, CND serves as a guide for neuron pruning, helping to identify and retain neurons that are most relevant for generalization. In summary, this thesis proposes several approaches to enhance deep learning model performance by integrating information-theoretic principles at two critical stages: data preprocessing and optimization. The proposed methods are validated across diverse datasets and use cases, showing how information-based functionals can act as regularizers and thereby improve the performance of deep learning algorithms. RESUMEN Las redes neuronales profundas han alcanzado un éxito notable en el aprendizaje supervisado, impulsando avances en visión por computador, reconocimiento del habla y procesamiento del lenguaje natural. Su capacidad de aprender patrones complejos a partir de grandes volúmenes de datos las ha convertido en un pilar de la inteligencia artificial moderna. Sin embargo, su aplicación práctica aún presenta retos. Problemas como el desbalance de clases, el ruido en las etiquetas y el sobreajuste son frecuentes en escenarios reales, especialmente en aplicaciones con series temporales. Además, aunque estos modelos pueden extraer características relevantes de forma autónoma, diversos estudios muestran que un preprocesamiento adecuado puede potenciar significativamente su rendimiento. Asimismo, no se comprende del todo cómo logran generalizar de manera consistente. Para abordar estas limitaciones, esta tesis explora cómo integrar divergencias y funcionales de la teoría de la información en el flujo de trabajo del aprendizaje profundo. El trabajo se organiza en dos contribuciones: el preprocesamiento de datos y la optimización del aprendizaje. En cuanto al preprocesamiento, se propone una metodología novedosa para transformar señales temporales no estacionarias en secuencias de métricas diferenciales de entropía, información y complejidad (EICs), con el fin de mejorar el rendimiento de los algoritmos. Para la inferencia, se emplea la estimación de la densidad de Kernel, ajustada mediante un nuevo método de selección de ancho de banda diseñado para series temporales. Esta estrategia se evalúa tanto en señales sintéticas como en registros EEG reales. En particular, su aplicación a la detección de crisis epilépticas en scalp-EEG demuestra mejoras frente a métodos alternativos en diversas arquitecturas neuronales. Respecto a la optimización, se introduce la función de pérdida basada en la divergencia de Jensen Tsallis para abordar el desbalance de clases. Esta incorpora un parámetro que regula la penalización de la confianza en las salidas del modelo, actuando como regularizador. Con ello, se mejora la generalización y se mitiga el sobreajuste, especialmente en contextos con fuerte desbalance. Experimentos en distintos conjuntos de referencia muestran que este enfoque supera a las funciones de pérdida tradicionales en escenarios altamente desbalanceados. Asimismo, se aborda el sobreajuste en presencia de ruido en las etiquetas mediante una métrica novedosa: la Class-Conditional Neuron Pre-Activation Divergence (CND). En conjuntos con ruido, las redes primero aprenden correctamente las muestras bien etiquetadas y luego tienden a memorizar las erróneas, reduciendo su capacidad de generalización. La CND captura esta transición analizando la evolución de las activaciones neuronales dependientes de la clase a lo largo del entrenamiento. Al calcularse directamente sobre el conjunto de entrenamiento, permite identificar el punto de máxima generalización y utilizarse como criterio de parada temprana, sin necesidad de un conjunto de validación limpio. Además, sirve como guía para la poda de neuronas, conservando las más relevantes. En resumen, esta tesis propone enfoques que mejoran el rendimiento de los modelos de aprendizaje profundo mediante la incorporación de principios de la teoría de la información en dos etapas clave: el preprocesamiento y la optimización. Los métodos se validan en diversos casos de uso, mostrando cómo los funcionales basados en información actúan como regularizadores que fortalecen la generalización y el desempeño de los algoritmos de aprendizaje profundos.",
+    "authors": [
+     "Antonio Squicciarini"
+    ],
+    "url": "https://doi.org/10.20868/upm.thesis.92220"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7126916635",
+    "doi": null,
+    "title": "Robust Representation Learning: Understanding the Role of Early Stopping amidst Noisy Labels",
+    "year": 2024,
+    "venue": "The Sydney eScholarship Repository (The University of Sydney)",
+    "cited_by": 0,
+    "abstract": "As large models grow in popularity, the demand for data has skyrocketed. This surge in demand has surpassed the availability of high-quality annotated data and even outstripped the volume humans can realistically produce. Consequently, training now often relies on vast amounts of data sourced directly from the Internet, which inevitably includes a significant portion of inaccurately or incorrectly labeled data. It has been observed that deep neural networks have a tendency to overfit to such noisy data, resulting in compromised generalization ability. To mitigate this challenge, a variety of robust strategies have been explored and put forward. Among these, methods based on early stopping have stood out by consistently achieving substantial success. Despite the pivotal role of early stopping in addressing label noise, a comprehensive understanding of its intricacies remains elusive. This thesis endeavors to bridge this gap, offering several novel contributions that deepen our insight into early stopping. First, it introduces an algorithm specifically designed to harness the strengths of early stopping, enabling the extraction of hard confident examples from noisy datasets. Next, it reveals that the adverse effects of mislabeled examples become more pronounced in the layers nearing the output and proposes a refined early stopping approach via a progressive stopping strategy. Additionally, this thesis broadens the applicability of early stopping, applying it to self-supervised learning with the goal of overcoming semantic shift challenges. Finally, it provides an empirical examination the constraints of early stopping, seeking solutions for the issues posed by real-world label noise.",
+    "authors": [
+     "Yingbin Bai"
+    ],
+    "url": "https://openalex.org/W7126916635"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7126819137",
+    "doi": null,
+    "title": "Phase-Amplitude Spectrum Disentangled Early Stopping for Learning with Noisy Labels",
+    "year": 2023,
+    "venue": "The Sydney eScholarship Repository (The University of Sydney)",
+    "cited_by": 0,
+    "abstract": "In recent years, convolutional neural networks (CNNs) have risen to prominence in vision tasks, demonstrating unmatched capabilities in pattern recognition and image classification. Despite their strengths, a persistent challenge is their vulnerability to label noise. When trained on datasets marred by mislabeling, CNNs often succumb to overfitting, which diminishes their performance on new, unseen data. A prevalent remedy for this issue is the early stopping strategy, which halts training before overfitting sets in, thereby preventing the model from assimilating the noise. The efficacy of early stopping can be further amplified when paired with insights from the biological vision system. Research in this domain has highlighted the unique roles of the amplitude spectrum (AS) and the phase spectrum (PS) in visual processing. Intriguingly, the phase spectrum, which encapsulates richer semantic information in images, has proven more potent in enhancing the resilience of CNNs to label noise than its amplitude counterpart. Inspired by these findings, we present the Phase-AmplituDe DisentangLed Early Stopping (PADDLES) method. This novel technique utilizes the discrete Fourier transform (DFT) to partition features into their respective amplitude and phase spectrum components. By judiciously applying early stopping at varied stages of training for each component, PADDLES capitalizes on the robust attributes of the phase spectrum while curbing the potential drawbacks of the amplitude spectrum. Through rigorous experimentation, PADDLES has showcased its effectiveness. Whether tested on synthetic datasets infused with artificial noise or real-world datasets with inherent mislabeling, PADDLES consistently surpasses conventional early stopping methods. Furthermore, it establishes new state-of-the-art benchmarks, redefining standards for training CNNs amidst label noise.",
+    "authors": [
+     "Hui Kang"
+    ],
+    "url": "https://openalex.org/W7126819137"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3030318827",
+    "doi": null,
+    "title": "Learning to classify images without explicit human annotations",
+    "year": 2020,
+    "venue": "Rice Research Repository (Rice University)",
+    "cited_by": 0,
+    "abstract": "Image classification problems today are often solved by first collecting examples along with candidate labels, second obtaining clean labels from workers, and third training a large, overparameterized deep neural network on the clean examples. The second, manual labeling step is often the most expensive one as it requires manually going through all examples. In this thesis we propose to i) skip the manual labeling step entirely, ii) directly train the deep neural network on the noisy candidate labels, and iii) early stop the training to avoid overfitting. With this procedure we exploit an intriguing property of overparameterized neural networks: While they are capable of perfectly fitting the noisy data, gradient descent fits clean labels faster than noisy ones. Thus, training and early stopping on noisy labels resembles training on clean labels only. Our results show that early stopping the training of standard deep networks (such as ResNet-18) on a subset of the Tiny Images dataset (which is obtained without any explicit human labels and only about half of the labels are correct), gives a significantly higher test performance than when trained on the clean CIFAR-10 training dataset (which is obtained by labeling a subset of the Tiny Images dataset). We also demonstrate that the performance gains are consistent across all the classes and are not a result of trivial or non-trivial overlaps between the datasets. In addition, our results show that the noise generated through the label collection process is not nearly as adversarial for learning as the noise generated by randomly flipping labels, which is the noise most prevalent in works demonstrating noise robustness of neural networks. We also confirm that our results continue to hold for other datasets by considering the large-scale problem of classifying a sub-set of the ImageNet with the images we obtain from Flickr, only by keyword searches and without any manual labeling.",
+    "authors": [
+     "Yilmaz, Fatih Furkan"
+    ],
+    "url": "https://openalex.org/W3030318827"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2980515235",
+    "doi": null,
+    "title": "Leveraging inductive bias of neural networks for learning without explicit human annotations",
+    "year": 2019,
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Classification problems today are often solved by first collecting examples along with candidate labels, second obtaining clean labels from workers, and third training a large, overparameterized deep neural network on the clean examples. The second, manual labeling step is often the most expensive one as it requires manually going through all examples. In this paper we propose to i) skip the manual labeling step entirely, ii) directly train the deep neural network on the noisy candidate labels, and iii) early stop the training to avoid overfitting. With this procedure we exploit an intriguing property of large overparameterized neural networks: While they are capable of perfectly fitting the noisy data, gradient descent fits clean labels faster than noisy ones. Thus, training and early stopping on noisy labels resembles training on clean labels only. Our results show that early stopping the training of standard deep networks (such as ResNet-18) on a subset of the Tiny Images dataset (which is obtained without any explicit human labels and only about half of the labels are correct), gives a significantly higher test performance than when trained on the clean CIFAR-10 training dataset (which is obtained by labeling a subset of the Tiny Images dataset). In addition, our results show that the noise generated through the label collection process is not nearly as adversarial for learning as the noise generated by randomly flipping labels, which is the noise most prevalent in works demonstrating noise robustness of neural networks.",
+    "authors": [
+     "Fatih Yılmaz",
+     "Reinhard Heckel"
+    ],
+    "url": "https://openalex.org/W2980515235"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2925181975",
+   "doi": "https://doi.org/10.48550/arxiv.1903.11680",
+   "title": "Gradient Descent with Early Stopping is Provably Robust to Label Noise for Overparameterized Neural Networks",
+   "year": 2019,
+   "venue": "International Conference on Artificial Intelligence and Statistics",
+   "cited_by": 434,
+   "abstract": "Modern neural networks are typically trained in an over-parameterized regime where the parameters of the model far exceed the size of the training data. Such neural networks in principle have the capacity to (over)fit any set of labels including pure noise. Despite this, somewhat paradoxically, neural network models trained via first-order methods continue to predict well on yet unseen test data. This paper takes a step towards demystifying this phenomena. Under a rich dataset model, we show that gradient descent is provably robust to noise/corruption on a constant fraction of the labels despite overparameterization. In particular, we prove that: (i) In the first few iterations where the updates are still in the vicinity of the initialization gradient descent only fits to the correct labels essentially ignoring the noisy labels. (ii) to start to overfit to the noisy labels network must stray rather far from from the initialization which can only occur after many more iterations. Together, these results show that gradient descent with early stopping is provably robust to label noise and shed light on the empirical robustness of deep networks as well as commonly adopted heuristics to prevent overfitting.",
+   "authors": [
+    "Mingchen Li",
+    "Mahdi Soltanolkotabi",
+    "Samet Oymak"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1903.11680"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3123795136",
+   "doi": null,
+   "title": "Robust early-learning: Hindering the memorization of noisy labels",
+   "year": 2021,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 391,
+   "abstract": "The \\textit{memorization effects} of deep networks show that they will first memorize training data with clean labels and then those with noisy labels. The \\textit{early stopping} method therefore can be exploited for learning with noisy labels. However, the side effect brought by noisy labels will influence the memorization of clean labels before early stopping. In this paper, motivated by the \\textit{lottery ticket hypothesis} which shows that only partial parameters are important for generalization, we find that only partial parameters are important for fitting clean labels and generalize well, which we term as \\textit{critical parameters}; while the other parameters tend to fit noisy labels and cannot generalize well, which we term as \\textit{non-critical parameters}. Based on this, we propose \\textit{robust early-learning} to reduce the side effect of noisy labels before early stopping and thus enhance the memorization of clean labels. Specifically, in each iteration, we divide all parameters into the critical and non-critical ones, and then perform different update rules for different types of parameters. Extensive experiments on benchmark-simulated and real-world label-noise datasets demonstrate the superiority of the proposed method over the state-of-the-art label-noise learning methods.",
+   "authors": [
+    "Xiaobo Xia",
+    "Tongliang Liu",
+    "Bo Han",
+    "Chen Gong",
+    "Nannan Wang",
+    "Zongyuan Ge",
+    "Yi Chang"
+   ],
+   "url": "https://openalex.org/W3123795136"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3173510136",
+   "doi": "https://doi.org/10.48550/arxiv.2106.15853",
+   "title": "Understanding and Improving Early Stopping for Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "neural information processing systems",
+   "cited_by": 353,
+   "abstract": "The memorization effect of deep neural network (DNN) plays a pivotal role in many state-of-the-art label-noise learning methods. To exploit this property, the early stopping trick, which stops the optimization at the early stage of training, is usually adopted. Current methods generally decide the early stopping point by considering a DNN as a whole. However, a DNN can be considered as a composition of a series of layers, and we find that the latter layers in a DNN are much more sensitive to label noise, while their former counterparts are quite robust. Therefore, selecting a stopping point for the whole network may make different DNN layers antagonistically affected each other, thus degrading the final performance. In this paper, we propose to separate a DNN into different parts and progressively train them to address this problem. Instead of the early stopping, which trains a whole DNN all at once, we initially train former DNN layers by optimizing the DNN with a relatively large number of epochs. During training, we progressively train the latter DNN layers by using a smaller number of epochs with the preceding layers fixed to counteract the impact of noisy labels. We term the proposed method as progressive early stopping (PES). Despite its simplicity, compared with the early stopping, PES can help to obtain more promising and stable results. Furthermore, by combining PES with existing approaches on noisy label training, we achieve state-of-the-art performance on image classification benchmarks.",
+   "authors": [
+    "Yingbin Bai",
+    "Erkun Yang",
+    "Bo Han",
+    "Yanhua Yang",
+    "Jiatong Li",
+    "Yinian Mao",
+    "Niu, Gang",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2106.15853"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2977953007",
+   "doi": "https://doi.org/10.48550/arxiv.1905.11368",
+   "title": "Simple and Effective Regularization Methods for Training on Noisily Labeled Data with Generalization Guarantee",
+   "year": 2020,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 142,
+   "abstract": "Over-parameterized deep neural networks trained by simple first-order methods are known to be able to fit any labeling of data. Such over-fitting ability hinders generalization when mislabeled training examples are present. On the other hand, simple regularization methods like early-stopping can often achieve highly nontrivial performance on clean test data in these scenarios, a phenomenon not theoretically understood. This paper proposes and analyzes two simple and intuitive regularization methods: (i) regularization by the distance between the network parameters to initialization, and (ii) adding a trainable auxiliary variable to the network output for each training example. Theoretically, we prove that gradient descent training with either of these two methods leads to a generalization guarantee on the clean data distribution despite being trained using noisy labels. Our generalization analysis relies on the connection between wide neural network and neural tangent kernel (NTK). The generalization bound is independent of the network size, and is comparable to the bound one can get when there is no label noise. Experimental results verify the effectiveness of these methods on noisily labeled datasets.",
+   "authors": [
+    "Wei Hu",
+    "Zhiyuan Li",
+    "Dingli Yu"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1905.11368"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3040157805",
+   "doi": "https://doi.org/10.48550/arxiv.1911.08059",
+   "title": "How does Early Stopping Help Generalization against Label Noise?",
+   "year": 2019,
+   "venue": "arXiv",
+   "cited_by": 104,
+   "abstract": "Noisy labels are very common in real-world training data, which lead to poor generalization on test data because of overfitting to the noisy labels. In this paper, we claim that such overfitting can be avoided by \"early stopping\" training a deep neural network before the noisy labels are severely memorized. Then, we resume training the early stopped network using a \"maximal safe set,\" which maintains a collection of almost certainly true-labeled samples at each epoch since the early stop point. Putting them all together, our novel two-phase training method, called Prestopping, realizes noise-free training under any type of label noise for practical use. Extensive experiments using four image benchmark data sets verify that our method significantly outperforms four state-of-the-art methods in test error by 0.4-8.2 percent points under existence of real-world noise.",
+   "authors": [
+    "Hwanjun Song",
+    "Minseok Kim",
+    "Dongmin Park",
+    "Jae-Gil Lee"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1911.08059"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4391376254",
+   "doi": "https://doi.org/10.48550/arxiv.2401.15604",
+   "title": "Neural Network-Based Score Estimation in Diffusion Models: Optimization and Generalization",
+   "year": 2024,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 72,
+   "abstract": "Diffusion models have become a leading paradigm in generative AI, with score estimation via denoising score matching as a central component. While recent theory provides strong statistical guarantees, it typically relies on algorithm-agnostic assumptions and treats empirical risk minimization as if it were solved exactly. In practice, however, score functions are parameterized by highly nonconvex neural networks and trained by gradient descent (GD), and it remains unclear whether such practical procedures admit rigorous guarantees. We take a first step toward this question by developing a mathematical framework for score estimation with GD-trained neural networks. Our analysis addresses both optimization and generalization. We introduce a parametric formulation that reduces denoising score matching to a regression problem with noisy labels. This setting poses several challenges, including unbounded inputs, vector-valued outputs, and an additional time variable, which prevent a direct application of existing techniques. We show that, with a suitable design, the dynamics of GD-trained networks can be approximated by a sequence of localized kernel regression problems. We also show that prolonged training on noisy labels leads to overfitting, and derive an early-stopping rule adapted to unbounded domains. As a consequence, we establish the first minimax-optimal generalization bounds for GD-trained neural networks in diffusion models. Experiments on the Credit Default dataset further show that our theory-guided training framework achieves performance comparable to heavily tuned heuristic methods for generating high-fidelity financial tabular data.",
+   "authors": [
+    "Yinbin Han",
+    "Meisam Razaviyayn",
+    "Renyuan Xu"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2401.15604"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4225693694",
+   "doi": "https://doi.org/10.48550/arxiv.2203.10036",
+   "title": "On the Generalization Mystery in Deep Learning",
+   "year": 2022,
+   "venue": "arXiv",
+   "cited_by": 66,
+   "abstract": "The generalization mystery in deep learning is the following: Why do over-parameterized neural networks trained with gradient descent (GD) generalize well on real datasets even though they are capable of fitting random datasets of comparable size? Furthermore, from among all solutions that fit the training data, how does GD find one that generalizes well (when such a well-generalizing solution exists)? We argue that the answer to both questions lies in the interaction of the gradients of different examples during training. Intuitively, if the per-example gradients are well-aligned, that is, if they are coherent, then one may expect GD to be (algorithmically) stable, and hence generalize well. We formalize this argument with an easy to compute and interpretable metric for coherence, and show that the metric takes on very different values on real and random datasets for several common vision networks. The theory also explains a number of other phenomena in deep learning, such as why some examples are reliably learned earlier than others, why early stopping works, and why it is possible to learn from noisy labels. Moreover, since the theory provides a causal explanation of how GD finds a well-generalizing solution when one exists, it motivates a class of simple modifications to GD that attenuate memorization and improve generalization. Generalization in deep learning is an extremely broad phenomenon, and therefore, it requires an equally general explanation. We conclude with a survey of alternative lines of attack on this problem, and argue that the proposed approach is the most viable one on this basis.",
+   "authors": [
+    "Satrajit Chatterjee",
+    "Piotr Zieliński"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2203.10036"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4407425060",
+   "doi": "https://doi.org/10.48550/arxiv.2502.07551",
+   "title": "Early Stopping Against Label Noise Without Validation Data",
+   "year": 2024,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 56,
+   "abstract": "Early stopping methods in deep learning face the challenge of balancing the volume of training and validation data, especially in the presence of label noise. Concretely, sparing more data for validation from training data would limit the performance of the learned model, yet insufficient validation data could result in a sub-optimal selection of the desired model. In this paper, we propose a novel early stopping method called Label Wave, which does not require validation data for selecting the desired model in the presence of label noise. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model unduly fits mislabeled data. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model excessively fits mislabeled data. Through extensive experiments, we show both the effectiveness of the Label Wave method across various settings and its capability to enhance the performance of existing methods for learning with noisy labels.",
+   "authors": [
+    "Suqin Yuan",
+    "Lei Feng",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2502.07551"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3173733742",
+   "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 48,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng‐Ann Heng"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2978544343",
+   "doi": "https://doi.org/10.48550/arxiv.1910.01255",
+   "title": "Distillation $\\approx$ Early Stopping? Harvesting Dark Knowledge Utilizing Anisotropic Information Retrieval For Overparameterized Neural Network",
+   "year": 2019,
+   "venue": "arXiv",
+   "cited_by": 44,
+   "abstract": "Distillation is a method to transfer knowledge from one model to another and often achieves higher accuracy with the same capacity. In this paper, we aim to provide a theoretical understanding on what mainly helps with the distillation. Our answer is \"early stopping\". Assuming that the teacher network is overparameterized, we argue that the teacher network is essentially harvesting dark knowledge from the data via early stopping. This can be justified by a new concept, {Anisotropic Information Retrieval (AIR)}, which means that the neural network tends to fit the informative information first and the non-informative information (including noise) later. Motivated by the recent development on theoretically analyzing overparameterized neural networks, we can characterize AIR by the eigenspace of the Neural Tangent Kernel(NTK). AIR facilities a new understanding of distillation. With that, we further utilize distillation to refine noisy labels. We propose a self-distillation algorithm to sequentially distill knowledge from the network in the previous training epoch to avoid memorizing the wrong labels. We also demonstrate, both theoretically and empirically, that self-distillation can benefit from more than just early stopping. Theoretically, we prove convergence of the proposed algorithm to the ground truth labels for randomly initialized overparameterized neural networks in terms of $\\ell_2$ distance, while the previous result was on convergence in $0$-$1$ loss. The theoretical result ensures the learned neural network enjoy a margin on the training data which leads to better generalization. Empirically, we achieve better testing accuracy and entirely avoid early stopping which makes the algorithm more user-friendly.",
+   "authors": [
+    "Bin Dong",
+    "Jikai Hou",
+    "Yiping Lu",
+    "Zhihua Zhang"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1910.01255"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4390872197",
+   "doi": "https://doi.org/10.1109/iccv51070.2023.01533",
+   "title": "PADDLES: Phase-Amplitude Spectrum Disentangled Early Stopping for Learning with Noisy Labels",
+   "year": 2023,
+   "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "cited_by": 38,
+   "abstract": "Convolutional Neural Networks (CNNs) are powerful in learning patterns of different vision tasks, but they are sensitive to label noise and may overfit to noisy labels during training. The early stopping strategy averts updating CNNs during the early training phase and is widely employed in the presence of noisy labels. Motivated by biological findings that the amplitude spectrum (AS) and phase spectrum (PS) in the frequency domain play different roles in the animal’s vision system, we observe that PS, which captures more semantic information, can increase the robustness of CNNs to label noise, more so than AS can. We thus propose early stops at different times for AS and PS by disentangling the features of some layer(s) into AS and PS using Discrete Fourier Transform (DFT) during training. Our proposed Phase-AmplituDe DisentangLed Early Stopping (PADDLES) method is shown to be effective on both synthetic and real-world label-noise datasets. PADDLES out-performs other early stopping methods and obtains state-of-the-art performance.",
+   "authors": [
+    "Huaxi Huang",
+    "Hui Suk Kang",
+    "Sheng Liu",
+    "Olivier Salvado",
+    "Thierry Rakotoarivelo",
+    "Dadong Wang",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.1109/iccv51070.2023.01533"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4319300592",
+   "doi": "https://doi.org/10.1109/wacv56688.2023.00531",
+   "title": "Bootstrapping the Relationship Between Images and Their Clean and Noisy Labels",
+   "year": 2023,
+   "venue": "IEEE Winter Conference on Applications of Computer Vision",
+   "cited_by": 31,
+   "abstract": "Many state-of-the-art noisy-label learning methods rely on learning mechanisms that estimate the samples’ clean labels during training and discard their original noisy labels. However, this approach prevents the learning of the relationship between images, noisy labels and clean labels, which has been shown to be useful when dealing with instance-dependent label noise problems. Further-more, methods that do aim to learn this relationship re-quire cleanly annotated subsets of data, as well as distillation or multi-faceted models for training. In this paper, we propose a new training algorithm that relies on a simple model to learn the relationship between clean and noisy labels without the need for a cleanly labelled subset of data. Our algorithm follows a 3-stage process, namely: 1) self-supervised pre-training followed by an early-stopping training of the classifier to confidently predict clean labels for a subset of the training set; 2) use the clean set from stage (1) to bootstrap the relationship between images, noisy labels and clean labels, which we exploit for effective relabelling of the remaining training set using semi-supervised learning; and 3) supervised training of the classifier with all relabelled samples from stage (2). By learning this relationship, we achieve state-of-the-art performance in asymmetric and instance-dependent label noise problems1. Code is available at https://github.com/btsmart/bootstrapping-label-noise.",
+   "authors": [
+    "Brandon Smart",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1109/wacv56688.2023.00531"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4393285799",
+   "doi": "https://doi.org/10.1109/tpami.2024.3382138",
+   "title": "Tackling Noisy Labels With Network Parameter Additive Decomposition",
+   "year": 2024,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 28,
+   "abstract": "Given data with noisy labels, over-parameterized deep networks suffer overfitting mislabeled data, resulting in poor generalization. The memorization effect of deep networks shows that although the networks have the ability to memorize all noisy data, they would first memorize clean training data, and then gradually memorize mislabeled training data. A simple and effective method that exploits the memorization effect to combat noisy labels is early stopping. However, early stopping cannot distinguish the memorization of clean data and mislabeled data, resulting in the network still inevitably overfitting mislabeled data in the early training stage. In this paper, to decouple the memorization of clean data and mislabeled data, and further reduce the side effect of mislabeled data, we perform additive decomposition on network parameters. Namely, all parameters are additively decomposed into two groups, i.e., parameters w are decomposed as w=σ+γ. Afterward, the parameters σ are considered to memorize clean data, while the parameters γ are considered to memorize mislabeled data. Benefiting from the memorization effect, the updates of the parameters σ are encouraged to fully memorize clean data in early training, and then discouraged with the increase of training epochs to reduce interference of mislabeled data. The updates of the parameters γ are the opposite. In testing, only the parameters σ are employed to enhance generalization. Extensive experiments on both simulated and real-world benchmarks confirm the superior performance of our method.",
+   "authors": [
+    "Jingyi Wang",
+    "Xiaobo Xia",
+    "Long Lan",
+    "Xinghao Wu",
+    "Jun Yu",
+    "Wenjing Yang",
+    "Bo Han",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2024.3382138"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3006035290",
+   "doi": "https://doi.org/10.48550/arxiv.2002.06541",
+   "title": "Learning Not to Learn in the Presence of Noisy Labels",
+   "year": 2020,
+   "venue": "arXiv",
+   "cited_by": 24,
+   "abstract": "Learning in the presence of label noise is a challenging yet important task: it is crucial to design models that are robust in the presence of mislabeled datasets. In this paper, we discover that a new class of loss functions called the gambler's loss provides strong robustness to label noise across various levels of corruption. We show that training with this loss function encourages the model to \"abstain\" from learning on the data points with noisy labels, resulting in a simple and effective method to improve robustness and generalization. In addition, we propose two practical extensions of the method: 1) an analytical early stopping criterion to approximately stop training before the memorization of noisy labels, as well as 2) a heuristic for setting hyperparameters which do not require knowledge of the noise corruption rate. We demonstrate the effectiveness of our method by achieving strong results across three image and text classification tasks as compared to existing baselines.",
+   "authors": [
+    "Liu Ziyin",
+    "Blair Chen",
+    "Ru Wang",
+    "Paul Pu Liang",
+    "Ruslan R. Salakhutdinov",
+    "Louis‐Philippe Morency",
+    "Masahito Ueda"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2002.06541"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4385572116",
+   "doi": "https://doi.org/10.18653/v1/2023.acl-industry.38",
+   "title": "SaFER: A Robust and Efficient Framework for Fine-tuning BERT-based Classifier with Noisy Labels",
+   "year": 2023,
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "cited_by": 20,
+   "abstract": "Learning on noisy datasets is a challenging problem when pre-trained language models are applied to real-world text classification tasks. In numerous industrial applications, acquiring task-specific datasets with 100% accurate labels is difficult, thus many datasets are accompanied by label noise at different levels. Previous work has shown that existing noise-handling methods could not improve the peak performance of BERT on noisy datasets, and might even deteriorate it. In this paper, we propose SaFER, a robust and efficient fine-tuning framework for BERT-based text classifiers, combating label noises without access to any clean data for training or validation. Utilizing a label-agnostic early-stopping strategy and self-supervised learning, our proposed framework achieves superior performance in terms of both accuracy and speed on multiple text classification benchmarks. The trained model is finally fully deployed in several industrial biomedical literature mining tasks and demonstrates high effectiveness and efficiency.",
+   "authors": [
+    "Zhenting Qi",
+    "Xiaoyu Tan",
+    "Chao Qu",
+    "Yinghui Xu",
+    "Yuan Qi"
+   ],
+   "url": "https://doi.org/10.18653/v1/2023.acl-industry.38"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3202157745",
+   "doi": "https://doi.org/10.48550/arxiv.2110.03321",
+   "title": "Robustness and Reliability When Training With Noisy Labels",
+   "year": 2022,
+   "venue": "International Conference on Artificial Intelligence and Statistics",
+   "cited_by": 18,
+   "abstract": "Labelling of data for supervised learning can be costly and time-consuming and the risk of incorporating label noise in large data sets is imminent. When training a flexible discriminative model using a strictly proper loss, such noise will inevitably shift the solution towards the conditional distribution over noisy labels. Nevertheless, while deep neural networks have proven capable of fitting random labels, regularisation and the use of robust loss functions empirically mitigate the effects of label noise. However, such observations concern robustness in accuracy, which is insufficient if reliable uncertainty quantification is critical. We demonstrate this by analysing the properties of the conditional distribution over noisy labels for an input-dependent noise model. In addition, we evaluate the set of robust loss functions characterised by noise-insensitive, asymptotic risk minimisers. We find that strictly proper and robust loss functions both offer asymptotic robustness in accuracy, but neither guarantee that the final model is calibrated. Moreover, even with robust loss functions, overfitting is an issue in practice. With these results, we aim to explain observed robustness of common training practices, such as early stopping, to label noise. In addition, we aim to encourage the development of new noise-robust algorithms that not only preserve accuracy but that also ensure reliability.",
+   "authors": [
+    "Amanda Olmin",
+    "Fredrik Lindsten"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2110.03321"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3178485579",
+   "doi": "https://doi.org/10.1007/978-3-030-86520-7_14",
+   "title": "Disparity Between Batches as a Signal for Early Stopping",
+   "year": 2021,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 15,
+   "abstract": "",
+   "authors": [
+    "Mahsa Forouzesh",
+    "Patrick Thiran"
+   ],
+   "url": "https://doi.org/10.1007/978-3-030-86520-7_14"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4401024683",
+   "doi": "https://doi.org/10.24963/ijcai.2024/599",
+   "title": "FedES: Federated Early-Stopping for Hindering Memorizing Heterogeneous Label Noise",
+   "year": 2024,
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "cited_by": 14,
+   "abstract": "Federated learning (FL) facilitates collaborative model training across distributed clients while maintaining privacy. Federated noisy label learning (FNLL) is more of a challenge for data inaccessibility and noise heterogeneity. Existing works primarily assume clients are either noisy or clean, which may lack the flexibility to adapt to diverse label noise across different clients, especially when entirely clean or noisy clients are not the majority. To address this, we propose a general noise-robust federated learning framework called Federated Early-Stopping (FedES), which adaptively updates critical parameters of each local model based on their noise rates, thereby avoiding overfitting to noisy labels. FedES is composed of two stages: federated noise estimation and parameter-adaptive local updating \\& global aggregation. We introduce a signed distance based on local and global gradients during a federated round to estimate clients' noise rates without requiring additional information. Based on this measure, we employ various degrees of early-stopping during local updating on the clients, and further, a noise-aware global aggregation is employed to achieve noise-robust learning. Extensive experiments conducted on varying synthetic and real-world label noise demonstrate the superior performance of FedES over the state-of-the-art methods.",
+   "authors": [
+    "Bixiao Zeng",
+    "Xiaodong Yang",
+    "Yiqiang Chen",
+    "Zhiqi Shen",
+    "Hanchao Yu",
+    "Yingwei Zhang"
+   ],
+   "url": "https://doi.org/10.24963/ijcai.2024/599"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2990476713",
+   "doi": "https://doi.org/10.1109/access.2019.2954547",
+   "title": "Limited Gradient Descent: Learning With Noisy Labels",
+   "year": 2019,
+   "venue": "IEEE Access",
+   "cited_by": 14,
+   "abstract": "Label noise may affect the generalization of classifiers, and the effective learning of main patterns from samples with noisy labels is an important challenge. Recent studies have shown that deep neural networks tend to prioritize the learning of simple patterns over the memorization of noise patterns. This suggests a possible method to search for the best generalization that learns the main pattern until the noise begins to be memorized. Traditional approaches often employ a clean validation set to find the best stop timing of learning, i.e., early stopping. However, the generalization performance of such methods relies on the quality of validation sets. Further, in practice, a clean validation set is sometimes difficult to obtain. To solve this problem, we propose a method that can estimate the optimal stopping timing without a clean validation set, called limited gradient descent. We modified the labels of a few samples in a noisy dataset to obtain false labels and to create a reverse pattern. By monitoring the learning progress of the noisy and reverse samples, we can determine the stop timing of learning. In this paper, we also theoretically provide some necessary conditions on learning with noisy labels. Experimental results on CIFAR-10 and CIFAR-100 datasets demonstrate that our approach has a comparable generalization performance to methods relying on a clean validation set. Thus, on the noisy Clothing-1M dataset, our approach surpasses methods that rely on a clean validation set.",
+   "authors": [
+    "Yi Jie Sun",
+    "Yan Wen Tian",
+    "Yiping Xu",
+    "Jianxiang Li"
+   ],
+   "url": "https://doi.org/10.1109/access.2019.2954547"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4414581966",
+   "doi": "https://doi.org/10.48550/arxiv.2505.18909",
+   "title": "On the Role of Label Noise in the Feature Learning Process",
+   "year": 2025,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 12,
+   "abstract": "Deep learning with noisy labels presents significant challenges. In this work, we theoretically characterize the role of label noise from a feature learning perspective. Specifically, we consider a signal-noise data distribution, where each sample comprises a label-dependent signal and label-independent noise, and rigorously analyze the training dynamics of a two-layer convolutional neural network under this data setup, along with the presence of label noise. Our analysis identifies two key stages. In Stage I, the model perfectly fits all the clean samples (i.e., samples without label noise) while ignoring the noisy ones (i.e., samples with noisy labels). During this stage, the model learns the signal from the clean samples, which generalizes well on unseen data. In Stage II, as the training loss converges, the gradient in the direction of noise surpasses that of the signal, leading to overfitting on noisy samples. Eventually, the model memorizes the noise present in the noisy samples and degrades its generalization ability. Furthermore, our analysis provides a theoretical basis for two widely used techniques for tackling label noise: early stopping and sample selection. Experiments on both synthetic and real-world setups validate our theory.",
+   "authors": [
+    "Andi Han",
+    "Wei Huang",
+    "Zhou, Zhanpeng",
+    "Gang Niu",
+    "Wuyang Chen",
+    "Junchi Yan",
+    "Akiko Takeda",
+    "Taiji Suzuki"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2505.18909"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4394978572",
+   "doi": "https://doi.org/10.1186/s12859-024-05769-8",
+   "title": "Noisecut: a python package for noise-tolerant classification of binary data using prior knowledge integration and max-cut solutions",
+   "year": 2024,
+   "venue": "BMC Bioinformatics",
+   "cited_by": 12,
+   "abstract": "BACKGROUND: Classification of binary data arises naturally in many clinical applications, such as patient risk stratification through ICD codes. One of the key practical challenges in data classification using machine learning is to avoid overfitting. Overfitting in supervised learning primarily occurs when a model learns random variations from noisy labels in training data rather than the underlying patterns. While traditional methods such as regularization and early stopping have demonstrated effectiveness in interpolation tasks, addressing overfitting in the classification of binary data, in which predictions always amount to extrapolation, demands extrapolation-enhanced strategies. One such approach is hybrid mechanistic/data-driven modeling, which integrates prior knowledge on input features into the learning process, enhancing the model's ability to extrapolate. RESULTS: We present NoiseCut, a Python package for noise-tolerant classification of binary data by employing a hybrid modeling approach that leverages solutions of defined max-cut problems. In a comparative analysis conducted on synthetically generated binary datasets, NoiseCut exhibits better overfitting prevention compared to the early stopping technique employed by different supervised machine learning algorithms. The noise tolerance of NoiseCut stems from a dropout strategy that leverages prior knowledge of input features and is further enhanced by the integration of max-cut problems into the learning process. CONCLUSIONS: NoiseCut is a Python package for the implementation of hybrid modeling for the classification of binary data. It facilitates the integration of mechanistic knowledge on the input features into learning from data in a structured manner and proves to be a valuable classification tool when the available training data is noisy and/or limited in size. This advantage is especially prominent in medical and biomedical applications where data scarcity and noise are common challenges. The codebase, illustrations, and documentation for NoiseCut are accessible for download at https://pypi.org/project/noisecut/ . The implementation detailed in this paper corresponds to the version 0.2.1 release of the software.",
+   "authors": [
+    "Moein E. Samadi",
+    "Hedieh Mirzaieazar",
+    "Alexander Mitsos",
+    "Andreas A. Schuppert"
+   ],
+   "url": "https://doi.org/10.1186/s12859-024-05769-8"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4394860042",
+   "doi": "https://doi.org/10.1016/j.compbiomed.2024.108489",
+   "title": "Sample self-selection using dual teacher networks for pathological image classification with noisy labels",
+   "year": 2024,
+   "venue": "Computers in Biology and Medicine",
+   "cited_by": 10,
+   "abstract": "",
+   "authors": [
+    "Gang Han",
+    "Wenping Guo",
+    "Haibo Zhang",
+    "Jie Jin",
+    "Xingli Gan",
+    "Xiaoming Zhao"
+   ],
+   "url": "https://doi.org/10.1016/j.compbiomed.2024.108489"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7133183847",
+   "doi": "https://doi.org/10.52202/075280-2988",
+   "title": "Subclass-Dominant Label Noise: A Counterexample for the Success of Early Stopping",
+   "year": 2023,
+   "venue": "neural information processing systems",
+   "cited_by": 10,
+   "abstract": "In this paper, we empirically investigate a previously overlooked and widespread type of label noise, subclass-dominant label noise (SDN). Our findings reveal that, during the early stages of training, deep neural networks can rapidly memorize mislabeled examples in SDN. This phenomenon poses challenges in effectively selecting confident examples using conventional early stopping techniques. To address this issue, we delve into the properties of SDN and observe that long-trained representations are superior at capturing the high-level semantics of mislabeled examples, leading to a clustering effect where similar examples are grouped together. Based on this observation, we propose a novel method called NoiseCluster that leverages the geometric structures of long-trained representations to identify and correct SDN. Our experiments demonstrate that NoiseCluster outperforms state-of-the-art baselines on both synthetic and real-world datasets, highlighting the importance of addressing SDN in learning with noisy labels. The code is available at https://github.com/tmllab/2023 NeurIPS SDN.",
+   "authors": [
+    "Yingbin Bai",
+    "Zhongyi Han",
+    "Erkun Yang",
+    "Jun Yu",
+    "Bo Han",
+    "Dadong Wang",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.52202/075280-2988"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4393160313",
+   "doi": "https://doi.org/10.1609/aaai.v38i14.29516",
+   "title": "Robust Loss Functions for Training Decision Trees with Noisy Labels",
+   "year": 2024,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 9,
+   "abstract": "We consider training decision trees using noisily labeled data, focusing on loss functions that can lead to robust learning algorithms. Our contributions are threefold. First, we offer novel theoretical insights on the robustness of many existing loss functions in the context of decision tree learning. We show that some of the losses belong to a class of what we call conservative losses, and the conservative losses lead to an early stopping behavior during training and noise-tolerant predictions during testing. Second, we introduce a framework for constructing robust loss functions, called distribution losses. These losses apply percentile-based penalties based on an assumed margin distribution, and they naturally allow adapting to different noise rates via a robustness parameter. In particular, we introduce a new loss called the negative exponential loss, which leads to an efficient greedy impurity-reduction learning algorithm. Lastly, our experiments on multiple datasets and noise settings validate our theoretical insight and the effectiveness of our adaptive negative exponential loss.",
+   "authors": [
+    "Jonathan Wilton",
+    "Nan Ye"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v38i14.29516"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4306317054",
+   "doi": "https://doi.org/10.1145/3511808.3557366",
+   "title": "Intersection of Parallels as an Early Stopping Criterion",
+   "year": 2022,
+   "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+   "cited_by": 9,
+   "abstract": "A common way to avoid overfitting in supervised learning is early stopping, where a held-out set is used for iterative evaluation during training to find a sweet spot in the number of training steps that gives maximum generalization. However, such a method requires a disjoint validation set, thus part of the labeled data from the training set is usually left out for this purpose, which is not ideal when training data is scarce. Furthermore, when the training labels are noisy, the performance of the model over a validation set may not be an accurate proxy for generalization. In this paper, we propose a method to spot an early stopping point in the training iterations of an overparameterized (NN) without the need for a validation set. We first show that in the overparameterized regime the randomly initialized weights of a linear model converge to the same direction during training. Using this result, we propose to train two parallel instances of a linear model, initialized with different random seeds, and use their intersection as a signal to detect overfitting. In order to detect intersection, we use the cosine distance between the weights of the parallel models during training iterations. Noticing that the final layer of a NN is a linear map of pre-last layer activations to output logits, we build on our criterion for linear models and propose an extension to multi-layer networks, using the new notion of counterfactual weights. We conduct experiments on two areas that early stopping has noticeable impact on preventing overfitting of a NN: (i) learning from noisy labels; and (ii) learning to rank in information retrieval. Our experiments on four widely used datasets confirm the effectiveness of our method for generalization. For a wide range of learning rates, our method, called Cosine-Distance Criterion (CDC), leads to better generalization on average than all the methods that we compare against in almost all of the tested cases.",
+   "authors": [
+    "Ali Vardasbi",
+    "Maarten de Rijke",
+    "Mostafa Dehghani"
+   ],
+   "url": "https://doi.org/10.1145/3511808.3557366"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3173288964",
+   "doi": null,
+   "title": "Nonparametric Regression with Shallow Overparametrized Neural Networks Trained by GD with Early Stopping",
+   "year": 2021,
+   "venue": "Conference on Learning Theory",
+   "cited_by": 8,
+   "abstract": "We explore the ability of overparameterized shallow neural networks to learn Lipschitz regression functions with and without label noise when trained by Gradient Descent (GD). To avoid the problem that in the presence of noisy labels, neural networks trained to nearly zero training error are inconsistent on this class, we propose an early stopping rule that allows us to show optimal rates. This provides an alternative to the result of Hu et al. (2021) who studied the performance of $\\ell_2$-regularized GD for training shallow networks in nonparametric regression which fully relied on the infinite-width network (Neural Tangent Kernel (NTK)) approximation. Here we present a simpler analysis which is based on a partitioning argument of the input space (as in the case of 1-nearest-neighbor rule) coupled with the fact that trained neural networks are smooth with respect to their inputs when trained by GD. In the noise-free case the proof does not rely on any kernelization and can be regarded as a finite-width result. In the case of label noise, by slightly modifying the proof, the noise is controlled using a technique of Yao, Rosasco, and Caponnetto (2007).",
+   "authors": [
+    "Ilja Kuzborskij",
+    "Csaba Szepesvári"
+   ],
+   "url": "https://openalex.org/W3173288964"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4399205875",
+   "doi": "https://doi.org/10.1609/icwsm.v18i1.31307",
+   "title": "SLaNT: A Semi-supervised Label Noise-Tolerant Framework for Text Sentiment Analysis",
+   "year": 2024,
+   "venue": "Proceedings of the International AAAI Conference on Web and Social Media",
+   "cited_by": 6,
+   "abstract": "The exponential growth of user-generated comment data on social media platforms has greatly promoted research on text sentiment analysis. However, the presence of conflicting sentiments within user comments, known as 'user comments with noisy labels', poses a significant challenge to the reliability of sentiment analysis models. Many current approaches address this issue by either discarding noisy samples or assigning small weights to them during training, but these strategies can lead to sample wastage and reduced model robustness. In this paper, we present SLaNT, a novel semi-supervised label noise-tolerant framework specifically designed for text sentiment analysis. SLaNT employs a four-module pipeline that includes Noisy Data Identification, Data Augmentation, Noisy Data Relabeling, and Re-training. Notably, SLaNT introduces an early stopping strategy to efficiently identify noisy samples. Additionally, to mitigate confirmation bias during the relabeling of noisy data, a unique co-relabeling strategy based on ensemble learning is integrated into SLaNT. Experimental results on four text user comment datasets demonstrate that SLaNT significantly outperforms four selected strong baselines.",
+   "authors": [
+    "Bin Cao",
+    "Kai Jiang",
+    "Jing Fan"
+   ],
+   "url": "https://doi.org/10.1609/icwsm.v18i1.31307"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4392904197",
+   "doi": "https://doi.org/10.1109/icassp48485.2024.10446765",
+   "title": "Continuous Review and Timely Correction: Enhancing the Resistance to Noisy Labels via Self-Not-True Distillation",
+   "year": 2024,
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "cited_by": 5,
+   "abstract": "Deep neural networks possess substantial learning capacities and robust expressive power, making them prone to overfitting mislabeled data. Fortunately, the memorization effect shows that the networks tend to memorize the clean data first, and then gradually memorize the mislabeled data. Correspondingly, early stopping is proposed and has proven to be effective in mitigating overfitting. However, the networks can still overfit some mislabeled data in the early training stage, resulting in forgotten knowledge of clean data. In addition, early stopping lacks correction of errors caused by mislabeled data. In this paper, we propose that the network should continuously review the knowledge it learned earlier to enhance clean data memorization while timely correcting the incorrect knowledge learned from the mislabeled data. To implement these two ideas, we first introduce self-distillation into training, which employs a teacher network from the previous stage to guide the current network, enhancing clean data memorization. Based on this, we further propose the not-true distillation. Before distilling knowledge from the teacher network, we mask the true class (i.e. label class) in the logits, focusing only on not-true classes to correct the accumulated incorrect knowledge. Extensive experiments on simulated and realworld benchmarks adequately validate the superior performance of our method.",
+   "authors": [
+    "Jingyi Wang",
+    "Da Huang",
+    "Xinghao Wu",
+    "Yuhua Tang",
+    "Long Lan"
+   ],
+   "url": "https://doi.org/10.1109/icassp48485.2024.10446765"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4318147603",
+   "doi": "https://doi.org/10.1109/bigdata55660.2022.10020164",
+   "title": "Peaks Fusion assisted Early-stopping Strategy for Overhead Imagery Segmentation with Noisy Labels",
+   "year": 2022,
+   "venue": "IEEE International Conference on Big Data (BigData)",
+   "cited_by": 5,
+   "abstract": "Automatic label generation systems, which are capable to generate huge amounts of labels with limited human efforts, enjoy lots of potential in the deep learning era. These easy-to-come-by labels inevitably bear label noises due to a lack of human supervision and can bias model training to some inferior solutions. However, models can still learn some plausible features, before they start to overfit on noisy patterns. Inspired by this phenomenon, we propose a new Peaks fusion assisted EArly-Stopping (PEAS) approach for imagery segmentation with noisy labels, which is mainly composed of two parts. First, a fitting based early-stopping criterion is used to detect the turning phase from which models are about to mimic noise details. After that, a peaks fusion strategy is applied to select reliable models in the detection zone to generate final fusion results. Here, validation accuracies are utilized as indicators in model selection. The proposed method was evaluated on New York City dataset whose labels were automatically collected by a rule-based label generation system, thus noisy to some extent due to a lack of human supervision. The experimental results showed that the proposed PEAS method can achieve both promising statistical and visual results when trained with noisy labels.",
+   "authors": [
+    "Chenying Liu",
+    "Conrad M Albrecht",
+    "Yi Tong Wang",
+    "Xiao Xiang Zhu"
+   ],
+   "url": "https://doi.org/10.1109/bigdata55660.2022.10020164"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7129771901",
+   "doi": "https://doi.org/10.48550/arxiv.2602.14029",
+   "title": "Why Self-Training Helps and Hurts: Denoising vs. Signal Forgetting",
+   "year": 2026,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 4,
+   "abstract": "Iterative self-training (self-distillation) repeatedly refits a model on pseudo-labels generated by its own predictions. We study this procedure in overparameterized linear regression: an initial estimator is trained on noisy labels, and each subsequent iterate is trained on fresh covariates with noiseless pseudo-labels from the previous model. In the high-dimensional regime, we derive deterministic-equivalent recursions for the prediction risk and effective noise across iterations, and prove that the empirical quantities concentrate sharply around these limits. The recursion separates two competing forces: a systematic component that grows with iteration due to progressive signal forgetting, and a stochastic component that decays due to denoising via repeated data-dependent projections. Their interaction yields a $U$-shaped test-risk curve and an optimal early-stopping time. In spiked covariance models, iteration further acts as an iteration-dependent spectral filter that preserves strong eigendirections while suppressing weaker ones, inducing an implicit form of soft feature selection distinct from ridge regression. Finally, we propose an iterated generalized cross-validation criterion and prove its uniform consistency for estimating the risk along the self-training trajectory, enabling fully data-driven selection of the stopping time and regularization. Experiments on synthetic covariances validate the theory and illustrate the predicted denoising-forgetting trade-off.",
+   "authors": [
+    "Mingqi Wu",
+    "Archer Yi Yang",
+    "Qiang Sun"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2602.14029"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7117448551",
+   "doi": "https://doi.org/10.1109/tpami.2025.3649111",
+   "title": "Continuous Review and Timely Correction: Enhancing the Resistance to Noisy Labels via Self-Not-True and Class-Wise Distillation",
+   "year": 2025,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 4,
+   "abstract": "Deep neural networks possess remarkable learning capabilities but are vulnerable to overfitting in the presence of mislabeled data. A well-known memorization effect causes networks to first fit clean samples and later memorize noisy labels. Although early stopping can partially alleviate this issue, it cannot prevent the accumulation of incorrect knowledge or recover information lost due to mislabeled inputs. In this paper, we introduce an innovative mechanism for continuous review and timely correction of learned knowledge. Our approach allows the network to repeatedly revisit and reinforce correct information while promptly addressing any inaccuracies stemming from mislabeled data. We present a novel method called self-not-true-distillation (SNTD). This technique employs self-distillation, where the network from previous training iterations acts as a teacher, guiding the current network to review and solidify its understanding of accurate labels. Crucially, SNTD masks the true class label in the logits during this process, concentrating on the non-true classes to correct any erroneous knowledge that may have been acquired. We also recognize that different data classes follow distinct learning trajectories. A single teacher network might struggle to effectively guide the learning of all classes at once, which necessitates selecting different teacher networks for each specific class. Additionally, the influence of the teacher network's guidance varies throughout the training process. To address these challenges, we propose SNTD+, which integrates a class-wise distillation strategy along with a dynamic weight adjustment mechanism. Together, these enhancements significantly bolster SNTD's robustness in tackling complex scenarios characterized by label noise.",
+   "authors": [
+    "Long Lan",
+    "Jingyi Wang",
+    "Xinghao Wu",
+    "Bo Han",
+    "Xinwang Liu"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2025.3649111"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3019093950",
+   "doi": "https://doi.org/10.1109/bigcomp48618.2020.00012",
+   "title": "Analyzing Deep Neural Networks with Noisy Labels",
+   "year": 2020,
+   "venue": "IEEE International Conference on Big Data and Smart Computing (BigComp)",
+   "cited_by": 4,
+   "abstract": "Training deep neural networks (DNNs) with noisy labels is a fundamental problem in achieving generalization in DNNs. Recent studies mainly adopt sample selection in which the samples with small losses are regarded as clean ones, based on the findings that DNNs tend to learn simple and easy patterns first, and then gradually memorize all data. In this paper, we further investigate the sample selection by observing the loss distribution of training samples with clean and noisy labels. In experimental results, we found that the loss distributions with clean and noisy samples are different at the early stage, and gradually converge into similar distributions. Besides, this phenomenon is notably different depending on the datasets and noise types, such as symmetric and pair. Based on these findings, we argue that the sample selection method should consider an early stopping condition in learning DNNs with noisy labels.",
+   "authors": [
+    "Chan Lim",
+    "Sangwoo Han",
+    "Jongwuk Lee"
+   ],
+   "url": "https://doi.org/10.1109/bigcomp48618.2020.00012"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7161248483",
+   "doi": "https://doi.org/10.1109/tcsvt.2026.3693679",
+   "title": "Online Test-Time Adaptation for 3D Human Pose Estimation: A Practical Perspective With Noisy 2D Labels",
+   "year": 2026,
+   "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "cited_by": 3,
+   "abstract": "Online Test-Time Adaptation (OTTA) for 3D human pose estimation aims to adapt models to out-of-distribution videos during inference. We focus on sequential adaptation, a setting where frames arrive individually, requiring immediate adaptation on the current frame to obtain reliable estimations before propagating the updated model to the next. While this setting has been proven to achieve optimal performance under the alignment of 2D projection with ground-truths, it often fails in practical scenarios when only noisy 2D labels are available. Specifically, erroneous updates derived from noisy labels inevitably accumulate across videos, and adapting to one frame leads to model overfitting, particularly on challenging poses. This motivates the key challenge of how to exploit informative yet noisy 2D labels while constraining harmful updates during adaptation. To this end, we propose a unified OTTA framework that stabilizes adaptation at both the video and frame levels. At the video level, rather than directly using the propagated model, a robust initialization is reconstructed for each new video. We reset and initialize the model via a confidence-guided experience replay, suppressing accumulated errors while retaining useful prior knowledge. At the frame level, we design a two-stage optimization to separate model propagation from sufficient 2D alignment. An early-stopping signal indicating feature instability is used to maintain a robust model state for propagation to the next frame, while the 2D alignment continues until convergence to provide predictions. This design enhances the adaptation only on the current frame without sacrificing generalization to future frames. Furthermore, we leverage a temporal prior by augmenting nearby confident frames to regularize adaptation on challenging frames. Experiments demonstrate up to 18.0% improvement in Mean Per Joint Position Error over state-of-the-art methods under noisy 2D labels, advancing OTTA towards practical scenarios.",
+   "authors": [
+    "Qiuxia Lin",
+    "Kerui Gu",
+    "Linlin Yang",
+    "Angela Yao"
+   ],
+   "url": "https://doi.org/10.1109/tcsvt.2026.3693679"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4407072989",
+   "doi": "https://doi.org/10.1007/s11276-025-03903-9",
+   "title": "Co-active: an efficient selective relabeling model for resource constrained edge AI",
+   "year": 2025,
+   "venue": "Wireless Networks",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "Chenyu Hou",
+    "Kai Jiang",
+    "Tiantian Li",
+    "Meng Zhou",
+    "Jun Jiang"
+   ],
+   "url": "https://doi.org/10.1007/s11276-025-03903-9"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4403620919",
+   "doi": "https://doi.org/10.48550/arxiv.2409.06830",
+   "title": "Noisy Early Stopping for Noisy Labels",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 3,
+   "abstract": "Training neural network classifiers on datasets contaminated with noisy labels significantly increases the risk of overfitting. Thus, effectively implementing Early Stopping in noisy label environments is crucial. Under ideal circumstances, Early Stopping utilises a validation set uncorrupted by label noise to effectively monitor generalisation during training. However, obtaining a noise-free validation dataset can be costly and challenging to obtain. This study establishes that, in many typical learning environments, a noise-free validation set is not necessary for effective Early Stopping. Instead, near-optimal results can be achieved by monitoring accuracy on a noisy dataset - drawn from the same distribution as the noisy training set. Referred to as `Noisy Early Stopping' (NES), this method simplifies and reduces the cost of implementing Early Stopping. We provide theoretical insights into the conditions under which this method is effective and empirically demonstrate its robust performance across standard benchmarks using common loss functions.",
+   "authors": [
+    "William Toner",
+    "Amos J. Storkey"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2409.06830"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3169826769",
+   "doi": "https://doi.org/10.48550/arxiv.2106.02100",
+   "title": "Double Descent Optimization Pattern and Aliasing: Caveats of Noisy Labels",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 3,
+   "abstract": "Optimization plays a key role in the training of deep neural networks. Deciding when to stop training can have a substantial impact on the performance of the network during inference. Under certain conditions, the generalization error can display a double descent pattern during training: the learning curve is non-monotonic and seemingly diverges before converging again after additional epochs. This optimization pattern can lead to early stopping procedures to stop training before the second convergence and consequently select a suboptimal set of parameters for the network, with worse performance during inference. In this work, in addition to confirming that double descent occurs with small datasets and noisy labels as evidenced by others, we show that noisy labels must be present both in the training and generalization sets to observe a double descent pattern. We also show that the learning rate has an influence on double descent, and study how different optimizers and optimizer parameters influence the apparition of double descent. Finally, we show that increasing the learning rate can create an aliasing effect that masks the double descent pattern without suppressing it. We study this phenomenon through extensive experiments on variants of CIFAR-10 and show that they translate to a real world application: the forecast of seizure events in epileptic patients from continuous electroencephalographic recordings.",
+   "authors": [
+    "Florian Dubost",
+    "Erin Hong",
+    "Max Pike",
+    "Siddharth Sharma",
+    "Siyi Tang",
+    "Nandita Bhaskhar",
+    "Christopher Lee‐Messer",
+    "Daniel L. Rubin"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2106.02100"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3118094271",
+   "doi": "https://doi.org/10.1109/csci51800.2020.00084",
+   "title": "Identifying the Training Stop Point with Noisy Labeled Data",
+   "year": 2020,
+   "venue": "International Conference on Computational Science and Computational Intelligence (CSCI)",
+   "cited_by": 3,
+   "abstract": "Finding an early stopping point at maximum obtainable test accuracy (MOTA) is a challenging problem when training deep neural networks (DNNs) with noisy labeled data. Recent studies assume either that i) a clean validation set is available or ii) the noise ratio is known, or, both. However, often a clean validation set is unavailable, and the noise estimation can be inaccurate. To overcome these issues, we provide a novel training solution, free of these conditions. We analyze the rate of change of the training accuracy under different conditions to identify a training stop region. We further develop a heuristic algorithm (AutoTSP) to find a training stop point (TSP) at or close to MOTA. We validate the robustness of AutoTSP through several experiments on various datasets, noise ratios and architectures.",
+   "authors": [
+    "Sreeram Kamabattula",
+    "Venkat Devarajan",
+    "Babak Namazi",
+    "Ganesh Sankaranarayanan"
+   ],
+   "url": "https://doi.org/10.1109/csci51800.2020.00084"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7172383528",
+   "doi": "https://doi.org/10.1109/wacvw68408.2026.00043",
+   "title": "GraDeCAR-Gradual Denoising by Contrastive Agreement-based Relabeling for Tackling Label Noise in Medical Imaging",
+   "year": 2026,
+   "venue": "IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)",
+   "cited_by": 1,
+   "abstract": "Incorrect or noisy labels pose a major predicament in AIbased medical image classification, a high-stakes prediction task. Noisy labels not only hinder the learning process but also prompt the models to learn misleading features instead of prominent attributes. In this work, we propose Gradual Denoising by Contrastive Agreement-based Relabeling (GraDeCAR), a method designed to progressively clean noisy labels through several complementary strategies. GraDeCAR first identifies a clean subset of samples using early stopping, then trains models with different inductive biases under mixup augmentation to reduce overfitting, and finally uses agreement-based predictions for relabeling. The number of confident samples increases in each round, allowing the models to explore a wider and more reliable feature space. Although the conservative filtering approach utilized in this work limits the influence of noisy labels, contrastive model-guided relabeling steadily improves label quality and overall performance. Our experiments show that GraDeCAR achieves noticeable improvements even under class imbalance and high noise rates, demonstrating its potency. Across all evaluated noise settings and datasets, GraDeCAR yields an average improvement of up to 5% in macro-F1 over state-of-the-art noisy-label learning methods. Github: https://github.com/GayenManish07/GraDeCAR",
+   "authors": [
+    "Manish Gayen",
+    "Samiran Das",
+    "Shubhobrata Bhattacharya"
+   ],
+   "url": "https://doi.org/10.1109/wacvw68408.2026.00043"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4206677161",
+   "doi": "https://doi.org/10.1007/978-3-030-90439-5_26",
+   "title": "Behaviour of Sample Selection Techniques Under Explicit Regularization",
+   "year": 2021,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Lakshya Lakshya"
+   ],
+   "url": "https://doi.org/10.1007/978-3-030-90439-5_26"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7223692667",
+   "doi": "https://doi.org/10.1007/s00521-026-12575-1",
+   "title": "Detecting noisy labels using checkpoint ensembles",
+   "year": 2026,
+   "venue": "Neural Computing and Applications",
+   "cited_by": 0,
+   "abstract": "We are concerned with the problem of identifying samples with noisy labels in a given dataset. Using the predictions of well-generalizing models to flag incorrectly predicted labels as noisy is a known method, but it is generally not considered competitive. At the same time, it has been observed recently that gradient descent fits clean samples first, and the noisy samples are memorized later. Inspired by related theoretical results, we revisit the idea of using the predictions of well-generalizing model checkpoints during training to classify samples as noisy or clean. We offer two key improvements that allow this strikingly simple approach to outperform some well-known methods. Our first method, ES-Prediction, classifies a sample as noisy if the model checkpoint predicts its label incorrectly. Our second method, ES-BGSS, is based on the observation that the sum of the per-sample gradients of the loss with respect to the feature layer bias parameters tends to be negative for clean samples and positive for noisy ones. Both methods are applied to an ensemble of model checkpoints collected around the early stopping point of a standard training run, which reduces the variance of the predictions and improves detection accuracy. Both methods operate in-sample, meaning they evaluate each checkpoint on its own training set and directly exploit the clean priority learning phenomenon. Our approaches only passively observe a normal training run and collect checkpoints. No extra input samples are added, and no pretrained models are used. Through empirical evaluations, we demonstrate that our methods are competitive with other approaches from related work for both detecting noisy samples and for noise-filtered training.",
+   "authors": [
+    "Lea Hergert",
+    "Márk Jelasity"
+   ],
+   "url": "https://doi.org/10.1007/s00521-026-12575-1"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7212108567",
+   "doi": "https://doi.org/10.32628/cseit261253",
+   "title": "Deep Learning for Type 2 Diabetes Prediction: A Benchmarking Study Using the PIMA Indians Diabetes Dataset",
+   "year": 2026,
+   "venue": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+   "cited_by": 0,
+   "abstract": "Type 2 diabetes mellitus (T2DM) is a chronic metabolic disorder with a growing global burden, making early and accurate risk prediction a public-health priority. This study develops and evaluates a deep neural network (DNN) for T2DM prediction using the PIMA Indian Diabetes dataset (768 records and 8 clinical features). Physiologically implausible zero values in glucose, blood pressure, skin thickness, insulin, and body-mass index were treated as missing and replaced using median imputation. Inputs were then standardized before modelling. The proposed regularized multilayer DNN used batch normalization, dropout, early stopping, and stratified 5-fold cross-validation, followed by evaluation on a held-out 20% test set. We evaluated both models using the same data splits on logistic regression, random forest, and support vector machine models. The DNN achieved an accuracy of 77.27%, 67.27% precision, 68.52% recall, 67.89% F1-score, and an AUC of 83.61% on the independent test set. DNN was also the most discriminative on both datasets. Glucose, BMI, diabetes pedigree function, and age were the dominant predictors. The limitations of this work consist of small size of the dataset used and noisy labels. The next step in future research should be aimed at improving the model's explainability, increasing the number of samples in the cohort, and federated learning.",
+   "authors": [
+    "Ramesh Prasad Bhatta",
+    "Akhtar Husain"
+   ],
+   "url": "https://doi.org/10.32628/cseit261253"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7168123872",
+   "doi": "https://doi.org/10.1109/tpami.2026.3712551",
+   "title": "Early Stopping Without Validation Data in Weakly Supervised Learning",
+   "year": 2026,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 0,
+   "abstract": "Early stopping is a fundamental technique for mitigating overfitting in machine learning and is especially critical in many weakly supervised learning scenarios. Conventional early stopping, however, needs a sufficiently sized and representative validation set. This creates a trade-off: dedicating more data for validation can diminish the training set and limit model performance, while an insufficient validation set may lead to sub-optimal model selection. This challenge is particularly serious in many weakly supervised learning scenarios where validation data may be entirely unavailable or unreliable. In this paper, we propose Label Wave, which does not require validation data for selecting the desired model across various weakly supervised learning paradigms, including learning with noisy labels (LNL), positive-unlabeled learning, and unlabeled-unlabeled learning. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model excessively fits misleading patterns. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model transitions from fitting reliable patterns to misleading ones. Extensive experiments further provide large-scale evaluation for LNL across diverse noise conditions, model families, optimizers, and data modalities. Label Wave selects near-oracle checkpoints (test-accuracy oracle gaps: 0.15-0.93 percentage points in controlled sweeps and 1.90 percentage points on 71 tabular tasks) and boosts 7 LNL methods by 1.98/2.86 percentage points over 10%/20% hold-out validation.",
+   "authors": [
+    "Suqin Yuan",
+    "Muyang Li",
+    "Lei Feng",
+    "Bo Han",
+    "Gang Niu",
+    "Masashi Sugiyama",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2026.3712551"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7130506799",
+   "doi": "https://doi.org/10.1093/eurheartjsupp/suag002.029",
+   "title": "Detecting Medical Misinformation for Clinical Decision Support: A Robust Neural Approach with Consistency Regularization",
+   "year": 2026,
+   "venue": "European Heart Journal Supplements",
+   "cited_by": 0,
+   "abstract": "Background The rapid and widespread dissemination of medical misinformation on social media platforms poses a significant threat to public health, leading to treatment delays, vaccine hesitancy, and the adoption of harmful practices. Addressing the challenges of overfitting and prediction instability is crucial when fine-tuning pre-trained language models for Chinese microblog health rumor detection, especially given the short, emotionally charged, and noisy nature of public health surveillance data. Purpose This paper aims to propose a simple yet effective training strategy to enhance model generalization and robustness in detecting Chinese microblog health rumors. By integrating R-Drop consistency regularization with robust loss functions, this study seeks to establish a stronger and more reliable performance baseline for identifying and mitigating the impact of harmful health-related rumors, thereby contributing to a healthier online information ecosystem. Methods We fine-tuned two powerful pre-trained Chinese language models, RoBERTa-wwm-ext and MacBERT, using a large corpus from the public Chinese Emergency Corpus (CED) dataset. Our approach introduced R-Drop consistency regularization, which constrains prediction consistency through dual forward passes with dropout and minimizes symmetric Kullback-Leibler (KL) divergence. To handle noisy labels and class imbalance, we compared standard Cross-Entropy loss against Focal Loss and Symmetric Cross-Entropy (SCE), employing a stable learning rate schedule and early stopping to prevent overfitting. Results The MacBERT model consistently outperformed RoBERTa-wwm-ext in health rumor detection. R-Drop consistency regularization yielded stable and significant improvements across all configurations, enhancing both accuracy and F1-score. The optimal configuration, pairing MacBERT with standard Cross-Entropy loss and R-Drop, achieved a peak test accuracy of 0.9198. Notably, a well-regularized standard Cross-Entropy loss proved more effective for this dataset and task than the specialized robust loss functions. Conclusions This research successfully establishes that integrating R-Drop consistency regularization offers a computationally efficient, easily implementable, and highly effective training paradigm for advancing Chinese microblog health rumor detection. The proposed methodology provides a strong, reproducible, and high-performing baseline, offering valuable guidance for public health authorities and social media platforms in combating medical misinformation and enhancing automated systems for safeguarding public health.",
+   "authors": [
+    "Bingqiang Huo",
+    "Fang Li",
+    "Sudan Xin",
+    "Hongjun Wang"
+   ],
+   "url": "https://doi.org/10.1093/eurheartjsupp/suag002.029"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7161488535",
+   "doi": "https://doi.org/10.55606/jcsr-politama.v3i6.6154",
+   "title": "Analysis of Efficientnet-B0 with Sample Reweighting and Early-Learning Regularization for Food Recognition under Label Noise",
+   "year": 2025,
+   "venue": "Journal of Creative Student Research",
+   "cited_by": 0,
+   "abstract": "Food recognition systems are commonly developed under the assumption that training labels are fully accurate. In real-world applications, however, food image datasets frequently contain noisy annotations caused by incorrect user inputs, weak labeling mechanisms, or automated data collection processes. This study investigates the robustness of supervised food recognition under synthetic label noise using the Food-101 dataset Food-101. The research employs EfficientNet-B0 as a computationally efficient backbone model and compares conventional cross-entropy learning with a robust training approach that integrates two mechanisms: (1) small-loss sample reweighting to reduce the influence of potentially corrupted samples, and (2) an early-learning stopping strategy based on the memorization gap between noisy training accuracy and clean validation accuracy. Symmetric label noise levels of 20% and 40% are introduced only into the training data, while validation and testing datasets remain unaffected. Experimental results on a 20-class subset demonstrate that the proposed approach substantially improves clean test accuracy from 0.6476 to 0.8176 under 20% noise and from 0.5636 to 0.6928 under 40% noise. In addition, probability calibration performance measured by Expected Calibration Error (ECE) is improved from 0.1474 to 0.0813 at the 40% noise setting. Additional experiments on the complete 101-class dataset also reveal consistent performance improvements despite shorter training durations. The findings suggest that combining loss-aware sample weighting with memorization-aware early stopping can provide an efficient and practical solution for building robust and reliable food recognition models in noisy-label environments.",
+   "authors": [
+    "Danang Danang",
+    "Toni Wijanarko Adi Putra"
+   ],
+   "url": "https://doi.org/10.55606/jcsr-politama.v3i6.6154"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7118865246",
+   "doi": "https://doi.org/10.20868/upm.thesis.92220",
+   "title": "Design of Deep Learning Classification Algorithms based on Information and Complexity Metrics",
+   "year": 2025,
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Deep neural networks have achieved extraordinary success in supervised learning, driving major breakthroughs in fields such as computer vision, speech recognition, and natural language processing. Their ability to automatically learn complex patterns from large datasets has made them a cornerstone of modern artificial intelligence. However, their practical deployment still leaves room for improvement. Challenges such as data imbalance, label noise, and overfitting are particularly prevalent in real-world scenarios, especially in time-series applications. Furthermore, although these models can autonomously extract relevant features from raw data, numerous studies have shown that effective feature extraction and preprocessing can still significantly enhance their performance. Moreover, it is not yet fully understood how these models consistently achieve generalization. To address these limitations, this thesis explores how novel information theory divergences and functionals can be systematically integrated into the deep learning pipeline. The work is structured around two complementary contributions: preprocessing of the input data and optimization of the learning process. From a preprocessing perspective, this thesis proposes a novel methodology for transforming non-stationary time-series signals into an ordered sequence of differential entropic, informational, and complexity-based metrics (EICs) to enhance machine learning performance. For inference, the methodology relies on Kernel density estimation, specifically tuned with a new data-driven bandwidth selection method designed for time-series data. The resulting feature extraction approach is evaluated on both synthetic signals and real-world electroencephalographic (EEG) recordings. In particular, its application to seizure detection in scalp-EEG shows that this preprocessing strategy improves the performance of various neural architectures compared to alternative preprocessing methods. On the optimization side, this thesis introduces the Jensen Tsallis divergence loss function to address dataset imbalance. This loss function incorporates a tunable parameter that regulates the penalization of output confidence, effectively acting as a regularizer. This formulation enhances generalization and mitigates overfitting, particularly in scenarios with severe class imbalance. Extensive experiments on diverse benchmark datasets show that this approach consistently outperforms traditional loss functions, especially under highly imbalanced conditions. Also on the optimization side, this thesis addresses the problem of overfitting in the presence of label noise by introducing a novel metric: the Class-Conditional Neuron Pre-Activation Divergence (CND). When exposed to label-noise-polluted datasets, neural networks tend to initially learn well-labeled samples and later overfit noisy labels, thereby reducing their generalization capability. The CND captures this transition from generalization to memorization by analyzing the evolution of class-dependent neuron activations across training epochs. Since it is computed directly on the training dataset, CND can be used as a proxy for early stopping by identifying the point of peak generalization, eliminating the need for a clean validation set. Additionally, CND serves as a guide for neuron pruning, helping to identify and retain neurons that are most relevant for generalization. In summary, this thesis proposes several approaches to enhance deep learning model performance by integrating information-theoretic principles at two critical stages: data preprocessing and optimization. The proposed methods are validated across diverse datasets and use cases, showing how information-based functionals can act as regularizers and thereby improve the performance of deep learning algorithms. RESUMEN Las redes neuronales profundas han alcanzado un éxito notable en el aprendizaje supervisado, impulsando avances en visión por computador, reconocimiento del habla y procesamiento del lenguaje natural. Su capacidad de aprender patrones complejos a partir de grandes volúmenes de datos las ha convertido en un pilar de la inteligencia artificial moderna. Sin embargo, su aplicación práctica aún presenta retos. Problemas como el desbalance de clases, el ruido en las etiquetas y el sobreajuste son frecuentes en escenarios reales, especialmente en aplicaciones con series temporales. Además, aunque estos modelos pueden extraer características relevantes de forma autónoma, diversos estudios muestran que un preprocesamiento adecuado puede potenciar significativamente su rendimiento. Asimismo, no se comprende del todo cómo logran generalizar de manera consistente. Para abordar estas limitaciones, esta tesis explora cómo integrar divergencias y funcionales de la teoría de la información en el flujo de trabajo del aprendizaje profundo. El trabajo se organiza en dos contribuciones: el preprocesamiento de datos y la optimización del aprendizaje. En cuanto al preprocesamiento, se propone una metodología novedosa para transformar señales temporales no estacionarias en secuencias de métricas diferenciales de entropía, información y complejidad (EICs), con el fin de mejorar el rendimiento de los algoritmos. Para la inferencia, se emplea la estimación de la densidad de Kernel, ajustada mediante un nuevo método de selección de ancho de banda diseñado para series temporales. Esta estrategia se evalúa tanto en señales sintéticas como en registros EEG reales. En particular, su aplicación a la detección de crisis epilépticas en scalp-EEG demuestra mejoras frente a métodos alternativos en diversas arquitecturas neuronales. Respecto a la optimización, se introduce la función de pérdida basada en la divergencia de Jensen Tsallis para abordar el desbalance de clases. Esta incorpora un parámetro que regula la penalización de la confianza en las salidas del modelo, actuando como regularizador. Con ello, se mejora la generalización y se mitiga el sobreajuste, especialmente en contextos con fuerte desbalance. Experimentos en distintos conjuntos de referencia muestran que este enfoque supera a las funciones de pérdida tradicionales en escenarios altamente desbalanceados. Asimismo, se aborda el sobreajuste en presencia de ruido en las etiquetas mediante una métrica novedosa: la Class-Conditional Neuron Pre-Activation Divergence (CND). En conjuntos con ruido, las redes primero aprenden correctamente las muestras bien etiquetadas y luego tienden a memorizar las erróneas, reduciendo su capacidad de generalización. La CND captura esta transición analizando la evolución de las activaciones neuronales dependientes de la clase a lo largo del entrenamiento. Al calcularse directamente sobre el conjunto de entrenamiento, permite identificar el punto de máxima generalización y utilizarse como criterio de parada temprana, sin necesidad de un conjunto de validación limpio. Además, sirve como guía para la poda de neuronas, conservando las más relevantes. En resumen, esta tesis propone enfoques que mejoran el rendimiento de los modelos de aprendizaje profundo mediante la incorporación de principios de la teoría de la información en dos etapas clave: el preprocesamiento y la optimización. Los métodos se validan en diversos casos de uso, mostrando cómo los funcionales basados en información actúan como regularizadores que fortalecen la generalización y el desempeño de los algoritmos de aprendizaje profundos.",
+   "authors": [
+    "Antonio Squicciarini"
+   ],
+   "url": "https://doi.org/10.20868/upm.thesis.92220"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7126916635",
+   "doi": null,
+   "title": "Robust Representation Learning: Understanding the Role of Early Stopping amidst Noisy Labels",
+   "year": 2024,
+   "venue": "The Sydney eScholarship Repository (The University of Sydney)",
+   "cited_by": 0,
+   "abstract": "As large models grow in popularity, the demand for data has skyrocketed. This surge in demand has surpassed the availability of high-quality annotated data and even outstripped the volume humans can realistically produce. Consequently, training now often relies on vast amounts of data sourced directly from the Internet, which inevitably includes a significant portion of inaccurately or incorrectly labeled data. It has been observed that deep neural networks have a tendency to overfit to such noisy data, resulting in compromised generalization ability. To mitigate this challenge, a variety of robust strategies have been explored and put forward. Among these, methods based on early stopping have stood out by consistently achieving substantial success. Despite the pivotal role of early stopping in addressing label noise, a comprehensive understanding of its intricacies remains elusive. This thesis endeavors to bridge this gap, offering several novel contributions that deepen our insight into early stopping. First, it introduces an algorithm specifically designed to harness the strengths of early stopping, enabling the extraction of hard confident examples from noisy datasets. Next, it reveals that the adverse effects of mislabeled examples become more pronounced in the layers nearing the output and proposes a refined early stopping approach via a progressive stopping strategy. Additionally, this thesis broadens the applicability of early stopping, applying it to self-supervised learning with the goal of overcoming semantic shift challenges. Finally, it provides an empirical examination the constraints of early stopping, seeking solutions for the issues posed by real-world label noise.",
+   "authors": [
+    "Yingbin Bai"
+   ],
+   "url": "https://openalex.org/W7126916635"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7126819137",
+   "doi": null,
+   "title": "Phase-Amplitude Spectrum Disentangled Early Stopping for Learning with Noisy Labels",
+   "year": 2023,
+   "venue": "The Sydney eScholarship Repository (The University of Sydney)",
+   "cited_by": 0,
+   "abstract": "In recent years, convolutional neural networks (CNNs) have risen to prominence in vision tasks, demonstrating unmatched capabilities in pattern recognition and image classification. Despite their strengths, a persistent challenge is their vulnerability to label noise. When trained on datasets marred by mislabeling, CNNs often succumb to overfitting, which diminishes their performance on new, unseen data. A prevalent remedy for this issue is the early stopping strategy, which halts training before overfitting sets in, thereby preventing the model from assimilating the noise. The efficacy of early stopping can be further amplified when paired with insights from the biological vision system. Research in this domain has highlighted the unique roles of the amplitude spectrum (AS) and the phase spectrum (PS) in visual processing. Intriguingly, the phase spectrum, which encapsulates richer semantic information in images, has proven more potent in enhancing the resilience of CNNs to label noise than its amplitude counterpart. Inspired by these findings, we present the Phase-AmplituDe DisentangLed Early Stopping (PADDLES) method. This novel technique utilizes the discrete Fourier transform (DFT) to partition features into their respective amplitude and phase spectrum components. By judiciously applying early stopping at varied stages of training for each component, PADDLES capitalizes on the robust attributes of the phase spectrum while curbing the potential drawbacks of the amplitude spectrum. Through rigorous experimentation, PADDLES has showcased its effectiveness. Whether tested on synthetic datasets infused with artificial noise or real-world datasets with inherent mislabeling, PADDLES consistently surpasses conventional early stopping methods. Furthermore, it establishes new state-of-the-art benchmarks, redefining standards for training CNNs amidst label noise.",
+   "authors": [
+    "Hui Kang"
+   ],
+   "url": "https://openalex.org/W7126819137"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3030318827",
+   "doi": null,
+   "title": "Learning to classify images without explicit human annotations",
+   "year": 2020,
+   "venue": "Rice Research Repository (Rice University)",
+   "cited_by": 0,
+   "abstract": "Image classification problems today are often solved by first collecting examples along with candidate labels, second obtaining clean labels from workers, and third training a large, overparameterized deep neural network on the clean examples. The second, manual labeling step is often the most expensive one as it requires manually going through all examples. In this thesis we propose to i) skip the manual labeling step entirely, ii) directly train the deep neural network on the noisy candidate labels, and iii) early stop the training to avoid overfitting. With this procedure we exploit an intriguing property of overparameterized neural networks: While they are capable of perfectly fitting the noisy data, gradient descent fits clean labels faster than noisy ones. Thus, training and early stopping on noisy labels resembles training on clean labels only. Our results show that early stopping the training of standard deep networks (such as ResNet-18) on a subset of the Tiny Images dataset (which is obtained without any explicit human labels and only about half of the labels are correct), gives a significantly higher test performance than when trained on the clean CIFAR-10 training dataset (which is obtained by labeling a subset of the Tiny Images dataset). We also demonstrate that the performance gains are consistent across all the classes and are not a result of trivial or non-trivial overlaps between the datasets. In addition, our results show that the noise generated through the label collection process is not nearly as adversarial for learning as the noise generated by randomly flipping labels, which is the noise most prevalent in works demonstrating noise robustness of neural networks. We also confirm that our results continue to hold for other datasets by considering the large-scale problem of classifying a sub-set of the ImageNet with the images we obtain from Flickr, only by keyword searches and without any manual labeling.",
+   "authors": [
+    "Yilmaz, Fatih Furkan"
+   ],
+   "url": "https://openalex.org/W3030318827"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2980515235",
+   "doi": null,
+   "title": "Leveraging inductive bias of neural networks for learning without explicit human annotations",
+   "year": 2019,
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Classification problems today are often solved by first collecting examples along with candidate labels, second obtaining clean labels from workers, and third training a large, overparameterized deep neural network on the clean examples. The second, manual labeling step is often the most expensive one as it requires manually going through all examples. In this paper we propose to i) skip the manual labeling step entirely, ii) directly train the deep neural network on the noisy candidate labels, and iii) early stop the training to avoid overfitting. With this procedure we exploit an intriguing property of large overparameterized neural networks: While they are capable of perfectly fitting the noisy data, gradient descent fits clean labels faster than noisy ones. Thus, training and early stopping on noisy labels resembles training on clean labels only. Our results show that early stopping the training of standard deep networks (such as ResNet-18) on a subset of the Tiny Images dataset (which is obtained without any explicit human labels and only about half of the labels are correct), gives a significantly higher test performance than when trained on the clean CIFAR-10 training dataset (which is obtained by labeling a subset of the Tiny Images dataset). In addition, our results show that the noise generated through the label collection process is not nearly as adversarial for learning as the noise generated by randomly flipping labels, which is the noise most prevalent in works demonstrating noise robustness of neural networks.",
+   "authors": [
+    "Fatih Yılmaz",
+    "Reinhard Heckel"
+   ],
+   "url": "https://openalex.org/W2980515235"
+  }
+ ]
+}

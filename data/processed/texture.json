@@ -1,0 +1,28 @@
+{
+ "name": "texture",
+ "openml_id": 40499,
+ "version": "1",
+ "target": "Class",
+ "parquet_url": "https://data.openml.org/datasets/0004/40499/dataset_40499.pq",
+ "parquet_sha256": "b5fe3cb03b1bcde66ace4e2a2903e00bb78e5c95bd589cfa7b546ae18d9181de",
+ "openml_md5": "47abf0594dbe574a3b04347e89e88a7a",
+ "n": 5500,
+ "d_raw": 40,
+ "d_used": 40,
+ "K": 11,
+ "num_cols": 40,
+ "cat_cols": 0,
+ "class_counts": {
+  "1": 500,
+  "10": 500,
+  "11": 500,
+  "2": 500,
+  "3": 500,
+  "4": 500,
+  "5": 500,
+  "6": 500,
+  "7": 500,
+  "8": 500,
+  "9": 500
+ }
+}

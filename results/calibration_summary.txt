@@ -1,0 +1,101 @@
+n_realizations=32
+realizations: 32
+
+=== epsilon diagnostics ===
+N0: oracle_err=0.0787 pool_sd=0.0171 n_regret>0=97 q75(regret>0)=0.022499999999999964 neartie={'0.005': 0.109, '0.01': 0.256, '0.02': 0.497, '0.03': 0.679}
+N1_0.2: oracle_err=0.0875 pool_sd=0.0362 n_regret>0=88 q75(regret>0)=0.042538507109004725 neartie={'0.005': 0.061, '0.01': 0.125, '0.02': 0.208, '0.03': 0.365}
+N2_0.2: oracle_err=0.0970 pool_sd=0.0333 n_regret>0=89 q75(regret>0)=0.030000000000000027 neartie={'0.005': 0.074, '0.01': 0.147, '0.02': 0.205, '0.03': 0.391}
+N3b_0.2: oracle_err=0.1062 pool_sd=0.0320 n_regret>0=114 q75(regret>0)=0.06161137440758291 neartie={'0.005': 0.083, '0.01': 0.093, '0.02': 0.17, '0.03': 0.25}
+eps_freeze: {"eps_star": 0.01, "b_cap_half_Q75": 0.015000000000000013, "neartie_at_eps_star": 0.14743589743589744, "candidates_a": [0.02, 0.03], "rule": "fallback: no grid value satisfies both; chose largest satisfying (b), closest to (a)"}
+
+=== Delta_eq calibration ===
+per-dataset S3_N1 - S3_N0 (P1 regret): {'wdbc': 0.0398, 'kc1': -0.0118, 'mfeat_zernike': 0.0013, 'texture': -0.0014} SD= 0.02262
+per-dataset S3_N1 - S3_N0 (P2 MisSel): {'wdbc': 1.0, 'kc1': -0.5, 'mfeat_zernike': 0.0, 'texture': 0.0} SD= 0.62915
+Delta_eq_regret = clip(0.5*0.02262,0.005,0.02) = 0.0113
+Delta_eq_mis    = clip(0.5*0.62915,0.03,0.10)  = 0.1000
+
+=== scenario x selector mean regret (pilot, 4 datasets x 2 seeds) ===
+N0       S1:0.0140 S2:0.0050 S3:0.0085 S4:0.0147 S5:0.0090 S6:0.0097 S7:0.0109 S8:0.0082 S9:0.0100 S9b:0.0109 S10:0.0082 S11:0.0329 S12:0.0168 S13a:0.0185 S13b:0.0227
+N1_0.2   S1:0.0095 S2:0.0309 S3:0.0154 S4:0.0128 S5:0.0146 S6:0.0155 S7:0.0093 S8:0.0154 S9:0.0184 S9b:0.0210 S10:0.0154 S11:0.0346 S12:0.0209 S13a:0.0308 S13b:0.0572
+N2_0.2   S1:0.0219 S2:0.0235 S3:0.0108 S4:0.0240 S5:0.0088 S6:0.0121 S7:0.0141 S8:0.0078 S9:0.0105 S9b:0.0105 S10:0.0108 S11:0.0338 S12:0.0196 S13a:0.0379 S13b:0.0464
+N3b_0.2  S1:0.0369 S2:0.0301 S3:0.0324 S4:0.0266 S5:0.0366 S6:0.0366 S7:0.0283 S8:0.0359 S9:0.0429 S9b:0.0395 S10:0.0324 S11:0.0507 S12:0.0158 S13a:0.0717 S13b:0.0706
+
+=== scenario x selector MisSel(eps*) ===
+N0       S1:0.75 S2:0.12 S3:0.25 S4:0.50 S5:0.38 S6:0.38 S7:0.38 S8:0.25 S9:0.25 S9b:0.38 S10:0.25 S11:1.00 S12:0.38 S13a:0.62 S13b:0.62
+N1_0.2   S1:0.38 S2:0.75 S3:0.38 S4:0.38 S5:0.38 S6:0.38 S7:0.38 S8:0.38 S9:0.50 S9b:0.50 S10:0.38 S11:0.75 S12:0.38 S13a:0.62 S13b:0.75
+N2_0.2   S1:0.75 S2:0.50 S3:0.38 S4:0.50 S5:0.25 S6:0.38 S7:0.50 S8:0.25 S9:0.38 S9b:0.38 S10:0.38 S11:0.75 S12:0.50 S13a:0.75 S13b:0.75
+N3b_0.2  S1:0.62 S2:0.75 S3:0.88 S4:0.75 S5:0.88 S6:0.88 S7:0.75 S8:0.75 S9:1.00 S9b:0.88 S10:0.88 S11:0.88 S12:0.62 S13a:1.00 S13b:1.00
+
+=== pool oracle error and spread by dataset x scenario ===
+  wdbc           N0       oracle_err=0.0221 S3_regret=0.0044
+  wdbc           N1_0.2   oracle_err=0.0354 S3_regret=0.0442
+  wdbc           N2_0.2   oracle_err=0.0487 S3_regret=0.0133
+  wdbc           N3b_0.2  oracle_err=0.0796 S3_regret=0.0354
+  kc1            N0       oracle_err=0.1280 S3_regret=0.0130
+  kc1            N1_0.2   oracle_err=0.1398 S3_regret=0.0012
+  kc1            N2_0.2   oracle_err=0.1540 S3_regret=0.0190
+  kc1            N3b_0.2  oracle_err=0.1327 S3_regret=0.0249
+  mfeat_zernike  N0       oracle_err=0.1625 S3_regret=0.0150
+  mfeat_zernike  N1_0.2   oracle_err=0.1725 S3_regret=0.0162
+  mfeat_zernike  N2_0.2   oracle_err=0.1800 S3_regret=0.0100
+  mfeat_zernike  N3b_0.2  oracle_err=0.1825 S3_regret=0.0125
+  texture        N0       oracle_err=0.0023 S3_regret=0.0014
+  texture        N1_0.2   oracle_err=0.0023 S3_regret=0.0000
+  texture        N2_0.2   oracle_err=0.0055 S3_regret=0.0009
+  texture        N3b_0.2  oracle_err=0.0300 S3_regret=0.0568
+
+=== EM / T_hat diagnostics by scenario ===
+N0       converged_rate=1.0000 fallback_rate=0.0000 diag_mae=0.0927 max_abs_err=0.2254 fro_rel_err=0.1808 eta_true=0.0000 eta_hat=0.0927 eta_sym=0.0602 neg_rate=0.8437 vir=485.5738
+N1_0.2   converged_rate=1.0000 fallback_rate=0.0000 diag_mae=0.0733 max_abs_err=0.1811 fro_rel_err=0.1752 eta_true=0.2017 eta_hat=0.2743 eta_sym=0.2483 neg_rate=0.7315 vir=7.7376
+N2_0.2   converged_rate=1.0000 fallback_rate=0.0000 diag_mae=0.0975 max_abs_err=0.2160 fro_rel_err=0.2081 eta_true=0.1481 eta_hat=0.2398 eta_sym=0.2244 neg_rate=0.7503 vir=5.1507
+N3b_0.2  converged_rate=1.0000 fallback_rate=0.0000 diag_mae=0.0533 max_abs_err=0.1327 fro_rel_err=0.1192 eta_true=0.2221 eta_hat=0.2414 eta_sym=0.2100 neg_rate=0.7538 vir=4.0594
+
+S13b backend counts: {'cleanlab': 32}
+
+=== measured fit time (pilot, contended machine; per-fit seconds by family) ===
+{'HGB': 6.855, 'XGB': 3.51, 'RF': 3.105, 'kNN': 0.038, 'LR': 0.139, 'MLP': 1.084, 'HGB_ref': 5.131}
+wall per realization: mean=1132s min=85s max=3203s total CPU-wall sum=10.06h
+
+=== pilot contrast SDs (dataset-level, n=4 pilot datasets) ===
+  H1a_P1   mean=+0.0023 sd=0.0062 vals={'wdbc': 0.0088, 'kc1': 0.0059, 'mfeat_zernike': -0.005, 'texture': -0.0005}
+  H1a_P2   mean=+0.1250 sd=0.2500 vals={'wdbc': 0.5, 'kc1': 0.0, 'mfeat_zernike': 0.0, 'texture': 0.0}
+  H1b_P1   mean=+0.0070 sd=0.0226 vals={'wdbc': 0.0398, 'kc1': -0.0118, 'mfeat_zernike': 0.0013, 'texture': -0.0014}
+  H1b_P2   mean=+0.1250 sd=0.6292 vals={'wdbc': 1.0, 'kc1': -0.5, 'mfeat_zernike': 0.0, 'texture': 0.0}
+  H1c_P1   mean=-0.0046 sd=0.0202 vals={'wdbc': -0.031, 'kc1': 0.0178, 'mfeat_zernike': -0.0062, 'texture': 0.0009}
+  H1c_P2   mean=+0.0000 sd=0.4082 vals={'wdbc': -0.5, 'kc1': 0.5, 'mfeat_zernike': 0.0, 'texture': 0.0}
+  H2_P1    mean=-0.0026 sd=0.0074 vals={'wdbc': -0.0133, 'kc1': 0.0, 'mfeat_zernike': 0.0038, 'texture': -0.0009}
+  H2_P2    mean=-0.2500 sd=0.2887 vals={'wdbc': -0.5, 'kc1': -0.5, 'mfeat_zernike': 0.0, 'texture': 0.0}
+  H2_mech  mean=-0.0129 sd=0.0309 vals={'wdbc': 0.0207, 'kc1': -0.0195, 'mfeat_zernike': -0.0521, 'texture': -0.0007}
+  H3a_P1   mean=-0.0003 sd=0.0006 vals={'wdbc': 0.0, 'kc1': -0.0012, 'mfeat_zernike': 0.0, 'texture': 0.0}
+  H3a_P2   mean=+0.0000 sd=0.0000 vals={'wdbc': 0.0, 'kc1': 0.0, 'mfeat_zernike': 0.0, 'texture': 0.0}
+  H3b_P1   mean=-0.0030 sd=0.0059 vals={'wdbc': 0.0, 'kc1': -0.0118, 'mfeat_zernike': 0.0, 'texture': 0.0}
+  H3b_P2   mean=-0.1250 sd=0.2500 vals={'wdbc': 0.0, 'kc1': -0.5, 'mfeat_zernike': 0.0, 'texture': 0.0}
+  H3d_P1   mean=+0.0356 sd=0.0279 vals={'wdbc': 0.0664, 'kc1': 0.0344, 'mfeat_zernike': 0.0425, 'texture': -0.0009}
+  H3d_P2   mean=+0.3750 sd=0.2500 vals={'wdbc': 0.5, 'kc1': 0.5, 'mfeat_zernike': 0.5, 'texture': 0.0}
+  H4a_P1   mean=-0.0026 sd=0.0095 vals={'wdbc': 0.0, 'kc1': 0.0, 'mfeat_zernike': -0.0162, 'texture': 0.0059}
+  H4a_P2   mean=+0.0000 sd=0.4082 vals={'wdbc': 0.0, 'kc1': 0.0, 'mfeat_zernike': -0.5, 'texture': 0.5}
+  H4b_P1   mean=+0.0132 sd=0.0296 vals={'wdbc': 0.0575, 'kc1': -0.0047, 'mfeat_zernike': 0.0, 'texture': 0.0}
+  H4b_P2   mean=+0.1250 sd=0.2500 vals={'wdbc': 0.5, 'kc1': 0.0, 'mfeat_zernike': 0.0, 'texture': 0.0}
+
+=== power simulation (2000 sims; family Holm alpha=0.05) ===
+  H1a_P1   sd=0.0062 kind=less      power@N20 holm=1.00 raw=1.00 | @N28 holm=1.00
+  H1a_P2   sd=0.2500 kind=less      power@N20 holm=0.24 raw=0.51 | @N28 holm=0.40
+  H1b_P1   sd=0.0226 kind=tost      power@N20 holm=0.05 raw=0.35 | @N28 holm=0.21
+  H1b_P2   sd=0.6292 kind=tost      power@N20 holm=0.00 raw=0.00 | @N28 holm=0.00
+  H1c_P1   sd=0.0202 kind=less      power@N20 holm=0.37 raw=0.67 | @N28 holm=0.57
+  H1c_P2   sd=0.4082 kind=less      power@N20 holm=0.09 raw=0.26 | @N28 holm=0.15
+  H2_P1    sd=0.0074 kind=two-sided power@N20 holm=1.00 raw=1.00 | @N28 holm=1.00
+  H2_P2    sd=0.2887 kind=two-sided power@N20 holm=0.21 raw=0.29 | @N28 holm=0.35
+  H2_mech  sd=0.0309 kind=two-sided power@N20 holm=0.29 raw=0.40 | @N28 holm=0.45
+  H3a_P1   sd=0.0006 kind=less      power@N20 holm=1.00 raw=1.00 | @N28 holm=1.00
+  H3a_P2   sd=0.0000 kind=less      power@N20 holm=1.00 raw=1.00 | @N28 holm=1.00
+  H3b_P1   sd=0.0059 kind=less      power@N20 holm=1.00 raw=1.00 | @N28 holm=1.00
+  H3b_P2   sd=0.2500 kind=less      power@N20 holm=0.35 raw=0.50 | @N28 holm=0.51
+  H3d_P1   sd=0.0279 kind=less      power@N20 holm=0.28 raw=0.44 | @N28 holm=0.44
+  H3d_P2   sd=0.2500 kind=less      power@N20 holm=0.33 raw=0.49 | @N28 holm=0.51
+  H4a_P1   sd=0.0095 kind=tost      power@N20 holm=0.99 raw=1.00 | @N28 holm=1.00
+  H4a_P2   sd=0.4082 kind=tost      power@N20 holm=0.00 raw=0.00 | @N28 holm=0.00
+  H4b_P1   sd=0.0296 kind=two-sided power@N20 holm=0.15 raw=0.30 | @N28 holm=0.24
+  H4b_P2   sd=0.2500 kind=two-sided power@N20 holm=0.19 raw=0.37 | @N28 holm=0.33
+
+P2 primary-target Holm power by N: {"20": {"H1a_P2": 0.2355, "H3a_P2": 1.0, "H3d_P2": 0.3275}, "22": {"H1a_P2": 0.2735, "H3a_P2": 1.0, "H3d_P2": 0.3805}, "24": {"H1a_P2": 0.3, "H3a_P2": 1.0, "H3d_P2": 0.4375}, "26": {"H1a_P2": 0.3215, "H3a_P2": 1.0, "H3d_P2": 0.503}, "28": {"H1a_P2": 0.397, "H3a_P2": 1.0, "H3d_P2": 0.506}}

@@ -1,0 +1,435 @@
+{
+ "query": "corrupted validation labels model selection",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=all%3Acorrupted+AND+all%3Avalidation+AND+all%3Alabels+AND+all%3Amodel+AND+all%3Aselection+AND+%28cat%3Acs.LG+OR+cat%3Astat.ML+OR+cat%3Acs.AI%29&start=0&max_results=50&sortBy=relevance",
+  "count": 12,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2107.02347v1",
+    "doi": null,
+    "title": "An Ensemble Noise-Robust K-fold Cross-Validation Selection Method for Noisy Labels",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "We consider the problem of training robust and accurate deep neural networks (DNNs) when subject to various proportions of noisy labels. Large-scale datasets tend to contain mislabeled samples that can be memorized by DNNs, impeding the performance. With appropriate handling, this degradation can be alleviated. There are two problems to consider: how to distinguish clean samples and how to deal with noisy samples. In this paper, we present Ensemble Noise-robust K-fold Cross-Validation Selection (E-NKCVS) to effectively select clean samples from noisy data, solving the first problem. For the second problem, we create a new pseudo label for any sample determined to have an uncertain or likely corrupt label. E-NKCVS obtains multiple predicted labels for each sample and the entropy of these labels is used to tune the weight given to the pseudo label and the given label. Theoretical analysis and extensive verification of the algorithms in the noisy label setting are provided. We evaluate our approach on various image and text classification tasks where the labels have been manually corrupted with different noise ratios. Additionally, two large real-world noisy datasets are also used, Clothing-1M and WebVision. E-NKCVS is empirically shown to be highly tolerant to considerable proportions of label noise and has a consistent improvement over state-of-the-art methods. Especially on more difficult datasets with higher noise ratios, we can achieve a significant improvement over the second-best model. Moreover, our proposed approach can easily be integrated into existing DNN methods to improve their robustness against label noise.",
+    "authors": [
+     "Yong Wen",
+     "Marcus Kalander",
+     "Chanfei Su",
+     "Lujia Pan"
+    ],
+    "url": "http://arxiv.org/abs/2107.02347v1",
+    "arxiv": "2107.02347v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2508.07713v1",
+    "doi": null,
+    "title": "Detecting Mislabeled and Corrupted Data via Pointwise Mutual Information",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Deep neural networks can memorize corrupted labels, making data quality critical for model performance, yet real-world datasets are frequently compromised by both label noise and input noise. This paper proposes a mutual information-based framework for data selection under hybrid noise scenarios that quantifies statistical dependencies between inputs and labels. We compute each sample's pointwise contribution to the overall mutual information and find that lower contributions indicate noisy or mislabeled instances. Empirical validation on MNIST with different synthetic noise settings demonstrates that the method effectively filters low-quality samples. Under label corruption, training on high-MI samples improves classification accuracy by up to 15\\% compared to random sampling. Furthermore, the method exhibits robustness to benign input modifications, preserving semantically valid data while filtering truly corrupted samples.",
+    "authors": [
+     "Jinghan Yang",
+     "Jiayu Weng"
+    ],
+    "url": "http://arxiv.org/abs/2508.07713v1",
+    "arxiv": "2508.07713v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1905.10045v3",
+    "doi": null,
+    "title": "Curriculum Loss: Robust Learning and Generalization against Label Corruption",
+    "year": "2019",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Deep neural networks (DNNs) have great expressive power, which can even memorize samples with wrong labels. It is vitally important to reiterate robustness and generalization in DNNs against label corruption. To this end, this paper studies the 0-1 loss, which has a monotonic relationship with an empirical adversary (reweighted) risk~\\citep{hu2016does}. Although the 0-1 loss has some robust properties, it is difficult to optimize. To efficiently optimize the 0-1 loss while keeping its robust properties, we propose a very simple and efficient loss, i.e. curriculum loss (CL). Our CL is a tighter upper bound of the 0-1 loss compared with conventional summation based surrogate losses. Moreover, CL can adaptively select samples for model training. As a result, our loss can be deemed as a novel perspective of curriculum sample selection strategy, which bridges a connection between curriculum learning and robust learning. Experimental results on benchmark datasets validate the robustness of the proposed loss.",
+    "authors": [
+     "Yueming Lyu",
+     "Ivor W. Tsang"
+    ],
+    "url": "http://arxiv.org/abs/1905.10045v3",
+    "arxiv": "1905.10045v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2204.03845v3",
+    "doi": null,
+    "title": "Decompositional Generation Process for Instance-Dependent Partial Label Learning",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Partial label learning (PLL) is a typical weakly supervised learning problem, where each training example is associated with a set of candidate labels among which only one is true. Most existing PLL approaches assume that the incorrect labels in each training example are randomly picked as the candidate labels and model the generation process of the candidate labels in a simple way. However, these approaches usually do not perform as well as expected due to the fact that the generation process of the candidate labels is always instance-dependent. Therefore, it deserves to be modeled in a refined way. In this paper, we consider instance-dependent PLL and assume that the generation process of the candidate labels could decompose into two sequential parts, where the correct label emerges first in the mind of the annotator but then the incorrect labels related to the feature are also selected with the correct label as candidate labels due to uncertainty of labeling. Motivated by this consideration, we propose a novel PLL method that performs Maximum A Posterior (MAP) based on an explicitly modeled generation process of candidate labels via decomposed probability distribution models. Extensive experiments on manually corrupted benchmark datasets and real-world datasets validate the effectiveness of the proposed method. Source code is available at https://github.com/palm-ml/idgp.",
+    "authors": [
+     "Congyu Qiao",
+     "Ning Xu",
+     "Xin Geng"
+    ],
+    "url": "http://arxiv.org/abs/2204.03845v3",
+    "arxiv": "2204.03845v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2605.23198v2",
+    "doi": null,
+    "title": "Label-Efficient Dataset Pruning via Semi-Supervised Pseudo-Labeling",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Dataset pruning reduces the storage and training costs of deep learning by selecting an informative subset from a large dataset. However, most existing pruning methods require fully labeled data, which limits their applicability in realistic settings where unlabeled data are abundant and annotation is costly. Recent label-free pruning methods address this issue, but they rely on features from pretrained models to estimate example difficulty. This dependence can be unreliable when the target dataset differs substantially from the pretraining distribution. We propose SemiPrune, a label-efficient dataset pruning framework, using only a small randomly labeled subset, that uses semi-supervised learning to generate pseudo-labels for unlabeled data, allowing existing supervised pruning methods that require label information to be seamlessly applied to the resulting pseudo-labeled training pool. We then estimate example difficulty from pseudo-label-induced training dynamics and select a coreset. By learning directly from the target dataset, our method better captures the target distribution and provides more reliable signals for difficulty estimation and coreset selection. We validate our approach on domain-specific, image-corrupted, and long-tailed datasets, where it achieves state-of-the-art performance among label-free and label-efficient baselines, while also demonstrating competitive performance on standard benchmarks.",
+    "authors": [
+     "Yeseul Cho",
+     "Baekrok Shin",
+     "Changmin Kang",
+     "Chulhee Yun"
+    ],
+    "url": "http://arxiv.org/abs/2605.23198v2",
+    "arxiv": "2605.23198v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.20727v1",
+    "doi": null,
+    "title": "Domain-Specific Robustness Evaluation of Vision-Language Models",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Robustness evaluation of computer vision and vision-language models (VLMs) remains a critical challenge, particularly when models are deployed in domain-specific settings that differ significantly from their training distributions. While existing benchmarks target generic corruptions or adversarial attacks, they offer limited insight into how models perform under realistic visual conditions, such as lighting variability in handheld photography or anatomical variation in medical imaging. In this work, we introduce DeepBench, a framework for evaluating domain-specific robustness without requiring labeled data. Given a high-level description of the deployment environment, a large language model (LLM) selects a context-relevant corruption set that simulates expected visual variability. The framework supports both standard accuracy-based metrics and an unsupervised measure of prediction consistency, the label-flip probability (LFP), enabling robustness analysis even in data-scarce applications. We systematically benchmark five popular VLMs (CLIP, SigLIP, ALIGN, LLaVA, and Gemma 3) across six real-world domains. Our results show that robustness and performance vary significantly by use case: no single model dominates across all domains, and we report every comparison with bootstrap confidence intervals and per-domain significance tests. To check that the synthetic corruptions reflect real degradation, we further show that ranking models by their synthetic robustness agrees with ranking them by their accuracy drop under a genuine day-to-night distribution shift. Furthermore, we validate LFP as a practical proxy for accuracy under corruption: it separates robust from non-robust models across domains, although we identify and characterise a failure mode in which over-confident, poorly calibrated errors go undetected.",
+    "authors": [
+     "Mario Koddenbrock",
+     "Rudolf Hoffmann",
+     "David Brodmann",
+     "Erik Rodner"
+    ],
+    "url": "http://arxiv.org/abs/2612.20727v1",
+    "arxiv": "2612.20727v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2604.19072v3",
+    "doi": null,
+    "title": "S2MAM: Semi-supervised Meta Additive Model for Robust Estimation and Variable Selection",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Semi-supervised learning with manifold regularization is a classical framework for jointly learning from both labeled and unlabeled data, where the key requirement is that the support of the unknown marginal distribution has the geometric structure of a Riemannian manifold. Typically, the Laplace-Beltrami operator-based manifold regularization can be approximated empirically by the Laplacian regularization associated with the entire training data and its corresponding graph Laplacian matrix. However, the graph Laplacian matrix depends heavily on the prespecified similarity metric and may lead to inappropriate penalties when dealing with redundant or noisy input variables. To address the above issues, this paper proposes a new Semi-Supervised Meta Additive Model (S$^2$MAM) based on a bilevel optimization scheme that automatically identifies informative variables, updates the similarity matrix, and simultaneously achieves interpretable predictions. Theoretical guarantees are provided for S$^2$MAM, including the computing convergence and the statistical generalization bound. Experimental assessments across 4 synthetic and 12 real-world datasets, with varying levels and categories of corruption, validate the robustness and interpretability of the proposed approach.",
+    "authors": [
+     "Xuelin Zhang",
+     "Hong Chen",
+     "Yingjie Wang",
+     "Tieliang Gong",
+     "Bin Gu"
+    ],
+    "url": "http://arxiv.org/abs/2604.19072v3",
+    "arxiv": "2604.19072v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2608.23547v1",
+    "doi": null,
+    "title": "Robustness of Anomaly Detection Models for Industrial Control Systems under Training-Time Data Contamination",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Machine-learning-based anomaly detection is increasingly used in industrial control systems (ICS), yet most studies assume that detector training data is trustworthy. In practice, training data may be corrupted through compromised logs, labeling errors, manipulated historian records, or unsafe retraining processes. This paper evaluates the robustness of offline ICS anomaly-detection pipelines on the Secure Water Treatment (SWaT) benchmark under training-time contamination. We assess 11 heterogeneous anomaly detectors under three contamination strategies: random injection, similarity-targeted injection, and feature-noise injection. The first two insert attack samples into the nominal training pool, while the third adds bounded Gaussian noise to selected normal training samples. These attacks are contamination-based rather than gradient-driven poisoning methods. Contamination budgets from 1% to 10% are evaluated using clean validation and test sets under a unified offline protocol. The results show that robustness is strongly model-dependent and cannot be predicted from clean-data performance alone. Injection-based contamination causes the greatest degradation, particularly for local-density and distance-based detectors, whereas feature-noise contamination has a comparatively limited effect. PCA, SVM, HBOS, and IForest remain relatively stable, while the tuned neural detectors demonstrate intermediate robustness. Overall, the findings highlight the importance of training-data integrity in ML-enabled ICS monitoring, subject to the evaluated dataset, models, and threat assumptions.",
+    "authors": [
+     "Mustafa Umut Ozbek",
+     "Taiwo Ojo",
+     "Pooria Madani",
+     "Khalil El-Khatib",
+     "Li Yang"
+    ],
+    "url": "http://arxiv.org/abs/2608.23547v1",
+    "arxiv": "2608.23547v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2606.22725v1",
+    "doi": null,
+    "title": "Interpretable Uncertainty Routing Separating Emotion Ambiguity from Distribution Shift in Facial Expression Recognition",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Facial expression recognition (FER) is inherently ambiguous: human annotators frequently disagree, and models deployed in real environments face distribution shift. Crucially, these two conditions demand different downstream actions, as ambiguous in-distribution faces should be reported with their ambiguity whereas out-of-distribution inputs should be rejected. However, a single uncertainty score conflates the two. In this study, uncertainty decomposition into aleatoric and epistemic components for FER is investigated, and Uncertainty-Aware Routing (UAR), an inference-time routing mechanism that exploits the separation, is introduced. Specifically, aleatoric and epistemic uncertainties are obtained from a Deep Ensemble of fully fine-tuned DINOv2 models and are each validated against an independent external signal: aleatoric against human annotator disagreement, and epistemic against distribution shift induced by image corruptions. The proposed dual-validation protocol reveals that aleatoric recovers annotator disagreement with Spearman correlation 0.66 (95% CI: 0.64-0.68), and epistemic detects corruption-induced shifts, achieving average AUROC of 0.699 at the highest corruption severity. UAR retains approximately 1.8 times more ambiguous in-distribution faces than single-uncertainty routing at a matched out-of-distribution rejection rate. A strong label-distribution-learning baseline achieves comparable disagreement recovery but cannot separate ambiguity from shift and therefore cannot route, establishing that the value of decomposition lies in the separation enabling interpretable and differentiated action selection.",
+    "authors": [
+     "Keito Inoshita",
+     "Takato Ueno"
+    ],
+    "url": "http://arxiv.org/abs/2606.22725v1",
+    "arxiv": "2606.22725v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2202.05613v3",
+    "doi": null,
+    "title": "CMW-Net: Learning a Class-Aware Sample Weighting Mapping for Robust Deep Learning",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Modern deep neural networks can easily overfit to biased training data containing corrupted labels or class imbalance. Sample re-weighting methods are popularly used to alleviate this data bias issue. Most current methods, however, require to manually pre-specify the weighting schemes as well as their additional hyper-parameters relying on the characteristics of the investigated problem and training data. This makes them fairly hard to be generally applied in practical scenarios, due to their significant complexities and inter-class variations of data bias situations. To address this issue, we propose a meta-model capable of adaptively learning an explicit weighting scheme directly from data. Specifically, by seeing each training class as a separate learning task, our method aims to extract an explicit weighting function with sample loss and task/class feature as input, and sample weight as output, expecting to impose adaptively varying weighting schemes to different sample classes based on their own intrinsic bias characteristics. Synthetic and real data experiments substantiate the capability of our method on achieving proper weighting schemes in various data bias cases, like the class imbalance, feature-independent and dependent label noise scenarios, and more complicated bias scenarios beyond conventional cases. Besides, the task-transferability of the learned weighting scheme is also substantiated, by readily deploying the weighting function learned on relatively smaller-scale CIFAR-10 dataset on much larger-scale full WebVision dataset. A performance gain can be readily achieved compared with previous SOAT ones without additional hyper-parameter tuning and meta gradient descent step. The general availability of our method for multiple robust deep learning issues, including partial-label learning, semi-supervised learning and selective classification, has also been validated.",
+    "authors": [
+     "Jun Shu",
+     "Xiang Yuan",
+     "Deyu Meng",
+     "Zongben Xu"
+    ],
+    "url": "http://arxiv.org/abs/2202.05613v3",
+    "arxiv": "2202.05613v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2609.35080v1",
+    "doi": null,
+    "title": "Propagate, Then Sharpen: Post-Hoc Refinement of Frozen Node Classifiers",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "We study post-hoc refinement of frozen node classifiers: given only the graph $G$ and class distributions $Q$ predicted by a frozen model, can we improve accuracy without access to node features, model parameters, or gradients? APPNP answers this by propagating logits with a restart towards the initial predictions, minimizing the anchored Dirichlet energy. Instead, we consider the Potts energy, and decompose it into a Dirichlet term, which penalizes disagreement between neighbouring nodes, and a Gini term, which penalizes indecision within each node. This decomposition motivates Propagate, Then Sharpen (PtS), which alternates between propagation of class probabilities and node-wise, mass-preserving sharpening, with only one additional hyperparameter selected using labelled validation nodes. Across nine homophilic graphs, with a frozen MLP backbone, PtS improves mean test accuracy over independently tuned APPNP by $1.71$ percentage points on clean inputs and $3.90$ under severe Gaussian feature corruption. Gains over APPNP become smaller, but remain positive with frozen GCN and GraphSAGE backbones. Sharpening also removes most of the accuracy loss of deep propagation: on clean inputs without restart, accuracy falls by $2.2$ points between $2$ and $100$ propagation steps under PtS, compared with $33.8$ for APPNP.",
+    "authors": [
+     "Preben Johnsen Bentdal",
+     "Nello Blaser",
+     "Xue-Cheng Tai"
+    ],
+    "url": "http://arxiv.org/abs/2609.35080v1",
+    "arxiv": "2609.35080v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2206.03359v2",
+    "doi": null,
+    "title": "An efficient semi-supervised quality control system trained using physics-based MRI-artefact generators and adversarial training",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Large medical imaging data sets are becoming increasingly available, but ensuring sample quality without significant artefacts is challenging. Existing methods for identifying imperfections in medical imaging rely on data-intensive approaches, compounded by a scarcity of artefact-rich scans for training machine learning models in clinical research. To tackle this problem, we propose a framework with four main components: 1) artefact generators inspired by magnetic resonance physics to corrupt brain MRI scans and augment a training dataset, 2) abstract and engineered features to represent images compactly, 3) a feature selection process depending on the artefact class to improve classification, and 4) SVM classifiers to identify artefacts. Our contributions are threefold: first, physics-based artefact generators produce synthetic brain MRI scans with controlled artefacts for data augmentation. This will avoid the labour-intensive collection and labelling process of scans with rare artefacts. Second, we propose a pool of abstract and engineered image features to identify 9 different artefacts for structural MRI. Finally, we use an artefact-based feature selection block that, for each class of artefacts, finds the set of features providing the best classification performance. We performed validation experiments on a large data set of scans with artificially-generated artefacts, and in a multiple sclerosis clinical trial where real artefacts were identified by experts, showing that the proposed pipeline outperforms traditional methods. In particular, our data augmentation increases performance by up to 12.5 percentage points on accuracy, precision, and recall. The computational efficiency of our pipeline enables potential real-time deployment, promising high-throughput clinical applications through automated image-processing pipelines driven by quality control systems.",
+    "authors": [
+     "Daniele Ravi",
+     "Frederik Barkhof",
+     "Daniel C. Alexander",
+     "Lemuel Puglisi",
+     "Geoffrey JM Parker",
+     "Arman Eshaghi"
+    ],
+    "url": "http://arxiv.org/abs/2206.03359v2",
+    "arxiv": "2206.03359v2"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2107.02347v1",
+   "doi": null,
+   "title": "An Ensemble Noise-Robust K-fold Cross-Validation Selection Method for Noisy Labels",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "We consider the problem of training robust and accurate deep neural networks (DNNs) when subject to various proportions of noisy labels. Large-scale datasets tend to contain mislabeled samples that can be memorized by DNNs, impeding the performance. With appropriate handling, this degradation can be alleviated. There are two problems to consider: how to distinguish clean samples and how to deal with noisy samples. In this paper, we present Ensemble Noise-robust K-fold Cross-Validation Selection (E-NKCVS) to effectively select clean samples from noisy data, solving the first problem. For the second problem, we create a new pseudo label for any sample determined to have an uncertain or likely corrupt label. E-NKCVS obtains multiple predicted labels for each sample and the entropy of these labels is used to tune the weight given to the pseudo label and the given label. Theoretical analysis and extensive verification of the algorithms in the noisy label setting are provided. We evaluate our approach on various image and text classification tasks where the labels have been manually corrupted with different noise ratios. Additionally, two large real-world noisy datasets are also used, Clothing-1M and WebVision. E-NKCVS is empirically shown to be highly tolerant to considerable proportions of label noise and has a consistent improvement over state-of-the-art methods. Especially on more difficult datasets with higher noise ratios, we can achieve a significant improvement over the second-best model. Moreover, our proposed approach can easily be integrated into existing DNN methods to improve their robustness against label noise.",
+   "authors": [
+    "Yong Wen",
+    "Marcus Kalander",
+    "Chanfei Su",
+    "Lujia Pan"
+   ],
+   "url": "http://arxiv.org/abs/2107.02347v1",
+   "arxiv": "2107.02347v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2508.07713v1",
+   "doi": null,
+   "title": "Detecting Mislabeled and Corrupted Data via Pointwise Mutual Information",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Deep neural networks can memorize corrupted labels, making data quality critical for model performance, yet real-world datasets are frequently compromised by both label noise and input noise. This paper proposes a mutual information-based framework for data selection under hybrid noise scenarios that quantifies statistical dependencies between inputs and labels. We compute each sample's pointwise contribution to the overall mutual information and find that lower contributions indicate noisy or mislabeled instances. Empirical validation on MNIST with different synthetic noise settings demonstrates that the method effectively filters low-quality samples. Under label corruption, training on high-MI samples improves classification accuracy by up to 15\\% compared to random sampling. Furthermore, the method exhibits robustness to benign input modifications, preserving semantically valid data while filtering truly corrupted samples.",
+   "authors": [
+    "Jinghan Yang",
+    "Jiayu Weng"
+   ],
+   "url": "http://arxiv.org/abs/2508.07713v1",
+   "arxiv": "2508.07713v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1905.10045v3",
+   "doi": null,
+   "title": "Curriculum Loss: Robust Learning and Generalization against Label Corruption",
+   "year": "2019",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Deep neural networks (DNNs) have great expressive power, which can even memorize samples with wrong labels. It is vitally important to reiterate robustness and generalization in DNNs against label corruption. To this end, this paper studies the 0-1 loss, which has a monotonic relationship with an empirical adversary (reweighted) risk~\\citep{hu2016does}. Although the 0-1 loss has some robust properties, it is difficult to optimize. To efficiently optimize the 0-1 loss while keeping its robust properties, we propose a very simple and efficient loss, i.e. curriculum loss (CL). Our CL is a tighter upper bound of the 0-1 loss compared with conventional summation based surrogate losses. Moreover, CL can adaptively select samples for model training. As a result, our loss can be deemed as a novel perspective of curriculum sample selection strategy, which bridges a connection between curriculum learning and robust learning. Experimental results on benchmark datasets validate the robustness of the proposed loss.",
+   "authors": [
+    "Yueming Lyu",
+    "Ivor W. Tsang"
+   ],
+   "url": "http://arxiv.org/abs/1905.10045v3",
+   "arxiv": "1905.10045v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2204.03845v3",
+   "doi": null,
+   "title": "Decompositional Generation Process for Instance-Dependent Partial Label Learning",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Partial label learning (PLL) is a typical weakly supervised learning problem, where each training example is associated with a set of candidate labels among which only one is true. Most existing PLL approaches assume that the incorrect labels in each training example are randomly picked as the candidate labels and model the generation process of the candidate labels in a simple way. However, these approaches usually do not perform as well as expected due to the fact that the generation process of the candidate labels is always instance-dependent. Therefore, it deserves to be modeled in a refined way. In this paper, we consider instance-dependent PLL and assume that the generation process of the candidate labels could decompose into two sequential parts, where the correct label emerges first in the mind of the annotator but then the incorrect labels related to the feature are also selected with the correct label as candidate labels due to uncertainty of labeling. Motivated by this consideration, we propose a novel PLL method that performs Maximum A Posterior (MAP) based on an explicitly modeled generation process of candidate labels via decomposed probability distribution models. Extensive experiments on manually corrupted benchmark datasets and real-world datasets validate the effectiveness of the proposed method. Source code is available at https://github.com/palm-ml/idgp.",
+   "authors": [
+    "Congyu Qiao",
+    "Ning Xu",
+    "Xin Geng"
+   ],
+   "url": "http://arxiv.org/abs/2204.03845v3",
+   "arxiv": "2204.03845v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2605.23198v2",
+   "doi": null,
+   "title": "Label-Efficient Dataset Pruning via Semi-Supervised Pseudo-Labeling",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Dataset pruning reduces the storage and training costs of deep learning by selecting an informative subset from a large dataset. However, most existing pruning methods require fully labeled data, which limits their applicability in realistic settings where unlabeled data are abundant and annotation is costly. Recent label-free pruning methods address this issue, but they rely on features from pretrained models to estimate example difficulty. This dependence can be unreliable when the target dataset differs substantially from the pretraining distribution. We propose SemiPrune, a label-efficient dataset pruning framework, using only a small randomly labeled subset, that uses semi-supervised learning to generate pseudo-labels for unlabeled data, allowing existing supervised pruning methods that require label information to be seamlessly applied to the resulting pseudo-labeled training pool. We then estimate example difficulty from pseudo-label-induced training dynamics and select a coreset. By learning directly from the target dataset, our method better captures the target distribution and provides more reliable signals for difficulty estimation and coreset selection. We validate our approach on domain-specific, image-corrupted, and long-tailed datasets, where it achieves state-of-the-art performance among label-free and label-efficient baselines, while also demonstrating competitive performance on standard benchmarks.",
+   "authors": [
+    "Yeseul Cho",
+    "Baekrok Shin",
+    "Changmin Kang",
+    "Chulhee Yun"
+   ],
+   "url": "http://arxiv.org/abs/2605.23198v2",
+   "arxiv": "2605.23198v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2612.20727v1",
+   "doi": null,
+   "title": "Domain-Specific Robustness Evaluation of Vision-Language Models",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Robustness evaluation of computer vision and vision-language models (VLMs) remains a critical challenge, particularly when models are deployed in domain-specific settings that differ significantly from their training distributions. While existing benchmarks target generic corruptions or adversarial attacks, they offer limited insight into how models perform under realistic visual conditions, such as lighting variability in handheld photography or anatomical variation in medical imaging. In this work, we introduce DeepBench, a framework for evaluating domain-specific robustness without requiring labeled data. Given a high-level description of the deployment environment, a large language model (LLM) selects a context-relevant corruption set that simulates expected visual variability. The framework supports both standard accuracy-based metrics and an unsupervised measure of prediction consistency, the label-flip probability (LFP), enabling robustness analysis even in data-scarce applications. We systematically benchmark five popular VLMs (CLIP, SigLIP, ALIGN, LLaVA, and Gemma 3) across six real-world domains. Our results show that robustness and performance vary significantly by use case: no single model dominates across all domains, and we report every comparison with bootstrap confidence intervals and per-domain significance tests. To check that the synthetic corruptions reflect real degradation, we further show that ranking models by their synthetic robustness agrees with ranking them by their accuracy drop under a genuine day-to-night distribution shift. Furthermore, we validate LFP as a practical proxy for accuracy under corruption: it separates robust from non-robust models across domains, although we identify and characterise a failure mode in which over-confident, poorly calibrated errors go undetected.",
+   "authors": [
+    "Mario Koddenbrock",
+    "Rudolf Hoffmann",
+    "David Brodmann",
+    "Erik Rodner"
+   ],
+   "url": "http://arxiv.org/abs/2612.20727v1",
+   "arxiv": "2612.20727v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2604.19072v3",
+   "doi": null,
+   "title": "S2MAM: Semi-supervised Meta Additive Model for Robust Estimation and Variable Selection",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Semi-supervised learning with manifold regularization is a classical framework for jointly learning from both labeled and unlabeled data, where the key requirement is that the support of the unknown marginal distribution has the geometric structure of a Riemannian manifold. Typically, the Laplace-Beltrami operator-based manifold regularization can be approximated empirically by the Laplacian regularization associated with the entire training data and its corresponding graph Laplacian matrix. However, the graph Laplacian matrix depends heavily on the prespecified similarity metric and may lead to inappropriate penalties when dealing with redundant or noisy input variables. To address the above issues, this paper proposes a new Semi-Supervised Meta Additive Model (S$^2$MAM) based on a bilevel optimization scheme that automatically identifies informative variables, updates the similarity matrix, and simultaneously achieves interpretable predictions. Theoretical guarantees are provided for S$^2$MAM, including the computing convergence and the statistical generalization bound. Experimental assessments across 4 synthetic and 12 real-world datasets, with varying levels and categories of corruption, validate the robustness and interpretability of the proposed approach.",
+   "authors": [
+    "Xuelin Zhang",
+    "Hong Chen",
+    "Yingjie Wang",
+    "Tieliang Gong",
+    "Bin Gu"
+   ],
+   "url": "http://arxiv.org/abs/2604.19072v3",
+   "arxiv": "2604.19072v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2608.23547v1",
+   "doi": null,
+   "title": "Robustness of Anomaly Detection Models for Industrial Control Systems under Training-Time Data Contamination",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Machine-learning-based anomaly detection is increasingly used in industrial control systems (ICS), yet most studies assume that detector training data is trustworthy. In practice, training data may be corrupted through compromised logs, labeling errors, manipulated historian records, or unsafe retraining processes. This paper evaluates the robustness of offline ICS anomaly-detection pipelines on the Secure Water Treatment (SWaT) benchmark under training-time contamination. We assess 11 heterogeneous anomaly detectors under three contamination strategies: random injection, similarity-targeted injection, and feature-noise injection. The first two insert attack samples into the nominal training pool, while the third adds bounded Gaussian noise to selected normal training samples. These attacks are contamination-based rather than gradient-driven poisoning methods. Contamination budgets from 1% to 10% are evaluated using clean validation and test sets under a unified offline protocol. The results show that robustness is strongly model-dependent and cannot be predicted from clean-data performance alone. Injection-based contamination causes the greatest degradation, particularly for local-density and distance-based detectors, whereas feature-noise contamination has a comparatively limited effect. PCA, SVM, HBOS, and IForest remain relatively stable, while the tuned neural detectors demonstrate intermediate robustness. Overall, the findings highlight the importance of training-data integrity in ML-enabled ICS monitoring, subject to the evaluated dataset, models, and threat assumptions.",
+   "authors": [
+    "Mustafa Umut Ozbek",
+    "Taiwo Ojo",
+    "Pooria Madani",
+    "Khalil El-Khatib",
+    "Li Yang"
+   ],
+   "url": "http://arxiv.org/abs/2608.23547v1",
+   "arxiv": "2608.23547v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2606.22725v1",
+   "doi": null,
+   "title": "Interpretable Uncertainty Routing Separating Emotion Ambiguity from Distribution Shift in Facial Expression Recognition",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Facial expression recognition (FER) is inherently ambiguous: human annotators frequently disagree, and models deployed in real environments face distribution shift. Crucially, these two conditions demand different downstream actions, as ambiguous in-distribution faces should be reported with their ambiguity whereas out-of-distribution inputs should be rejected. However, a single uncertainty score conflates the two. In this study, uncertainty decomposition into aleatoric and epistemic components for FER is investigated, and Uncertainty-Aware Routing (UAR), an inference-time routing mechanism that exploits the separation, is introduced. Specifically, aleatoric and epistemic uncertainties are obtained from a Deep Ensemble of fully fine-tuned DINOv2 models and are each validated against an independent external signal: aleatoric against human annotator disagreement, and epistemic against distribution shift induced by image corruptions. The proposed dual-validation protocol reveals that aleatoric recovers annotator disagreement with Spearman correlation 0.66 (95% CI: 0.64-0.68), and epistemic detects corruption-induced shifts, achieving average AUROC of 0.699 at the highest corruption severity. UAR retains approximately 1.8 times more ambiguous in-distribution faces than single-uncertainty routing at a matched out-of-distribution rejection rate. A strong label-distribution-learning baseline achieves comparable disagreement recovery but cannot separate ambiguity from shift and therefore cannot route, establishing that the value of decomposition lies in the separation enabling interpretable and differentiated action selection.",
+   "authors": [
+    "Keito Inoshita",
+    "Takato Ueno"
+   ],
+   "url": "http://arxiv.org/abs/2606.22725v1",
+   "arxiv": "2606.22725v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2202.05613v3",
+   "doi": null,
+   "title": "CMW-Net: Learning a Class-Aware Sample Weighting Mapping for Robust Deep Learning",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Modern deep neural networks can easily overfit to biased training data containing corrupted labels or class imbalance. Sample re-weighting methods are popularly used to alleviate this data bias issue. Most current methods, however, require to manually pre-specify the weighting schemes as well as their additional hyper-parameters relying on the characteristics of the investigated problem and training data. This makes them fairly hard to be generally applied in practical scenarios, due to their significant complexities and inter-class variations of data bias situations. To address this issue, we propose a meta-model capable of adaptively learning an explicit weighting scheme directly from data. Specifically, by seeing each training class as a separate learning task, our method aims to extract an explicit weighting function with sample loss and task/class feature as input, and sample weight as output, expecting to impose adaptively varying weighting schemes to different sample classes based on their own intrinsic bias characteristics. Synthetic and real data experiments substantiate the capability of our method on achieving proper weighting schemes in various data bias cases, like the class imbalance, feature-independent and dependent label noise scenarios, and more complicated bias scenarios beyond conventional cases. Besides, the task-transferability of the learned weighting scheme is also substantiated, by readily deploying the weighting function learned on relatively smaller-scale CIFAR-10 dataset on much larger-scale full WebVision dataset. A performance gain can be readily achieved compared with previous SOAT ones without additional hyper-parameter tuning and meta gradient descent step. The general availability of our method for multiple robust deep learning issues, including partial-label learning, semi-supervised learning and selective classification, has also been validated.",
+   "authors": [
+    "Jun Shu",
+    "Xiang Yuan",
+    "Deyu Meng",
+    "Zongben Xu"
+   ],
+   "url": "http://arxiv.org/abs/2202.05613v3",
+   "arxiv": "2202.05613v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2609.35080v1",
+   "doi": null,
+   "title": "Propagate, Then Sharpen: Post-Hoc Refinement of Frozen Node Classifiers",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "We study post-hoc refinement of frozen node classifiers: given only the graph $G$ and class distributions $Q$ predicted by a frozen model, can we improve accuracy without access to node features, model parameters, or gradients? APPNP answers this by propagating logits with a restart towards the initial predictions, minimizing the anchored Dirichlet energy. Instead, we consider the Potts energy, and decompose it into a Dirichlet term, which penalizes disagreement between neighbouring nodes, and a Gini term, which penalizes indecision within each node. This decomposition motivates Propagate, Then Sharpen (PtS), which alternates between propagation of class probabilities and node-wise, mass-preserving sharpening, with only one additional hyperparameter selected using labelled validation nodes. Across nine homophilic graphs, with a frozen MLP backbone, PtS improves mean test accuracy over independently tuned APPNP by $1.71$ percentage points on clean inputs and $3.90$ under severe Gaussian feature corruption. Gains over APPNP become smaller, but remain positive with frozen GCN and GraphSAGE backbones. Sharpening also removes most of the accuracy loss of deep propagation: on clean inputs without restart, accuracy falls by $2.2$ points between $2$ and $100$ propagation steps under PtS, compared with $33.8$ for APPNP.",
+   "authors": [
+    "Preben Johnsen Bentdal",
+    "Nello Blaser",
+    "Xue-Cheng Tai"
+   ],
+   "url": "http://arxiv.org/abs/2609.35080v1",
+   "arxiv": "2609.35080v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2206.03359v2",
+   "doi": null,
+   "title": "An efficient semi-supervised quality control system trained using physics-based MRI-artefact generators and adversarial training",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Large medical imaging data sets are becoming increasingly available, but ensuring sample quality without significant artefacts is challenging. Existing methods for identifying imperfections in medical imaging rely on data-intensive approaches, compounded by a scarcity of artefact-rich scans for training machine learning models in clinical research. To tackle this problem, we propose a framework with four main components: 1) artefact generators inspired by magnetic resonance physics to corrupt brain MRI scans and augment a training dataset, 2) abstract and engineered features to represent images compactly, 3) a feature selection process depending on the artefact class to improve classification, and 4) SVM classifiers to identify artefacts. Our contributions are threefold: first, physics-based artefact generators produce synthetic brain MRI scans with controlled artefacts for data augmentation. This will avoid the labour-intensive collection and labelling process of scans with rare artefacts. Second, we propose a pool of abstract and engineered image features to identify 9 different artefacts for structural MRI. Finally, we use an artefact-based feature selection block that, for each class of artefacts, finds the set of features providing the best classification performance. We performed validation experiments on a large data set of scans with artificially-generated artefacts, and in a multiple sclerosis clinical trial where real artefacts were identified by experts, showing that the proposed pipeline outperforms traditional methods. In particular, our data augmentation increases performance by up to 12.5 percentage points on accuracy, precision, and recall. The computational efficiency of our pipeline enables potential real-time deployment, promising high-throughput clinical applications through automated image-processing pipelines driven by quality control systems.",
+   "authors": [
+    "Daniele Ravi",
+    "Frederik Barkhof",
+    "Daniel C. Alexander",
+    "Lemuel Puglisi",
+    "Geoffrey JM Parker",
+    "Arman Eshaghi"
+   ],
+   "url": "http://arxiv.org/abs/2206.03359v2",
+   "arxiv": "2206.03359v2"
+  }
+ ]
+}

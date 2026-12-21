@@ -1,0 +1,20 @@
+# Locked environment (G2 pilot, Python 3.12, Windows)
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib==1.6.0
+statsmodels==0.15.0
+cleanlab==2.9.0
+openml==0.15.2
+pyarrow
+requests
+liac-arff==2.5.0
+patsy==1.0.3
+xmltodict==1.1.1
+formulaic==1.2.2
+minio==7.2.20
+python-dateutil
+tqdm
+termcolor

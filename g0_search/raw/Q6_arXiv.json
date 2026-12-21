@@ -1,0 +1,1805 @@
+{
+ "query": "confident learning label errors model selection",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=all%3Aconfident+AND+all%3Alearning+AND+all%3Alabel+AND+all%3Aerrors+AND+all%3Amodel+AND+all%3Aselection+AND+%28cat%3Acs.LG+OR+cat%3Astat.ML+OR+cat%3Acs.AI%29&start=0&max_results=50&sortBy=relevance",
+  "count": 50,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2312.08749v2",
+    "doi": null,
+    "title": "Mitigating Label Bias in Machine Learning: Fairness through Confident Learning",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Discrimination can occur when the underlying unbiased labels are overwritten by an agent with potential bias, resulting in biased datasets that unfairly harm specific groups and cause classifiers to inherit these biases. In this paper, we demonstrate that despite only having access to the biased labels, it is possible to eliminate bias by filtering the fairest instances within the framework of confident learning. In the context of confident learning, low self-confidence usually indicates potential label errors; however, this is not always the case. Instances, particularly those from underrepresented groups, might exhibit low confidence scores for reasons other than labeling errors. To address this limitation, our approach employs truncation of the confidence score and extends the confidence interval of the probabilistic threshold. Additionally, we incorporate with co-teaching paradigm for providing a more robust and reliable selection of fair instances and effectively mitigating the adverse effects of biased labels. Through extensive experimentation and evaluation of various datasets, we demonstrate the efficacy of our approach in promoting fairness and reducing the impact of label bias in machine learning models.",
+    "authors": [
+     "Yixuan Zhang",
+     "Boyu Li",
+     "Zenan Ling",
+     "Feng Zhou"
+    ],
+    "url": "http://arxiv.org/abs/2312.08749v2",
+    "arxiv": "2312.08749v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2601.11670v3",
+    "doi": null,
+    "title": "CoVar: Confidence-Variance-Guided Pseudo-Label Selection for Semi-Supervised Learning",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Pseudo-label selection in semi-supervised learning is commonly driven by maximum-confidence thresholds, yet confidence alone can be unreliable under model overconfidence and class imbalance. We propose CoVar, a confidence--variance framework that assesses pseudo-label reliability by jointly modeling Maximum Confidence (MC) and Residual-Class Variance (RCV). Starting from entropy minimization, we derive a second-order cross-entropy approximation showing that low-loss pseudo-labels are favored when MC is high and RCV is low, with a confidence-dependent penalty that becomes stronger for near-certain predictions. Based on this criterion, CoVar embeds predictions into a two-dimensional confidence--variance space and uses SVD-based spectral relaxation to separate reliable and unreliable predictions without hand-tuned confidence thresholds. Cluster-wise Gaussian weighting then converts this separation into per-sample training weights. The resulting weights can be integrated into existing semi-supervised segmentation and classification pipelines during training and introduce no inference-time overhead. Experiments on PASCAL VOC 2012, Cityscapes, CIFAR-10, CIFAR-100, SVHN, and STL-10 show clear gains on VOC and Cityscapes under matched backbones, as well as competitive or improved error rates on standard classification benchmarks. These results indicate that residual-class dispersion provides a useful signal complementary to confidence for robust pseudo-label selection.",
+    "authors": [
+     "Jinshi Liu",
+     "Lei He",
+     "Pan Liu"
+    ],
+    "url": "http://arxiv.org/abs/2601.11670v3",
+    "arxiv": "2601.11670v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2108.11845v9",
+    "doi": null,
+    "title": "Consistent Relative Confidence and Label-Free Model Selection for Convolutional Neural Networks",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In this paper, we are concerned with image classification with deep convolutional neural networks (CNNs). We focus on the following question: given a set of candidate CNN models, how to select the right one with the best generalization property for the current task? Current model selection methods all require access to a batch of labeled data for computing a pre-specified performance metric, such as the cross-entropy loss, the classification error rate and the negative log-likelihood. In many practical cases, labels are not available in time as labeling itself is a time-consuming and expensive task. To this end, we propose an approach to CNN model selection using only unlabeled data. We develop this method based on a principle termed consistent relative confidence. Experimental results on benchmark datasets demonstrate the effectiveness and efficiency of our method.",
+    "authors": [
+     "Bin Liu"
+    ],
+    "url": "http://arxiv.org/abs/2108.11845v9",
+    "arxiv": "2108.11845v9"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2405.09602v1",
+    "doi": null,
+    "title": "Improving Label Error Detection and Elimination with Uncertainty Quantification",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Identifying and handling label errors can significantly enhance the accuracy of supervised machine learning models. Recent approaches for identifying label errors demonstrate that a low self-confidence of models with respect to a certain label represents a good indicator of an erroneous label. However, latest work has built on softmax probabilities to measure self-confidence. In this paper, we argue that -- as softmax probabilities do not reflect a model's predictive uncertainty accurately -- label error detection requires more sophisticated measures of model uncertainty. Therefore, we develop a range of novel, model-agnostic algorithms for Uncertainty Quantification-Based Label Error Detection (UQ-LED), which combine the techniques of confident learning (CL), Monte Carlo Dropout (MCD), model uncertainty measures (e.g., entropy), and ensemble learning to enhance label error detection. We comprehensively evaluate our algorithms on four image classification benchmark datasets in two stages. In the first stage, we demonstrate that our UQ-LED algorithms outperform state-of-the-art confident learning in identifying label errors. In the second stage, we show that removing all identified errors from the training data based on our approach results in higher accuracies than training on all available labeled data. Importantly, besides our contributions to the detection of label errors, we particularly propose a novel approach to generate realistic, class-dependent label errors synthetically. Overall, our study demonstrates that selectively cleaning datasets with UQ-LED algorithms leads to more accurate classifications than using larger, noisier datasets.",
+    "authors": [
+     "Johannes Jakubik",
+     "Michael Vössing",
+     "Manil Maskey",
+     "Christopher Wölfle",
+     "Gerhard Satzger"
+    ],
+    "url": "http://arxiv.org/abs/2405.09602v1",
+    "arxiv": "2405.09602v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2611.05616v1",
+    "doi": null,
+    "title": "LACS: Distribution-Sensitive Label-Agnostic Confidence Selection for Dynamic Data Pruning",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Training on large datasets motivates selecting which examples receive expensive training computation. Fixed quotas determine the amount of pruning in advance, while absolute confidence cutoffs depend on the score scale. We study a population-relative alternative that adapts the threshold and retained count together. We introduce LACS (Label-Agnostic Confidence Selector), a training-time rule based on maximum predictive confidence, requiring neither labels at selection time nor per-example gradients. LACS removes examples at or above a log-mean-exp reference plus a margin. We characterize its sensitivity to score gaps and mass, and derive an exact no-pruning condition. For $0&lt;ρ&lt;1$, the removed fraction is at most $ρ$ and at least one example remains. The unsigned score permits both confidently correct and confidently wrong examples to be removed. Seven evaluation settings include neural training, language modeling, and boosting. Neural execution studies reduce backward-active rows by 10-35%; on CIFAR-10, 29% fewer backward rows accompany accuracy means of 89.77% versus 89.82% for full CE. At a matched backward budget and number of optimizer updates, LACS is 1.0 pp above small-batch training and 1.2 pp above random selection over five seeds. Across 14 tabular datasets, quadratic boosting reduces mean test error from 23.36% to 22.96%. Its full training replays use about 30% fewer fitting rows; these counters span a different horizon from validation-selected accuracy. In one RBF-SVM case study, elapsed time falls by 37% with slightly lower error. These findings separate selective-work reduction from realized acceleration: the current exact-current-score neural implementation uses an additional scoring forward, so its backward sparsity does not yet translate into wall-clock acceleration. This overhead is an execution choice rather than a requirement of the selection rule.",
+    "authors": [
+     "Heejin Choi"
+    ],
+    "url": "http://arxiv.org/abs/2611.05616v1",
+    "arxiv": "2611.05616v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1910.02352v2",
+    "doi": "10.1145/3368089.3409696",
+    "title": "Operational Calibration: Debugging Confidence Errors for DNNs in the Field",
+    "year": "2019",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Trained DNN models are increasingly adopted as integral parts of software systems, but they often perform deficiently in the field. A particularly damaging problem is that DNN models often give false predictions with high confidence, due to the unavoidable slight divergences between operation data and training data. To minimize the loss caused by inaccurate confidence, operational calibration, i.e., calibrating the confidence function of a DNN classifier against its operation domain, becomes a necessary debugging step in the engineering of the whole system. Operational calibration is difficult considering the limited budget of labeling operation data and the weak interpretability of DNN models. We propose a Bayesian approach to operational calibration that gradually corrects the confidence given by the model under calibration with a small number of labeled operation data deliberately selected from a larger set of unlabeled operation data. The approach is made effective and efficient by leveraging the locality of the learned representation of the DNN model and modeling the calibration as Gaussian Process Regression. Comprehensive experiments with various practical datasets and DNN models show that it significantly outperformed alternative methods, and in some difficult tasks it eliminated about 71% to 97% high-confidence (&gt;0.9) errors with only about 10\\% of the minimal amount of labeled operation data needed for practical learning techniques to barely work.",
+    "authors": [
+     "Zenan Li",
+     "Xiaoxing Ma",
+     "Chang Xu",
+     "Jingwei Xu",
+     "Chun Cao",
+     "Jian Lü"
+    ],
+    "url": "http://arxiv.org/abs/1910.02352v2",
+    "arxiv": "1910.02352v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2609.18622v1",
+    "doi": null,
+    "title": "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Classifiers can make identical predictions yet require labels to compare their selective performance: confidence ranks weight the same errors differently. We quantify this requirement for the area under the generalized risk-coverage curve (AUGRC). A prelabel lower bound rules out insufficient budgets. With all labels known, a covering linear program bounds the minimum number of labels sufficient to fix the winner (the certificate size) within $K-1$ labels for $K$ candidates. For fixed $K$, independent uniform orders and identical predictions, the prelabel bound approaches one quarter of the pool. With iid Bernoulli errors independent of the orders, every exact acquisition policy reads almost all labels asymptotically, although a two-candidate certificate needs only half. Across 108 feature-panel comparisons on nine datasets, disagreement labels settle every accuracy choice but no AUGRC choice. A 20% budget is ruled out in 96 conditions; certificates need 56-57% on average. On ten conditions with pretrained image classifiers, confidence-score choice reads 68-91% of 10,000 labels for exact selection and 50-67% with AUGRC tolerance $5\\times10^{-4}$. An exact stopping test works with any acquisition order. Together, these results link confidence ranks to label budgets and certified model comparison.",
+    "authors": [
+     "Tetsuji Kuboyama"
+    ],
+    "url": "http://arxiv.org/abs/2609.18622v1",
+    "arxiv": "2609.18622v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2306.11120v1",
+    "doi": null,
+    "title": "Confidence-Based Model Selection: When to Take Shortcuts for Subpopulation Shifts",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Effective machine learning models learn both robust features that directly determine the outcome of interest (e.g., an object with wheels is more likely to be a car), and shortcut features (e.g., an object on a road is more likely to be a car). The latter can be a source of error under distributional shift, when the correlations change at test-time. The prevailing sentiment in the robustness literature is to avoid such correlative shortcut features and learn robust predictors. However, while robust predictors perform better on worst-case distributional shifts, they often sacrifice accuracy on majority subpopulations. In this paper, we argue that shortcut features should not be entirely discarded. Instead, if we can identify the subpopulation to which an input belongs, we can adaptively choose among models with different strengths to achieve high performance on both majority and minority subpopulations. We propose COnfidence-baSed MOdel Selection (CosMoS), where we observe that model confidence can effectively guide model selection. Notably, CosMoS does not require any target labels or group annotations, either of which may be difficult to obtain or unavailable. We evaluate CosMoS on four datasets with spurious correlations, each with multiple test sets with varying levels of data distribution shift. We find that CosMoS achieves 2-5% lower average regret across all subpopulations, compared to using only robust predictors or other model aggregation methods.",
+    "authors": [
+     "Annie S. Chen",
+     "Yoonho Lee",
+     "Amrith Setlur",
+     "Sergey Levine",
+     "Chelsea Finn"
+    ],
+    "url": "http://arxiv.org/abs/2306.11120v1",
+    "arxiv": "2306.11120v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2109.02717v1",
+    "doi": null,
+    "title": "Iterative Pseudo-Labeling with Deep Feature Annotation and Confidence-Based Sampling",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Training deep neural networks is challenging when large and annotated datasets are unavailable. Extensive manual annotation of data samples is time-consuming, expensive, and error-prone, notably when it needs to be done by experts. To address this issue, increased attention has been devoted to techniques that propagate uncertain labels (also called pseudo labels) to large amounts of unsupervised samples and use them for training the model. However, these techniques still need hundreds of supervised samples per class in the training set and a validation set with extra supervised samples to tune the model. We improve a recent iterative pseudo-labeling technique, Deep Feature Annotation (DeepFA), by selecting the most confident unsupervised samples to iteratively train a deep neural network. Our confidence-based sampling strategy relies on only dozens of annotated training samples per class with no validation set, considerably reducing user effort in data annotation. We first ascertain the best configuration for the baseline -- a self-trained deep neural network -- and then evaluate our confidence DeepFA for different confidence thresholds. Experiments on six datasets show that DeepFA already outperforms the self-trained baseline, but confidence DeepFA can considerably outperform the original DeepFA and the baseline.",
+    "authors": [
+     "Barbara C Benato",
+     "Alexandru C Telea",
+     "Alexandre X Falcão"
+    ],
+    "url": "http://arxiv.org/abs/2109.02717v1",
+    "arxiv": "2109.02717v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2603.06604v1",
+    "doi": null,
+    "title": "Know When You're Wrong: Aligning Confidence with Correctness for LLM Error Detection",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "As large language models (LLMs) are increasingly deployed in critical decision-making systems, the lack of reliable methods to measure their uncertainty presents a fundamental trustworthiness risk. We introduce a normalized confidence score based on output anchor token probabilities: classification labels for structured tasks and self-evaluation responses (Yes/No) for open-ended generation. This enables direct detection of errors and hallucinations with minimal overhead and without external validation. We make three key contributions. First, we propose a normalized confidence score and self-evaluation framework that exposes reliable confidence estimates for error detection across seven diverse benchmark tasks and five LLMs of varying architectures and sizes. Second, our theoretical analysis reveals that supervised fine-tuning (SFT) yields well-calibrated confidence through maximum-likelihood estimation, whereas reinforcement learning methods (PPO, GRPO) and DPO induce overconfidence via reward exploitation. Third, we propose post-RL SFT with self-distillation to restore confidence reliability in RL-trained models. Empirical results demonstrated that SFT improved average confidence-correctness AUROC from 0.806 to 0.879 and reduced calibration error from 0.163 to 0.034 on Qwen3-4B, while GRPO and DPO degraded confidence reliability. We demonstrated practical value through adaptive retrieval-augmented generation (RAG) that selectively retrieves context when the model lacks confidence, using only 58\\% of retrieval operations to recover 95\\% of the maximum achievable accuracy gain on TriviaQA",
+    "authors": [
+     "Xie Xiaohu",
+     "Liu Xiaohu",
+     "Yao Benjamin"
+    ],
+    "url": "http://arxiv.org/abs/2603.06604v1",
+    "arxiv": "2603.06604v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2404.04800v1",
+    "doi": null,
+    "title": "Coordinated Sparse Recovery of Label Noise",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Label noise is a common issue in real-world datasets that inevitably impacts the generalization of models. This study focuses on robust classification tasks where the label noise is instance-dependent. Estimating the transition matrix accurately in this task is challenging, and methods based on sample selection often exhibit confirmation bias to varying degrees. Sparse over-parameterized training (SOP) has been theoretically effective in estimating and recovering label noise, offering a novel solution for noise-label learning. However, this study empirically observes and verifies a technical flaw of SOP: the lack of coordination between model predictions and noise recovery leads to increased generalization error. To address this, we propose a method called Coordinated Sparse Recovery (CSR). CSR introduces a collaboration matrix and confidence weights to coordinate model predictions and noise recovery, reducing error leakage. Based on CSR, this study designs a joint sample selection strategy and constructs a comprehensive and powerful learning framework called CSR+. CSR+ significantly reduces confirmation bias, especially for datasets with more classes and a high proportion of instance-specific noise. Experimental results on simulated and real-world noisy datasets demonstrate that both CSR and CSR+ achieve outstanding performance compared to methods at the same level.",
+    "authors": [
+     "Yukun Yang",
+     "Naihao Wang",
+     "Haixin Yang",
+     "Ruirui Li"
+    ],
+    "url": "http://arxiv.org/abs/2404.04800v1",
+    "arxiv": "2404.04800v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1601.06750v2",
+    "doi": null,
+    "title": "A Robust UCB Scheme for Active Learning in Regression from Strategic Crowds",
+    "year": "2016",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "We study the problem of training an accurate linear regression model by procuring labels from multiple noisy crowd annotators, under a budget constraint. We propose a Bayesian model for linear regression in crowdsourcing and use variational inference for parameter estimation. To minimize the number of labels crowdsourced from the annotators, we adopt an active learning approach. In this specific context, we prove the equivalence of well-studied criteria of active learning like entropy minimization and expected error reduction. Interestingly, we observe that we can decouple the problems of identifying an optimal unlabeled instance and identifying an annotator to label it. We observe a useful connection between the multi-armed bandit framework and the annotator selection in active learning. Due to the nature of the distribution of the rewards on the arms, we use the Robust Upper Confidence Bound (UCB) scheme with truncated empirical mean estimator to solve the annotator selection problem. This yields provable guarantees on the regret. We further apply our model to the scenario where annotators are strategic and design suitable incentives to induce them to put in their best efforts.",
+    "authors": [
+     "Divya Padmanabhan",
+     "Satyanath Bhat",
+     "Dinesh Garg",
+     "Shirish Shevade",
+     "Y. Narahari"
+    ],
+    "url": "http://arxiv.org/abs/1601.06750v2",
+    "arxiv": "1601.06750v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2303.06946v1",
+    "doi": null,
+    "title": "Context-Aware Selective Label Smoothing for Calibrating Sequence Recognition Model",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Despite the success of deep neural network (DNN) on sequential data (i.e., scene text and speech) recognition, it suffers from the over-confidence problem mainly due to overfitting in training with the cross-entropy loss, which may make the decision-making less reliable. Confidence calibration has been recently proposed as one effective solution to this problem. Nevertheless, the majority of existing confidence calibration methods aims at non-sequential data, which is limited if directly applied to sequential data since the intrinsic contextual dependency in sequences or the class-specific statistical prior is seldom exploited. To the end, we propose a Context-Aware Selective Label Smoothing (CASLS) method for calibrating sequential data. The proposed CASLS fully leverages the contextual dependency in sequences to construct confusion matrices of contextual prediction statistics over different classes. Class-specific error rates are then used to adjust the weights of smoothing strength in order to achieve adaptive calibration. Experimental results on sequence recognition tasks, including scene text recognition and speech recognition, demonstrate that our method can achieve the state-of-the-art performance.",
+    "authors": [
+     "Shuangping Huang",
+     "Yu Luo",
+     "Zhenzhou Zhuang",
+     "Jin-Gang Yu",
+     "Mengchao He",
+     "Yongpan Wang"
+    ],
+    "url": "http://arxiv.org/abs/2303.06946v1",
+    "arxiv": "2303.06946v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2605.16535v1",
+    "doi": null,
+    "title": "RAPT: Retrieval-Augmented Post-hoc Thresholding for Multi-Label Classification",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Industrial multi-label document understanding pipelines score candidate labels and threshold or rank them to form a label set per document. This early selection step directly affects the accuracy of downstream information extraction from the document, as well as the associated verification effort. In practice, OCR noise, label imbalance, instance-dependent label cardinality, and asymmetric error costs make global score thresholds brittle and hard to maintain as document formats evolve. We present RAPT, a deployment-oriented retrieval-augmented score thresholding wrapper, applied post-hoc to improve label set selection without retraining the underlying classifier. RAPT is a model-agnostic wrapper: any predictor that provides document representations for similarity search and per label confidence scores can be used, including metric learning encoders and fine-tuned transformer classifiers. For each query document, given a classifier's score vector, RAPT retrieves similar document thresholding situations (cases) and adapts the query's label set selection threshold using their outcomes. The adaptation selects the final label set by locally aggregating neighbour solutions (e.g. average label count, cutoff calibration). Evaluation compared multi-label classifiers (metric learners and transformers) combined with RAPT against global and label-wise thresholding baselines, and against few-shot LLMs. Across an industrial dataset and six public benchmarks, RAPT consistently outperformed global and label-wise static thresholding baselines. In the industrial setting, RAPT achieved its best predictive performance with metric learners, reaching 0.87 Macro-F1, while fine-tuned transformer variants on average achieved 0.775 Macro-F1, outperforming fewshot LLM baselines (K = 5) by 2x and requiring at least 115x less inference time and 13.5x less GPU memory.",
+    "authors": [
+     "Lasal Jayawardena",
+     "Nirmalie Wiratunga",
+     "Ikechukwu Nkisi-Orji",
+     "Darren Nicol"
+    ],
+    "url": "http://arxiv.org/abs/2605.16535v1",
+    "arxiv": "2605.16535v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2605.30615v1",
+    "doi": "10.1007/s10994-026-07078-y",
+    "title": "Improving Selective Classification with Pairwise Queries for Binary Classification",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In selective classification, a model predicts the labels of data samples where it is confident, and abstains from predicting labels for samples on which it is not confident. The rejected samples are often labeled by an expert, which is expensive. The budget for the expert is best utilized when the model has low error on non-rejected samples. However, the estimate of a model's confidence might be inconsistent with the model's predictions, which can lead to high error on non-rejected points. Such situations can readily occur in in-context binary classification by LLMs. To remedy this, we propose making additional pairwise queries to the same model. These pairwise queries can detect high-error samples and be incorporated into selective classification techniques to reduce the error on non-rejected samples. Theoretically, we establish the conditions under which a simple algorithm using pairwise queries outperforms an inconsistent confidence estimate. We support this insight through extensive experiments for $1$ synthetic and $4$ in-context learning-based real binary classification datasets. In all these cases, we show that our algorithms, using pairwise queries, obtain a better accuracy-cost tradeoff than using only the raw confidence estimates, for instance, the LLM's next-token logits.",
+    "authors": [
+     "Harsh Vardhan",
+     "Sunav Choudhary",
+     "Natwar Modani",
+     "Arya Mazumdar"
+    ],
+    "url": "http://arxiv.org/abs/2605.30615v1",
+    "arxiv": "2605.30615v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2506.10292v2",
+    "doi": null,
+    "title": "Flick: Few Labels Text Classification using K-Aware Intermediate Learning in Multi-Task Low-Resource Languages",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Training deep learning networks with minimal supervision has gained significant research attention due to its potential to reduce reliance on extensive labelled data. While self-training methods have proven effective in semi-supervised learning, they remain vulnerable to errors from noisy pseudo labels. Moreover, most recent approaches to the few-label classification problem are either designed for resource-rich languages such as English or involve complex cascading models that are prone to overfitting. To address the persistent challenge of few-label text classification in truly low-resource linguistic contexts, where existing methods often struggle with noisy pseudo-labels and domain adaptation, we propose Flick. Unlike prior methods that rely on generic multi-cluster pseudo-labelling or complex cascading architectures, Flick leverages the fundamental insight that distilling high-confidence pseudo-labels from a broader set of initial clusters can dramatically improve pseudo-label quality, particularly for linguistically diverse, low-resource settings. Flick introduces a novel pseudo-label refinement component, a departure from traditional pseudo-labelling strategies by identifying and leveraging top-performing pseudo-label clusters. This component specifically learns to distil highly reliable pseudo-labels from an initial broad set by focusing on single-cluster cohesion and leveraging an adaptive top-k selection mechanism. This targeted refinement process is crucial for mitigating the propagation of errors inherent in low-resource data, allowing for robust fine-tuning of pre-trained language models with only a handful of true labels. We demonstrate Flick's efficacy across 14 diverse datasets, encompassing challenging low-resource languages such as Arabic, Urdu, and Setswana, alongside English, showcasing its superior performance and adaptability.",
+    "authors": [
+     "Ali Almutairi",
+     "Abdullah Alsuhaibani",
+     "Shoaib Jameel",
+     "Aditya Joshi",
+     "Gelareh Mohammadi",
+     "Imran Razzak"
+    ],
+    "url": "http://arxiv.org/abs/2506.10292v2",
+    "arxiv": "2506.10292v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2311.16302v1",
+    "doi": null,
+    "title": "Comprehensive Benchmarking of Entropy and Margin Based Scoring Metrics for Data Selection",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "While data selection methods have been studied extensively in active learning, data pruning, and data augmentation settings, there is little evidence for the efficacy of these methods in industry scale settings, particularly in low-resource languages. Our work presents ways of assessing prospective training examples in those settings for their \"usefulness\" or \"difficulty\". We also demonstrate how these measures can be used in selecting important examples for training supervised machine learning models. We primarily experiment with entropy and Error L2-Norm (EL2N) scores. We use these metrics to curate high quality datasets from a large pool of \\textit{Weak Signal Labeled} data, which assigns no-defect high confidence hypotheses during inference as ground truth labels. We then conduct training data augmentation experiments using these de-identified datasets and demonstrate that score-based selection can result in a 2% decrease in semantic error rate and 4%-7% decrease in domain classification error rate when compared to the baseline technique of random selection.",
+    "authors": [
+     "Anusha Sabbineni",
+     "Nikhil Anand",
+     "Maria Minakova"
+    ],
+    "url": "http://arxiv.org/abs/2311.16302v1",
+    "arxiv": "2311.16302v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2503.17842v1",
+    "doi": null,
+    "title": "Adapt, Agree, Aggregate: Semi-Supervised Ensemble Labeling for Graph Convolutional Networks",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In this paper, we propose a novel framework that combines ensemble learning with augmented graph structures to improve the performance and robustness of semi-supervised node classification in graphs. By creating multiple augmented views of the same graph, our approach harnesses the \"wisdom of a diverse crowd\", mitigating the challenges posed by noisy graph structures. Leveraging ensemble learning allows us to simultaneously achieve three key goals: adaptive confidence threshold selection based on model agreement, dynamic determination of the number of high-confidence samples for training, and robust extraction of pseudo-labels to mitigate confirmation bias. Our approach uniquely integrates adaptive ensemble consensus to flexibly guide pseudo-label extraction and sample selection, reducing the risks of error accumulation and improving robustness. Furthermore, the use of ensemble-driven consensus for pseudo-labeling captures subtle patterns that individual models often overlook, enabling the model to generalize better. Experiments on several real-world datasets demonstrate the effectiveness of our proposed method.",
+    "authors": [
+     "Maryam Abdolali",
+     "Romina Zakerian",
+     "Behnam Roshanfekr",
+     "Fardin Ayar",
+     "Mohammad Rahmati"
+    ],
+    "url": "http://arxiv.org/abs/2503.17842v1",
+    "arxiv": "2503.17842v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2609.37493v1",
+    "doi": null,
+    "title": "Risk-Controlled Selective LLM Answering by Pricing Label-Free Checks",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Serving an answer from a large language model requires deciding when to abstain, yet a verifier's ranking accuracy alone does not determine the error rate among served answers. We introduce PriceCheck, which builds a compact family of decision rules from label-free checks such as re-solving a problem. Each check has a price: its agreement rates on correct and incorrect answers and its cost per run. Prices fitted on a small, class-enriched labelled set compose into predictions of a schedule's coverage and cost, guiding which checks to run and when to stop. A calibration test then selects a schedule at a stated selective-risk target. In mathematics, the selected schedules serve 76.1% of answers on average and keep held-out selective risk below 1.5% on all 15 splits. Under the shared testing protocol, PriceCheck serves more answers at that target than reward models, a prompted judge, the generator's confidence and a trained correctness classifier. At matched coverage, it keeps the fewest wrong answers among these scorers. Across 118 diagnostic schedules, price-based coverage predictions have a rank correlation of 0.97 with observed coverage. These results show that choosing how checks are combined and stopped matters alongside how well a verifier ranks answers. Code is available at https://github.com/js-lee-AI/PriceCheck.",
+    "authors": [
+     "Dongyub Jude Lee",
+     "Jungseob Lee",
+     "Chanjun Park",
+     "Hyeonseok Moon",
+     "Heuiseok Lim"
+    ],
+    "url": "http://arxiv.org/abs/2609.37493v1",
+    "arxiv": "2609.37493v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2608.20326v1",
+    "doi": null,
+    "title": "$TCP_α$: Margin-Controlled Confidence estimation for reliable Music Information Retrieval",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Deep neural networks are often overconfident, assigning high confidence even to incorrect predictions. Consequently, users lack a reliable signal for deciding when a prediction can be trusted. Post-hoc confidence estimation addresses this by training a lightweight auxiliary head over a frozen classifier. Existing targets, however, suffer from inherent ambiguity: they assign overlapping confidence values to correct and incorrect predictions, while errors near the decision boundary receive confidence scores indistinguishable from correct predictions. In this work, we propose $TCP_α$, a novel confidence target that resolves these limitations by introducing a margin-controlled penalty for misclassified samples. We prove that $TCP_α$ guarantees complete separation between the target values of correct and incorrect predictions, with a separation margin that is independent of the number of classes and increases monotonically with the penalty parameter. Since accurate classifiers naturally produce very few errors, learning these targets results in a severely imbalanced regression problem. We therefore present a systematic study of training strategies for learning under this imbalance and identify an effective training configuration through extensive ablation studies. We evaluate the proposed approach on rāga identification, investigate its robustness under domain shift, and further validate it on frame-wise ornamentation detection without modifying the selected configuration. Across all settings, $TCP_α$ consistently outperforms existing confidence targets for failure prediction. Rejecting only the least-confident 8\\% of predictions improves the base model's macro-F1 from 0.89 to 0.98, while fine-tuning the confidence head with only 5\\% labeled samples from a new corpus effectively restores performance under domain shift.",
+    "authors": [
+     "Parampreet Singh",
+     "Anushka Singh",
+     "Sumit Kumar",
+     "Vipul Arora"
+    ],
+    "url": "http://arxiv.org/abs/2608.20326v1",
+    "arxiv": "2608.20326v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2606.00808v1",
+    "doi": null,
+    "title": "Safe-Subspace Pseudo-Label Refinement for Source-Free Graph Domain Adaptation",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Source-free graph domain adaptation (SF-GDA) aims to adapt source-trained graph models to unlabeled target graphs when source graphs are no longer accessible. A central obstacle is pseudo-label reliability: under feature and topological shifts, source-induced predictions may become confidently wrong, and indiscriminate self-training can amplify systematic errors through graph message passing. This paper studies SF-GDA from a selective pseudo-labeling perspective. Instead of assuming globally bounded pseudo-label noise over the entire target domain, we identify a confidence-consistent safe subspace on which pseudo-label noise can be controlled under restricted posterior discrepancy, and derive a target-risk decomposition that separates safe-subspace fitting error, selected-label noise, and uncertain-set risk. Guided by this analysis, we propose SafeSubspace Pseudo-Label Refinement (S$^2$PLR), a source-free graph adaptation framework that applies hard pseudo-label supervision only to target graphs supported by both semantic and structural evidence. Specifically, S$^2$PLR estimates semantic reliability using source-committee confidence and disagreement, learns a targetintrinsic structural representation via graph contrastive learning, verifies pseudo-labels through neighborhood consistency, and exploits the remaining uncertain samples with noise-tolerant soft regularization rather than unreliable hard labels. Experiments on image and real-world graph benchmarks under different domain shifts demonstrate that S$^2$PLR achieves robust and competitive performance across diverse source-free transfer settings.",
+    "authors": [
+     "Yingxu Wang",
+     "Xinwang Liu",
+     "Siyang Gao",
+     "Nan Yin"
+    ],
+    "url": "http://arxiv.org/abs/2606.00808v1",
+    "arxiv": "2606.00808v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2606.12925v1",
+    "doi": null,
+    "title": "Multi-Label Test-Time Adaptation with Bayesian Conditional Priors",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Multi-label recognition with frozen Vision-Language Models (VLMs) is brittle under distribution shift: standard zero-shot inference scores labels independently, ignoring co-occurrence structure and producing incoherent label sets where dominant concepts suppress weaker but compatible labels. We introduce Bayesian Conditional Priors (BCP) Estimation, a gradient-free test-time adaptation method that injects label dependency without tuning the backbone. BCP views zero-shot logits as a proxy for marginal posteriors under a fixed image-text likelihood and attributes shift-induced errors mainly to a mismatched label prior. For each test image, it selects a high-confidence anchor label and applies an anchor-conditioned Bayesian refinement. This update is closed-form in logit space and admits a pointwise mutual information (PMI) interpretation, explicitly promoting compatible labels and suppressing incompatible ones. BCP operates without target annotations by estimating anchor-conditioned priors online from the unlabeled test stream via lightweight second-order co-occurrence statistics, adding negligible overhead beyond a single forward pass. Across standard multi-label benchmarks and multiple CLIP backbones, BCP consistently outperforms strong TTA baselines, e.g., improving RN50 average mAP from 57.31 to 69.22 and ViT-B/16 from 62.61 to 71.79.",
+    "authors": [
+     "Qiru Li",
+     "Ao Zhou",
+     "Zhiwei Jiang",
+     "Zifeng Cheng",
+     "Cong Wang",
+     "Yafeng Yin",
+     "Qing Gu"
+    ],
+    "url": "http://arxiv.org/abs/2606.12925v1",
+    "arxiv": "2606.12925v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2610.39439v1",
+    "doi": null,
+    "title": "Timbre: Reliability-aware harmonic consensus for label-free multimodal test-time rexinforcement learning",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Label-free test-time reinforcement learning adapts vision--language models using rewards derived from their own predictions. However, misinterpreted visual evidence and sensitivity to textual formulation can produce a consistent but incorrect consensus that majority voting reinforces. Cross-view aggregation can expose such errors, but image and text transformations may themselves degrade task-relevant evidence to different extents. We introduce \\method, a reliability-aware harmonic consensus framework for multimodal test-time reinforcement learning. \\method constructs a $2\\times2$ grid combining original and perturbed images with direct-solving and reframing modes, selects pseudo-labels through weighted harmonic aggregation, and adapts modality-level weights using batch-averaged, temporally smoothed shifts in pseudo-label confidence as a heuristic reliability signal. We formulate consensus as a weighted $χ^2$-barycenter problem whose unique minimizer is the normalized weighted harmonic aggregate, without requiring correct-answer invariance. An exact support--dispersion decomposition characterizes when harmonic aggregation preserves or corrects arithmetic rankings, while a sensitivity analysis establishes how modality reweighting changes pairwise ranking margins, informing interpretation of the heuristic updates. Across six benchmarks and three Qwen3-VL model scales, \\method outperforms TTRV in 16 of 18 benchmark--model settings on adaptation instances and 17 of 18 settings on held-out instances under matched estimation and optimization rollout counts. These results demonstrate improved target-task adaptation and transfer to unseen instances without further updates.",
+    "authors": [
+     "Haotian Lyu",
+     "Haoyu Wang",
+     "Ru Wang",
+     "Feng Ji",
+     "Ziwen Li",
+     "Jiaxian Guo",
+     "Mingming Gong"
+    ],
+    "url": "http://arxiv.org/abs/2610.39439v1",
+    "arxiv": "2610.39439v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2612.30959v1",
+    "doi": null,
+    "title": "Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Direct Preference Optimization (DPO) and its uncertainty-aware variants assume the preference label attached to each response pair is correct. In real-world alignment corpora and automated pipelines, however, label corruption is pervasive; a flipped preference actively inverts the pairwise gradient, training the policy toward the very response it should reject. Existing heuristics such as TUR-DPO attempt to mitigate this through model-internal uncertainty scores. We reveal that under deterministic reasoning extraction, this heuristic silently collapses into an uninformative constant (0.8912, zero variance) across both clean and corrupted pairs, and TUR-DPO falls below $β$-matched DPO under label noise in 8 of 9 paired runs. To resolve this, we introduce Conformal Preference Weighting (CPW) and its multi-view generalization CPW+. CPW combines split-conformal p-values for preference nonconformity with a conformal quantile bound on pair-level structural risk; CPW+ additionally certifies a selection threshold on a fused multi-view score using the Hoeffding--Bentkus bound under Learn-then-Test family-wise error rate control over pair clusters. Without requiring oracle noise rates or ground-truth corruption labels, CPW+ fuses local confidence with relational graph consistency to selectively down-weight unreliable pairs. On mathematical reasoning (GSM8K) and real-world human/AI preferences (UltraFeedback, Anthropic-HH), CPW+ outperforms $β$-matched DPO under label noise (+2.0% to +4.2% accuracy and win-rate gains) and retains more of its clean-data accuracy than TUR-DPO in all nine matched noisy runs. These advantages persist across model capacities from 0.5B to 7B parameters, transfer across distinct open-weight model families including Qwen, Llama, and Gemma, and provide a corruption detector with AUROC up to 0.91 via an offline task verifier without requiring corruption labels.",
+    "authors": [
+     "Hussein M. Ali",
+     "Abdulhady Abas Abdulla",
+     "Moloud Abdar",
+     "Fatemeh Daneshfar",
+     "Mourad Oussalah"
+    ],
+    "url": "http://arxiv.org/abs/2612.30959v1",
+    "arxiv": "2612.30959v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2611.11833v1",
+    "doi": null,
+    "title": "Answer or Defer? Testing VLMs' Stated Confidence on Brain MRI",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Vision-language models (VLMs) could support medical-image interpretation, but their use requires deciding which interpretations to accept and which images to refer to a clinician. We test whether thresholding stated confidence can retain useful coverage while limiting errors among accepted answers, and how this depends on the population. Eight open-weight VLMs, including two reasoning models, assess 3,888 brain MRI slices from post-treatment glioma patients (BraTS 2024) and healthy volunteers (IXI) for tumor or gross abnormality. BraTS labels are mask-derived; IXI slices are treated as negatives. On BraTS, no threshold selects a nonempty set with at most 5% empirical error for any model, even when chosen retrospectively. This also holds for four models evaluated on a large-lesion, distant-negative subset. At a 10% error budget, Gemma-4-12B retains 24.4% of slices and every other model at most 2.5%. To investigate this limited selection ability, we separate confidence differences between predicted answers from differences within each answer. For four models with available outcome-level summaries, pooled mean confidence differs more between answers than between correct and incorrect responses within each answer. A covariance decomposition explains how this pattern can produce opposite confidence-correctness associations across populations. At a 20% error budget, accepting every \"tumor\" answer covers more slices than any confidence threshold for two models. These findings caution against using unvalidated stated confidence as a standalone deferral signal and support population-specific validation before deployment. Code is available at https://github.com/amir-sbg/VLM-Answer-or-Defer.",
+    "authors": [
+     "Amir Sabbaghziarani",
+     "Parsa Ghazvinian",
+     "Sepehr Salem",
+     "Sergey Plis"
+    ],
+    "url": "http://arxiv.org/abs/2611.11833v1",
+    "arxiv": "2611.11833v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2610.32478v1",
+    "doi": null,
+    "title": "PathJev: Decision-Native Vision-Language Modelling for Histopathology",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Vision-language models used for decisions in histopathology rarely return calibrated probabilities over the candidates a user cares about. Decision-native models write a question and a candidate set chosen at run time into the input and return a normalised distribution from a small decision head in one forward pass. We build PathJev-P, a decision-native model for histopathology: MedGemma-1.5-4B with LoRA adapters and a decision head, trained on 40,000 patch states from three public collections whose expert labels are turned into typed questions with organ-specific candidate sets and a \"none of these\" option. In a comparison over 3 seeds with an analysis plan fixed before testing, on test sets without documented overlap with the training data of the backbone, PathJev-P is more accurate than a generative model trained with the same backbone, data and selection rule, the zero-shot pathology model CONCH and a general medical decision model (balanced accuracy 0.541 against 0.492, 0.345 and 0.213); its advantage over the generative model comes from two organs absent from training. The calibration advantage depends on how the generative model's probabilities are read out. With the summed candidate log-likelihood used in previous work, PathJev-P has the lower calibration error (ECE 0.204 against 0.279); with a length-normalised read-out of the same generative model, examined post hoc, the two have similar mean calibration error (0.201) and the generative model is better calibrated on the unseen organs, where PathJev-P remains over-confident. A supervised linear probe on a pathology foundation model is better calibrated in every setting. In a qualitative whole-slide demonstration, PathJev-P labels unsupervised tissue clusters with abstention and separates carcinoma from other tissue while running the model on a fraction of the tiles.",
+    "authors": [
+     "Cristian Tommasino",
+     "Antonio M. Rinaldi"
+    ],
+    "url": "http://arxiv.org/abs/2610.32478v1",
+    "arxiv": "2610.32478v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2609.11216v1",
+    "doi": null,
+    "title": "Legible Failures: Detecting and Repairing In-Context Binding Errors",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "A wrong answer does not show whether the model lacked the needed information or held it and failed to use it. On an entity-obligation binding task, a language model can emit an incorrect prompt-supplied binding while a linear probe can recover the correct one from its frozen hidden state. We measure how often this occurs across 16 public checkpoints, each evaluated with three seeds. We fit a probe on a training fold, select its layer on a validation fold, and report results on a disjoint test fold. On the trials each model gets wrong, probe accuracy exceeds the strict present-obligation baseline, 1/K = 0.125, by +0.196 (95% CI [+0.101, +0.296], bootstrapped over models). A query-entity counterfactual rules out token presence and recency. A score built from the sign of probe-output disagreement improves failure detection over the model's own confidence by +0.079 AUROC (95% CI [+0.036, +0.126]). Raw probe confidence gives no measurable improvement over model confidence. Steering the residual stream toward the probe-decoded binding, with no gold label, raises accuracy on all eight models tested by a mean of +0.168 (95% CI [+0.066, +0.280]). Where recent studies report that probe-detected errors are resistant to interventions, we find that in-context binding is a setting in which probes are actionable.",
+    "authors": [
+     "Manas Venkata Sai Ravulapalli",
+     "Samrath Singh Chadha",
+     "Abhinav M. Hari"
+    ],
+    "url": "http://arxiv.org/abs/2609.11216v1",
+    "arxiv": "2609.11216v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2608.28865v1",
+    "doi": null,
+    "title": "Uncertainty-Aware Multi-Task Learning for Joint Modulation Recognition and SINR Estimation",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Joint modulation recognition and signal-to-interference-plus-noise ratio (SINR) estimation can reduce duplicated processing in intelligent receivers, but the two tasks have different uncertainty characteristics. This letter proposes an uncertainty-aware multi-task model that transforms each short normalized in-phase/quadrature window into 36 deterministic, label-free statistics, learns a shared representation, and uses task-specific adapters for modulation classification and heteroscedastic SINR regression. A joint uncertainty score combines classification entropy and predicted regression variance to support selective inference. Simulations cover QPSK, 8PSK, 16QAM, and 64QAM under matched additive white Gaussian noise/Rayleigh channels and an unseen frequency-selective Rician channel. Over five independent seeds, the proposed model improves matched and unseen-channel accuracy over conventional multi-task learning by 14.86 and 8.61 percentage points, respectively, while reducing SINR mean absolute error by 1.60 and 1.61 dB. Confidence-based rejection further lowers modulation error under channel mismatch.",
+    "authors": [
+     "Kosar Nourolahi",
+     "Vahid Ghasemi"
+    ],
+    "url": "http://arxiv.org/abs/2608.28865v1",
+    "arxiv": "2608.28865v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2408.04482v1",
+    "doi": null,
+    "title": "SegXAL: Explainable Active Learning for Semantic Segmentation in Driving Scene Scenarios",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Most of the sophisticated AI models utilize huge amounts of annotated data and heavy training to achieve high-end performance. However, there are certain challenges that hinder the deployment of AI models \"in-the-wild\" scenarios, i.e., inefficient use of unlabeled data, lack of incorporation of human expertise, and lack of interpretation of the results. To mitigate these challenges, we propose a novel Explainable Active Learning (XAL) model, XAL-based semantic segmentation model \"SegXAL\", that can (i) effectively utilize the unlabeled data, (ii) facilitate the \"Human-in-the-loop\" paradigm, and (iii) augment the model decisions in an interpretable way. In particular, we investigate the application of the SegXAL model for semantic segmentation in driving scene scenarios. The SegXAL model proposes the image regions that require labeling assistance from Oracle by dint of explainable AI (XAI) and uncertainty measures in a weakly-supervised manner. Specifically, we propose a novel Proximity-aware Explainable-AI (PAE) module and Entropy-based Uncertainty (EBU) module to get an Explainable Error Mask, which enables the machine teachers/human experts to provide intuitive reasoning behind the results and to solicit feedback to the AI system via an active learning strategy. Such a mechanism bridges the semantic gap between man and machine through collaborative intelligence, where humans and AI actively enhance each other's complementary strengths. A novel high-confidence sample selection technique based on the DICE similarity coefficient is also presented within the SegXAL framework. Extensive quantitative and qualitative analyses are carried out in the benchmarking Cityscape dataset. Results show the outperformance of our proposed SegXAL against other state-of-the-art models.",
+    "authors": [
+     "Sriram Mandalika",
+     "Athira Nambiar"
+    ],
+    "url": "http://arxiv.org/abs/2408.04482v1",
+    "arxiv": "2408.04482v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2312.02826v2",
+    "doi": "10.3390/s24237539",
+    "title": "Calibrated Adaptive Teacher for Domain Adaptive Intelligent Fault Diagnosis",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Intelligent Fault Diagnosis (IFD) based on deep learning has proven to be an effective and flexible solution, attracting extensive research. Deep neural networks can learn rich representations from vast amounts of representative labeled data for various applications. In IFD, they achieve high classification performance from signals in an end-to-end manner, without requiring extensive domain knowledge. However, deep learning models usually only perform well on the data distribution they have been trained on. When applied to a different distribution, they may experience performance drops. This is also observed in IFD, where assets are often operated in working conditions different from those in which labeled data have been collected. Unsupervised domain adaptation (UDA) deals with the scenario where labeled data are available in a source domain, and only unlabeled data are available in a target domain, where domains may correspond to operating conditions. Recent methods rely on training with confident pseudo-labels for target samples. However, the confidence-based selection of pseudo-labels is hindered by poorly calibrated confidence estimates in the target domain, primarily due to over-confident predictions, which limits the quality of pseudo-labels and leads to error accumulation. In this paper, we propose a novel UDA method called Calibrated Adaptive Teacher (CAT), where we propose to calibrate the predictions of the teacher network throughout the self-training process, leveraging post-hoc calibration techniques. We evaluate CAT on domain-adaptive IFD and perform extensive experiments on the Paderborn benchmark for bearing fault diagnosis under varying operating conditions. Our proposed method achieves state-of-the-art performance on most transfer tasks.",
+    "authors": [
+     "Florent Forest",
+     "Olga Fink"
+    ],
+    "url": "http://arxiv.org/abs/2312.02826v2",
+    "arxiv": "2312.02826v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2111.12940v2",
+    "doi": null,
+    "title": "Towards Fewer Annotations: Active Learning via Region Impurity and Prediction Uncertainty for Domain Adaptive Semantic Segmentation",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Self-training has greatly facilitated domain adaptive semantic segmentation, which iteratively generates pseudo labels on unlabeled target data and retrains the network. However, realistic segmentation datasets are highly imbalanced, pseudo labels are typically biased to the majority classes and basically noisy, leading to an error-prone and suboptimal model. In this paper, we propose a simple region-based active learning approach for semantic segmentation under a domain shift, aiming to automatically query a small partition of image regions to be labeled while maximizing segmentation performance. Our algorithm, Region Impurity and Prediction Uncertainty (RIPU), introduces a new acquisition strategy characterizing the spatial adjacency of image regions along with the prediction confidence. We show that the proposed region-based selection strategy makes more efficient use of a limited budget than image-based or point-based counterparts. Further, we enforce local prediction consistency between a pixel and its nearest neighbors on a source image. Alongside, we develop a negative learning loss to make the features more discriminative. Extensive experiments demonstrate that our method only requires very few annotations to almost reach the supervised performance and substantially outperforms state-of-the-art methods. The code is available at https://github.com/BIT-DA/RIPU.",
+    "authors": [
+     "Binhui Xie",
+     "Longhui Yuan",
+     "Shuang Li",
+     "Chi Harold Liu",
+     "Xinjing Cheng"
+    ],
+    "url": "http://arxiv.org/abs/2111.12940v2",
+    "arxiv": "2111.12940v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2611.25292v1",
+    "doi": null,
+    "title": "Cross-Question Reliable Reinforcement Learning",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "AI systems operating near the limits of their capabilities can maximize utility while minimizing the risk of error by abstaining or deferring questions they are not confident about to a human or a stronger model. Recently, large language models (LLMs) have been post-trained to estimate confidence in their own answers. To achieve this, methods reinforce confidence scores based on the correctness signal to each question-answer pair individually, with rewards that encourage assigning confidence 1 to correct answers and 0 to incorrect answers. However, estimating confidence scores is useful in that it enables selecting only the most confident answers, to maximize the share of solved questions while accommodating the user's risk tolerance. Assigning confidence 1 to correct answers and 0 to incorrect ones is theoretically optimal, but unattainable in practice and detrimental for selective prediction with a non-zero risk tolerance: confidences pushed to 0 and 1 carry no information about how answers compare to one another. We therefore introduce CARE (Cross-question Abstention Reward Estimation), which computes rewards over a set of question-answer pairs: At each of several risk tolerances, the confidences across the set induce an abstention threshold, and each confidence is rewarded for lying on the correct side of it. Since the threshold itself comes from the set, every verbalized confidence is reinforced relative to other questions' confidence, not against its own binary correctness label. On math, CARE increases the coverage at 5% risk (C@5) across MATH-500, GSM8K, and Big-Math-Digits from 0.8% to 42.4%, compared to existing pointwise correctness-matching rewards. When trained on multi-hop Wikipedia QA from HotpotQA, CARE improves C@5 in out-of-distribution general-knowledge, reasoning, and math benchmarks (including CommonsenseQA, GPQA, SimpleQA, and TriviaQA) from 12.3% to 23.6%.",
+    "authors": [
+     "Hector G. Rodriguez",
+     "Marcus Rohrbach"
+    ],
+    "url": "http://arxiv.org/abs/2611.25292v1",
+    "arxiv": "2611.25292v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2409.15885v1",
+    "doi": "10.21437/Interspeech.2024-1060",
+    "title": "On the calibration of powerset speaker diarization models",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "End-to-end neural diarization models have usually relied on a multilabel-classification formulation of the speaker diarization problem. Recently, we proposed a powerset multiclass formulation that has beaten the state-of-the-art on multiple datasets. In this paper, we propose to study the calibration of a powerset speaker diarization model, and explore some of its uses. We study the calibration in-domain, as well as out-of-domain, and explore the data in low-confidence regions. The reliability of model confidence is then tested in practice: we use the confidence of the pretrained model to selectively create training and validation subsets out of unannotated data, and compare this to random selection. We find that top-label confidence can be used to reliably predict high-error regions. Moreover, training on low-confidence regions provides a better calibrated model, and validating on low-confidence regions can be more annotation-efficient than random regions.",
+    "authors": [
+     "Alexis Plaquet",
+     "Hervé Bredin"
+    ],
+    "url": "http://arxiv.org/abs/2409.15885v1",
+    "arxiv": "2409.15885v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2601.13904v2",
+    "doi": "10.1145/3772318.3791702",
+    "title": "PREFAB: PREFerence-based Affective Modeling for Low-Budget Self-Annotation",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Self-annotation is the gold standard for collecting affective state labels in affective computing. Existing methods typically rely on full annotation, requiring users to continuously label affective states across entire sessions. While this process yields fine-grained data, it is time-consuming, cognitively demanding, and prone to fatigue and errors. To address these issues, we present PREFAB, a low-budget retrospective self-annotation method that targets affective inflection regions rather than full annotation. Grounded in the peak-end rule and ordinal representations of emotion, PREFAB employs a preference-learning model to detect relative affective changes, directing annotators to label only selected segments while interpolating the remainder of the stimulus. We further introduce a preview mechanism that provides brief contextual cues to assist annotation. We evaluate PREFAB through a technical performance study and a 25-participant user study. Results show that PREFAB outperforms baselines in modeling affective inflections while mitigating workload (and conditionally mitigating temporal burden). Importantly PREFAB improves annotator confidence without degrading annotation quality.",
+    "authors": [
+     "Jaeyoung Moon",
+     "Youjin Choi",
+     "Yucheon Park",
+     "David Melhart",
+     "Georgios N. Yannakakis",
+     "Kyung-Joong Kim"
+    ],
+    "url": "http://arxiv.org/abs/2601.13904v2",
+    "arxiv": "2601.13904v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2502.12581v4",
+    "doi": null,
+    "title": "The Majority Vote Paradigm Shift: When Popular Meets Optimal",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Reliably labelling data typically requires annotations from multiple human workers. However, humans are far from being perfect. Hence, it is a common practice to aggregate labels gathered from multiple annotators to make a more confident estimate of the true label. Among many aggregation methods, the simple and well known Majority Vote (MV) selects the class label polling the highest number of votes. However, despite its importance, the optimality of MV's label aggregation has not been extensively studied. We address this gap in our work by characterising the conditions under which MV achieves the theoretically optimal lower bound on label estimation error. Our results capture the tolerable limits on annotation noise under which MV can optimally recover labels for a given class distribution. This certificate of optimality provides a more principled approach to model selection for label aggregation as an alternative to otherwise inefficient practices that sometimes include higher experts, gold labels, etc., that are all marred by the same human uncertainty despite huge time and monetary costs. Experiments on both synthetic and real world data corroborate our theoretical findings.",
+    "authors": [
+     "Antonio Purificato",
+     "Maria Sofia Bucarelli",
+     "Anil Kumar Nelakanti",
+     "Andrea Bacciu",
+     "Fabrizio Silvestri",
+     "Amin Mantrach"
+    ],
+    "url": "http://arxiv.org/abs/2502.12581v4",
+    "arxiv": "2502.12581v4"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2610.22610v1",
+    "doi": null,
+    "title": "Shift-Reliance Alignment: Ranking Vision-Language Models by the Cues They Trust",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Vision-language models (VLMs) are usually chosen from leaderboards, which give one ranking for every application. On questions about objects that a scene suggests but does not contain, however, the model with the lowest error on the POPE hallucination benchmark is not the one with the lowest error on such questions. For yes/no questions about object presence, we show that the best model for a target domain can be predicted without running any candidate on that domain, given 650 to 1,200 labeled target items that calibrate a detector. We measure each model's reliance on a cue, a feature such as scene context or text in the image, by editing 100 labeled source images so that the cue suggests the wrong answer, and comparing with a matched control edit. Reliance predicts which VLMs are misled by physical sticker attacks (Spearman .93 on nine models not used to design the score) and which hallucinate on unedited COCO photographs, beyond what their tendency to answer yes explains. Shift-Reliance Alignment (SRA) scores a model by its source error on the labeled source questions plus its reliance multiplied by the shift. The shift is the proportion of target questions on which the cue misleads, and a detector estimates it on the unlabeled target images. SRA selects the model with the lowest score. In pre-registered tests on new images where most questions mislead, it lowered the error of the selected model from 30.4% under selection by source error to 18.8% on Objects365 and OpenImages but, against its prediction, not on COCO. On CueDial, a benchmark we release that varies how often a cue misleads, selection by model confidence falls more than 40 percentage points behind the best model when overlaid text denies a visible object, and SRA stays within 3 points.",
+    "authors": [
+     "Faisal Mohammad",
+     "Mohamed Younis"
+    ],
+    "url": "http://arxiv.org/abs/2610.22610v1",
+    "arxiv": "2610.22610v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2607.24875v1",
+    "doi": null,
+    "title": "FinAbstain: Uncertainty-Calibrated Multimodal RAG for Selective Financial Forecasting",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Large language models (LLMs) can synthesize financial narratives but may express high confidence when evidence is sparse, stale, or contradictory. This failure is especially consequential in forecasting, where filings, news, prices, volume, and technical signals can disagree. We present FinAbstain, a research framework for uncertainty-calibrated multimodal retrieval-augmented generation (RAG) with selective prediction. A point-in-time retriever admits only information public at the forecast timestamp and supplies modality-specific evidence to fundamental, news, technical, risk, and verification agents. Their probabilistic assessments are aggregated with retrieval relevance, evidence contradiction, repeated-sample consistency, and historical calibration statistics. Temperature scaling, isotonic regression, conformal prediction, and a proposed hybrid uncertainty score are evaluated under a common chronological protocol. A controller predicts bullish, bearish, or neutral outcomes only when uncertainty is below a validated threshold; otherwise it abstains, requests evidence, reduces exposure, or routes the case to human review. The evaluation covers one- and five-day abnormal-return direction, twenty-day volatility intervals, and abstention decisions, using accuracy, calibration, risk--coverage, citation, trading, latency, and cost metrics. To make the design auditable before a full data collection is complete, we report explicitly labeled simulated results rather than empirical claims. These results illustrate the intended hypothesis: calibrated abstention may trade coverage for lower selective error and drawdown. The contribution is a time-safe architecture, a composite uncertainty formulation, and a reproducible evaluation blueprint for evidence-grounded selective financial forecasting.",
+    "authors": [
+     "Dorothy Torres",
+     "Wei Cheng",
+     "Henan Huang"
+    ],
+    "url": "http://arxiv.org/abs/2607.24875v1",
+    "arxiv": "2607.24875v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2611.39382v1",
+    "doi": null,
+    "title": "EpiArb: Hierarchy Residuals for Selective Cascades in Schema Decision Models",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Schema decision models score typed candidate answers in one forward pass, and cascades decide which inputs to escalate to a slower chain-of-thought (CoT) model using the readout's scalar confidence. Scalar confidence says \\emph{whether} the readout is unsure, not \\emph{where} the evidence points: when the readout's option pooling and lexical prior wash out a short decisive span, the upstream evidence-routing heads often still prefer the right option. We introduce \\textbf{EpiArb} (\\emph{epistemic arbitration}), which measures this head--readout conflict as a \\emph{hierarchy residual}, and argue that a cascade signal should be judged by how well it ranks inputs by \\emph{escalate gain} (fast model wrong, CoT model right), not by how well it detects errors. By this yardstick the residual's magnitude carries information that confidence lacks, even where the heads do not know the answer; where they do, its direction additionally names a replacement answer and repairs the conflict locally at zero LLM cost. The residual ranks escalate gain better on every wash-out-prone suite we test, adding it to a learned deferral router lifts accuracy by $2.6$--$5.5$pp on the wash-out-prone public suites, and its ranking advantage, measured on validation before deployment, separates the public suites where it helps from those where Margin suffices. Under a matched $20\\%$ escalate budget to a $35$B CoT model, the residual cascade, with local repair enabled only where validation shows it is safe, reaches $98.3\\%$ on two independently seeded multi-field probes, within $0.5$pp of full CoT at one fifth of the calls, and beats logit-margin routing by $+2.5$pp pooled ($N{=}481$, exact McNemar $p{=}0.002$), where routers trained on validation gain labels do no better than Margin.",
+    "authors": [
+     "Shaojie Zhang",
+     "Yue Yu",
+     "Yu Zhang"
+    ],
+    "url": "http://arxiv.org/abs/2611.39382v1",
+    "arxiv": "2611.39382v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2510.08977v2",
+    "doi": null,
+    "title": "Breaking the Self-Confirming Loop: Diagnosing and Mitigating Systemic Reward Bias in Self-Rewarding RL",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Reinforcement learning with verifiable rewards (RLVR) efficiently scales the reasoning ability of large language models (LLMs) but is bottlenecked by scarce labeled data. Reinforcement learning with intrinsic rewards (RLIR) offers a scalable alternative via self-rewarding, yet often suffers from instability and inferior performance. We trace this gap to a systemic bias in confidence-coupled self-rewarding: the model tends to over-reward high-confidence mistakes, forming a self-confirming loop. We quantify this feedback-loop bias with three metrics: reward noise magnitude (rho_noise), policy-reward coupling (rho_selfbias), and over-/under-reward skew (rho_symbias). Our analyses show a compounding effect where strong coupling amplifies confidence-conditioned errors and drives a drift toward over-reward, leading to instability and a lower performance ceiling. To mitigate this, we propose reinforcement learning with ensembled rewards (RLER), which aggregates diverse models with adaptive reward interpolation and disagreement-aware rollout selection to reduce coupling and suppress over-reward drift. Extensive experiments show that RLER improves by 6.2% over the best RLIR baseline and is within 3.6% of RLVR, while exhibiting stable scaling on unlabeled samples.",
+    "authors": [
+     "Chuyi Tan",
+     "Peiwen Yuan",
+     "Xinglin Wang",
+     "Yiwei Li",
+     "Shaoxiong Feng",
+     "Yueqi Zhang",
+     "Jiayi Shi",
+     "Ji Zhang"
+    ],
+    "url": "http://arxiv.org/abs/2510.08977v2",
+    "arxiv": "2510.08977v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2611.01391v1",
+    "doi": null,
+    "title": "Vocabulary Aligned Explanations for Computer Vision Models",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Optimizing vision models for accuracy does not force the model to learn and utilize human-understandable and domain-specific concepts and rules. We propose explaining image classifications through domain-specific concepts, visual evidence, and expert knowledge expressed as logical rules. We introduce FLUENT (Framework for Localized, Uncertainty-Aware Explanations in Normative Terminology), a post-hoc framework that ranks expert-authored rules combining jointly required, alternative, and absent concepts. To account for prediction errors, FLUENT combines predicted labels and concept states with empirically estimated likelihoods and concept priors. It scores each rule by calculating support over satisfying assignments to the concepts mentioned in that rule, then normalizes these scores to express relative confidence among candidate explanations. The selected rule is illustrated through occlusion-based highlights for positive concept mentions in the query image and localized examples in retrieved reference images for negative mentions. These illustrations are intended to show end users unfamiliar with the domain what the concepts named in an explanation look like. FLUENT combines domain knowledge and model accuracy, and delivers visual concept highlights and explicit rule confidence to explain an image in the vocabulary of an application domain.",
+    "authors": [
+     "Erfan Mirhaji",
+     "Nikhil Krishnaswamy",
+     "Jill Zarestky",
+     "Lisa Mason",
+     "Nathaniel Blanchard",
+     "Sarath Sreedharan"
+    ],
+    "url": "http://arxiv.org/abs/2611.01391v1",
+    "arxiv": "2611.01391v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2605.04039v3",
+    "doi": "10.1038/s41746-026-03455-y",
+    "title": "Safety and accuracy diverge across deployment conditions in clinical large language models",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Clinical large language models (LLMs) are commonly scaled by increasing model size, context length, retrieval complexity, or inference-time compute, on the assumption that higher accuracy implies safer behavior. In medicine, where a few confident or evidence-contradicting errors can outweigh average performance, this assumption may be incomplete. We introduce Safety-Focused Evaluation of Scaling (SaFE-Scale) and instantiate it on RadSaFE-200, a 200-question text-based radiology multiple-choice benchmark with clinician-defined clean evidence, conflict evidence, and option-level labels for high-risk error, unsafe answer, and evidence contradiction. Thirty-four local LLMs were evaluated across six deployment conditions spanning closed-book, evidence-grounded, standard and agentic retrieval- augmented generation (RAG), and max-context prompting. Clean clinician-written evidence, used as an upper-bound, produced the strongest joint gain, raising mean accuracy from 73.5% to 94.1% and reducing high-risk error from 12.0% to 2.6% and dangerous overconfidence from 8.0% to 1.6%. Standard and agentic RAG, max-context prompting, and inference-time compute improved selected metrics but did not reproduce this safety profile. Clinically, consequential errors concentrated in a small subset of questions, and variance decomposition placed deployment condition above model family on every safety metric. Within this evaluation, clinical LLM safety did not track accuracy scaling but emerged as a deployment-level property.",
+    "authors": [
+     "Sebastian Wind",
+     "Tri-Thien Nguyen",
+     "Jeta Sopa",
+     "Mahshad Lotfinia",
+     "Sebastian Bickelhaup",
+     "Michael Uder",
+     "Harald Köstler",
+     "Gerhard Wellein"
+    ],
+    "url": "http://arxiv.org/abs/2605.04039v3",
+    "arxiv": "2605.04039v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2510.19586v1",
+    "doi": null,
+    "title": "Uncertainty evaluation of segmentation models for Earth observation",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "This paper investigates methods for estimating uncertainty in semantic segmentation predictions derived from satellite imagery. Estimating uncertainty for segmentation presents unique challenges compared to standard image classification, requiring scalable methods producing per-pixel estimates. While most research on this topic has focused on scene understanding or medical imaging, this work benchmarks existing methods specifically for remote sensing and Earth observation applications. Our evaluation focuses on the practical utility of uncertainty measures, testing their ability to identify prediction errors and noise-corrupted input image regions. Experiments are conducted on two remote sensing datasets, PASTIS and ForTy, selected for their differences in scale, geographic coverage, and label confidence. We perform an extensive evaluation featuring several models, such as Stochastic Segmentation Networks and ensembles, in combination with a number of neural architectures and uncertainty metrics. We make a number of practical recommendations based on our findings.",
+    "authors": [
+     "Melanie Rey",
+     "Andriy Mnih",
+     "Maxim Neumann",
+     "Matt Overlan",
+     "Drew Purves"
+    ],
+    "url": "http://arxiv.org/abs/2510.19586v1",
+    "arxiv": "2510.19586v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2604.09624v1",
+    "doi": null,
+    "title": "Self-Calibrating Language Models via Test-Time Discriminative Distillation",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Large language models (LLMs) are systematically overconfident: they routinely express high certainty on questions they often answer incorrectly. Existing calibration methods either require labeled validation data, degrade under distribution shifts, or incur substantial inference costs. Recent work has shown that LLMs already contain a better-calibrated signal than the one they verbalize: the token probability of \"True\" when the model is asked \"Is this answer correct?\" ($P(\\text{True})$) consistently outperforms their stated confidence, a gap that is theoretically grounded as generative error is lower-bounded by roughly twice the corresponding discriminative error. We introduce $\\textbf{SECL}$ ($\\textbf{SE}$lf-$\\textbf{C}$alibrating $\\textbf{L}$anguage Models), a test-time training (TTT) pipeline that exploits this gap as label-free self-supervision, requiring no labeled data or human supervision. SECL adapts only when the input distribution shifts, training on just 6--26% of the question stream at lower cost than the baseline it distills from. Across four small language models from three model families and four diverse domains, SECL reduces Expected Calibration Error (ECE) by 56--78%, outperforming its own supervision signal and matching or outperforming recent inference-time methods. SECL is the first method to apply TTT to calibration; seven ablations covering signal quality, gating strategy, weight accumulation, loss design, domain ordering, hyperparameter sensitivity, and layer selection confirm that each component is crucial and robust across configurations. Code: https://anonymous.4open.science/r/secl-emnlp26-submission-C890",
+    "authors": [
+     "Mohamed Rissal Hedna",
+     "Jan Strich",
+     "Martin Semmann",
+     "Chris Biemann"
+    ],
+    "url": "http://arxiv.org/abs/2604.09624v1",
+    "arxiv": "2604.09624v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2109.12043v1",
+    "doi": null,
+    "title": "Sample Efficient Model Evaluation",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Labelling data is a major practical bottleneck in training and testing classifiers. Given a collection of unlabelled data points, we address how to select which subset to label to best estimate test metrics such as accuracy, $F_1$ score or micro/macro $F_1$. We consider two sampling based approaches, namely the well-known Importance Sampling and we introduce a novel application of Poisson Sampling. For both approaches we derive the minimal error sampling distributions and how to approximate and use them to form estimators and confidence intervals. We show that Poisson Sampling outperforms Importance Sampling both theoretically and experimentally.",
+    "authors": [
+     "Emine Yilmaz",
+     "Peter Hayes",
+     "Raza Habib",
+     "Jordan Burgess",
+     "David Barber"
+    ],
+    "url": "http://arxiv.org/abs/2109.12043v1",
+    "arxiv": "2109.12043v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2609.37488v1",
+    "doi": null,
+    "title": "FORUM: Frozen Outputs Reconciled Using Model Agreement for Visual Grounding",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Frozen multimodal large language models (MLLMs) now solve standard referring expression comprehension with a single prompted call, yet on adversarial benchmarks with same-category distractors and negation, even the largest models are confidently wrong, and resampling repeats the error. Models built from different data and architectures rarely fall for the same confounder, so their agreement is a strong label-free signal of the correct target. We present FORUM, a training-free test-time fusion of frozen MLLMs guided by two fixed geometric rules: agreement-based selection keeps the region supported by the most distinct models, and medoid localization returns an actual member box instead of a coordinate average, so one loose prediction cannot shift the answer. Fusing three open MLLMs, FORUM surpasses the 397B-parameter published reference by a relative 5% in mean accuracy on the adversarial Ref-Adv-s benchmark, and a plain averaging ensemble by 15%. The gains transfer to standard RefCOCO+, and a balanced lineup with no dominant member still surpasses the 397B model by 5%.",
+    "authors": [
+     "Taiyo Sato",
+     "Takamasa Sanda",
+     "Keisuke Maeda",
+     "Takahiro Ogawa",
+     "Miki Haseyama",
+     "Shunya Nagashima"
+    ],
+    "url": "http://arxiv.org/abs/2609.37488v1",
+    "arxiv": "2609.37488v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2209.09480v1",
+    "doi": null,
+    "title": "Unsupervised Early Exit in DNNs with Multiple Exits",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Deep Neural Networks (DNNs) are generally designed as sequentially cascaded differentiable blocks/layers with a prediction module connected only to its last layer. DNNs can be attached with prediction modules at multiple points along the backbone where inference can stop at an intermediary stage without passing through all the modules. The last exit point may offer a better prediction error but also involves more computational resources and latency. An exit point that is `optimal' in terms of both prediction error and cost is desirable. The optimal exit point may depend on the latent distribution of the tasks and may change from one task type to another. During neural inference, the ground truth of instances may not be available and error rates at each exit point cannot be estimated. Hence one is faced with the problem of selecting the optimal exit in an unsupervised setting. Prior works tackled this problem in an offline supervised setting assuming that enough labeled data is available to estimate the error rate at each exit point and tune the parameters for better accuracy. However, pre-trained DNNs are often deployed in new domains for which a large amount of ground truth may not be available. We model the problem of exit selection as an unsupervised online learning problem and use bandit theory to identify the optimal exit point. Specifically, we focus on Elastic BERT, a pre-trained multi-exit DNN to demonstrate that it `nearly' satisfies the Strong Dominance (SD) property making it possible to learn the optimal exit in an online setup without knowing the ground truth labels. We develop upper confidence bound (UCB) based algorithm named UEE-UCB that provably achieves sub-linear regret under the SD property. Thus our method provides a means to adaptively learn domain-specific optimal exit points in multi-exit DNNs. We empirically validate our algorithm on IMDb and Yelp datasets.",
+    "authors": [
+     "Hari Narayan N U",
+     "Manjesh K. Hanawal",
+     "Avinash Bhardwaj"
+    ],
+    "url": "http://arxiv.org/abs/2209.09480v1",
+    "arxiv": "2209.09480v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2610.31662v1",
+    "doi": null,
+    "title": "Reliable AI-Assisted Decisions via Selective Auditing",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "We consider online monitoring of an AI system that produces a sequence of decisions. At each round, the system outputs a proposed decision together with a confidence score estimating the trustworthiness of the decision. The decision and confidence score need not be produced by the same model: for example, one agent may propose a decision, while a separate verifier agent evaluates it and outputs a correctness or safety score. Based on this information, we must decide whether to accept the AI decision automatically or consult an expert, such as a human auditor, who reviews the proposal and either accepts or corrects it. We formulate this task as an online constrained optimization problem in which the goal is to minimize the frequency of expert auditing while guaranteeing that the fraction of AI errors that go unaudited stays below a user-defined threshold. We derive a family of algorithms with provable error-control guarantees with no assumptions, including a method that is optimally efficient: it asymptotically attains the best achievable auditing rate for both adversarial and i.i.d. data streams. Experiments on screening harmful requests to large language models, qualitative text annotation, and data labeling show that our methods achieve valid error control in practice while substantially reducing the need for human auditing compared to baselines.",
+    "authors": [
+     "Isaac Gibbs",
+     "Elise L. Han",
+     "Ryan J. Tibshirani",
+     "Tijana Zrnic"
+    ],
+    "url": "http://arxiv.org/abs/2610.31662v1",
+    "arxiv": "2610.31662v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2611.06238v1",
+    "doi": null,
+    "title": "Zuse: A Decision Model for European Languages",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Decision models read a document and return a probability for each of a fixed set of options instead of generating text. Several appeared in 2026, but none has published results outside English. We describe Zuse, three decision models (4B, 9B and 27B) that train a low-rank adapter and a pointer head on frozen open-weight bases, targeting 27 European languages, and use them to study how this design behaves across languages and tasks. On a broad European suite of 11 sources excluded from training, covering 9 task groups and 27 languages, a development set that also guided model selection, the 27B model reaches 87.5% accuracy with a pooled expected calibration error of 0.016, and 0.035 when weighted per source. Post-hoc analyses of these single-seed results give three findings. First, miscalibration is structured by task rather than language: on parallel reading and topic items in 26 languages the confidence gap varies about as much as sampling noise, while across sources it spans -0.07 to +0.09, with knowledge tasks overconfident and acceptability judgements underconfident at all three sizes, so one fitted temperature cannot correct both. Second, the share of decisions that can be automated at a 5% error budget follows chance-corrected skill (Spearman 0.97 over 33 source and model pairs) more closely than raw accuracy (0.91). Third, reach beyond the training languages is set by the base model: across 210 languages, changing the training run moved scores by at most about 2 points within a size, while languages outside the base's documented list trail by 23 to 28 points at every size. On English public suites Zuse is behind Jev and Kev, including Kev models on the same bases. We also report two pitfalls in building multi-source training data: label-word collision between topic schemes, and an injection augmentation that taught a shortcut. Zuse can be tried at https://bineric.com/zuse.",
+    "authors": [
+     "Umair Mehmood Imam"
+    ],
+    "url": "http://arxiv.org/abs/2611.06238v1",
+    "arxiv": "2611.06238v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2609.19072v1",
+    "doi": null,
+    "title": "Safety-Flag: A Unified Benchmark for the Reliability and Calibration of LLM Content Moderators",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Large language models are increasingly used for content moderation, but most evaluations still report aggregate accuracy on individual benchmarks. We introduce Safety-Flag, which places seven widely used safety benchmarks (BeaverTails, XSTest, Ethics, WildGuard, Aegis, ToxiChat, and ToxiGen) into a single balanced flag / do-not-flag protocol. We release item-level decisions and confidence scores for six general-purpose LLMs and four dedicated guards, together with three reference models, evaluated on the same items. Safety-Flag measures three dimensions of moderator reliability: error direction, probability calibration, and confidence-based error ranking for human review. They often disagree. Aggregate accuracy does not reveal error direction: one model flags $85\\%$ of benign content, whereas another misses $54\\%$ of harmful content. All six general-purpose models are overconfident; fitting one temperature per model reduces calibration error by $2.8$--$6.0\\times$ without changing predicted labels or confidence ordering. Confidence-based abstention lowers selective risk for every model, although the gains depend on how well confidence ranks errors. Dedicated guards produce fewer false alarms and are better calibrated, but several have higher miss rates outside their documented coverage. We release the benchmark, fixed item lists, evaluation code, per-item model outputs, and leaderboard at: https://github.com/yibo-hu-lab/safety-flag-benchmark.",
+    "authors": [
+     "Yibo Hu"
+    ],
+    "url": "http://arxiv.org/abs/2609.19072v1",
+    "arxiv": "2609.19072v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2610.08089v2",
+    "doi": null,
+    "title": "When Plans Change Answers: Formalizing Cost-Accuracy Optimization for Semantic Queries",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In semantic query engines, predicates are evaluated by machine-learned models, and the choice of a query plan affects not only the cost of a query but also its result. Existing systems either apply a fixed threshold to each semantic operator or tune accuracy per operator, without accounting for how errors propagate through joins. We give a formal problem definition for cost-accuracy optimization of such queries. Our starting point is the calibrated confidence that decision models such as Jev attach to each decision. It yields an expected error for every decision; weighting these errors by each decision's contribution to the output (in the simplest case, its fan-out) gives the expected output quality of a plan without any labeled data, and the same computation in reverse turns an output-level accuracy target into a price on each base or intermediate tuple. Building on this, we define an oracle semantics for relational algebra with semantic operators, physical plans as pairs of a logical plan and a decision policy, declarative output-level targets, and a hierarchy of plan equivalence. We show that accuracy is plan-invariant under pointwise-deterministic policies, and that selection pushdown is not quality-sound when escalation bands are calibrated on the plan's own candidates. Expected quality can be computed in polynomial time under bag semantics; under set semantics it follows the dichotomy of tuple-independent probabilistic databases when every relation carries a semantic predicate. Choosing which tuples to drop is NP-hard, while the optimization problem decomposes into per-tuple decisions through two Lagrange multipliers, and, with what we call confidence-centric skipping, tuples that can no longer affect the target are skipped without being scored. Simulations on a synthetic workload illustrate these effects; an evaluation on real engines is left for future work.",
+    "authors": [
+     "Kyoungmin Kim"
+    ],
+    "url": "http://arxiv.org/abs/2610.08089v2",
+    "arxiv": "2610.08089v2"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2312.08749v2",
+   "doi": null,
+   "title": "Mitigating Label Bias in Machine Learning: Fairness through Confident Learning",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Discrimination can occur when the underlying unbiased labels are overwritten by an agent with potential bias, resulting in biased datasets that unfairly harm specific groups and cause classifiers to inherit these biases. In this paper, we demonstrate that despite only having access to the biased labels, it is possible to eliminate bias by filtering the fairest instances within the framework of confident learning. In the context of confident learning, low self-confidence usually indicates potential label errors; however, this is not always the case. Instances, particularly those from underrepresented groups, might exhibit low confidence scores for reasons other than labeling errors. To address this limitation, our approach employs truncation of the confidence score and extends the confidence interval of the probabilistic threshold. Additionally, we incorporate with co-teaching paradigm for providing a more robust and reliable selection of fair instances and effectively mitigating the adverse effects of biased labels. Through extensive experimentation and evaluation of various datasets, we demonstrate the efficacy of our approach in promoting fairness and reducing the impact of label bias in machine learning models.",
+   "authors": [
+    "Yixuan Zhang",
+    "Boyu Li",
+    "Zenan Ling",
+    "Feng Zhou"
+   ],
+   "url": "http://arxiv.org/abs/2312.08749v2",
+   "arxiv": "2312.08749v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2601.11670v3",
+   "doi": null,
+   "title": "CoVar: Confidence-Variance-Guided Pseudo-Label Selection for Semi-Supervised Learning",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Pseudo-label selection in semi-supervised learning is commonly driven by maximum-confidence thresholds, yet confidence alone can be unreliable under model overconfidence and class imbalance. We propose CoVar, a confidence--variance framework that assesses pseudo-label reliability by jointly modeling Maximum Confidence (MC) and Residual-Class Variance (RCV). Starting from entropy minimization, we derive a second-order cross-entropy approximation showing that low-loss pseudo-labels are favored when MC is high and RCV is low, with a confidence-dependent penalty that becomes stronger for near-certain predictions. Based on this criterion, CoVar embeds predictions into a two-dimensional confidence--variance space and uses SVD-based spectral relaxation to separate reliable and unreliable predictions without hand-tuned confidence thresholds. Cluster-wise Gaussian weighting then converts this separation into per-sample training weights. The resulting weights can be integrated into existing semi-supervised segmentation and classification pipelines during training and introduce no inference-time overhead. Experiments on PASCAL VOC 2012, Cityscapes, CIFAR-10, CIFAR-100, SVHN, and STL-10 show clear gains on VOC and Cityscapes under matched backbones, as well as competitive or improved error rates on standard classification benchmarks. These results indicate that residual-class dispersion provides a useful signal complementary to confidence for robust pseudo-label selection.",
+   "authors": [
+    "Jinshi Liu",
+    "Lei He",
+    "Pan Liu"
+   ],
+   "url": "http://arxiv.org/abs/2601.11670v3",
+   "arxiv": "2601.11670v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2108.11845v9",
+   "doi": null,
+   "title": "Consistent Relative Confidence and Label-Free Model Selection for Convolutional Neural Networks",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In this paper, we are concerned with image classification with deep convolutional neural networks (CNNs). We focus on the following question: given a set of candidate CNN models, how to select the right one with the best generalization property for the current task? Current model selection methods all require access to a batch of labeled data for computing a pre-specified performance metric, such as the cross-entropy loss, the classification error rate and the negative log-likelihood. In many practical cases, labels are not available in time as labeling itself is a time-consuming and expensive task. To this end, we propose an approach to CNN model selection using only unlabeled data. We develop this method based on a principle termed consistent relative confidence. Experimental results on benchmark datasets demonstrate the effectiveness and efficiency of our method.",
+   "authors": [
+    "Bin Liu"
+   ],
+   "url": "http://arxiv.org/abs/2108.11845v9",
+   "arxiv": "2108.11845v9"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2405.09602v1",
+   "doi": null,
+   "title": "Improving Label Error Detection and Elimination with Uncertainty Quantification",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Identifying and handling label errors can significantly enhance the accuracy of supervised machine learning models. Recent approaches for identifying label errors demonstrate that a low self-confidence of models with respect to a certain label represents a good indicator of an erroneous label. However, latest work has built on softmax probabilities to measure self-confidence. In this paper, we argue that -- as softmax probabilities do not reflect a model's predictive uncertainty accurately -- label error detection requires more sophisticated measures of model uncertainty. Therefore, we develop a range of novel, model-agnostic algorithms for Uncertainty Quantification-Based Label Error Detection (UQ-LED), which combine the techniques of confident learning (CL), Monte Carlo Dropout (MCD), model uncertainty measures (e.g., entropy), and ensemble learning to enhance label error detection. We comprehensively evaluate our algorithms on four image classification benchmark datasets in two stages. In the first stage, we demonstrate that our UQ-LED algorithms outperform state-of-the-art confident learning in identifying label errors. In the second stage, we show that removing all identified errors from the training data based on our approach results in higher accuracies than training on all available labeled data. Importantly, besides our contributions to the detection of label errors, we particularly propose a novel approach to generate realistic, class-dependent label errors synthetically. Overall, our study demonstrates that selectively cleaning datasets with UQ-LED algorithms leads to more accurate classifications than using larger, noisier datasets.",
+   "authors": [
+    "Johannes Jakubik",
+    "Michael Vössing",
+    "Manil Maskey",
+    "Christopher Wölfle",
+    "Gerhard Satzger"
+   ],
+   "url": "http://arxiv.org/abs/2405.09602v1",
+   "arxiv": "2405.09602v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2611.05616v1",
+   "doi": null,
+   "title": "LACS: Distribution-Sensitive Label-Agnostic Confidence Selection for Dynamic Data Pruning",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Training on large datasets motivates selecting which examples receive expensive training computation. Fixed quotas determine the amount of pruning in advance, while absolute confidence cutoffs depend on the score scale. We study a population-relative alternative that adapts the threshold and retained count together. We introduce LACS (Label-Agnostic Confidence Selector), a training-time rule based on maximum predictive confidence, requiring neither labels at selection time nor per-example gradients. LACS removes examples at or above a log-mean-exp reference plus a margin. We characterize its sensitivity to score gaps and mass, and derive an exact no-pruning condition. For $0&lt;ρ&lt;1$, the removed fraction is at most $ρ$ and at least one example remains. The unsigned score permits both confidently correct and confidently wrong examples to be removed. Seven evaluation settings include neural training, language modeling, and boosting. Neural execution studies reduce backward-active rows by 10-35%; on CIFAR-10, 29% fewer backward rows accompany accuracy means of 89.77% versus 89.82% for full CE. At a matched backward budget and number of optimizer updates, LACS is 1.0 pp above small-batch training and 1.2 pp above random selection over five seeds. Across 14 tabular datasets, quadratic boosting reduces mean test error from 23.36% to 22.96%. Its full training replays use about 30% fewer fitting rows; these counters span a different horizon from validation-selected accuracy. In one RBF-SVM case study, elapsed time falls by 37% with slightly lower error. These findings separate selective-work reduction from realized acceleration: the current exact-current-score neural implementation uses an additional scoring forward, so its backward sparsity does not yet translate into wall-clock acceleration. This overhead is an execution choice rather than a requirement of the selection rule.",
+   "authors": [
+    "Heejin Choi"
+   ],
+   "url": "http://arxiv.org/abs/2611.05616v1",
+   "arxiv": "2611.05616v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1910.02352v2",
+   "doi": "10.1145/3368089.3409696",
+   "title": "Operational Calibration: Debugging Confidence Errors for DNNs in the Field",
+   "year": "2019",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Trained DNN models are increasingly adopted as integral parts of software systems, but they often perform deficiently in the field. A particularly damaging problem is that DNN models often give false predictions with high confidence, due to the unavoidable slight divergences between operation data and training data. To minimize the loss caused by inaccurate confidence, operational calibration, i.e., calibrating the confidence function of a DNN classifier against its operation domain, becomes a necessary debugging step in the engineering of the whole system. Operational calibration is difficult considering the limited budget of labeling operation data and the weak interpretability of DNN models. We propose a Bayesian approach to operational calibration that gradually corrects the confidence given by the model under calibration with a small number of labeled operation data deliberately selected from a larger set of unlabeled operation data. The approach is made effective and efficient by leveraging the locality of the learned representation of the DNN model and modeling the calibration as Gaussian Process Regression. Comprehensive experiments with various practical datasets and DNN models show that it significantly outperformed alternative methods, and in some difficult tasks it eliminated about 71% to 97% high-confidence (&gt;0.9) errors with only about 10\\% of the minimal amount of labeled operation data needed for practical learning techniques to barely work.",
+   "authors": [
+    "Zenan Li",
+    "Xiaoxing Ma",
+    "Chang Xu",
+    "Jingwei Xu",
+    "Chun Cao",
+    "Jian Lü"
+   ],
+   "url": "http://arxiv.org/abs/1910.02352v2",
+   "arxiv": "1910.02352v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2609.18622v1",
+   "doi": null,
+   "title": "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Classifiers can make identical predictions yet require labels to compare their selective performance: confidence ranks weight the same errors differently. We quantify this requirement for the area under the generalized risk-coverage curve (AUGRC). A prelabel lower bound rules out insufficient budgets. With all labels known, a covering linear program bounds the minimum number of labels sufficient to fix the winner (the certificate size) within $K-1$ labels for $K$ candidates. For fixed $K$, independent uniform orders and identical predictions, the prelabel bound approaches one quarter of the pool. With iid Bernoulli errors independent of the orders, every exact acquisition policy reads almost all labels asymptotically, although a two-candidate certificate needs only half. Across 108 feature-panel comparisons on nine datasets, disagreement labels settle every accuracy choice but no AUGRC choice. A 20% budget is ruled out in 96 conditions; certificates need 56-57% on average. On ten conditions with pretrained image classifiers, confidence-score choice reads 68-91% of 10,000 labels for exact selection and 50-67% with AUGRC tolerance $5\\times10^{-4}$. An exact stopping test works with any acquisition order. Together, these results link confidence ranks to label budgets and certified model comparison.",
+   "authors": [
+    "Tetsuji Kuboyama"
+   ],
+   "url": "http://arxiv.org/abs/2609.18622v1",
+   "arxiv": "2609.18622v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2306.11120v1",
+   "doi": null,
+   "title": "Confidence-Based Model Selection: When to Take Shortcuts for Subpopulation Shifts",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Effective machine learning models learn both robust features that directly determine the outcome of interest (e.g., an object with wheels is more likely to be a car), and shortcut features (e.g., an object on a road is more likely to be a car). The latter can be a source of error under distributional shift, when the correlations change at test-time. The prevailing sentiment in the robustness literature is to avoid such correlative shortcut features and learn robust predictors. However, while robust predictors perform better on worst-case distributional shifts, they often sacrifice accuracy on majority subpopulations. In this paper, we argue that shortcut features should not be entirely discarded. Instead, if we can identify the subpopulation to which an input belongs, we can adaptively choose among models with different strengths to achieve high performance on both majority and minority subpopulations. We propose COnfidence-baSed MOdel Selection (CosMoS), where we observe that model confidence can effectively guide model selection. Notably, CosMoS does not require any target labels or group annotations, either of which may be difficult to obtain or unavailable. We evaluate CosMoS on four datasets with spurious correlations, each with multiple test sets with varying levels of data distribution shift. We find that CosMoS achieves 2-5% lower average regret across all subpopulations, compared to using only robust predictors or other model aggregation methods.",
+   "authors": [
+    "Annie S. Chen",
+    "Yoonho Lee",
+    "Amrith Setlur",
+    "Sergey Levine",
+    "Chelsea Finn"
+   ],
+   "url": "http://arxiv.org/abs/2306.11120v1",
+   "arxiv": "2306.11120v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2109.02717v1",
+   "doi": null,
+   "title": "Iterative Pseudo-Labeling with Deep Feature Annotation and Confidence-Based Sampling",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Training deep neural networks is challenging when large and annotated datasets are unavailable. Extensive manual annotation of data samples is time-consuming, expensive, and error-prone, notably when it needs to be done by experts. To address this issue, increased attention has been devoted to techniques that propagate uncertain labels (also called pseudo labels) to large amounts of unsupervised samples and use them for training the model. However, these techniques still need hundreds of supervised samples per class in the training set and a validation set with extra supervised samples to tune the model. We improve a recent iterative pseudo-labeling technique, Deep Feature Annotation (DeepFA), by selecting the most confident unsupervised samples to iteratively train a deep neural network. Our confidence-based sampling strategy relies on only dozens of annotated training samples per class with no validation set, considerably reducing user effort in data annotation. We first ascertain the best configuration for the baseline -- a self-trained deep neural network -- and then evaluate our confidence DeepFA for different confidence thresholds. Experiments on six datasets show that DeepFA already outperforms the self-trained baseline, but confidence DeepFA can considerably outperform the original DeepFA and the baseline.",
+   "authors": [
+    "Barbara C Benato",
+    "Alexandru C Telea",
+    "Alexandre X Falcão"
+   ],
+   "url": "http://arxiv.org/abs/2109.02717v1",
+   "arxiv": "2109.02717v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2603.06604v1",
+   "doi": null,
+   "title": "Know When You're Wrong: Aligning Confidence with Correctness for LLM Error Detection",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "As large language models (LLMs) are increasingly deployed in critical decision-making systems, the lack of reliable methods to measure their uncertainty presents a fundamental trustworthiness risk. We introduce a normalized confidence score based on output anchor token probabilities: classification labels for structured tasks and self-evaluation responses (Yes/No) for open-ended generation. This enables direct detection of errors and hallucinations with minimal overhead and without external validation. We make three key contributions. First, we propose a normalized confidence score and self-evaluation framework that exposes reliable confidence estimates for error detection across seven diverse benchmark tasks and five LLMs of varying architectures and sizes. Second, our theoretical analysis reveals that supervised fine-tuning (SFT) yields well-calibrated confidence through maximum-likelihood estimation, whereas reinforcement learning methods (PPO, GRPO) and DPO induce overconfidence via reward exploitation. Third, we propose post-RL SFT with self-distillation to restore confidence reliability in RL-trained models. Empirical results demonstrated that SFT improved average confidence-correctness AUROC from 0.806 to 0.879 and reduced calibration error from 0.163 to 0.034 on Qwen3-4B, while GRPO and DPO degraded confidence reliability. We demonstrated practical value through adaptive retrieval-augmented generation (RAG) that selectively retrieves context when the model lacks confidence, using only 58\\% of retrieval operations to recover 95\\% of the maximum achievable accuracy gain on TriviaQA",
+   "authors": [
+    "Xie Xiaohu",
+    "Liu Xiaohu",
+    "Yao Benjamin"
+   ],
+   "url": "http://arxiv.org/abs/2603.06604v1",
+   "arxiv": "2603.06604v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2404.04800v1",
+   "doi": null,
+   "title": "Coordinated Sparse Recovery of Label Noise",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Label noise is a common issue in real-world datasets that inevitably impacts the generalization of models. This study focuses on robust classification tasks where the label noise is instance-dependent. Estimating the transition matrix accurately in this task is challenging, and methods based on sample selection often exhibit confirmation bias to varying degrees. Sparse over-parameterized training (SOP) has been theoretically effective in estimating and recovering label noise, offering a novel solution for noise-label learning. However, this study empirically observes and verifies a technical flaw of SOP: the lack of coordination between model predictions and noise recovery leads to increased generalization error. To address this, we propose a method called Coordinated Sparse Recovery (CSR). CSR introduces a collaboration matrix and confidence weights to coordinate model predictions and noise recovery, reducing error leakage. Based on CSR, this study designs a joint sample selection strategy and constructs a comprehensive and powerful learning framework called CSR+. CSR+ significantly reduces confirmation bias, especially for datasets with more classes and a high proportion of instance-specific noise. Experimental results on simulated and real-world noisy datasets demonstrate that both CSR and CSR+ achieve outstanding performance compared to methods at the same level.",
+   "authors": [
+    "Yukun Yang",
+    "Naihao Wang",
+    "Haixin Yang",
+    "Ruirui Li"
+   ],
+   "url": "http://arxiv.org/abs/2404.04800v1",
+   "arxiv": "2404.04800v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1601.06750v2",
+   "doi": null,
+   "title": "A Robust UCB Scheme for Active Learning in Regression from Strategic Crowds",
+   "year": "2016",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "We study the problem of training an accurate linear regression model by procuring labels from multiple noisy crowd annotators, under a budget constraint. We propose a Bayesian model for linear regression in crowdsourcing and use variational inference for parameter estimation. To minimize the number of labels crowdsourced from the annotators, we adopt an active learning approach. In this specific context, we prove the equivalence of well-studied criteria of active learning like entropy minimization and expected error reduction. Interestingly, we observe that we can decouple the problems of identifying an optimal unlabeled instance and identifying an annotator to label it. We observe a useful connection between the multi-armed bandit framework and the annotator selection in active learning. Due to the nature of the distribution of the rewards on the arms, we use the Robust Upper Confidence Bound (UCB) scheme with truncated empirical mean estimator to solve the annotator selection problem. This yields provable guarantees on the regret. We further apply our model to the scenario where annotators are strategic and design suitable incentives to induce them to put in their best efforts.",
+   "authors": [
+    "Divya Padmanabhan",
+    "Satyanath Bhat",
+    "Dinesh Garg",
+    "Shirish Shevade",
+    "Y. Narahari"
+   ],
+   "url": "http://arxiv.org/abs/1601.06750v2",
+   "arxiv": "1601.06750v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2303.06946v1",
+   "doi": null,
+   "title": "Context-Aware Selective Label Smoothing for Calibrating Sequence Recognition Model",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Despite the success of deep neural network (DNN) on sequential data (i.e., scene text and speech) recognition, it suffers from the over-confidence problem mainly due to overfitting in training with the cross-entropy loss, which may make the decision-making less reliable. Confidence calibration has been recently proposed as one effective solution to this problem. Nevertheless, the majority of existing confidence calibration methods aims at non-sequential data, which is limited if directly applied to sequential data since the intrinsic contextual dependency in sequences or the class-specific statistical prior is seldom exploited. To the end, we propose a Context-Aware Selective Label Smoothing (CASLS) method for calibrating sequential data. The proposed CASLS fully leverages the contextual dependency in sequences to construct confusion matrices of contextual prediction statistics over different classes. Class-specific error rates are then used to adjust the weights of smoothing strength in order to achieve adaptive calibration. Experimental results on sequence recognition tasks, including scene text recognition and speech recognition, demonstrate that our method can achieve the state-of-the-art performance.",
+   "authors": [
+    "Shuangping Huang",
+    "Yu Luo",
+    "Zhenzhou Zhuang",
+    "Jin-Gang Yu",
+    "Mengchao He",
+    "Yongpan Wang"
+   ],
+   "url": "http://arxiv.org/abs/2303.06946v1",
+   "arxiv": "2303.06946v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2605.16535v1",
+   "doi": null,
+   "title": "RAPT: Retrieval-Augmented Post-hoc Thresholding for Multi-Label Classification",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Industrial multi-label document understanding pipelines score candidate labels and threshold or rank them to form a label set per document. This early selection step directly affects the accuracy of downstream information extraction from the document, as well as the associated verification effort. In practice, OCR noise, label imbalance, instance-dependent label cardinality, and asymmetric error costs make global score thresholds brittle and hard to maintain as document formats evolve. We present RAPT, a deployment-oriented retrieval-augmented score thresholding wrapper, applied post-hoc to improve label set selection without retraining the underlying classifier. RAPT is a model-agnostic wrapper: any predictor that provides document representations for similarity search and per label confidence scores can be used, including metric learning encoders and fine-tuned transformer classifiers. For each query document, given a classifier's score vector, RAPT retrieves similar document thresholding situations (cases) and adapts the query's label set selection threshold using their outcomes. The adaptation selects the final label set by locally aggregating neighbour solutions (e.g. average label count, cutoff calibration). Evaluation compared multi-label classifiers (metric learners and transformers) combined with RAPT against global and label-wise thresholding baselines, and against few-shot LLMs. Across an industrial dataset and six public benchmarks, RAPT consistently outperformed global and label-wise static thresholding baselines. In the industrial setting, RAPT achieved its best predictive performance with metric learners, reaching 0.87 Macro-F1, while fine-tuned transformer variants on average achieved 0.775 Macro-F1, outperforming fewshot LLM baselines (K = 5) by 2x and requiring at least 115x less inference time and 13.5x less GPU memory.",
+   "authors": [
+    "Lasal Jayawardena",
+    "Nirmalie Wiratunga",
+    "Ikechukwu Nkisi-Orji",
+    "Darren Nicol"
+   ],
+   "url": "http://arxiv.org/abs/2605.16535v1",
+   "arxiv": "2605.16535v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2605.30615v1",
+   "doi": "10.1007/s10994-026-07078-y",
+   "title": "Improving Selective Classification with Pairwise Queries for Binary Classification",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In selective classification, a model predicts the labels of data samples where it is confident, and abstains from predicting labels for samples on which it is not confident. The rejected samples are often labeled by an expert, which is expensive. The budget for the expert is best utilized when the model has low error on non-rejected samples. However, the estimate of a model's confidence might be inconsistent with the model's predictions, which can lead to high error on non-rejected points. Such situations can readily occur in in-context binary classification by LLMs. To remedy this, we propose making additional pairwise queries to the same model. These pairwise queries can detect high-error samples and be incorporated into selective classification techniques to reduce the error on non-rejected samples. Theoretically, we establish the conditions under which a simple algorithm using pairwise queries outperforms an inconsistent confidence estimate. We support this insight through extensive experiments for $1$ synthetic and $4$ in-context learning-based real binary classification datasets. In all these cases, we show that our algorithms, using pairwise queries, obtain a better accuracy-cost tradeoff than using only the raw confidence estimates, for instance, the LLM's next-token logits.",
+   "authors": [
+    "Harsh Vardhan",
+    "Sunav Choudhary",
+    "Natwar Modani",
+    "Arya Mazumdar"
+   ],
+   "url": "http://arxiv.org/abs/2605.30615v1",
+   "arxiv": "2605.30615v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2506.10292v2",
+   "doi": null,
+   "title": "Flick: Few Labels Text Classification using K-Aware Intermediate Learning in Multi-Task Low-Resource Languages",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Training deep learning networks with minimal supervision has gained significant research attention due to its potential to reduce reliance on extensive labelled data. While self-training methods have proven effective in semi-supervised learning, they remain vulnerable to errors from noisy pseudo labels. Moreover, most recent approaches to the few-label classification problem are either designed for resource-rich languages such as English or involve complex cascading models that are prone to overfitting. To address the persistent challenge of few-label text classification in truly low-resource linguistic contexts, where existing methods often struggle with noisy pseudo-labels and domain adaptation, we propose Flick. Unlike prior methods that rely on generic multi-cluster pseudo-labelling or complex cascading architectures, Flick leverages the fundamental insight that distilling high-confidence pseudo-labels from a broader set of initial clusters can dramatically improve pseudo-label quality, particularly for linguistically diverse, low-resource settings. Flick introduces a novel pseudo-label refinement component, a departure from traditional pseudo-labelling strategies by identifying and leveraging top-performing pseudo-label clusters. This component specifically learns to distil highly reliable pseudo-labels from an initial broad set by focusing on single-cluster cohesion and leveraging an adaptive top-k selection mechanism. This targeted refinement process is crucial for mitigating the propagation of errors inherent in low-resource data, allowing for robust fine-tuning of pre-trained language models with only a handful of true labels. We demonstrate Flick's efficacy across 14 diverse datasets, encompassing challenging low-resource languages such as Arabic, Urdu, and Setswana, alongside English, showcasing its superior performance and adaptability.",
+   "authors": [
+    "Ali Almutairi",
+    "Abdullah Alsuhaibani",
+    "Shoaib Jameel",
+    "Aditya Joshi",
+    "Gelareh Mohammadi",
+    "Imran Razzak"
+   ],
+   "url": "http://arxiv.org/abs/2506.10292v2",
+   "arxiv": "2506.10292v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2311.16302v1",
+   "doi": null,
+   "title": "Comprehensive Benchmarking of Entropy and Margin Based Scoring Metrics for Data Selection",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "While data selection methods have been studied extensively in active learning, data pruning, and data augmentation settings, there is little evidence for the efficacy of these methods in industry scale settings, particularly in low-resource languages. Our work presents ways of assessing prospective training examples in those settings for their \"usefulness\" or \"difficulty\". We also demonstrate how these measures can be used in selecting important examples for training supervised machine learning models. We primarily experiment with entropy and Error L2-Norm (EL2N) scores. We use these metrics to curate high quality datasets from a large pool of \\textit{Weak Signal Labeled} data, which assigns no-defect high confidence hypotheses during inference as ground truth labels. We then conduct training data augmentation experiments using these de-identified datasets and demonstrate that score-based selection can result in a 2% decrease in semantic error rate and 4%-7% decrease in domain classification error rate when compared to the baseline technique of random selection.",
+   "authors": [
+    "Anusha Sabbineni",
+    "Nikhil Anand",
+    "Maria Minakova"
+   ],
+   "url": "http://arxiv.org/abs/2311.16302v1",
+   "arxiv": "2311.16302v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2503.17842v1",
+   "doi": null,
+   "title": "Adapt, Agree, Aggregate: Semi-Supervised Ensemble Labeling for Graph Convolutional Networks",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In this paper, we propose a novel framework that combines ensemble learning with augmented graph structures to improve the performance and robustness of semi-supervised node classification in graphs. By creating multiple augmented views of the same graph, our approach harnesses the \"wisdom of a diverse crowd\", mitigating the challenges posed by noisy graph structures. Leveraging ensemble learning allows us to simultaneously achieve three key goals: adaptive confidence threshold selection based on model agreement, dynamic determination of the number of high-confidence samples for training, and robust extraction of pseudo-labels to mitigate confirmation bias. Our approach uniquely integrates adaptive ensemble consensus to flexibly guide pseudo-label extraction and sample selection, reducing the risks of error accumulation and improving robustness. Furthermore, the use of ensemble-driven consensus for pseudo-labeling captures subtle patterns that individual models often overlook, enabling the model to generalize better. Experiments on several real-world datasets demonstrate the effectiveness of our proposed method.",
+   "authors": [
+    "Maryam Abdolali",
+    "Romina Zakerian",
+    "Behnam Roshanfekr",
+    "Fardin Ayar",
+    "Mohammad Rahmati"
+   ],
+   "url": "http://arxiv.org/abs/2503.17842v1",
+   "arxiv": "2503.17842v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2609.37493v1",
+   "doi": null,
+   "title": "Risk-Controlled Selective LLM Answering by Pricing Label-Free Checks",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Serving an answer from a large language model requires deciding when to abstain, yet a verifier's ranking accuracy alone does not determine the error rate among served answers. We introduce PriceCheck, which builds a compact family of decision rules from label-free checks such as re-solving a problem. Each check has a price: its agreement rates on correct and incorrect answers and its cost per run. Prices fitted on a small, class-enriched labelled set compose into predictions of a schedule's coverage and cost, guiding which checks to run and when to stop. A calibration test then selects a schedule at a stated selective-risk target. In mathematics, the selected schedules serve 76.1% of answers on average and keep held-out selective risk below 1.5% on all 15 splits. Under the shared testing protocol, PriceCheck serves more answers at that target than reward models, a prompted judge, the generator's confidence and a trained correctness classifier. At matched coverage, it keeps the fewest wrong answers among these scorers. Across 118 diagnostic schedules, price-based coverage predictions have a rank correlation of 0.97 with observed coverage. These results show that choosing how checks are combined and stopped matters alongside how well a verifier ranks answers. Code is available at https://github.com/js-lee-AI/PriceCheck.",
+   "authors": [
+    "Dongyub Jude Lee",
+    "Jungseob Lee",
+    "Chanjun Park",
+    "Hyeonseok Moon",
+    "Heuiseok Lim"
+   ],
+   "url": "http://arxiv.org/abs/2609.37493v1",
+   "arxiv": "2609.37493v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2608.20326v1",
+   "doi": null,
+   "title": "$TCP_α$: Margin-Controlled Confidence estimation for reliable Music Information Retrieval",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Deep neural networks are often overconfident, assigning high confidence even to incorrect predictions. Consequently, users lack a reliable signal for deciding when a prediction can be trusted. Post-hoc confidence estimation addresses this by training a lightweight auxiliary head over a frozen classifier. Existing targets, however, suffer from inherent ambiguity: they assign overlapping confidence values to correct and incorrect predictions, while errors near the decision boundary receive confidence scores indistinguishable from correct predictions. In this work, we propose $TCP_α$, a novel confidence target that resolves these limitations by introducing a margin-controlled penalty for misclassified samples. We prove that $TCP_α$ guarantees complete separation between the target values of correct and incorrect predictions, with a separation margin that is independent of the number of classes and increases monotonically with the penalty parameter. Since accurate classifiers naturally produce very few errors, learning these targets results in a severely imbalanced regression problem. We therefore present a systematic study of training strategies for learning under this imbalance and identify an effective training configuration through extensive ablation studies. We evaluate the proposed approach on rāga identification, investigate its robustness under domain shift, and further validate it on frame-wise ornamentation detection without modifying the selected configuration. Across all settings, $TCP_α$ consistently outperforms existing confidence targets for failure prediction. Rejecting only the least-confident 8\\% of predictions improves the base model's macro-F1 from 0.89 to 0.98, while fine-tuning the confidence head with only 5\\% labeled samples from a new corpus effectively restores performance under domain shift.",
+   "authors": [
+    "Parampreet Singh",
+    "Anushka Singh",
+    "Sumit Kumar",
+    "Vipul Arora"
+   ],
+   "url": "http://arxiv.org/abs/2608.20326v1",
+   "arxiv": "2608.20326v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2606.00808v1",
+   "doi": null,
+   "title": "Safe-Subspace Pseudo-Label Refinement for Source-Free Graph Domain Adaptation",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Source-free graph domain adaptation (SF-GDA) aims to adapt source-trained graph models to unlabeled target graphs when source graphs are no longer accessible. A central obstacle is pseudo-label reliability: under feature and topological shifts, source-induced predictions may become confidently wrong, and indiscriminate self-training can amplify systematic errors through graph message passing. This paper studies SF-GDA from a selective pseudo-labeling perspective. Instead of assuming globally bounded pseudo-label noise over the entire target domain, we identify a confidence-consistent safe subspace on which pseudo-label noise can be controlled under restricted posterior discrepancy, and derive a target-risk decomposition that separates safe-subspace fitting error, selected-label noise, and uncertain-set risk. Guided by this analysis, we propose SafeSubspace Pseudo-Label Refinement (S$^2$PLR), a source-free graph adaptation framework that applies hard pseudo-label supervision only to target graphs supported by both semantic and structural evidence. Specifically, S$^2$PLR estimates semantic reliability using source-committee confidence and disagreement, learns a targetintrinsic structural representation via graph contrastive learning, verifies pseudo-labels through neighborhood consistency, and exploits the remaining uncertain samples with noise-tolerant soft regularization rather than unreliable hard labels. Experiments on image and real-world graph benchmarks under different domain shifts demonstrate that S$^2$PLR achieves robust and competitive performance across diverse source-free transfer settings.",
+   "authors": [
+    "Yingxu Wang",
+    "Xinwang Liu",
+    "Siyang Gao",
+    "Nan Yin"
+   ],
+   "url": "http://arxiv.org/abs/2606.00808v1",
+   "arxiv": "2606.00808v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2606.12925v1",
+   "doi": null,
+   "title": "Multi-Label Test-Time Adaptation with Bayesian Conditional Priors",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Multi-label recognition with frozen Vision-Language Models (VLMs) is brittle under distribution shift: standard zero-shot inference scores labels independently, ignoring co-occurrence structure and producing incoherent label sets where dominant concepts suppress weaker but compatible labels. We introduce Bayesian Conditional Priors (BCP) Estimation, a gradient-free test-time adaptation method that injects label dependency without tuning the backbone. BCP views zero-shot logits as a proxy for marginal posteriors under a fixed image-text likelihood and attributes shift-induced errors mainly to a mismatched label prior. For each test image, it selects a high-confidence anchor label and applies an anchor-conditioned Bayesian refinement. This update is closed-form in logit space and admits a pointwise mutual information (PMI) interpretation, explicitly promoting compatible labels and suppressing incompatible ones. BCP operates without target annotations by estimating anchor-conditioned priors online from the unlabeled test stream via lightweight second-order co-occurrence statistics, adding negligible overhead beyond a single forward pass. Across standard multi-label benchmarks and multiple CLIP backbones, BCP consistently outperforms strong TTA baselines, e.g., improving RN50 average mAP from 57.31 to 69.22 and ViT-B/16 from 62.61 to 71.79.",
+   "authors": [
+    "Qiru Li",
+    "Ao Zhou",
+    "Zhiwei Jiang",
+    "Zifeng Cheng",
+    "Cong Wang",
+    "Yafeng Yin",
+    "Qing Gu"
+   ],
+   "url": "http://arxiv.org/abs/2606.12925v1",
+   "arxiv": "2606.12925v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2610.39439v1",
+   "doi": null,
+   "title": "Timbre: Reliability-aware harmonic consensus for label-free multimodal test-time rexinforcement learning",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Label-free test-time reinforcement learning adapts vision--language models using rewards derived from their own predictions. However, misinterpreted visual evidence and sensitivity to textual formulation can produce a consistent but incorrect consensus that majority voting reinforces. Cross-view aggregation can expose such errors, but image and text transformations may themselves degrade task-relevant evidence to different extents. We introduce \\method, a reliability-aware harmonic consensus framework for multimodal test-time reinforcement learning. \\method constructs a $2\\times2$ grid combining original and perturbed images with direct-solving and reframing modes, selects pseudo-labels through weighted harmonic aggregation, and adapts modality-level weights using batch-averaged, temporally smoothed shifts in pseudo-label confidence as a heuristic reliability signal. We formulate consensus as a weighted $χ^2$-barycenter problem whose unique minimizer is the normalized weighted harmonic aggregate, without requiring correct-answer invariance. An exact support--dispersion decomposition characterizes when harmonic aggregation preserves or corrects arithmetic rankings, while a sensitivity analysis establishes how modality reweighting changes pairwise ranking margins, informing interpretation of the heuristic updates. Across six benchmarks and three Qwen3-VL model scales, \\method outperforms TTRV in 16 of 18 benchmark--model settings on adaptation instances and 17 of 18 settings on held-out instances under matched estimation and optimization rollout counts. These results demonstrate improved target-task adaptation and transfer to unseen instances without further updates.",
+   "authors": [
+    "Haotian Lyu",
+    "Haoyu Wang",
+    "Ru Wang",
+    "Feng Ji",
+    "Ziwen Li",
+    "Jiaxian Guo",
+    "Mingming Gong"
+   ],
+   "url": "http://arxiv.org/abs/2610.39439v1",
+   "arxiv": "2610.39439v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2612.30959v1",
+   "doi": null,
+   "title": "Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Direct Preference Optimization (DPO) and its uncertainty-aware variants assume the preference label attached to each response pair is correct. In real-world alignment corpora and automated pipelines, however, label corruption is pervasive; a flipped preference actively inverts the pairwise gradient, training the policy toward the very response it should reject. Existing heuristics such as TUR-DPO attempt to mitigate this through model-internal uncertainty scores. We reveal that under deterministic reasoning extraction, this heuristic silently collapses into an uninformative constant (0.8912, zero variance) across both clean and corrupted pairs, and TUR-DPO falls below $β$-matched DPO under label noise in 8 of 9 paired runs. To resolve this, we introduce Conformal Preference Weighting (CPW) and its multi-view generalization CPW+. CPW combines split-conformal p-values for preference nonconformity with a conformal quantile bound on pair-level structural risk; CPW+ additionally certifies a selection threshold on a fused multi-view score using the Hoeffding--Bentkus bound under Learn-then-Test family-wise error rate control over pair clusters. Without requiring oracle noise rates or ground-truth corruption labels, CPW+ fuses local confidence with relational graph consistency to selectively down-weight unreliable pairs. On mathematical reasoning (GSM8K) and real-world human/AI preferences (UltraFeedback, Anthropic-HH), CPW+ outperforms $β$-matched DPO under label noise (+2.0% to +4.2% accuracy and win-rate gains) and retains more of its clean-data accuracy than TUR-DPO in all nine matched noisy runs. These advantages persist across model capacities from 0.5B to 7B parameters, transfer across distinct open-weight model families including Qwen, Llama, and Gemma, and provide a corruption detector with AUROC up to 0.91 via an offline task verifier without requiring corruption labels.",
+   "authors": [
+    "Hussein M. Ali",
+    "Abdulhady Abas Abdulla",
+    "Moloud Abdar",
+    "Fatemeh Daneshfar",
+    "Mourad Oussalah"
+   ],
+   "url": "http://arxiv.org/abs/2612.30959v1",
+   "arxiv": "2612.30959v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2611.11833v1",
+   "doi": null,
+   "title": "Answer or Defer? Testing VLMs' Stated Confidence on Brain MRI",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Vision-language models (VLMs) could support medical-image interpretation, but their use requires deciding which interpretations to accept and which images to refer to a clinician. We test whether thresholding stated confidence can retain useful coverage while limiting errors among accepted answers, and how this depends on the population. Eight open-weight VLMs, including two reasoning models, assess 3,888 brain MRI slices from post-treatment glioma patients (BraTS 2024) and healthy volunteers (IXI) for tumor or gross abnormality. BraTS labels are mask-derived; IXI slices are treated as negatives. On BraTS, no threshold selects a nonempty set with at most 5% empirical error for any model, even when chosen retrospectively. This also holds for four models evaluated on a large-lesion, distant-negative subset. At a 10% error budget, Gemma-4-12B retains 24.4% of slices and every other model at most 2.5%. To investigate this limited selection ability, we separate confidence differences between predicted answers from differences within each answer. For four models with available outcome-level summaries, pooled mean confidence differs more between answers than between correct and incorrect responses within each answer. A covariance decomposition explains how this pattern can produce opposite confidence-correctness associations across populations. At a 20% error budget, accepting every \"tumor\" answer covers more slices than any confidence threshold for two models. These findings caution against using unvalidated stated confidence as a standalone deferral signal and support population-specific validation before deployment. Code is available at https://github.com/amir-sbg/VLM-Answer-or-Defer.",
+   "authors": [
+    "Amir Sabbaghziarani",
+    "Parsa Ghazvinian",
+    "Sepehr Salem",
+    "Sergey Plis"
+   ],
+   "url": "http://arxiv.org/abs/2611.11833v1",
+   "arxiv": "2611.11833v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2610.32478v1",
+   "doi": null,
+   "title": "PathJev: Decision-Native Vision-Language Modelling for Histopathology",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Vision-language models used for decisions in histopathology rarely return calibrated probabilities over the candidates a user cares about. Decision-native models write a question and a candidate set chosen at run time into the input and return a normalised distribution from a small decision head in one forward pass. We build PathJev-P, a decision-native model for histopathology: MedGemma-1.5-4B with LoRA adapters and a decision head, trained on 40,000 patch states from three public collections whose expert labels are turned into typed questions with organ-specific candidate sets and a \"none of these\" option. In a comparison over 3 seeds with an analysis plan fixed before testing, on test sets without documented overlap with the training data of the backbone, PathJev-P is more accurate than a generative model trained with the same backbone, data and selection rule, the zero-shot pathology model CONCH and a general medical decision model (balanced accuracy 0.541 against 0.492, 0.345 and 0.213); its advantage over the generative model comes from two organs absent from training. The calibration advantage depends on how the generative model's probabilities are read out. With the summed candidate log-likelihood used in previous work, PathJev-P has the lower calibration error (ECE 0.204 against 0.279); with a length-normalised read-out of the same generative model, examined post hoc, the two have similar mean calibration error (0.201) and the generative model is better calibrated on the unseen organs, where PathJev-P remains over-confident. A supervised linear probe on a pathology foundation model is better calibrated in every setting. In a qualitative whole-slide demonstration, PathJev-P labels unsupervised tissue clusters with abstention and separates carcinoma from other tissue while running the model on a fraction of the tiles.",
+   "authors": [
+    "Cristian Tommasino",
+    "Antonio M. Rinaldi"
+   ],
+   "url": "http://arxiv.org/abs/2610.32478v1",
+   "arxiv": "2610.32478v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2609.11216v1",
+   "doi": null,
+   "title": "Legible Failures: Detecting and Repairing In-Context Binding Errors",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "A wrong answer does not show whether the model lacked the needed information or held it and failed to use it. On an entity-obligation binding task, a language model can emit an incorrect prompt-supplied binding while a linear probe can recover the correct one from its frozen hidden state. We measure how often this occurs across 16 public checkpoints, each evaluated with three seeds. We fit a probe on a training fold, select its layer on a validation fold, and report results on a disjoint test fold. On the trials each model gets wrong, probe accuracy exceeds the strict present-obligation baseline, 1/K = 0.125, by +0.196 (95% CI [+0.101, +0.296], bootstrapped over models). A query-entity counterfactual rules out token presence and recency. A score built from the sign of probe-output disagreement improves failure detection over the model's own confidence by +0.079 AUROC (95% CI [+0.036, +0.126]). Raw probe confidence gives no measurable improvement over model confidence. Steering the residual stream toward the probe-decoded binding, with no gold label, raises accuracy on all eight models tested by a mean of +0.168 (95% CI [+0.066, +0.280]). Where recent studies report that probe-detected errors are resistant to interventions, we find that in-context binding is a setting in which probes are actionable.",
+   "authors": [
+    "Manas Venkata Sai Ravulapalli",
+    "Samrath Singh Chadha",
+    "Abhinav M. Hari"
+   ],
+   "url": "http://arxiv.org/abs/2609.11216v1",
+   "arxiv": "2609.11216v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2608.28865v1",
+   "doi": null,
+   "title": "Uncertainty-Aware Multi-Task Learning for Joint Modulation Recognition and SINR Estimation",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Joint modulation recognition and signal-to-interference-plus-noise ratio (SINR) estimation can reduce duplicated processing in intelligent receivers, but the two tasks have different uncertainty characteristics. This letter proposes an uncertainty-aware multi-task model that transforms each short normalized in-phase/quadrature window into 36 deterministic, label-free statistics, learns a shared representation, and uses task-specific adapters for modulation classification and heteroscedastic SINR regression. A joint uncertainty score combines classification entropy and predicted regression variance to support selective inference. Simulations cover QPSK, 8PSK, 16QAM, and 64QAM under matched additive white Gaussian noise/Rayleigh channels and an unseen frequency-selective Rician channel. Over five independent seeds, the proposed model improves matched and unseen-channel accuracy over conventional multi-task learning by 14.86 and 8.61 percentage points, respectively, while reducing SINR mean absolute error by 1.60 and 1.61 dB. Confidence-based rejection further lowers modulation error under channel mismatch.",
+   "authors": [
+    "Kosar Nourolahi",
+    "Vahid Ghasemi"
+   ],
+   "url": "http://arxiv.org/abs/2608.28865v1",
+   "arxiv": "2608.28865v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2408.04482v1",
+   "doi": null,
+   "title": "SegXAL: Explainable Active Learning for Semantic Segmentation in Driving Scene Scenarios",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Most of the sophisticated AI models utilize huge amounts of annotated data and heavy training to achieve high-end performance. However, there are certain challenges that hinder the deployment of AI models \"in-the-wild\" scenarios, i.e., inefficient use of unlabeled data, lack of incorporation of human expertise, and lack of interpretation of the results. To mitigate these challenges, we propose a novel Explainable Active Learning (XAL) model, XAL-based semantic segmentation model \"SegXAL\", that can (i) effectively utilize the unlabeled data, (ii) facilitate the \"Human-in-the-loop\" paradigm, and (iii) augment the model decisions in an interpretable way. In particular, we investigate the application of the SegXAL model for semantic segmentation in driving scene scenarios. The SegXAL model proposes the image regions that require labeling assistance from Oracle by dint of explainable AI (XAI) and uncertainty measures in a weakly-supervised manner. Specifically, we propose a novel Proximity-aware Explainable-AI (PAE) module and Entropy-based Uncertainty (EBU) module to get an Explainable Error Mask, which enables the machine teachers/human experts to provide intuitive reasoning behind the results and to solicit feedback to the AI system via an active learning strategy. Such a mechanism bridges the semantic gap between man and machine through collaborative intelligence, where humans and AI actively enhance each other's complementary strengths. A novel high-confidence sample selection technique based on the DICE similarity coefficient is also presented within the SegXAL framework. Extensive quantitative and qualitative analyses are carried out in the benchmarking Cityscape dataset. Results show the outperformance of our proposed SegXAL against other state-of-the-art models.",
+   "authors": [
+    "Sriram Mandalika",
+    "Athira Nambiar"
+   ],
+   "url": "http://arxiv.org/abs/2408.04482v1",
+   "arxiv": "2408.04482v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2312.02826v2",
+   "doi": "10.3390/s24237539",
+   "title": "Calibrated Adaptive Teacher for Domain Adaptive Intelligent Fault Diagnosis",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Intelligent Fault Diagnosis (IFD) based on deep learning has proven to be an effective and flexible solution, attracting extensive research. Deep neural networks can learn rich representations from vast amounts of representative labeled data for various applications. In IFD, they achieve high classification performance from signals in an end-to-end manner, without requiring extensive domain knowledge. However, deep learning models usually only perform well on the data distribution they have been trained on. When applied to a different distribution, they may experience performance drops. This is also observed in IFD, where assets are often operated in working conditions different from those in which labeled data have been collected. Unsupervised domain adaptation (UDA) deals with the scenario where labeled data are available in a source domain, and only unlabeled data are available in a target domain, where domains may correspond to operating conditions. Recent methods rely on training with confident pseudo-labels for target samples. However, the confidence-based selection of pseudo-labels is hindered by poorly calibrated confidence estimates in the target domain, primarily due to over-confident predictions, which limits the quality of pseudo-labels and leads to error accumulation. In this paper, we propose a novel UDA method called Calibrated Adaptive Teacher (CAT), where we propose to calibrate the predictions of the teacher network throughout the self-training process, leveraging post-hoc calibration techniques. We evaluate CAT on domain-adaptive IFD and perform extensive experiments on the Paderborn benchmark for bearing fault diagnosis under varying operating conditions. Our proposed method achieves state-of-the-art performance on most transfer tasks.",
+   "authors": [
+    "Florent Forest",
+    "Olga Fink"
+   ],
+   "url": "http://arxiv.org/abs/2312.02826v2",
+   "arxiv": "2312.02826v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2111.12940v2",
+   "doi": null,
+   "title": "Towards Fewer Annotations: Active Learning via Region Impurity and Prediction Uncertainty for Domain Adaptive Semantic Segmentation",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Self-training has greatly facilitated domain adaptive semantic segmentation, which iteratively generates pseudo labels on unlabeled target data and retrains the network. However, realistic segmentation datasets are highly imbalanced, pseudo labels are typically biased to the majority classes and basically noisy, leading to an error-prone and suboptimal model. In this paper, we propose a simple region-based active learning approach for semantic segmentation under a domain shift, aiming to automatically query a small partition of image regions to be labeled while maximizing segmentation performance. Our algorithm, Region Impurity and Prediction Uncertainty (RIPU), introduces a new acquisition strategy characterizing the spatial adjacency of image regions along with the prediction confidence. We show that the proposed region-based selection strategy makes more efficient use of a limited budget than image-based or point-based counterparts. Further, we enforce local prediction consistency between a pixel and its nearest neighbors on a source image. Alongside, we develop a negative learning loss to make the features more discriminative. Extensive experiments demonstrate that our method only requires very few annotations to almost reach the supervised performance and substantially outperforms state-of-the-art methods. The code is available at https://github.com/BIT-DA/RIPU.",
+   "authors": [
+    "Binhui Xie",
+    "Longhui Yuan",
+    "Shuang Li",
+    "Chi Harold Liu",
+    "Xinjing Cheng"
+   ],
+   "url": "http://arxiv.org/abs/2111.12940v2",
+   "arxiv": "2111.12940v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2611.25292v1",
+   "doi": null,
+   "title": "Cross-Question Reliable Reinforcement Learning",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "AI systems operating near the limits of their capabilities can maximize utility while minimizing the risk of error by abstaining or deferring questions they are not confident about to a human or a stronger model. Recently, large language models (LLMs) have been post-trained to estimate confidence in their own answers. To achieve this, methods reinforce confidence scores based on the correctness signal to each question-answer pair individually, with rewards that encourage assigning confidence 1 to correct answers and 0 to incorrect answers. However, estimating confidence scores is useful in that it enables selecting only the most confident answers, to maximize the share of solved questions while accommodating the user's risk tolerance. Assigning confidence 1 to correct answers and 0 to incorrect ones is theoretically optimal, but unattainable in practice and detrimental for selective prediction with a non-zero risk tolerance: confidences pushed to 0 and 1 carry no information about how answers compare to one another. We therefore introduce CARE (Cross-question Abstention Reward Estimation), which computes rewards over a set of question-answer pairs: At each of several risk tolerances, the confidences across the set induce an abstention threshold, and each confidence is rewarded for lying on the correct side of it. Since the threshold itself comes from the set, every verbalized confidence is reinforced relative to other questions' confidence, not against its own binary correctness label. On math, CARE increases the coverage at 5% risk (C@5) across MATH-500, GSM8K, and Big-Math-Digits from 0.8% to 42.4%, compared to existing pointwise correctness-matching rewards. When trained on multi-hop Wikipedia QA from HotpotQA, CARE improves C@5 in out-of-distribution general-knowledge, reasoning, and math benchmarks (including CommonsenseQA, GPQA, SimpleQA, and TriviaQA) from 12.3% to 23.6%.",
+   "authors": [
+    "Hector G. Rodriguez",
+    "Marcus Rohrbach"
+   ],
+   "url": "http://arxiv.org/abs/2611.25292v1",
+   "arxiv": "2611.25292v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2409.15885v1",
+   "doi": "10.21437/Interspeech.2024-1060",
+   "title": "On the calibration of powerset speaker diarization models",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "End-to-end neural diarization models have usually relied on a multilabel-classification formulation of the speaker diarization problem. Recently, we proposed a powerset multiclass formulation that has beaten the state-of-the-art on multiple datasets. In this paper, we propose to study the calibration of a powerset speaker diarization model, and explore some of its uses. We study the calibration in-domain, as well as out-of-domain, and explore the data in low-confidence regions. The reliability of model confidence is then tested in practice: we use the confidence of the pretrained model to selectively create training and validation subsets out of unannotated data, and compare this to random selection. We find that top-label confidence can be used to reliably predict high-error regions. Moreover, training on low-confidence regions provides a better calibrated model, and validating on low-confidence regions can be more annotation-efficient than random regions.",
+   "authors": [
+    "Alexis Plaquet",
+    "Hervé Bredin"
+   ],
+   "url": "http://arxiv.org/abs/2409.15885v1",
+   "arxiv": "2409.15885v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2601.13904v2",
+   "doi": "10.1145/3772318.3791702",
+   "title": "PREFAB: PREFerence-based Affective Modeling for Low-Budget Self-Annotation",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Self-annotation is the gold standard for collecting affective state labels in affective computing. Existing methods typically rely on full annotation, requiring users to continuously label affective states across entire sessions. While this process yields fine-grained data, it is time-consuming, cognitively demanding, and prone to fatigue and errors. To address these issues, we present PREFAB, a low-budget retrospective self-annotation method that targets affective inflection regions rather than full annotation. Grounded in the peak-end rule and ordinal representations of emotion, PREFAB employs a preference-learning model to detect relative affective changes, directing annotators to label only selected segments while interpolating the remainder of the stimulus. We further introduce a preview mechanism that provides brief contextual cues to assist annotation. We evaluate PREFAB through a technical performance study and a 25-participant user study. Results show that PREFAB outperforms baselines in modeling affective inflections while mitigating workload (and conditionally mitigating temporal burden). Importantly PREFAB improves annotator confidence without degrading annotation quality.",
+   "authors": [
+    "Jaeyoung Moon",
+    "Youjin Choi",
+    "Yucheon Park",
+    "David Melhart",
+    "Georgios N. Yannakakis",
+    "Kyung-Joong Kim"
+   ],
+   "url": "http://arxiv.org/abs/2601.13904v2",
+   "arxiv": "2601.13904v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2502.12581v4",
+   "doi": null,
+   "title": "The Majority Vote Paradigm Shift: When Popular Meets Optimal",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Reliably labelling data typically requires annotations from multiple human workers. However, humans are far from being perfect. Hence, it is a common practice to aggregate labels gathered from multiple annotators to make a more confident estimate of the true label. Among many aggregation methods, the simple and well known Majority Vote (MV) selects the class label polling the highest number of votes. However, despite its importance, the optimality of MV's label aggregation has not been extensively studied. We address this gap in our work by characterising the conditions under which MV achieves the theoretically optimal lower bound on label estimation error. Our results capture the tolerable limits on annotation noise under which MV can optimally recover labels for a given class distribution. This certificate of optimality provides a more principled approach to model selection for label aggregation as an alternative to otherwise inefficient practices that sometimes include higher experts, gold labels, etc., that are all marred by the same human uncertainty despite huge time and monetary costs. Experiments on both synthetic and real world data corroborate our theoretical findings.",
+   "authors": [
+    "Antonio Purificato",
+    "Maria Sofia Bucarelli",
+    "Anil Kumar Nelakanti",
+    "Andrea Bacciu",
+    "Fabrizio Silvestri",
+    "Amin Mantrach"
+   ],
+   "url": "http://arxiv.org/abs/2502.12581v4",
+   "arxiv": "2502.12581v4"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2610.22610v1",
+   "doi": null,
+   "title": "Shift-Reliance Alignment: Ranking Vision-Language Models by the Cues They Trust",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Vision-language models (VLMs) are usually chosen from leaderboards, which give one ranking for every application. On questions about objects that a scene suggests but does not contain, however, the model with the lowest error on the POPE hallucination benchmark is not the one with the lowest error on such questions. For yes/no questions about object presence, we show that the best model for a target domain can be predicted without running any candidate on that domain, given 650 to 1,200 labeled target items that calibrate a detector. We measure each model's reliance on a cue, a feature such as scene context or text in the image, by editing 100 labeled source images so that the cue suggests the wrong answer, and comparing with a matched control edit. Reliance predicts which VLMs are misled by physical sticker attacks (Spearman .93 on nine models not used to design the score) and which hallucinate on unedited COCO photographs, beyond what their tendency to answer yes explains. Shift-Reliance Alignment (SRA) scores a model by its source error on the labeled source questions plus its reliance multiplied by the shift. The shift is the proportion of target questions on which the cue misleads, and a detector estimates it on the unlabeled target images. SRA selects the model with the lowest score. In pre-registered tests on new images where most questions mislead, it lowered the error of the selected model from 30.4% under selection by source error to 18.8% on Objects365 and OpenImages but, against its prediction, not on COCO. On CueDial, a benchmark we release that varies how often a cue misleads, selection by model confidence falls more than 40 percentage points behind the best model when overlaid text denies a visible object, and SRA stays within 3 points.",
+   "authors": [
+    "Faisal Mohammad",
+    "Mohamed Younis"
+   ],
+   "url": "http://arxiv.org/abs/2610.22610v1",
+   "arxiv": "2610.22610v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2607.24875v1",
+   "doi": null,
+   "title": "FinAbstain: Uncertainty-Calibrated Multimodal RAG for Selective Financial Forecasting",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Large language models (LLMs) can synthesize financial narratives but may express high confidence when evidence is sparse, stale, or contradictory. This failure is especially consequential in forecasting, where filings, news, prices, volume, and technical signals can disagree. We present FinAbstain, a research framework for uncertainty-calibrated multimodal retrieval-augmented generation (RAG) with selective prediction. A point-in-time retriever admits only information public at the forecast timestamp and supplies modality-specific evidence to fundamental, news, technical, risk, and verification agents. Their probabilistic assessments are aggregated with retrieval relevance, evidence contradiction, repeated-sample consistency, and historical calibration statistics. Temperature scaling, isotonic regression, conformal prediction, and a proposed hybrid uncertainty score are evaluated under a common chronological protocol. A controller predicts bullish, bearish, or neutral outcomes only when uncertainty is below a validated threshold; otherwise it abstains, requests evidence, reduces exposure, or routes the case to human review. The evaluation covers one- and five-day abnormal-return direction, twenty-day volatility intervals, and abstention decisions, using accuracy, calibration, risk--coverage, citation, trading, latency, and cost metrics. To make the design auditable before a full data collection is complete, we report explicitly labeled simulated results rather than empirical claims. These results illustrate the intended hypothesis: calibrated abstention may trade coverage for lower selective error and drawdown. The contribution is a time-safe architecture, a composite uncertainty formulation, and a reproducible evaluation blueprint for evidence-grounded selective financial forecasting.",
+   "authors": [
+    "Dorothy Torres",
+    "Wei Cheng",
+    "Henan Huang"
+   ],
+   "url": "http://arxiv.org/abs/2607.24875v1",
+   "arxiv": "2607.24875v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2611.39382v1",
+   "doi": null,
+   "title": "EpiArb: Hierarchy Residuals for Selective Cascades in Schema Decision Models",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Schema decision models score typed candidate answers in one forward pass, and cascades decide which inputs to escalate to a slower chain-of-thought (CoT) model using the readout's scalar confidence. Scalar confidence says \\emph{whether} the readout is unsure, not \\emph{where} the evidence points: when the readout's option pooling and lexical prior wash out a short decisive span, the upstream evidence-routing heads often still prefer the right option. We introduce \\textbf{EpiArb} (\\emph{epistemic arbitration}), which measures this head--readout conflict as a \\emph{hierarchy residual}, and argue that a cascade signal should be judged by how well it ranks inputs by \\emph{escalate gain} (fast model wrong, CoT model right), not by how well it detects errors. By this yardstick the residual's magnitude carries information that confidence lacks, even where the heads do not know the answer; where they do, its direction additionally names a replacement answer and repairs the conflict locally at zero LLM cost. The residual ranks escalate gain better on every wash-out-prone suite we test, adding it to a learned deferral router lifts accuracy by $2.6$--$5.5$pp on the wash-out-prone public suites, and its ranking advantage, measured on validation before deployment, separates the public suites where it helps from those where Margin suffices. Under a matched $20\\%$ escalate budget to a $35$B CoT model, the residual cascade, with local repair enabled only where validation shows it is safe, reaches $98.3\\%$ on two independently seeded multi-field probes, within $0.5$pp of full CoT at one fifth of the calls, and beats logit-margin routing by $+2.5$pp pooled ($N{=}481$, exact McNemar $p{=}0.002$), where routers trained on validation gain labels do no better than Margin.",
+   "authors": [
+    "Shaojie Zhang",
+    "Yue Yu",
+    "Yu Zhang"
+   ],
+   "url": "http://arxiv.org/abs/2611.39382v1",
+   "arxiv": "2611.39382v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2510.08977v2",
+   "doi": null,
+   "title": "Breaking the Self-Confirming Loop: Diagnosing and Mitigating Systemic Reward Bias in Self-Rewarding RL",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Reinforcement learning with verifiable rewards (RLVR) efficiently scales the reasoning ability of large language models (LLMs) but is bottlenecked by scarce labeled data. Reinforcement learning with intrinsic rewards (RLIR) offers a scalable alternative via self-rewarding, yet often suffers from instability and inferior performance. We trace this gap to a systemic bias in confidence-coupled self-rewarding: the model tends to over-reward high-confidence mistakes, forming a self-confirming loop. We quantify this feedback-loop bias with three metrics: reward noise magnitude (rho_noise), policy-reward coupling (rho_selfbias), and over-/under-reward skew (rho_symbias). Our analyses show a compounding effect where strong coupling amplifies confidence-conditioned errors and drives a drift toward over-reward, leading to instability and a lower performance ceiling. To mitigate this, we propose reinforcement learning with ensembled rewards (RLER), which aggregates diverse models with adaptive reward interpolation and disagreement-aware rollout selection to reduce coupling and suppress over-reward drift. Extensive experiments show that RLER improves by 6.2% over the best RLIR baseline and is within 3.6% of RLVR, while exhibiting stable scaling on unlabeled samples.",
+   "authors": [
+    "Chuyi Tan",
+    "Peiwen Yuan",
+    "Xinglin Wang",
+    "Yiwei Li",
+    "Shaoxiong Feng",
+    "Yueqi Zhang",
+    "Jiayi Shi",
+    "Ji Zhang"
+   ],
+   "url": "http://arxiv.org/abs/2510.08977v2",
+   "arxiv": "2510.08977v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2611.01391v1",
+   "doi": null,
+   "title": "Vocabulary Aligned Explanations for Computer Vision Models",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Optimizing vision models for accuracy does not force the model to learn and utilize human-understandable and domain-specific concepts and rules. We propose explaining image classifications through domain-specific concepts, visual evidence, and expert knowledge expressed as logical rules. We introduce FLUENT (Framework for Localized, Uncertainty-Aware Explanations in Normative Terminology), a post-hoc framework that ranks expert-authored rules combining jointly required, alternative, and absent concepts. To account for prediction errors, FLUENT combines predicted labels and concept states with empirically estimated likelihoods and concept priors. It scores each rule by calculating support over satisfying assignments to the concepts mentioned in that rule, then normalizes these scores to express relative confidence among candidate explanations. The selected rule is illustrated through occlusion-based highlights for positive concept mentions in the query image and localized examples in retrieved reference images for negative mentions. These illustrations are intended to show end users unfamiliar with the domain what the concepts named in an explanation look like. FLUENT combines domain knowledge and model accuracy, and delivers visual concept highlights and explicit rule confidence to explain an image in the vocabulary of an application domain.",
+   "authors": [
+    "Erfan Mirhaji",
+    "Nikhil Krishnaswamy",
+    "Jill Zarestky",
+    "Lisa Mason",
+    "Nathaniel Blanchard",
+    "Sarath Sreedharan"
+   ],
+   "url": "http://arxiv.org/abs/2611.01391v1",
+   "arxiv": "2611.01391v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2605.04039v3",
+   "doi": "10.1038/s41746-026-03455-y",
+   "title": "Safety and accuracy diverge across deployment conditions in clinical large language models",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Clinical large language models (LLMs) are commonly scaled by increasing model size, context length, retrieval complexity, or inference-time compute, on the assumption that higher accuracy implies safer behavior. In medicine, where a few confident or evidence-contradicting errors can outweigh average performance, this assumption may be incomplete. We introduce Safety-Focused Evaluation of Scaling (SaFE-Scale) and instantiate it on RadSaFE-200, a 200-question text-based radiology multiple-choice benchmark with clinician-defined clean evidence, conflict evidence, and option-level labels for high-risk error, unsafe answer, and evidence contradiction. Thirty-four local LLMs were evaluated across six deployment conditions spanning closed-book, evidence-grounded, standard and agentic retrieval- augmented generation (RAG), and max-context prompting. Clean clinician-written evidence, used as an upper-bound, produced the strongest joint gain, raising mean accuracy from 73.5% to 94.1% and reducing high-risk error from 12.0% to 2.6% and dangerous overconfidence from 8.0% to 1.6%. Standard and agentic RAG, max-context prompting, and inference-time compute improved selected metrics but did not reproduce this safety profile. Clinically, consequential errors concentrated in a small subset of questions, and variance decomposition placed deployment condition above model family on every safety metric. Within this evaluation, clinical LLM safety did not track accuracy scaling but emerged as a deployment-level property.",
+   "authors": [
+    "Sebastian Wind",
+    "Tri-Thien Nguyen",
+    "Jeta Sopa",
+    "Mahshad Lotfinia",
+    "Sebastian Bickelhaup",
+    "Michael Uder",
+    "Harald Köstler",
+    "Gerhard Wellein"
+   ],
+   "url": "http://arxiv.org/abs/2605.04039v3",
+   "arxiv": "2605.04039v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2510.19586v1",
+   "doi": null,
+   "title": "Uncertainty evaluation of segmentation models for Earth observation",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "This paper investigates methods for estimating uncertainty in semantic segmentation predictions derived from satellite imagery. Estimating uncertainty for segmentation presents unique challenges compared to standard image classification, requiring scalable methods producing per-pixel estimates. While most research on this topic has focused on scene understanding or medical imaging, this work benchmarks existing methods specifically for remote sensing and Earth observation applications. Our evaluation focuses on the practical utility of uncertainty measures, testing their ability to identify prediction errors and noise-corrupted input image regions. Experiments are conducted on two remote sensing datasets, PASTIS and ForTy, selected for their differences in scale, geographic coverage, and label confidence. We perform an extensive evaluation featuring several models, such as Stochastic Segmentation Networks and ensembles, in combination with a number of neural architectures and uncertainty metrics. We make a number of practical recommendations based on our findings.",
+   "authors": [
+    "Melanie Rey",
+    "Andriy Mnih",
+    "Maxim Neumann",
+    "Matt Overlan",
+    "Drew Purves"
+   ],
+   "url": "http://arxiv.org/abs/2510.19586v1",
+   "arxiv": "2510.19586v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2604.09624v1",
+   "doi": null,
+   "title": "Self-Calibrating Language Models via Test-Time Discriminative Distillation",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Large language models (LLMs) are systematically overconfident: they routinely express high certainty on questions they often answer incorrectly. Existing calibration methods either require labeled validation data, degrade under distribution shifts, or incur substantial inference costs. Recent work has shown that LLMs already contain a better-calibrated signal than the one they verbalize: the token probability of \"True\" when the model is asked \"Is this answer correct?\" ($P(\\text{True})$) consistently outperforms their stated confidence, a gap that is theoretically grounded as generative error is lower-bounded by roughly twice the corresponding discriminative error. We introduce $\\textbf{SECL}$ ($\\textbf{SE}$lf-$\\textbf{C}$alibrating $\\textbf{L}$anguage Models), a test-time training (TTT) pipeline that exploits this gap as label-free self-supervision, requiring no labeled data or human supervision. SECL adapts only when the input distribution shifts, training on just 6--26% of the question stream at lower cost than the baseline it distills from. Across four small language models from three model families and four diverse domains, SECL reduces Expected Calibration Error (ECE) by 56--78%, outperforming its own supervision signal and matching or outperforming recent inference-time methods. SECL is the first method to apply TTT to calibration; seven ablations covering signal quality, gating strategy, weight accumulation, loss design, domain ordering, hyperparameter sensitivity, and layer selection confirm that each component is crucial and robust across configurations. Code: https://anonymous.4open.science/r/secl-emnlp26-submission-C890",
+   "authors": [
+    "Mohamed Rissal Hedna",
+    "Jan Strich",
+    "Martin Semmann",
+    "Chris Biemann"
+   ],
+   "url": "http://arxiv.org/abs/2604.09624v1",
+   "arxiv": "2604.09624v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2109.12043v1",
+   "doi": null,
+   "title": "Sample Efficient Model Evaluation",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Labelling data is a major practical bottleneck in training and testing classifiers. Given a collection of unlabelled data points, we address how to select which subset to label to best estimate test metrics such as accuracy, $F_1$ score or micro/macro $F_1$. We consider two sampling based approaches, namely the well-known Importance Sampling and we introduce a novel application of Poisson Sampling. For both approaches we derive the minimal error sampling distributions and how to approximate and use them to form estimators and confidence intervals. We show that Poisson Sampling outperforms Importance Sampling both theoretically and experimentally.",
+   "authors": [
+    "Emine Yilmaz",
+    "Peter Hayes",
+    "Raza Habib",
+    "Jordan Burgess",
+    "David Barber"
+   ],
+   "url": "http://arxiv.org/abs/2109.12043v1",
+   "arxiv": "2109.12043v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2609.37488v1",
+   "doi": null,
+   "title": "FORUM: Frozen Outputs Reconciled Using Model Agreement for Visual Grounding",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Frozen multimodal large language models (MLLMs) now solve standard referring expression comprehension with a single prompted call, yet on adversarial benchmarks with same-category distractors and negation, even the largest models are confidently wrong, and resampling repeats the error. Models built from different data and architectures rarely fall for the same confounder, so their agreement is a strong label-free signal of the correct target. We present FORUM, a training-free test-time fusion of frozen MLLMs guided by two fixed geometric rules: agreement-based selection keeps the region supported by the most distinct models, and medoid localization returns an actual member box instead of a coordinate average, so one loose prediction cannot shift the answer. Fusing three open MLLMs, FORUM surpasses the 397B-parameter published reference by a relative 5% in mean accuracy on the adversarial Ref-Adv-s benchmark, and a plain averaging ensemble by 15%. The gains transfer to standard RefCOCO+, and a balanced lineup with no dominant member still surpasses the 397B model by 5%.",
+   "authors": [
+    "Taiyo Sato",
+    "Takamasa Sanda",
+    "Keisuke Maeda",
+    "Takahiro Ogawa",
+    "Miki Haseyama",
+    "Shunya Nagashima"
+   ],
+   "url": "http://arxiv.org/abs/2609.37488v1",
+   "arxiv": "2609.37488v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2209.09480v1",
+   "doi": null,
+   "title": "Unsupervised Early Exit in DNNs with Multiple Exits",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Deep Neural Networks (DNNs) are generally designed as sequentially cascaded differentiable blocks/layers with a prediction module connected only to its last layer. DNNs can be attached with prediction modules at multiple points along the backbone where inference can stop at an intermediary stage without passing through all the modules. The last exit point may offer a better prediction error but also involves more computational resources and latency. An exit point that is `optimal' in terms of both prediction error and cost is desirable. The optimal exit point may depend on the latent distribution of the tasks and may change from one task type to another. During neural inference, the ground truth of instances may not be available and error rates at each exit point cannot be estimated. Hence one is faced with the problem of selecting the optimal exit in an unsupervised setting. Prior works tackled this problem in an offline supervised setting assuming that enough labeled data is available to estimate the error rate at each exit point and tune the parameters for better accuracy. However, pre-trained DNNs are often deployed in new domains for which a large amount of ground truth may not be available. We model the problem of exit selection as an unsupervised online learning problem and use bandit theory to identify the optimal exit point. Specifically, we focus on Elastic BERT, a pre-trained multi-exit DNN to demonstrate that it `nearly' satisfies the Strong Dominance (SD) property making it possible to learn the optimal exit in an online setup without knowing the ground truth labels. We develop upper confidence bound (UCB) based algorithm named UEE-UCB that provably achieves sub-linear regret under the SD property. Thus our method provides a means to adaptively learn domain-specific optimal exit points in multi-exit DNNs. We empirically validate our algorithm on IMDb and Yelp datasets.",
+   "authors": [
+    "Hari Narayan N U",
+    "Manjesh K. Hanawal",
+    "Avinash Bhardwaj"
+   ],
+   "url": "http://arxiv.org/abs/2209.09480v1",
+   "arxiv": "2209.09480v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2610.31662v1",
+   "doi": null,
+   "title": "Reliable AI-Assisted Decisions via Selective Auditing",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "We consider online monitoring of an AI system that produces a sequence of decisions. At each round, the system outputs a proposed decision together with a confidence score estimating the trustworthiness of the decision. The decision and confidence score need not be produced by the same model: for example, one agent may propose a decision, while a separate verifier agent evaluates it and outputs a correctness or safety score. Based on this information, we must decide whether to accept the AI decision automatically or consult an expert, such as a human auditor, who reviews the proposal and either accepts or corrects it. We formulate this task as an online constrained optimization problem in which the goal is to minimize the frequency of expert auditing while guaranteeing that the fraction of AI errors that go unaudited stays below a user-defined threshold. We derive a family of algorithms with provable error-control guarantees with no assumptions, including a method that is optimally efficient: it asymptotically attains the best achievable auditing rate for both adversarial and i.i.d. data streams. Experiments on screening harmful requests to large language models, qualitative text annotation, and data labeling show that our methods achieve valid error control in practice while substantially reducing the need for human auditing compared to baselines.",
+   "authors": [
+    "Isaac Gibbs",
+    "Elise L. Han",
+    "Ryan J. Tibshirani",
+    "Tijana Zrnic"
+   ],
+   "url": "http://arxiv.org/abs/2610.31662v1",
+   "arxiv": "2610.31662v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2611.06238v1",
+   "doi": null,
+   "title": "Zuse: A Decision Model for European Languages",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Decision models read a document and return a probability for each of a fixed set of options instead of generating text. Several appeared in 2026, but none has published results outside English. We describe Zuse, three decision models (4B, 9B and 27B) that train a low-rank adapter and a pointer head on frozen open-weight bases, targeting 27 European languages, and use them to study how this design behaves across languages and tasks. On a broad European suite of 11 sources excluded from training, covering 9 task groups and 27 languages, a development set that also guided model selection, the 27B model reaches 87.5% accuracy with a pooled expected calibration error of 0.016, and 0.035 when weighted per source. Post-hoc analyses of these single-seed results give three findings. First, miscalibration is structured by task rather than language: on parallel reading and topic items in 26 languages the confidence gap varies about as much as sampling noise, while across sources it spans -0.07 to +0.09, with knowledge tasks overconfident and acceptability judgements underconfident at all three sizes, so one fitted temperature cannot correct both. Second, the share of decisions that can be automated at a 5% error budget follows chance-corrected skill (Spearman 0.97 over 33 source and model pairs) more closely than raw accuracy (0.91). Third, reach beyond the training languages is set by the base model: across 210 languages, changing the training run moved scores by at most about 2 points within a size, while languages outside the base's documented list trail by 23 to 28 points at every size. On English public suites Zuse is behind Jev and Kev, including Kev models on the same bases. We also report two pitfalls in building multi-source training data: label-word collision between topic schemes, and an injection augmentation that taught a shortcut. Zuse can be tried at https://bineric.com/zuse.",
+   "authors": [
+    "Umair Mehmood Imam"
+   ],
+   "url": "http://arxiv.org/abs/2611.06238v1",
+   "arxiv": "2611.06238v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2609.19072v1",
+   "doi": null,
+   "title": "Safety-Flag: A Unified Benchmark for the Reliability and Calibration of LLM Content Moderators",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Large language models are increasingly used for content moderation, but most evaluations still report aggregate accuracy on individual benchmarks. We introduce Safety-Flag, which places seven widely used safety benchmarks (BeaverTails, XSTest, Ethics, WildGuard, Aegis, ToxiChat, and ToxiGen) into a single balanced flag / do-not-flag protocol. We release item-level decisions and confidence scores for six general-purpose LLMs and four dedicated guards, together with three reference models, evaluated on the same items. Safety-Flag measures three dimensions of moderator reliability: error direction, probability calibration, and confidence-based error ranking for human review. They often disagree. Aggregate accuracy does not reveal error direction: one model flags $85\\%$ of benign content, whereas another misses $54\\%$ of harmful content. All six general-purpose models are overconfident; fitting one temperature per model reduces calibration error by $2.8$--$6.0\\times$ without changing predicted labels or confidence ordering. Confidence-based abstention lowers selective risk for every model, although the gains depend on how well confidence ranks errors. Dedicated guards produce fewer false alarms and are better calibrated, but several have higher miss rates outside their documented coverage. We release the benchmark, fixed item lists, evaluation code, per-item model outputs, and leaderboard at: https://github.com/yibo-hu-lab/safety-flag-benchmark.",
+   "authors": [
+    "Yibo Hu"
+   ],
+   "url": "http://arxiv.org/abs/2609.19072v1",
+   "arxiv": "2609.19072v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2610.08089v2",
+   "doi": null,
+   "title": "When Plans Change Answers: Formalizing Cost-Accuracy Optimization for Semantic Queries",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In semantic query engines, predicates are evaluated by machine-learned models, and the choice of a query plan affects not only the cost of a query but also its result. Existing systems either apply a fixed threshold to each semantic operator or tune accuracy per operator, without accounting for how errors propagate through joins. We give a formal problem definition for cost-accuracy optimization of such queries. Our starting point is the calibrated confidence that decision models such as Jev attach to each decision. It yields an expected error for every decision; weighting these errors by each decision's contribution to the output (in the simplest case, its fan-out) gives the expected output quality of a plan without any labeled data, and the same computation in reverse turns an output-level accuracy target into a price on each base or intermediate tuple. Building on this, we define an oracle semantics for relational algebra with semantic operators, physical plans as pairs of a logical plan and a decision policy, declarative output-level targets, and a hierarchy of plan equivalence. We show that accuracy is plan-invariant under pointwise-deterministic policies, and that selection pushdown is not quality-sound when escalation bands are calibrated on the plan's own candidates. Expected quality can be computed in polynomial time under bag semantics; under set semantics it follows the dichotomy of tuple-independent probabilistic databases when every relation carries a semantic predicate. Choosing which tuples to drop is NP-hard, while the optimization problem decomposes into per-tuple decisions through two Lagrange multipliers, and, with what we call confidence-centric skipping, tuples that can no longer affect the target are skipped without being scored. Simulations on a synthetic workload illustrate these effects; an evaluation on real engines is left for future work.",
+   "authors": [
+    "Kyoungmin Kim"
+   ],
+   "url": "http://arxiv.org/abs/2610.08089v2",
+   "arxiv": "2610.08089v2"
+  }
+ ]
+}

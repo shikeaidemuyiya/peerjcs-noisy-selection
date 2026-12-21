@@ -1,0 +1,1757 @@
+{
+ "query": "clean validation set noisy labels model selection",
+ "meta": {
+  "url": "https://api.openalex.org/works?search=clean+validation+set+noisy+labels+model+selection&per-page=50&mailto=peerjcs.audit%40example.org",
+  "count": 86683,
+  "items": [
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4389252434",
+    "doi": "https://doi.org/10.1109/tpami.2023.3338268",
+    "title": "Knockoffs-SPR: Clean Sample Selection in Learning With Noisy Labels",
+    "year": 2023,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 28,
+    "abstract": "A noisy training set usually leads to the degradation of the generalization and robustness of neural networks. In this article, we propose a novel theoretically guaranteed clean sample selection framework for learning with noisy labels. Specifically, we first present a Scalable Penalized Regression (SPR) method, to model the linear relation between network features and one-hot labels. In SPR, the clean data are identified by the zero mean-shift parameters solved in the regression model. We theoretically show that SPR can recover clean data under some conditions. Under general scenarios, the conditions may be no longer satisfied; and some noisy data are falsely selected as clean data. To solve this problem, we propose a data-adaptive method for Scalable Penalized Regression with Knockoff filters (Knockoffs-SPR), which is provable to control the False-Selection-Rate (FSR) in the selected clean data. To improve the efficiency, we further present a split algorithm that divides the whole training set into small pieces that can be solved in parallel to make the framework scalable to large datasets. While Knockoffs-SPR can be regarded as a sample selection module for a standard supervised training pipeline, we further combine it with a semi-supervised algorithm to exploit the support of noisy data as unlabeled data. Experimental results on several benchmark datasets and real-world noisy datasets show the effectiveness of our framework and validate the theoretical results of Knockoffs-SPR.",
+    "authors": [
+     "Yikai Wang",
+     "Yanwei Fu",
+     "Xinwei Sun"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2023.3338268"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4402502610",
+    "doi": "https://doi.org/10.1145/3664647.3680664",
+    "title": "CLIPCleaner: Cleaning Noisy Labels with CLIP",
+    "year": 2024,
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
+    "cited_by": 55,
+    "abstract": "Learning with Noisy labels (LNL) poses a significant challenge for the Machine Learning community. Some of the most widely used approaches that select as clean samples for which the model itself (the in-training model) has high confidence, e.g., 'small loss', can suffer from the so called 'self-confirmation' bias. This bias arises because the in-training model, is at least partially trained on the noisy labels. Furthermore, in the classification case, an additional challenge arises because some of the label noise is between classes that are visually very similar (`hard noise'). This paper addresses these challenges by proposing a method ( CLIPCleaner ) that leverages CLIP, a powerful Vision-Language (VL) model for constructing a zero-shot classifier for efficient, offline, clean sample selection. This has the advantage that the sample selection is decoupled from the in-training model and that the sample selection is aware of the semantic and visual similarities between the classes due to the way that CLIP is trained. We provide theoretical justifications and empirical evidence to demonstrate the advantages of CLIP for LNL compared to conventional pre-trained models. Compared to current methods that combine iterative sample selection with various techniques, CLIPCleaner offers a simple, single-step approach that achieves competitive or superior performance on benchmark datasets. To the best of our knowledge, this is the first time a VL model has been used for sample selection to address the problem of Learning with Noisy Labels (LNL), highlighting their potential in the domain.",
+    "authors": [
+     "Feng Chen",
+     "Georgios Tzimiropoulos",
+     "Ioannis Patras"
+    ],
+    "url": "https://doi.org/10.1145/3664647.3680664"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4409641101",
+    "doi": "https://doi.org/10.1109/tcsvt.2025.3562561",
+    "title": "Unbiased Sample Selection and Label Improvement for Mitigating Noisy Labels in Class-Imbalanced Datasets",
+    "year": 2025,
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "cited_by": 6,
+    "abstract": "Real-world datasets often suffer from both noisy labels and imbalanced class distribution, presenting significant challenges for the effective deployment of deep neural networks (DNNs). Existing studies typically address these challenges separately and struggle to perform effectively when they occur simultaneously. In this paper, we introduce an unbiased Sample Selection method based on the Graph Attention Network (GAT), namely GSS. GSS can effectively divide the training set into clean and noisy subsets while avoiding sample selection bias by analyzing the intrinsic relationships between the training set and a small clean validation set. For the clean subset, we propose an Adaptive Label Refinement (ALR) strategy to improve the reliability of the labels within the clean subset. ALR dynamically integrates the network’s predictions with the given labels, mitigating the adverse impacts of misidentification. For the noisy subset, we introduce a Class-Balanced Pseudo Labeling (CBPL) method. CBPL addresses the cognitive bias in model predictions caused by class imbalance by integrating class distribution information into the pseudo-label generation process, resulting in more accurate pseudo-labels. Comprehensive evaluations on both synthetic and real-world datasets highlight the effectiveness and superiority of our approach, especially in scenarios characterized by noisy labels and imbalanced class distributions.",
+    "authors": [
+     "Yuan Wang",
+     "Yakun Chang",
+     "Ying Hua Qin",
+     "Yao Zhao",
+     "Shikui Wei"
+    ],
+    "url": "https://doi.org/10.1109/tcsvt.2025.3562561"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3168393738",
+    "doi": "https://doi.org/10.48550/arxiv.2106.00445",
+    "title": "Sample Selection with Uncertainty of Losses for Learning with Noisy Labels",
+    "year": 2022,
+    "venue": "International Conference on Learning Representations",
+    "cited_by": 180,
+    "abstract": "In learning with noisy labels, the sample selection approach is very popular, which regards small-loss data as correctly labeled during training. However, losses are generated on-the-fly based on the model being trained with noisy labels, and thus large-loss data are likely but not certainly to be incorrect. There are actually two possibilities of a large-loss data point: (a) it is mislabeled, and then its loss decreases slower than other data, since deep neural networks \"learn patterns first\"; (b) it belongs to an underrepresented group of data and has not been selected yet. In this paper, we incorporate the uncertainty of losses by adopting interval estimation instead of point estimation of losses, where lower bounds of the confidence intervals of losses derived from distribution-free concentration inequalities, but not losses themselves, are used for sample selection. In this way, we also give large-loss but less selected data a try; then, we can better distinguish between the cases (a) and (b) by seeing if the losses effectively decrease with the uncertainty after the try. As a result, we can better explore underrepresented data that are correctly labeled but seem to be mislabeled at first glance. Experiments demonstrate that the proposed method is superior to baselines and robust to a broad range of label noise types.",
+    "authors": [
+     "Xiaobo Xia",
+     "Tongliang Liu",
+     "Bo Han",
+     "Mingming Gong",
+     "Jun Yu",
+     "Niu, Gang",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2106.00445"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4401442103",
+    "doi": "https://doi.org/10.1007/s11263-024-02187-4",
+    "title": "SplitNet: Learnable Clean-Noisy Label Splitting for Learning with Noisy Labels",
+    "year": 2024,
+    "venue": "International Journal of Computer Vision",
+    "cited_by": 28,
+    "abstract": "Annotating the dataset with high-quality labels is crucial for deep networks’ performance, but in real-world scenarios, the labels are often contaminated by noise. To address this, some methods were recently proposed to automatically split clean and noisy labels among training data, and learn a semi-supervised learner in a Learning with Noisy Labels (LNL) framework. However, they leverage a handcrafted module for clean-noisy label splitting, which induces a confirmation bias in the semi-supervised learning phase and limits the performance. In this paper, for the first time, we present a learnable module for clean-noisy label splitting, dubbed SplitNet, and a novel LNL framework which complementarily trains the SplitNet and main network for the LNL task. We also propose to use a dynamic threshold based on split confidence by SplitNet to optimize the semi-supervised learner better. To enhance SplitNet training, we further present a risk hedging method. Our proposed method performs at a state-of-the-art level, especially in high noise ratio settings on various LNL benchmarks.",
+    "authors": [
+     "Daehwan Kim",
+     "Kwangrok Ryoo",
+     "Hansang Cho",
+     "Seungryong Kim"
+    ],
+    "url": "https://doi.org/10.1007/s11263-024-02187-4"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4402618519",
+    "doi": "https://doi.org/10.1016/j.icte.2024.09.007",
+    "title": "A review on label cleaning techniques for learning with noisy labels",
+    "year": 2024,
+    "venue": "ICT Express",
+    "cited_by": 24,
+    "abstract": "Classification models categorize objects into given classes, guided by training samples with input features and labels. In practice, however, labels can be corrupted by human error or mistakes, known as label noise, which degrades classification accuracy. To address this issue, recently, various works propose the algorithms to clean datasets with label noise. We categorize the algorithms in granular ways, and review the algorithms, such as sample selection, label correction, and select-and-correct algorithms, based on the categorization. In addition, we provide future research directions for cleaning datasets, considering practical challenges, such as class imbalance, class incremental learning, and corrupted input features.",
+    "authors": [
+     "Jongmin Shin",
+     "Jonghyeon Won",
+     "Hyun-Suk Lee",
+     "Jang-Won Lee"
+    ],
+    "url": "https://doi.org/10.1016/j.icte.2024.09.007"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3110687497",
+    "doi": "https://doi.org/10.1609/aaai.v35i12.17319",
+    "title": "Meta Label Correction for Noisy Label Learning",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 305,
+    "abstract": "Leveraging weak or noisy supervision for building effective machine learning models has long been an important research problem. Its importance has further increased recently due to the growing need for large-scale datasets to train deep learning models. Weak or noisy supervision could originate from multiple sources including non-expert annotators or automatic labeling based on heuristics or user interaction signals. There is an extensive amount of previous work focusing on leveraging noisy labels. Most notably, recent work has shown impressive gains by using a meta-learned instance re-weighting approach where a meta-learning framework is used to assign instance weights to noisy labels. In this paper, we extend this approach via posing the problem as a label correction problem within a meta-learning framework. We view the label correction procedure as a meta-process and propose a new meta-learning based framework termed MLC (Meta Label Correction) for learning with noisy labels. Specifically, a label correction network is adopted as a meta-model to produce corrected labels for noisy labels while the main model is trained to leverage the corrected labels. Both models are jointly trained by solving a bi-level optimization problem. We run extensive experiments with different label noise levels and types on both image recognition and text classification tasks. We compare the re-weighing and correction approaches showing that the correction framing addresses some of the limitations of re-weighting. We also show that the proposed MLC approach outperforms previous methods in both image and language tasks.",
+    "authors": [
+     "Guoqing Zheng",
+     "Ahmed Hassan Awadallah",
+     "Susan T. Dumais"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i12.17319"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W1514928307",
+    "doi": "https://doi.org/10.1109/tpami.2015.2456899",
+    "title": "Classification with Noisy Labels by Importance Reweighting",
+    "year": 2015,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 1087,
+    "abstract": "In this paper, we study a classification problem in which sample labels are randomly corrupted. In this scenario, there is an unobservable sample with noise-free labels. However, before being observed, the true labels are independently flipped with a probability ρ ∈ [0,0.5), and the random label noise can be class-conditional. Here, we address two fundamental problems raised by this scenario. The first is how to best use the abundant surrogate loss functions designed for the traditional classification problem when there is label noise. We prove that any surrogate loss function can be used for classification with noisy labels by using importance reweighting, with consistency assurance that the label noise does not ultimately hinder the search for the optimal classifier of the noise-free sample. The other is the open problem of how to obtain the noise rate ρ. We show that the rate is upper bounded by the conditional probability P(∧Y|X) of the noisy sample. Consequently, the rate can be estimated, because the upper bound can be easily reached in classification problems. Experimental results on synthetic and real datasets confirm the efficiency of our methods.",
+    "authors": [
+     "Tongliang Liu",
+     "Dacheng Tao"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2015.2456899"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3102583815",
+    "doi": "https://doi.org/10.48550/arxiv.2007.00151",
+    "title": "Early-Learning Regularization Prevents Memorization of Noisy Labels",
+    "year": 2020,
+    "venue": "neural information processing systems",
+    "cited_by": 904,
+    "abstract": "We propose a novel framework to perform classification via deep learning in the presence of noisy annotations. When trained on noisy labels, deep neural networks have been observed to first fit the training data with clean labels during an \"early learning\" phase, before eventually memorizing the examples with false labels. We prove that early learning and memorization are fundamental phenomena in high-dimensional classification tasks, even in simple linear models, and give a theoretical explanation in this setting. Motivated by these findings, we develop a new technique for noisy classification tasks, which exploits the progress of the early learning phase. In contrast with existing approaches, which use the model output during early learning to detect the examples with clean labels, and either ignore or attempt to correct the false labels, we take a different route and instead capitalize on early learning via regularization. There are two key elements to our approach. First, we leverage semi-supervised learning techniques to produce target probabilities based on the model outputs. Second, we design a regularization term that steers the model towards these targets, implicitly preventing memorization of the false labels. The resulting framework is shown to provide robustness to noisy annotations on several standard benchmarks and real-world datasets, where it achieves results comparable to the state of the art.",
+    "authors": [
+     "Sheng Liu",
+     "Jonathan Weed",
+     "Narges Razavian",
+     "Carlos Fernandez‐Granda"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2007.00151"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4319300592",
+    "doi": "https://doi.org/10.1109/wacv56688.2023.00531",
+    "title": "Bootstrapping the Relationship Between Images and Their Clean and Noisy Labels",
+    "year": 2023,
+    "venue": "IEEE Winter Conference on Applications of Computer Vision",
+    "cited_by": 31,
+    "abstract": "Many state-of-the-art noisy-label learning methods rely on learning mechanisms that estimate the samples’ clean labels during training and discard their original noisy labels. However, this approach prevents the learning of the relationship between images, noisy labels and clean labels, which has been shown to be useful when dealing with instance-dependent label noise problems. Further-more, methods that do aim to learn this relationship re-quire cleanly annotated subsets of data, as well as distillation or multi-faceted models for training. In this paper, we propose a new training algorithm that relies on a simple model to learn the relationship between clean and noisy labels without the need for a cleanly labelled subset of data. Our algorithm follows a 3-stage process, namely: 1) self-supervised pre-training followed by an early-stopping training of the classifier to confidently predict clean labels for a subset of the training set; 2) use the clean set from stage (1) to bootstrap the relationship between images, noisy labels and clean labels, which we exploit for effective relabelling of the remaining training set using semi-supervised learning; and 3) supervised training of the classifier with all relabelled samples from stage (2). By learning this relationship, we achieve state-of-the-art performance in asymmetric and instance-dependent label noise problems1. Code is available at https://github.com/btsmart/bootstrapping-label-noise.",
+    "authors": [
+     "Brandon Smart",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1109/wacv56688.2023.00531"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3173874704",
+    "doi": "https://doi.org/10.1109/cvpr46437.2021.00515",
+    "title": "Jo-SRC: A Contrastive Approach for Combating Noisy Labels",
+    "year": 2021,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 271,
+    "abstract": "Due to the memorization effect in Deep Neural Networks (DNNs), training with noisy labels usually results in inferior model performance. Existing state-of-the-art methods primarily adopt a sample selection strategy, which selects small-loss samples for subsequent training. However, prior literature tends to perform sample selection within each mini-batch, neglecting the imbalance of noise ratios in different mini-batches. Moreover, valuable knowledge within high-loss samples is wasted. To this end, we propose a noise-robust approach named Jo-SRC (Joint Sample Selection and Model Regularization based on Consistency). Specifically, we train the network in a contrastive learning manner. Predictions from two different views of each sample are used to estimate its \"likelihood\" of being clean or out-of-distribution. Furthermore, we propose a joint loss to advance the model generalization performance by introducing consistency regularization. Extensive experiments have validated the superiority of our approach over existing state-of-the-art methods. The source code and models have been made available at https://github.com/NUST-Machine-Intelligence-Laboratory/Jo-SRC.",
+    "authors": [
+     "Yazhou Yao",
+     "Zeren Sun",
+     "Chuanyi Zhang",
+     "Fumin Shen",
+     "Qi Wu",
+     "Jian Zhang",
+     "Zhenmin Tang"
+    ],
+    "url": "https://doi.org/10.1109/cvpr46437.2021.00515"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4282938511",
+    "doi": "https://doi.org/10.1109/tpami.2022.3180545",
+    "title": "Extended : Learning with Mixed Closed-set and Open-set Noisy Labels",
+    "year": 2022,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 85,
+    "abstract": "The noise transition matrix T, reflecting the probabilities that true labels flip into noisy ones, is of vital importance to model label noise and build statistically consistent classifiers. The traditional transition matrix is limited to model closed-set label noise, where noisy training data have true class labels within the noisy label set. It is unfitted to employ such a transition matrix to model open-set label noise, where some true class labels are outside the noisy label set. Therefore, when considering a more realistic situation, i.e., both closed-set and open-set label noises occur, prior works will give unbelievable solutions. Besides, the traditional transition matrix is mostly limited to model instance-independent label noise, which may not perform well in practice. In this paper, we focus on learning with the mixed closed-set and open-set noisy labels. We address the aforementioned issues by extending the traditional transition matrix to be able to model mixed label noise, and further to the cluster-dependent transition matrix to better combat the instance-dependent label noise in real-world applications. We term the proposed transition matrix as the cluster-dependent extended transition matrix. An unbiased estimator (i.e., extended T-estimator) has been designed to estimate the cluster-dependent extended transition matrix by only exploiting the noisy data. Comprehensive experiments validate that our method can better cope with realistic label noise, following its more robust performance than the prior state-of-the-art label-noise learning methods.",
+    "authors": [
+     "Xiaobo Xia",
+     "Bo Han",
+     "Nannan Wang",
+     "Jiankang Deng",
+     "Jiatong Li",
+     "Yinian Mao",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2022.3180545"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2990019157",
+    "doi": "https://doi.org/10.1109/iccv.2019.00524",
+    "title": "Deep Self-Learning From Noisy Labels",
+    "year": 2019,
+    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "cited_by": 402,
+    "abstract": "ConvNets achieve good results when training from clean data, but learning from noisy labels significantly degrades performances and remains challenging. Unlike previous works constrained by many conditions, making them infeasible to real noisy cases, this work presents a novel deep self-learning framework to train a robust network on the real noisy datasets without extra supervision. The proposed approach has several appealing benefits. (1) Different from most existing work, it does not rely on any assumption on the distribution of the noisy labels, making it robust to real noises. (2) It does not need extra clean supervision or accessorial network to help training. (3) A self-learning framework is proposed to train the network in an iterative end-to-end manner, which is effective and efficient. Extensive experiments in challenging benchmarks such as Clothing1M and Food101-N show that our approach outperforms its counterparts in all empirical settings.",
+    "authors": [
+     "Jiangfan Han",
+     "Ping Luo",
+     "Xiaogang Wang"
+    ],
+    "url": "https://doi.org/10.1109/iccv.2019.00524"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4412727660",
+    "doi": "https://doi.org/10.3390/bioengineering12070743",
+    "title": "Dual-Stage Clean-Sample Selection for Incremental Noisy Label Learning",
+    "year": 2025,
+    "venue": "Bioengineering",
+    "cited_by": 2,
+    "abstract": "Class-incremental learning (CIL) in deep neural networks is affected by catastrophic forgetting (CF), where acquiring knowledge of new classes leads to the significant degradation of previously learned representations. This challenge is particularly severe in medical image analysis, where costly, expertise-dependent annotations frequently contain pervasive and hard-to-detect noisy labels that substantially compromise model performance. While existing approaches have predominantly addressed CF and noisy labels as separate problems, their combined effects remain largely unexplored. To address this critical gap, this paper presents a dual-stage clean-sample selection method for Incremental Noisy Label Learning (DSCNL). Our approach comprises two key components: (1) a dual-stage clean-sample selection module that identifies and leverages high-confidence samples to guide the learning of reliable representations while mitigating noise propagation during training, and (2) an experience soft-replay strategy for memory rehearsal to improve the model's robustness and generalization in the presence of historical noisy labels. This integrated framework effectively suppresses the adverse influence of noisy labels while simultaneously alleviating catastrophic forgetting. Extensive evaluations on public medical image datasets demonstrate that DSCNL consistently outperforms state-of-the-art CIL methods across diverse classification tasks. The proposed method boosts the average accuracy by 55% and 31% compared with baseline methods on datasets with different noise levels, and achieves an average noise reduction rate of 73% under original noise conditions, highlighting its effectiveness and applicability in real-world medical imaging scenarios.",
+    "authors": [
+     "Jianyang Li",
+     "Xin Ma",
+     "Yonghong Shi"
+    ],
+    "url": "https://doi.org/10.3390/bioengineering12070743"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2963460857",
+    "doi": "https://doi.org/10.1109/tifs.2018.2833032",
+    "title": "A Light CNN for Deep Face Representation With Noisy Labels",
+    "year": 2018,
+    "venue": "IEEE Transactions on Information Forensics and Security",
+    "cited_by": 1420,
+    "abstract": "The volume of convolutional neural network (CNN) models proposed for face recognition has been continuously growing larger to better fit the large amount of training data. When training data are obtained from the Internet, the labels are likely to be ambiguous and inaccurate. This paper presents a Light CNN framework to learn a compact embedding on the large-scale face data with massive noisy labels. First, we introduce a variation of maxout activation, called max-feature-map (MFM), into each convolutional layer of CNN. Different from maxout activation that uses many feature maps to linearly approximate an arbitrary convex activation function, MFM does so via a competitive relationship. MFM can not only separate noisy and informative signals but also play the role of feature selection between two feature maps. Second, three networks are carefully designed to obtain better performance, meanwhile, reducing the number of parameters and computational costs. Finally, a semantic bootstrapping method is proposed to make the prediction of the networks more consistent with noisy labels. Experimental results show that the proposed framework can utilize large-scale noisy data to learn a Light model that is efficient in computational costs and storage spaces. The learned single network with a 256-D representation achieves state-of-the-art results on various face benchmarks without fine-tuning.",
+    "authors": [
+     "Xiang Wu",
+     "Ran He",
+     "Zhenan Sun",
+     "T.N. Tan"
+    ],
+    "url": "https://doi.org/10.1109/tifs.2018.2833032"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3175103763",
+    "doi": "https://doi.org/10.1109/cvpr46437.2021.00793",
+    "title": "Augmentation Strategies for Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 195,
+    "abstract": "Imperfect labels are ubiquitous in real-world datasets. Several recent successful methods for training deep neural networks (DNNs) robust to label noise have used two primary techniques: filtering samples based on loss during a warm-up phase to curate an initial set of cleanly labeled samples, and using the output of a network as a pseudo-label for subsequent loss calculations. In this paper, we evaluate different augmentation strategies for algorithms tackling the \"learning with noisy labels\" problem. We propose and examine multiple augmentation strategies and evaluate them using synthetic datasets based on CIFAR-10 and CIFAR-100, as well as on the real-world dataset Clothing1M. Due to several commonalities in these algorithms, we find that using one set of augmentations for loss modeling tasks and another set for learning is the most effective, improving results on the state-of-the-art and other previous methods. Furthermore, we find that applying augmentation during the warm-up period can negatively impact the loss convergence behavior of correctly versus incorrectly labeled samples. We introduce this augmentation strategy to the state-of-the-art technique and demonstrate that we can improve performance across all evaluated noise levels. In particular, we improve accuracy on the CIFAR-10 benchmark at 90% symmetric noise by more than 15% in absolute accuracy, and we also improve performance on the Clothing1M dataset.",
+    "authors": [
+     "Kento Nishi",
+     "Yi Ding",
+     "Alex Rich",
+     "Tobias Höllerer"
+    ],
+    "url": "https://doi.org/10.1109/cvpr46437.2021.00793"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4386075521",
+    "doi": "https://doi.org/10.1109/cvpr52729.2023.01122",
+    "title": "Twin Contrastive Learning with Noisy Labels",
+    "year": 2023,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 194,
+    "abstract": "Learning from noisy data is a challenging task that sig-nificantly degenerates the model performance. In this paper, we present TCL, a novel twin contrastive learning model to learn robust representations and handle noisy labels for classification. Specifically, we construct a Gaussian mixture model (GMM) over the representations by injecting the supervised model predictions into GMM to link label- free latent variables in GMM with label-noisy annotations. Then, TCL detects the examples with wrong labels as the out- of-distribution examples by another two-component GMM, taking into account the data distribution. We further propose a cross-supervision with an entropy regularization loss that bootstraps the true targets from model predictions to handle the noisy labels. As a result, TCL can learn discriminative representations aligned with estimated labels through mixup and contrastive learning. Extensive experimental results on several standard benchmarks and real-world datasets demonstrate the superior performance of TCL. In particular, TCL achieves 7.5% improvements on CIFAR-10 with 90% noisy label-an extremely noisy scenario. The source code is available at https://github.com/Hzzone/TCL.",
+    "authors": [
+     "Zhizhong Huang",
+     "Junping Zhang",
+     "Hongming Shan"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52729.2023.01122"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3034266240",
+    "doi": "https://doi.org/10.48550/arxiv.2011.10077",
+    "title": "Error-Bounded Correction of Noisy Labels",
+    "year": 2020,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 150,
+    "abstract": "To collect large scale annotated data, it is inevitable to introduce label noise, i.e., incorrect class labels. To be robust against label noise, many successful methods rely on the noisy classifiers (i.e., models trained on the noisy training data) to determine whether a label is trustworthy. However, it remains unknown why this heuristic works well in practice. In this paper, we provide the first theoretical explanation for these methods. We prove that the prediction of a noisy classifier can indeed be a good indicator of whether the label of a training data is clean. Based on the theoretical result, we propose a novel algorithm that corrects the labels based on the noisy classifier prediction. The corrected labels are consistent with the true Bayesian optimal classifier with high probability. We incorporate our label correction algorithm into the training of deep neural networks and train models that achieve superior testing performance on multiple public datasets.",
+    "authors": [
+     "Songzhu Zheng",
+     "Pengxiang Wu",
+     "Aman Goswami",
+     "Mayank Goswami",
+     "Dimitris N. Metaxas",
+     "Chao Chen"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2011.10077"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7238569579",
+    "doi": null,
+    "title": "Delving into Noisy Label Detection with Clean Data",
+    "year": 2023,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 15,
+    "abstract": "A critical element of learning with noisy labels is noisy label detection. Notably, numerous previous works assume that no source of labels can be clean in a noisy label detection context. In this work, we relax this assumption and assume that a small subset of the training data is clean, which enables substantial noisy label detection performance gains. Specifically, we propose a novel framework that leverages clean data by framing the problem of noisy label detection with clean data as a multiple hypothesis testing problem. Moreover, we propose BHN, a simple yet effective approach for noisy label detection that integrates the Benjamini-Hochberg (BH) procedure into deep neural networks. BHN achieves $\\textit{state-of-the-art}$ performance and outperforms baselines by $\\textbf{28.48}$% in terms of false discovery rate (FDR) and by $\\textbf{18.99}$% in terms of F1 on CIFAR-10. Extensive ablation studies further demonstrate the superiority of BHN. Our code is available at https://github.com/ChenglinYu/BHN.",
+    "authors": [
+     "Chenglin Yu",
+     "Xinsong Ma",
+     "Weiwei Liu"
+    ],
+    "url": "https://openalex.org/W7238569579"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4313135270",
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.00041",
+    "title": "Selective-Supervised Contrastive Learning with Noisy Labels",
+    "year": 2022,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 376,
+    "abstract": "Deep networks have strong capacities of embedding data into latent representations and finishing following tasks. However, the capacities largely come from high-quality annotated labels, which are expensive to collect. Noisy labels are more affordable, but result in corrupted representations, leading to poor generalization performance. To learn robust representations and handle noisy labels, we propose selective-supervised contrastive learning (Sel-CL) in this paper. Specifically, Sel-CL extend supervised contrastive learning (Sup-CL), which is powerful in representation learning, but is degraded when there are noisy labels. Sel-CL tackles the direct cause of the problem of Sup-CL. That is, as Sup-CL works in a pair-wise manner, noisy pairs built by noisy labels mislead representation learning. To alleviate the issue, we select confident pairs out of noisy ones for Sup-CL without knowing noise rates. In the selection process, by measuring the agreement between learned representations and given labels, we first identify confident examples that are exploited to build confident pairs. Then, the representation similarity distribution in the built confident pairs is exploited to identify more confident pairs out of noisy pairs. All obtained confident pairs are finally used for Sup-CL to enhance representations. Experiments on multiple noisy datasets demonstrate the robustness of the learned representations by our method, following the state-of-the-art performance. Source codes are available at https://github.com/ShikunLi/Sel-Cl.",
+    "authors": [
+     "Shikun Li",
+     "Xiaobo Xia",
+     "Shiming Ge",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52688.2022.00041"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4390618169",
+    "doi": "https://doi.org/10.1007/s10994-023-06478-8",
+    "title": "No regret sample selection with noisy labels",
+    "year": 2024,
+    "venue": "Machine Learning",
+    "cited_by": 9,
+    "abstract": "",
+    "authors": [
+     "Heon Song",
+     "Nariaki Mitsuo",
+     "Seiichi Uchida",
+     "Daiki Suehiro"
+    ],
+    "url": "https://doi.org/10.1007/s10994-023-06478-8"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4312526008",
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.00888",
+    "title": "Few-shot Learning with Noisy Labels",
+    "year": 2022,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 89,
+    "abstract": "Few-shot learning (FSL) methods typically assume clean support sets with accurately labeled samples when training on novel classes. This assumption can often be unrealistic: support sets, no matter how small, can still include mislabeled samples. Robustness to label noise is therefore essential for FSL methods to be practical, but this problem surprisingly remains largely unexplored. To address mislabeled samples in FSL settings, we make several technical contributions. (1) We offer simple, yet effective, feature aggregation methods, improving the prototypes used by ProtoNet, a popular FSL technique. (2) We describe a novel Transformer model for Noisy Few-Shot Learning (TraNFS). TraNFS leverages a transformer's attention mechanism to weigh mislabeled versus correct samples. (3) Finally, we extensively test these methods on noisy versions of MinilmageNet and TieredImageNet. Our results show that TraNFS is on-par with leading FSL methods on clean support sets, yet outperforms them, by far, in the presence of label noise.",
+    "authors": [
+     "Kevin J Liang",
+     "Samrudhdhi B. Rangrej",
+     "Vladan Petrović",
+     "Tal Hassner"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52688.2022.00888"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3108055363",
+    "doi": "https://doi.org/10.1109/mis.2022.3151466",
+    "title": "Robust Federated Learning With Noisy Labels",
+    "year": 2022,
+    "venue": "IEEE Intelligent Systems",
+    "cited_by": 166,
+    "abstract": "Federated learning enables local devices to jointly train the server model while keeping the data decentralized and private. In federated learning, all local data should be annotated by alternative labeling techniques since the annotator in the server cannot access the data. Therefore, it is hardly guaranteed that they are correctly annotated. Under this noisy label setting, local models form inconsistent class decision boundaries with one another, and their weights severely diverge, which are serious problems in federated learning. To solve these problems, we introduce a novel federated learning scheme that allows the server to cooperate with local models by interchanging class-wise centroids. The server aligns the class-wise centroids, which are central features of local data on each device, and broadcasts aligned centroids to selected clients every communication round. Updating local models with the aligned centroids helps us to form consistent class decision boundaries among local models, although the noise distributions in clients’ data are different from each other. Furthermore, we introduce a sample selection approach to filter out data with noisy labels and a label correction method to adjust the labels of noisy instances. Our experimental results show that our approach is noticeably effective in federated learning with noisy labels.",
+    "authors": [
+     "Seunghan Yang",
+     "Hyoungseob Park",
+     "Junyoung Byun",
+     "Changick Kim"
+    ],
+    "url": "https://doi.org/10.1109/mis.2022.3151466"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4293050728",
+    "doi": "https://doi.org/10.48550/arxiv.2208.08132",
+    "title": "Maximising the Utility of Validation Sets for Imbalanced Noisy-label Meta-learning",
+    "year": 2025,
+    "venue": "Transactions on machine learning research",
+    "cited_by": 5,
+    "abstract": "Meta-learning is an effective method to handle imbalanced and noisy-label learning, but it depends on a validation set containing randomly selected, manually labelled and balanced distributed samples. The random selection and manual labelling and balancing of this validation set is not only sub-optimal for meta-learning, but it also scales poorly with the number of classes. Hence, recent meta-learning papers have proposed ad-hoc heuristics to automatically build and label this validation set, but these heuristics are still sub-optimal for meta-learning. In this paper, we analyse the meta-learning algorithm and propose new criteria to characterise the utility of the validation set, based on: 1) the informativeness of the validation set; 2) the class distribution balance of the set; and 3) the correctness of the labels of the set. Furthermore, we propose a new imbalanced noisy-label meta-learning (INOLML) algorithm that automatically builds a validation set by maximising its utility using the criteria above. Our method shows significant improvements over previous meta-learning approaches and sets the new state-of-the-art on several benchmarks.",
+    "authors": [
+     "Hoang, Dung Anh",
+     "Cuong Cao Nguyen",
+     "Vasileios Belagiannis",
+     "Thanh-Toan Do",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2208.08132"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2963735582",
+    "doi": "https://doi.org/10.48550/arxiv.1804.06872",
+    "title": "Co-teaching: Robust Training of Deep Neural Networks with Extremely Noisy Labels",
+    "year": 2018,
+    "venue": "neural information processing systems",
+    "cited_by": 3001,
+    "abstract": "Deep learning with noisy labels is practically challenging, as the capacity of deep models is so high that they can totally memorize these noisy labels sooner or later during training. Nonetheless, recent studies on the memorization effects of deep neural networks show that they would first memorize training data of clean labels and then those of noisy labels. Therefore in this paper, we propose a new deep learning paradigm called Co-teaching for combating with noisy labels. Namely, we train two deep neural networks simultaneously, and let them teach each other given every mini-batch: firstly, each network feeds forward all data and selects some data of possibly clean labels; secondly, two networks communicate with each other what data in this mini-batch should be used for training; finally, each network back propagates the data selected by its peer network and updates itself. Empirical results on noisy versions of MNIST, CIFAR-10 and CIFAR-100 demonstrate that Co-teaching is much superior to the state-of-the-art methods in the robustness of trained deep models.",
+    "authors": [
+     "Bo Han",
+     "Quanming Yao",
+     "Xingrui Yu",
+     "Niu, Gang",
+     "Miao Xu",
+     "Weihua Hu",
+     "Ivor Wai-Hung Tsang",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1804.06872"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3173733742",
+    "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 48,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng‐Ann Heng"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3202345803",
+    "doi": "https://doi.org/10.48550/arxiv.2102.11628",
+    "title": "FINE Samples for Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "neural information processing systems",
+    "cited_by": 125,
+    "abstract": "Modern deep neural networks (DNNs) become frail when the datasets contain noisy (incorrect) class labels. Robust techniques in the presence of noisy labels can be categorized into two folds: developing noise-robust functions or using noise-cleansing methods by detecting the noisy data. Recently, noise-cleansing methods have been considered as the most competitive noisy-label learning algorithms. Despite their success, their noisy label detectors are often based on heuristics more than a theory, requiring a robust classifier to predict the noisy data with loss values. In this paper, we propose a novel detector for filtering label noise. Unlike most existing methods, we focus on each data's latent representation dynamics and measure the alignment between the latent distribution and each representation using the eigendecomposition of the data gram matrix. Our framework, coined as filtering noisy instances via their eigenvectors (FINE), provides a robust detector with derivative-free simple methods having theoretical guarantees. Under our framework, we propose three applications of the FINE: sample-selection approach, semi-supervised learning approach, and collaboration with noise-robust loss functions. Experimental results show that the proposed methods consistently outperform corresponding baselines for all three applications on various benchmark datasets.",
+    "authors": [
+     "Taehyeon Kim",
+     "Jongwoo Ko",
+     "Sangwook Cho",
+     "Jinhwan Choi",
+     "Se-Young Yun"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2102.11628"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3042609801",
+    "doi": "https://doi.org/10.1109/tnnls.2022.3152527",
+    "title": "Learning From Noisy Labels With Deep Neural Networks: A Survey",
+    "year": 2022,
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+    "cited_by": 2163,
+    "abstract": "Deep learning has achieved remarkable success in numerous domains with help from large amounts of big data. However, the quality of data labels is a concern because of the lack of high-quality labels in many real-world scenarios. As noisy labels severely degrade the generalization performance of deep neural networks, learning from noisy labels (robust training) is becoming an important task in modern deep learning applications. In this survey, we first describe the problem of learning with label noise from a supervised learning perspective. Next, we provide a comprehensive review of 62 state-of-the-art robust training methods, all of which are categorized into five groups according to their methodological difference, followed by a systematic comparison of six properties used to evaluate their superiority. Subsequently, we perform an in-depth analysis of noise rate estimation and summarize the typically used evaluation methodology, including public noisy datasets and evaluation metrics. Finally, we present several promising research directions that can serve as a guideline for future studies.",
+    "authors": [
+     "Hwanjun Song",
+     "Minseok Kim",
+     "Dongmin Park",
+     "Yooju Shin",
+     "Jae-Gil Lee"
+    ],
+    "url": "https://doi.org/10.1109/tnnls.2022.3152527"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4310998087",
+    "doi": "https://doi.org/10.48550/arxiv.2212.04055",
+    "title": "Mitigating Memorization of Noisy Labels by Clipping the Model Prediction",
+    "year": 2023,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 66,
+    "abstract": "In the presence of noisy labels, designing robust loss functions is critical for securing the generalization performance of deep neural networks. Cross Entropy (CE) loss has been shown to be not robust to noisy labels due to its unboundedness. To alleviate this issue, existing works typically design specialized robust losses with the symmetric condition, which usually lead to the underfitting issue. In this paper, our key idea is to induce a loss bound at the logit level, thus universally enhancing the noise robustness of existing losses. Specifically, we propose logit clipping (LogitClip), which clamps the norm of the logit vector to ensure that it is upper bounded by a constant. In this manner, CE loss equipped with our LogitClip method is effectively bounded, mitigating the overfitting to examples with noisy labels. Moreover, we present theoretical analyses to certify the noise-tolerant ability of LogitClip. Extensive experiments show that LogitClip not only significantly improves the noise robustness of CE loss, but also broadly enhances the generalization performance of popular robust losses.",
+    "authors": [
+     "Hongxin Wei",
+     "Huiping Zhuang",
+     "Renchunzi Xie",
+     "Lei Feng",
+     "Niu, Gang",
+     "Bo An",
+     "Yixuan Li"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2212.04055"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7133243624",
+    "doi": "https://doi.org/10.52202/075280-2903",
+    "title": "Label-Retrieval-Augmented Diffusion Models for Learning from Noisy Labels",
+    "year": 2023,
+    "venue": "neural information processing systems",
+    "cited_by": 49,
+    "abstract": "Learning from noisy labels is an important and long-standing problem in machine learning for real applications. One of the main research lines focuses on learning a label corrector to purify potential noisy labels. However, these methods typically rely on strict assumptions and are limited to certain types of label noise. In this paper, we reformulate the label-noise problem from a generative-model perspective, $\\textit{i.e.}$, labels are generated by gradually refining an initial random guess. This new perspective immediately enables existing powerful diffusion models to seamlessly learn the stochastic generative process. Once the generative uncertainty is modeled, we can perform classification inference using maximum likelihood estimation of labels. To mitigate the impact of noisy labels, we propose the $\\textbf{L}$abel-$\\textbf{R}$etrieval-$\\textbf{A}$ugmented (LRA) diffusion model, which leverages neighbor consistency to effectively construct pseudo-clean labels for diffusion training. Our model is flexible and general, allowing easy incorporation of different types of conditional information, $\\textit{e.g.}$, use of pre-trained models, to further boost model performance. Extensive experiments are conducted for evaluation. Our model achieves new state-of-the-art (SOTA) results on all the standard real-world benchmark datasets. Remarkably, by incorporating conditional information from the powerful CLIP model, our method can boost the current SOTA accuracy by 10-20 absolute points in many cases.",
+    "authors": [
+     "Jian Chen",
+     "Ruiyi Zhang",
+     "Tong Yu",
+     "Rohan Sharma",
+     "Zhiqiang Xu",
+     "Tong Sun",
+     "Changyou Chen"
+    ],
+    "url": "https://doi.org/10.52202/075280-2903"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3179042185",
+    "doi": "https://doi.org/10.48550/arxiv.2107.02347",
+    "title": "An Ensemble Noise-Robust K-fold Cross-Validation Selection Method for Noisy Labels",
+    "year": 2021,
+    "venue": "arXiv",
+    "cited_by": 7,
+    "abstract": "We consider the problem of training robust and accurate deep neural networks (DNNs) when subject to various proportions of noisy labels. Large-scale datasets tend to contain mislabeled samples that can be memorized by DNNs, impeding the performance. With appropriate handling, this degradation can be alleviated. There are two problems to consider: how to distinguish clean samples and how to deal with noisy samples. In this paper, we present Ensemble Noise-robust K-fold Cross-Validation Selection (E-NKCVS) to effectively select clean samples from noisy data, solving the first problem. For the second problem, we create a new pseudo label for any sample determined to have an uncertain or likely corrupt label. E-NKCVS obtains multiple predicted labels for each sample and the entropy of these labels is used to tune the weight given to the pseudo label and the given label. Theoretical analysis and extensive verification of the algorithms in the noisy label setting are provided. We evaluate our approach on various image and text classification tasks where the labels have been manually corrupted with different noise ratios. Additionally, two large real-world noisy datasets are also used, Clothing-1M and WebVision. E-NKCVS is empirically shown to be highly tolerant to considerable proportions of label noise and has a consistent improvement over state-of-the-art methods. Especially on more difficult datasets with higher noise ratios, we can achieve a significant improvement over the second-best model. Moreover, our proposed approach can easily be integrated into existing DNN methods to improve their robustness against label noise.",
+    "authors": [
+     "Yong Jiang Wen",
+     "Marcus Kalander",
+     "Chanfei Su",
+     "Lujia Pan"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2107.02347"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3035314656",
+    "doi": null,
+    "title": "Searching to Exploit Memorization Effect in Learning with Noisy Labels",
+    "year": 2020,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 145,
+    "abstract": "Sample selection approaches are popular in robust learning from noisy labels. However, how to properly control the selection process so that deep networks can benefit from the memorization effect is a hard problem. In this paper, motivated by the success of automated machine learning (AutoML), we model this issue as a function approximation problem. Specifically, we design a domain-specific search space based on general patterns of the memorization effect and propose a novel Newton algorithm to solve the bi-level optimization problem efficiently. We further provide a theoretical analysis of the algorithm, which ensures a good approximation to critical points. Experiments are performed on both benchmark and real-world data sets. Results demonstrate that the proposed method is much better than the state-of-the-art noisy-label-learning approaches, and also much more efficient than existing AutoML algorithms.",
+    "authors": [
+     "Quanming Yao",
+     "Hansi Yang",
+     "Bo Han",
+     "Gang Niu",
+     "James Tin-Yau Kwok"
+    ],
+    "url": "https://openalex.org/W3035314656"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7163888731",
+    "doi": "https://doi.org/10.48550/arxiv.2606.07086",
+    "title": "An Adaptive Data cleaning Framework for Noisy Label Detection",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 1,
+    "abstract": "Deep neural networks (DNNs) excel in computer vision tasks given large annotated datasets. In real-world applications, however, labels are often corrupted by ambiguity, human error, or dynamic environments. Over-parameterized DNNs easily memorize these noisy labels during training, degrading model accuracy and generalization. Existing data-cleaning and sample-selection strategies often rely on manually specified thresholds, prior knowledge of the noise ratio, or a single metric (either learning dynamics or geometric structure), making them unstable in complex data regimes. This paper proposes a self-adaptive data-cleaning framework that integrates local, global, and learning dynamics cues for robust noisy-label detection. Samples are mapped into a unified low-dimensional feature space through a modular feature concatenation paradigm. We provide two instantiations: a 2D metric integrating class-adaptive KNN-based local disagreement with k-means-based global centroid distance, and a 3D multi-metric that additionally incorporates a z-normalized score. Unlike conventional 1D Gaussian Mixture Models applied to a single scalar metric, our framework performs multi-metric clustering on the feature space to adaptively partition samples into clean-dominant and noise-dominant components without requiring manual thresholds or noise priors. Experiments on CIFAR-10, MNIST, and ImageNet-100 with 5% to 40% symmetric label noise show high recall across settings, including near-perfect recall (>=98%) on ImageNet-100 at 40% noise. Subsequent training yields accuracy gains across evaluated settings, especially under severe corruption on ImageNet-100. These findings suggest that multi-metric integration provides a threshold-free, practical, and low-tuning strategy for noisy label detection.",
+    "authors": [
+     "Chen-Hsuan Fang",
+     "Wei-Hsinag Chen",
+     "Pin-Hsuan Yu",
+     "Jung-Hua Wang",
+     "Tsung-Wei Pan"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2606.07086"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4221158158",
+    "doi": "https://doi.org/10.48550/arxiv.2201.10836",
+    "title": "PARS: Pseudo-Label Aware Robust Sample Selection for Learning with Noisy Labels",
+    "year": 2022,
+    "venue": "arXiv",
+    "cited_by": 16,
+    "abstract": "Acquiring accurate labels on large-scale datasets is both time consuming and expensive. To reduce the dependency of deep learning models on learning from clean labeled data, several recent research efforts are focused on learning with noisy labels. These methods typically fall into three design categories to learn a noise robust model: sample selection approaches, noise robust loss functions, or label correction methods. In this paper, we propose PARS: Pseudo-Label Aware Robust Sample Selection, a hybrid approach that combines the best from all three worlds in a joint-training framework to achieve robustness to noisy labels. Specifically, PARS exploits all training samples using both the raw/noisy labels and estimated/refurbished pseudo-labels via self-training, divides samples into an ambiguous and a noisy subset via loss analysis, and designs label-dependent noise-aware loss functions for both sets of filtered labels. Results show that PARS significantly outperforms the state of the art on extensive studies on the noisy CIFAR-10 and CIFAR-100 datasets, particularly on challenging high-noise and low-resource settings. In particular, PARS achieved an absolute 12% improvement in test accuracy on the CIFAR-100 dataset with 90% symmetric label noise, and an absolute 27% improvement in test accuracy when only 1/5 of the noisy labels are available during training as an additional restriction. On a real-world noisy dataset, Clothing1M, PARS achieves competitive results to the state of the art.",
+    "authors": [
+     "Arushi Goel",
+     "Yunlong Jiao",
+     "Jordan Massiah"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2201.10836"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4405057224",
+    "doi": "https://doi.org/10.1371/journal.pone.0309841",
+    "title": "An improved sample selection framework for learning with noisy labels",
+    "year": 2024,
+    "venue": "PLoS ONE",
+    "cited_by": 3,
+    "abstract": "Deep neural networks have powerful memory capabilities, yet they frequently suffer from overfitting to noisy labels, leading to a decline in classification and generalization performance. To address this issue, sample selection methods that filter out potentially clean labels have been proposed. However, there is a significant gap in size between the filtered, possibly clean subset and the unlabeled subset, which becomes particularly pronounced at high-noise rates. Consequently, this results in underutilizing label-free samples in sample selection methods, leaving room for performance improvement. This study introduces an enhanced sample selection framework with an oversampling strategy (SOS) to overcome this limitation. This framework leverages the valuable information contained in label-free instances to enhance model performance by combining an SOS with state-of-the-art sample selection methods. We validate the effectiveness of SOS through extensive experiments conducted on both synthetic noisy datasets and real-world datasets such as CIFAR, WebVision, and Clothing1M. The source code for SOS will be made available at https://github.com/LanXiaoPang613/SOS.",
+    "authors": [
+     "Qian Zhang",
+     "Yi Zhu",
+     "Ming Yang",
+     "Ge Jin",
+     "Yingwen Zhu",
+     "Yanjun Lu",
+     "Yu Feng Zou",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.1371/journal.pone.0309841"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2996060033",
+    "doi": "https://doi.org/10.1016/j.knosys.2021.106771",
+    "title": "Image classification with deep learning in the presence of noisy labels: A survey",
+    "year": 2021,
+    "venue": "Knowledge-Based Systems",
+    "cited_by": 456,
+    "abstract": "",
+    "authors": [
+     "Görkem Algan",
+     "İlkay Ulusoy"
+    ],
+    "url": "https://doi.org/10.1016/j.knosys.2021.106771"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4402727610",
+    "doi": "https://doi.org/10.1109/cvpr52733.2024.02152",
+    "title": "Estimating Noisy Class Posterior with Part-level Labels for Noisy Label Learning",
+    "year": 2024,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 30,
+    "abstract": "In noisy label learning, estimating noisy class posteriors plays a fundamental role for developing consistent classifiers, as it forms the basis for estimating clean class posteriors and the transition matrix. Existing methods typically learn noisy class posteriors by training a classification model with noisy labels. However, when labels are incorrect, these models may be misled to overemphasize the feature parts that do not reflect the instance characteristics, resulting in significant errors in estimating noisy class posteriors. To address this issue, this paper proposes to augment the supervised information with part-level labels, encouraging the model to focus on and integrate richer information from various parts. Specifically, our method first partitions features into distinct parts by cropping instances, yielding part-level labels associated with these various parts. Subsequently, we introduce a novel single-to-multiple transition matrix to model the relationship between the noisy and part-level labels, which incorporates part-level labels into a classifier-consistent framework. Utilizing this framework with part-level labels, we can learn the noisy class posteriors more precisely by guiding the model to integrate information from various parts, ultimately improving the classification performance. Our method is theoretically sound, while experiments show that it is empirically effective in synthetic and real-world noisy benchmarks.",
+    "authors": [
+     "Rui Zhao",
+     "Bin Shi",
+     "Jianfei Ruan",
+     "Tianze Pan",
+     "Bo Dong"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52733.2024.02152"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7196980030",
+    "doi": "https://doi.org/10.52202/085713-2803",
+    "title": "Learning to Clean: Reinforcement Learning for Noisy Label Correction",
+    "year": 2025,
+    "venue": "neural information processing systems",
+    "cited_by": 0,
+    "abstract": "The challenge of learning with noisy labels is significant in machine learning, as it can severely degrade the performance of prediction models if not addressed properly. This paper introduces a novel framework that conceptualizes noisy label correction as a reinforcement learning (RL) problem. The proposed approach, Reinforcement Learning for Noisy Label Correction (RLNLC), defines a comprehensive state space representing data and their associated labels, an action space that indicates possible label corrections, and a reward mechanism that evaluates the efficacy of label corrections. RLNLC learns a deep feature representation based policy network to perform label correction through reinforcement learning, utilizing an actor-critic method. The learned policy is subsequently deployed to iteratively correct noisy training labels and facilitate the training of the prediction model. The effectiveness of RLNLC is demonstrated through extensive experiments on multiple benchmark datasets, where it consistently outperforms existing state-of-the-art techniques for learning with noisy labels.",
+    "authors": [
+     "Marzi Heidari",
+     "Hanping Zhang",
+     "Yuhong Guo"
+    ],
+    "url": "https://doi.org/10.52202/085713-2803"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7133263669",
+    "doi": "https://doi.org/10.52202/068431-1756",
+    "title": "Estimating Noise Transition Matrix with Label Correlations for Noisy Multi-Label Learning",
+    "year": 2022,
+    "venue": "neural information processing systems",
+    "cited_by": 114,
+    "abstract": "In label-noise learning, the noise transition matrix, bridging the class posterior for noisy and clean data, has been widely exploited to learn statistically consistent classifiers. The effectiveness of these algorithms relies heavily on estimating the transition matrix. Recently, the problem of label-noise learning in multi-label classification has received increasing attention, and these consistent algorithms can be applied in multi-label cases. However, the estimation of transition matrices in noisy multi-label learning has not been studied and remains challenging, since most of the existing estimators in noisy multi-class learning depend on the existence of anchor points and the accurate fitting of noisy class posterior. To address this problem, in this paper, we first study the identifiability problem of the class-dependent transition matrix in noisy multi-label learning, and then inspired by the identifiability results, we propose a new estimator by exploiting label correlations without neither anchor points nor accurate fitting of noisy class posterior. Specifically, we estimate the occurrence probability of two noisy labels to get noisy label correlations. Then, we perform sample selection to further extract information that implies clean label correlations, which is used to estimate the occurrence probability of one noisy label when a certain clean label appears. By utilizing the mismatch of label correlations implied in these occurrence probabilities, the transition matrix is identifiable, and can then be acquired by solving a simple bilinear decomposition problem. Empirical results demonstrate the effectiveness of our estimator to estimate the transition matrix with label correlations, leading to better classification performance. Source codes are available at https://github.com/tmllab/Multi-Label-T.",
+    "authors": [
+     "Shikun Li",
+     "Xiaobo Xia",
+     "Hansong Zhang",
+     "Yibing Zhan",
+     "Shiming Ge",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.52202/068431-1756"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4225394309",
+    "doi": "https://doi.org/10.48550/arxiv.2205.00690",
+    "title": "From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model",
+    "year": 2022,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 40,
+    "abstract": "Noisy labels are inevitable yet problematic in machine learning society. It ruins the generalization of a classifier by making the classifier over-fitted to noisy labels. Existing methods on noisy label have focused on modifying the classifier during the training procedure. It has two potential problems. First, these methods are not applicable to a pre-trained classifier without further access to training. Second, it is not easy to train a classifier and regularize all negative effects from noisy labels, simultaneously. We suggest a new branch of method, Noisy Prediction Calibration (NPC) in learning with noisy labels. Through the introduction and estimation of a new type of transition matrix via generative model, NPC corrects the noisy prediction from the pre-trained classifier to the true label as a post-processing scheme. We prove that NPC theoretically aligns with the transition matrix based methods. Yet, NPC empirically provides more accurate pathway to estimate true label, even without involvement in classifier learning. Also, NPC is applicable to any classifier trained with noisy label methods, if training instances and its predictions are available. Our method, NPC, boosts the classification performances of all baseline models on both synthetic and real-world datasets. The implemented code is available at https://github.com/BaeHeeSun/NPC.",
+    "authors": [
+     "HeeSun Bae",
+     "Seungjae Shin",
+     "Byeonghu Na",
+     "JoonHo Jang",
+     "Kyungwoo Song",
+     "Il‐Chul Moon"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2205.00690"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2995349754",
+    "doi": "https://doi.org/10.48550/arxiv.2004.12289",
+    "title": "Deep k-NN for Noisy Labels",
+    "year": 2020,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 69,
+    "abstract": "Modern machine learning models are often trained on examples with noisy labels that hurt performance and are hard to identify. In this paper, we provide an empirical study showing that a simple $k$-nearest neighbor-based filtering approach on the logit layer of a preliminary model can remove mislabeled training data and produce more accurate models than many recently proposed methods. We also provide new statistical guarantees into its efficacy.",
+    "authors": [
+     "Dara Bahri",
+     "Heinrich Jiang",
+     "Maya R. Gupta"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2004.12289"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3034185248",
+    "doi": "https://doi.org/10.1109/cvpr42600.2020.01374",
+    "title": "Combating Noisy Labels by Agreement: A Joint Training Method with Co-Regularization",
+    "year": 2020,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 905,
+    "abstract": "Deep Learning with noisy labels is a practically challenging problem in weakly-supervised learning. The state-of-the-art approaches \"Decoupling\" and \"Co-teaching+\" claim that the \"disagreement\" strategy is crucial for alleviating the problem of learning with noisy labels. In this paper, we start from a different perspective and propose a robust learning paradigm called JoCoR, which aims to reduce the diversity of two networks during training. Specifically, we first use two networks to make predictions on the same mini-batch data and calculate a joint loss with Co-Regularization for each training example. Then we select small-loss examples to update the parameters of both two networks simultaneously. Trained by the joint loss, these two networks would be more and more similar due to the effect of Co-Regularization. Extensive experimental results on corrupted data from benchmark datasets including MNIST, CIFAR-10, CIFAR-100 and Clothing1M demonstrate that JoCoR is superior to many state-of-the-art approaches for learning with noisy labels.",
+    "authors": [
+     "Hongxin Wei",
+     "Lei Feng",
+     "Xiangyu Chen",
+     "Bo An"
+    ],
+    "url": "https://doi.org/10.1109/cvpr42600.2020.01374"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4313068152",
+    "doi": "https://doi.org/10.1007/978-3-031-19806-9_2",
+    "title": "Centrality and Consistency: Two-Stage Clean Samples Identification for Learning with Instance-Dependent Noisy Labels",
+    "year": 2022,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 60,
+    "abstract": "",
+    "authors": [
+     "Ganlong Zhao",
+     "Guanbin Li",
+     "Yipeng Qin",
+     "Feng Liu",
+     "Yizhou Yu"
+    ],
+    "url": "https://doi.org/10.1007/978-3-031-19806-9_2"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4387460392",
+    "doi": "https://doi.org/10.1145/3626242",
+    "title": "Labeling Chaos to Learning Harmony: Federated Learning with Noisy Labels",
+    "year": 2024,
+    "venue": "ACM Transactions on Intelligent Systems and Technology",
+    "cited_by": 58,
+    "abstract": "Federated Learning (FL) is a distributed machine learning paradigm that enables learning models from decentralized private datasets where the labeling effort is entrusted to the clients. While most existing FL approaches assume high-quality labels are readily available on users’ devices, in reality, label noise can naturally occur in FL and is closely related to clients’ characteristics. Due to scarcity of available data and significant label noise variations among clients in FL, existing state-of-the-art centralized approaches exhibit unsatisfactory performance, whereas prior FL studies rely on excessive on-device computational schemes or additional clean data available on the server. We propose FedLN, a framework to deal with label noise across different FL training stages, namely FL initialization, on-device model training, and server model aggregation, able to accommodate the diverse computational capabilities of devices in an FL system. Specifically, FedLN computes per-client noise level estimation in a single federated round and improves the models’ performance by either correcting or mitigating the effect of noisy samples. Our evaluation on various publicly available vision and audio datasets demonstrates a 22% improvement on average compared to other existing methods for a label noise level of 60%. We further validate the efficiency of FedLN in human-annotated real-world noisy datasets and report a 4.8% increase on average in models’ recognition performance, highlighting that FedLN can be useful for improving FL services provided to everyday users.",
+    "authors": [
+     "Vasileios Tsouvalas",
+     "Aaqib Saeed",
+     "Tanır Özçelebi",
+     "Nirvana Meratnia"
+    ],
+    "url": "https://doi.org/10.1145/3626242"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4391271974",
+    "doi": "https://doi.org/10.48550/arxiv.2401.13360",
+    "title": "Understanding and Mitigating the Bias in Sample Selection for Learning with Noisy Labels",
+    "year": 2024,
+    "venue": "arXiv",
+    "cited_by": 11,
+    "abstract": "Learning with noisy labels aims to ensure model generalization given a label-corrupted training set. The sample selection strategy achieves promising performance by selecting a label-reliable subset for model training. In this paper, we empirically reveal that existing sample selection methods suffer from both data and training bias that are represented as imbalanced selected sets and accumulation errors in practice, respectively. However, only the training bias was handled in previous studies. To address this limitation, we propose a noIse-Tolerant Expert Model (ITEM) for debiased learning in sample selection. Specifically, to mitigate the training bias, we design a robust network architecture that integrates with multiple experts. Compared with the prevailing double-branch network, our network exhibits better performance of selection and prediction by ensembling these experts while training with fewer parameters. Meanwhile, to mitigate the data bias, we propose a mixed sampling strategy based on two weight-based data samplers. By training on the mixture of two class-discriminative mini-batches, the model mitigates the effect of the imbalanced training set while avoiding sparse representations that are easily caused by sampling strategies. Extensive experiments and analyses demonstrate the effectiveness of ITEM. Our code is available at this url \\href{https://github.com/1998v7/ITEM}{ITEM}.",
+    "authors": [
+     "Qi Wei",
+     "Lei Feng",
+     "Haobo Wang",
+     "Bo An"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2401.13360"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3046688540",
+    "doi": "https://doi.org/10.1609/aaai.v35i12.17244",
+    "title": "Learning to Purify Noisy Labels via Meta Soft Label Corrector",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 118,
+    "abstract": "Recent deep neural networks (DNNs) can easily overfit to biased training data with noisy labels. Label correction strategy is commonly used to alleviate this issue by identifying suspected noisy labels and then correcting them. Current approaches to correcting corrupted labels usually need manually pre-defined label correction rules, which makes it hard to apply in practice due to the large variations of such manual strategies with respect to different problems. To address this issue, we propose a meta-learning model, aiming at attaining an automatic scheme which can estimate soft labels through meta-gradient descent step under the guidance of a small amount of noise-free meta data. By viewing the label correction procedure as a meta-process and using a meta-learner to automatically correct labels, our method can adaptively obtain rectified soft labels gradually in iteration according to current training problems. Besides, our method is model-agnostic and can be combined with any other existing classification models with ease to make it available to noisy label cases. Comprehensive experiments substantiate the superiority of our method in both synthetic and real-world problems with noisy labels compared with current state-of-the-art label correction strategies.",
+    "authors": [
+     "Yichen Wu",
+     "Jun Shu",
+     "Qi Xie",
+     "Qian Zhao",
+     "Deyu Meng"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i12.17244"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7214775615",
+    "doi": "https://doi.org/10.48550/arxiv.2609.32976",
+    "title": "Adaptive Ensemble Selection for Noisy Labels on Tabular Data",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Incorrect or corrupted labels in tabular datasets can significantly degrade supervised learning performance, particularly when mislabeling is subtle and not easily detectable from feature space alone. In the context of automated or AI-augmented data science workflows, robust detection of such label noise is critical for building reliable models. We propose a data-centric reasoning module for AI data science systems that automatically diagnoses dataset quality and selects appropriate cleaning strategies. Given a dataset, a meta-model predicts weights over a diverse set of detectors, including confidence-based, neighborhood-based, and distributional methods. Across benchmark datasets with controlled noise, our approach achieves performance comparable to a Confident Learning baseline on average, with dataset-dependent gains and losses, particularly in heterogeneous regimes. We further show that detector effectiveness is systematically linked to dataset properties. These results demonstrate the value of descriptor-driven, data-centric ensembling as a component of AI-assisted data-science pipelines for robust dataset assessment and model reliability.",
+    "authors": [
+     "Faizaan Ali",
+     "Inwon Kang",
+     "Oshani Wasana Seneviratne"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2609.32976"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3171815127",
+    "doi": "https://doi.org/10.48550/arxiv.2106.00455",
+    "title": "Instance Correction for Learning with Open-set Noisy Labels",
+    "year": 2021,
+    "venue": "arXiv",
+    "cited_by": 14,
+    "abstract": "The problem of open-set noisy labels denotes that part of training data have a different label space that does not contain the true class. Lots of approaches, e.g., loss correction and label correction, cannot handle such open-set noisy labels well, since they need training data and test data to share the same label space, which does not hold for learning with open-set noisy labels. The state-of-the-art methods thus employ the sample selection approach to handle open-set noisy labels, which tries to select clean data from noisy data for network parameters updates. The discarded data are seen to be mislabeled and do not participate in training. Such an approach is intuitive and reasonable at first glance. However, a natural question could be raised \"can such data only be discarded during training?\". In this paper, we show that the answer is no. Specifically, we discuss that the instances of discarded data could consist of some meaningful information for generalization. For this reason, we do not abandon such data, but use instance correction to modify the instances of the discarded data, which makes the predictions for the discarded data consistent with given labels. Instance correction are performed by targeted adversarial attacks. The corrected data are then exploited for training to help generalization. In addition to the analytical results, a series of empirical evidences are provided to justify our claims.",
+    "authors": [
+     "Xiaobo Xia",
+     "Tongliang Liu",
+     "Bo Han",
+     "Mingming Gong",
+     "Jun Yu",
+     "Niu, Gang",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2106.00455"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4385767824",
+    "doi": "https://doi.org/10.24963/ijcai.2023/92",
+    "title": "MILD: Modeling the Instance Learning Dynamics for Learning with Noisy Labels",
+    "year": 2023,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "cited_by": 12,
+    "abstract": "Despite deep learning has achieved great success, it often relies on a large amount of training data with accurate labels, which are expensive and time-consuming to collect. A prominent direction to reduce the cost is to learn with noisy labels, which are ubiquitous in the real-world applications. A critical challenge for such a learning task is to reduce the effect of network memorization on the falsely-labeled data. In this work, we propose an iterative selection approach based on the Weibull mixture model, which identifies clean data by considering the overall learning dynamics of each data instance. In contrast to the previous small-loss heuristics, we leverage the observation that deep network is easy to memorize and hard to forget clean data. In particular, we measure the difficulty of memorization and forgetting for each instance via the transition times between being misclassified and being memorized in training, and integrate them into a novel metric for selection. Based on the proposed metric, we retain a subset of identified clean data and repeat the selection procedure to iteratively refine the clean subset, which is finally used for model training. To validate our method, we perform extensive experiments on synthetic noisy datasets and real-world web data, and our strategy outperforms existing noisy-label learning methods.",
+    "authors": [
+     "Chuanyang Hu",
+     "Shipeng Yan",
+     "Zhitong Gao",
+     "Xuming He"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2023/92"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4403620919",
+    "doi": "https://doi.org/10.48550/arxiv.2409.06830",
+    "title": "Noisy Early Stopping for Noisy Labels",
+    "year": 2024,
+    "venue": "arXiv",
+    "cited_by": 3,
+    "abstract": "Training neural network classifiers on datasets contaminated with noisy labels significantly increases the risk of overfitting. Thus, effectively implementing Early Stopping in noisy label environments is crucial. Under ideal circumstances, Early Stopping utilises a validation set uncorrupted by label noise to effectively monitor generalisation during training. However, obtaining a noise-free validation dataset can be costly and challenging to obtain. This study establishes that, in many typical learning environments, a noise-free validation set is not necessary for effective Early Stopping. Instead, near-optimal results can be achieved by monitoring accuracy on a noisy dataset - drawn from the same distribution as the noisy training set. Referred to as `Noisy Early Stopping' (NES), this method simplifies and reduces the cost of implementing Early Stopping. We provide theoretical insights into the conditions under which this method is effective and empirically demonstrate its robust performance across standard benchmarks using common loss functions.",
+    "authors": [
+     "William Toner",
+     "Amos J. Storkey"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2409.06830"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4389252434",
+   "doi": "https://doi.org/10.1109/tpami.2023.3338268",
+   "title": "Knockoffs-SPR: Clean Sample Selection in Learning With Noisy Labels",
+   "year": 2023,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 28,
+   "abstract": "A noisy training set usually leads to the degradation of the generalization and robustness of neural networks. In this article, we propose a novel theoretically guaranteed clean sample selection framework for learning with noisy labels. Specifically, we first present a Scalable Penalized Regression (SPR) method, to model the linear relation between network features and one-hot labels. In SPR, the clean data are identified by the zero mean-shift parameters solved in the regression model. We theoretically show that SPR can recover clean data under some conditions. Under general scenarios, the conditions may be no longer satisfied; and some noisy data are falsely selected as clean data. To solve this problem, we propose a data-adaptive method for Scalable Penalized Regression with Knockoff filters (Knockoffs-SPR), which is provable to control the False-Selection-Rate (FSR) in the selected clean data. To improve the efficiency, we further present a split algorithm that divides the whole training set into small pieces that can be solved in parallel to make the framework scalable to large datasets. While Knockoffs-SPR can be regarded as a sample selection module for a standard supervised training pipeline, we further combine it with a semi-supervised algorithm to exploit the support of noisy data as unlabeled data. Experimental results on several benchmark datasets and real-world noisy datasets show the effectiveness of our framework and validate the theoretical results of Knockoffs-SPR.",
+   "authors": [
+    "Yikai Wang",
+    "Yanwei Fu",
+    "Xinwei Sun"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2023.3338268"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4402502610",
+   "doi": "https://doi.org/10.1145/3664647.3680664",
+   "title": "CLIPCleaner: Cleaning Noisy Labels with CLIP",
+   "year": 2024,
+   "venue": "ACM International Conference on Multimedia (ACM MM)",
+   "cited_by": 55,
+   "abstract": "Learning with Noisy labels (LNL) poses a significant challenge for the Machine Learning community. Some of the most widely used approaches that select as clean samples for which the model itself (the in-training model) has high confidence, e.g., 'small loss', can suffer from the so called 'self-confirmation' bias. This bias arises because the in-training model, is at least partially trained on the noisy labels. Furthermore, in the classification case, an additional challenge arises because some of the label noise is between classes that are visually very similar (`hard noise'). This paper addresses these challenges by proposing a method ( CLIPCleaner ) that leverages CLIP, a powerful Vision-Language (VL) model for constructing a zero-shot classifier for efficient, offline, clean sample selection. This has the advantage that the sample selection is decoupled from the in-training model and that the sample selection is aware of the semantic and visual similarities between the classes due to the way that CLIP is trained. We provide theoretical justifications and empirical evidence to demonstrate the advantages of CLIP for LNL compared to conventional pre-trained models. Compared to current methods that combine iterative sample selection with various techniques, CLIPCleaner offers a simple, single-step approach that achieves competitive or superior performance on benchmark datasets. To the best of our knowledge, this is the first time a VL model has been used for sample selection to address the problem of Learning with Noisy Labels (LNL), highlighting their potential in the domain.",
+   "authors": [
+    "Feng Chen",
+    "Georgios Tzimiropoulos",
+    "Ioannis Patras"
+   ],
+   "url": "https://doi.org/10.1145/3664647.3680664"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4409641101",
+   "doi": "https://doi.org/10.1109/tcsvt.2025.3562561",
+   "title": "Unbiased Sample Selection and Label Improvement for Mitigating Noisy Labels in Class-Imbalanced Datasets",
+   "year": 2025,
+   "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "cited_by": 6,
+   "abstract": "Real-world datasets often suffer from both noisy labels and imbalanced class distribution, presenting significant challenges for the effective deployment of deep neural networks (DNNs). Existing studies typically address these challenges separately and struggle to perform effectively when they occur simultaneously. In this paper, we introduce an unbiased Sample Selection method based on the Graph Attention Network (GAT), namely GSS. GSS can effectively divide the training set into clean and noisy subsets while avoiding sample selection bias by analyzing the intrinsic relationships between the training set and a small clean validation set. For the clean subset, we propose an Adaptive Label Refinement (ALR) strategy to improve the reliability of the labels within the clean subset. ALR dynamically integrates the network’s predictions with the given labels, mitigating the adverse impacts of misidentification. For the noisy subset, we introduce a Class-Balanced Pseudo Labeling (CBPL) method. CBPL addresses the cognitive bias in model predictions caused by class imbalance by integrating class distribution information into the pseudo-label generation process, resulting in more accurate pseudo-labels. Comprehensive evaluations on both synthetic and real-world datasets highlight the effectiveness and superiority of our approach, especially in scenarios characterized by noisy labels and imbalanced class distributions.",
+   "authors": [
+    "Yuan Wang",
+    "Yakun Chang",
+    "Ying Hua Qin",
+    "Yao Zhao",
+    "Shikui Wei"
+   ],
+   "url": "https://doi.org/10.1109/tcsvt.2025.3562561"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3168393738",
+   "doi": "https://doi.org/10.48550/arxiv.2106.00445",
+   "title": "Sample Selection with Uncertainty of Losses for Learning with Noisy Labels",
+   "year": 2022,
+   "venue": "International Conference on Learning Representations",
+   "cited_by": 180,
+   "abstract": "In learning with noisy labels, the sample selection approach is very popular, which regards small-loss data as correctly labeled during training. However, losses are generated on-the-fly based on the model being trained with noisy labels, and thus large-loss data are likely but not certainly to be incorrect. There are actually two possibilities of a large-loss data point: (a) it is mislabeled, and then its loss decreases slower than other data, since deep neural networks \"learn patterns first\"; (b) it belongs to an underrepresented group of data and has not been selected yet. In this paper, we incorporate the uncertainty of losses by adopting interval estimation instead of point estimation of losses, where lower bounds of the confidence intervals of losses derived from distribution-free concentration inequalities, but not losses themselves, are used for sample selection. In this way, we also give large-loss but less selected data a try; then, we can better distinguish between the cases (a) and (b) by seeing if the losses effectively decrease with the uncertainty after the try. As a result, we can better explore underrepresented data that are correctly labeled but seem to be mislabeled at first glance. Experiments demonstrate that the proposed method is superior to baselines and robust to a broad range of label noise types.",
+   "authors": [
+    "Xiaobo Xia",
+    "Tongliang Liu",
+    "Bo Han",
+    "Mingming Gong",
+    "Jun Yu",
+    "Niu, Gang",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2106.00445"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4401442103",
+   "doi": "https://doi.org/10.1007/s11263-024-02187-4",
+   "title": "SplitNet: Learnable Clean-Noisy Label Splitting for Learning with Noisy Labels",
+   "year": 2024,
+   "venue": "International Journal of Computer Vision",
+   "cited_by": 28,
+   "abstract": "Annotating the dataset with high-quality labels is crucial for deep networks’ performance, but in real-world scenarios, the labels are often contaminated by noise. To address this, some methods were recently proposed to automatically split clean and noisy labels among training data, and learn a semi-supervised learner in a Learning with Noisy Labels (LNL) framework. However, they leverage a handcrafted module for clean-noisy label splitting, which induces a confirmation bias in the semi-supervised learning phase and limits the performance. In this paper, for the first time, we present a learnable module for clean-noisy label splitting, dubbed SplitNet, and a novel LNL framework which complementarily trains the SplitNet and main network for the LNL task. We also propose to use a dynamic threshold based on split confidence by SplitNet to optimize the semi-supervised learner better. To enhance SplitNet training, we further present a risk hedging method. Our proposed method performs at a state-of-the-art level, especially in high noise ratio settings on various LNL benchmarks.",
+   "authors": [
+    "Daehwan Kim",
+    "Kwangrok Ryoo",
+    "Hansang Cho",
+    "Seungryong Kim"
+   ],
+   "url": "https://doi.org/10.1007/s11263-024-02187-4"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4402618519",
+   "doi": "https://doi.org/10.1016/j.icte.2024.09.007",
+   "title": "A review on label cleaning techniques for learning with noisy labels",
+   "year": 2024,
+   "venue": "ICT Express",
+   "cited_by": 24,
+   "abstract": "Classification models categorize objects into given classes, guided by training samples with input features and labels. In practice, however, labels can be corrupted by human error or mistakes, known as label noise, which degrades classification accuracy. To address this issue, recently, various works propose the algorithms to clean datasets with label noise. We categorize the algorithms in granular ways, and review the algorithms, such as sample selection, label correction, and select-and-correct algorithms, based on the categorization. In addition, we provide future research directions for cleaning datasets, considering practical challenges, such as class imbalance, class incremental learning, and corrupted input features.",
+   "authors": [
+    "Jongmin Shin",
+    "Jonghyeon Won",
+    "Hyun-Suk Lee",
+    "Jang-Won Lee"
+   ],
+   "url": "https://doi.org/10.1016/j.icte.2024.09.007"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3110687497",
+   "doi": "https://doi.org/10.1609/aaai.v35i12.17319",
+   "title": "Meta Label Correction for Noisy Label Learning",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 305,
+   "abstract": "Leveraging weak or noisy supervision for building effective machine learning models has long been an important research problem. Its importance has further increased recently due to the growing need for large-scale datasets to train deep learning models. Weak or noisy supervision could originate from multiple sources including non-expert annotators or automatic labeling based on heuristics or user interaction signals. There is an extensive amount of previous work focusing on leveraging noisy labels. Most notably, recent work has shown impressive gains by using a meta-learned instance re-weighting approach where a meta-learning framework is used to assign instance weights to noisy labels. In this paper, we extend this approach via posing the problem as a label correction problem within a meta-learning framework. We view the label correction procedure as a meta-process and propose a new meta-learning based framework termed MLC (Meta Label Correction) for learning with noisy labels. Specifically, a label correction network is adopted as a meta-model to produce corrected labels for noisy labels while the main model is trained to leverage the corrected labels. Both models are jointly trained by solving a bi-level optimization problem. We run extensive experiments with different label noise levels and types on both image recognition and text classification tasks. We compare the re-weighing and correction approaches showing that the correction framing addresses some of the limitations of re-weighting. We also show that the proposed MLC approach outperforms previous methods in both image and language tasks.",
+   "authors": [
+    "Guoqing Zheng",
+    "Ahmed Hassan Awadallah",
+    "Susan T. Dumais"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i12.17319"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W1514928307",
+   "doi": "https://doi.org/10.1109/tpami.2015.2456899",
+   "title": "Classification with Noisy Labels by Importance Reweighting",
+   "year": 2015,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 1087,
+   "abstract": "In this paper, we study a classification problem in which sample labels are randomly corrupted. In this scenario, there is an unobservable sample with noise-free labels. However, before being observed, the true labels are independently flipped with a probability ρ ∈ [0,0.5), and the random label noise can be class-conditional. Here, we address two fundamental problems raised by this scenario. The first is how to best use the abundant surrogate loss functions designed for the traditional classification problem when there is label noise. We prove that any surrogate loss function can be used for classification with noisy labels by using importance reweighting, with consistency assurance that the label noise does not ultimately hinder the search for the optimal classifier of the noise-free sample. The other is the open problem of how to obtain the noise rate ρ. We show that the rate is upper bounded by the conditional probability P(∧Y|X) of the noisy sample. Consequently, the rate can be estimated, because the upper bound can be easily reached in classification problems. Experimental results on synthetic and real datasets confirm the efficiency of our methods.",
+   "authors": [
+    "Tongliang Liu",
+    "Dacheng Tao"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2015.2456899"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3102583815",
+   "doi": "https://doi.org/10.48550/arxiv.2007.00151",
+   "title": "Early-Learning Regularization Prevents Memorization of Noisy Labels",
+   "year": 2020,
+   "venue": "neural information processing systems",
+   "cited_by": 904,
+   "abstract": "We propose a novel framework to perform classification via deep learning in the presence of noisy annotations. When trained on noisy labels, deep neural networks have been observed to first fit the training data with clean labels during an \"early learning\" phase, before eventually memorizing the examples with false labels. We prove that early learning and memorization are fundamental phenomena in high-dimensional classification tasks, even in simple linear models, and give a theoretical explanation in this setting. Motivated by these findings, we develop a new technique for noisy classification tasks, which exploits the progress of the early learning phase. In contrast with existing approaches, which use the model output during early learning to detect the examples with clean labels, and either ignore or attempt to correct the false labels, we take a different route and instead capitalize on early learning via regularization. There are two key elements to our approach. First, we leverage semi-supervised learning techniques to produce target probabilities based on the model outputs. Second, we design a regularization term that steers the model towards these targets, implicitly preventing memorization of the false labels. The resulting framework is shown to provide robustness to noisy annotations on several standard benchmarks and real-world datasets, where it achieves results comparable to the state of the art.",
+   "authors": [
+    "Sheng Liu",
+    "Jonathan Weed",
+    "Narges Razavian",
+    "Carlos Fernandez‐Granda"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2007.00151"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4319300592",
+   "doi": "https://doi.org/10.1109/wacv56688.2023.00531",
+   "title": "Bootstrapping the Relationship Between Images and Their Clean and Noisy Labels",
+   "year": 2023,
+   "venue": "IEEE Winter Conference on Applications of Computer Vision",
+   "cited_by": 31,
+   "abstract": "Many state-of-the-art noisy-label learning methods rely on learning mechanisms that estimate the samples’ clean labels during training and discard their original noisy labels. However, this approach prevents the learning of the relationship between images, noisy labels and clean labels, which has been shown to be useful when dealing with instance-dependent label noise problems. Further-more, methods that do aim to learn this relationship re-quire cleanly annotated subsets of data, as well as distillation or multi-faceted models for training. In this paper, we propose a new training algorithm that relies on a simple model to learn the relationship between clean and noisy labels without the need for a cleanly labelled subset of data. Our algorithm follows a 3-stage process, namely: 1) self-supervised pre-training followed by an early-stopping training of the classifier to confidently predict clean labels for a subset of the training set; 2) use the clean set from stage (1) to bootstrap the relationship between images, noisy labels and clean labels, which we exploit for effective relabelling of the remaining training set using semi-supervised learning; and 3) supervised training of the classifier with all relabelled samples from stage (2). By learning this relationship, we achieve state-of-the-art performance in asymmetric and instance-dependent label noise problems1. Code is available at https://github.com/btsmart/bootstrapping-label-noise.",
+   "authors": [
+    "Brandon Smart",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1109/wacv56688.2023.00531"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3173874704",
+   "doi": "https://doi.org/10.1109/cvpr46437.2021.00515",
+   "title": "Jo-SRC: A Contrastive Approach for Combating Noisy Labels",
+   "year": 2021,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 271,
+   "abstract": "Due to the memorization effect in Deep Neural Networks (DNNs), training with noisy labels usually results in inferior model performance. Existing state-of-the-art methods primarily adopt a sample selection strategy, which selects small-loss samples for subsequent training. However, prior literature tends to perform sample selection within each mini-batch, neglecting the imbalance of noise ratios in different mini-batches. Moreover, valuable knowledge within high-loss samples is wasted. To this end, we propose a noise-robust approach named Jo-SRC (Joint Sample Selection and Model Regularization based on Consistency). Specifically, we train the network in a contrastive learning manner. Predictions from two different views of each sample are used to estimate its \"likelihood\" of being clean or out-of-distribution. Furthermore, we propose a joint loss to advance the model generalization performance by introducing consistency regularization. Extensive experiments have validated the superiority of our approach over existing state-of-the-art methods. The source code and models have been made available at https://github.com/NUST-Machine-Intelligence-Laboratory/Jo-SRC.",
+   "authors": [
+    "Yazhou Yao",
+    "Zeren Sun",
+    "Chuanyi Zhang",
+    "Fumin Shen",
+    "Qi Wu",
+    "Jian Zhang",
+    "Zhenmin Tang"
+   ],
+   "url": "https://doi.org/10.1109/cvpr46437.2021.00515"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4282938511",
+   "doi": "https://doi.org/10.1109/tpami.2022.3180545",
+   "title": "Extended : Learning with Mixed Closed-set and Open-set Noisy Labels",
+   "year": 2022,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 85,
+   "abstract": "The noise transition matrix T, reflecting the probabilities that true labels flip into noisy ones, is of vital importance to model label noise and build statistically consistent classifiers. The traditional transition matrix is limited to model closed-set label noise, where noisy training data have true class labels within the noisy label set. It is unfitted to employ such a transition matrix to model open-set label noise, where some true class labels are outside the noisy label set. Therefore, when considering a more realistic situation, i.e., both closed-set and open-set label noises occur, prior works will give unbelievable solutions. Besides, the traditional transition matrix is mostly limited to model instance-independent label noise, which may not perform well in practice. In this paper, we focus on learning with the mixed closed-set and open-set noisy labels. We address the aforementioned issues by extending the traditional transition matrix to be able to model mixed label noise, and further to the cluster-dependent transition matrix to better combat the instance-dependent label noise in real-world applications. We term the proposed transition matrix as the cluster-dependent extended transition matrix. An unbiased estimator (i.e., extended T-estimator) has been designed to estimate the cluster-dependent extended transition matrix by only exploiting the noisy data. Comprehensive experiments validate that our method can better cope with realistic label noise, following its more robust performance than the prior state-of-the-art label-noise learning methods.",
+   "authors": [
+    "Xiaobo Xia",
+    "Bo Han",
+    "Nannan Wang",
+    "Jiankang Deng",
+    "Jiatong Li",
+    "Yinian Mao",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2022.3180545"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2990019157",
+   "doi": "https://doi.org/10.1109/iccv.2019.00524",
+   "title": "Deep Self-Learning From Noisy Labels",
+   "year": 2019,
+   "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "cited_by": 402,
+   "abstract": "ConvNets achieve good results when training from clean data, but learning from noisy labels significantly degrades performances and remains challenging. Unlike previous works constrained by many conditions, making them infeasible to real noisy cases, this work presents a novel deep self-learning framework to train a robust network on the real noisy datasets without extra supervision. The proposed approach has several appealing benefits. (1) Different from most existing work, it does not rely on any assumption on the distribution of the noisy labels, making it robust to real noises. (2) It does not need extra clean supervision or accessorial network to help training. (3) A self-learning framework is proposed to train the network in an iterative end-to-end manner, which is effective and efficient. Extensive experiments in challenging benchmarks such as Clothing1M and Food101-N show that our approach outperforms its counterparts in all empirical settings.",
+   "authors": [
+    "Jiangfan Han",
+    "Ping Luo",
+    "Xiaogang Wang"
+   ],
+   "url": "https://doi.org/10.1109/iccv.2019.00524"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4412727660",
+   "doi": "https://doi.org/10.3390/bioengineering12070743",
+   "title": "Dual-Stage Clean-Sample Selection for Incremental Noisy Label Learning",
+   "year": 2025,
+   "venue": "Bioengineering",
+   "cited_by": 2,
+   "abstract": "Class-incremental learning (CIL) in deep neural networks is affected by catastrophic forgetting (CF), where acquiring knowledge of new classes leads to the significant degradation of previously learned representations. This challenge is particularly severe in medical image analysis, where costly, expertise-dependent annotations frequently contain pervasive and hard-to-detect noisy labels that substantially compromise model performance. While existing approaches have predominantly addressed CF and noisy labels as separate problems, their combined effects remain largely unexplored. To address this critical gap, this paper presents a dual-stage clean-sample selection method for Incremental Noisy Label Learning (DSCNL). Our approach comprises two key components: (1) a dual-stage clean-sample selection module that identifies and leverages high-confidence samples to guide the learning of reliable representations while mitigating noise propagation during training, and (2) an experience soft-replay strategy for memory rehearsal to improve the model's robustness and generalization in the presence of historical noisy labels. This integrated framework effectively suppresses the adverse influence of noisy labels while simultaneously alleviating catastrophic forgetting. Extensive evaluations on public medical image datasets demonstrate that DSCNL consistently outperforms state-of-the-art CIL methods across diverse classification tasks. The proposed method boosts the average accuracy by 55% and 31% compared with baseline methods on datasets with different noise levels, and achieves an average noise reduction rate of 73% under original noise conditions, highlighting its effectiveness and applicability in real-world medical imaging scenarios.",
+   "authors": [
+    "Jianyang Li",
+    "Xin Ma",
+    "Yonghong Shi"
+   ],
+   "url": "https://doi.org/10.3390/bioengineering12070743"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2963460857",
+   "doi": "https://doi.org/10.1109/tifs.2018.2833032",
+   "title": "A Light CNN for Deep Face Representation With Noisy Labels",
+   "year": 2018,
+   "venue": "IEEE Transactions on Information Forensics and Security",
+   "cited_by": 1420,
+   "abstract": "The volume of convolutional neural network (CNN) models proposed for face recognition has been continuously growing larger to better fit the large amount of training data. When training data are obtained from the Internet, the labels are likely to be ambiguous and inaccurate. This paper presents a Light CNN framework to learn a compact embedding on the large-scale face data with massive noisy labels. First, we introduce a variation of maxout activation, called max-feature-map (MFM), into each convolutional layer of CNN. Different from maxout activation that uses many feature maps to linearly approximate an arbitrary convex activation function, MFM does so via a competitive relationship. MFM can not only separate noisy and informative signals but also play the role of feature selection between two feature maps. Second, three networks are carefully designed to obtain better performance, meanwhile, reducing the number of parameters and computational costs. Finally, a semantic bootstrapping method is proposed to make the prediction of the networks more consistent with noisy labels. Experimental results show that the proposed framework can utilize large-scale noisy data to learn a Light model that is efficient in computational costs and storage spaces. The learned single network with a 256-D representation achieves state-of-the-art results on various face benchmarks without fine-tuning.",
+   "authors": [
+    "Xiang Wu",
+    "Ran He",
+    "Zhenan Sun",
+    "T.N. Tan"
+   ],
+   "url": "https://doi.org/10.1109/tifs.2018.2833032"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3175103763",
+   "doi": "https://doi.org/10.1109/cvpr46437.2021.00793",
+   "title": "Augmentation Strategies for Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 195,
+   "abstract": "Imperfect labels are ubiquitous in real-world datasets. Several recent successful methods for training deep neural networks (DNNs) robust to label noise have used two primary techniques: filtering samples based on loss during a warm-up phase to curate an initial set of cleanly labeled samples, and using the output of a network as a pseudo-label for subsequent loss calculations. In this paper, we evaluate different augmentation strategies for algorithms tackling the \"learning with noisy labels\" problem. We propose and examine multiple augmentation strategies and evaluate them using synthetic datasets based on CIFAR-10 and CIFAR-100, as well as on the real-world dataset Clothing1M. Due to several commonalities in these algorithms, we find that using one set of augmentations for loss modeling tasks and another set for learning is the most effective, improving results on the state-of-the-art and other previous methods. Furthermore, we find that applying augmentation during the warm-up period can negatively impact the loss convergence behavior of correctly versus incorrectly labeled samples. We introduce this augmentation strategy to the state-of-the-art technique and demonstrate that we can improve performance across all evaluated noise levels. In particular, we improve accuracy on the CIFAR-10 benchmark at 90% symmetric noise by more than 15% in absolute accuracy, and we also improve performance on the Clothing1M dataset.",
+   "authors": [
+    "Kento Nishi",
+    "Yi Ding",
+    "Alex Rich",
+    "Tobias Höllerer"
+   ],
+   "url": "https://doi.org/10.1109/cvpr46437.2021.00793"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4386075521",
+   "doi": "https://doi.org/10.1109/cvpr52729.2023.01122",
+   "title": "Twin Contrastive Learning with Noisy Labels",
+   "year": 2023,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 194,
+   "abstract": "Learning from noisy data is a challenging task that sig-nificantly degenerates the model performance. In this paper, we present TCL, a novel twin contrastive learning model to learn robust representations and handle noisy labels for classification. Specifically, we construct a Gaussian mixture model (GMM) over the representations by injecting the supervised model predictions into GMM to link label- free latent variables in GMM with label-noisy annotations. Then, TCL detects the examples with wrong labels as the out- of-distribution examples by another two-component GMM, taking into account the data distribution. We further propose a cross-supervision with an entropy regularization loss that bootstraps the true targets from model predictions to handle the noisy labels. As a result, TCL can learn discriminative representations aligned with estimated labels through mixup and contrastive learning. Extensive experimental results on several standard benchmarks and real-world datasets demonstrate the superior performance of TCL. In particular, TCL achieves 7.5% improvements on CIFAR-10 with 90% noisy label-an extremely noisy scenario. The source code is available at https://github.com/Hzzone/TCL.",
+   "authors": [
+    "Zhizhong Huang",
+    "Junping Zhang",
+    "Hongming Shan"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52729.2023.01122"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3034266240",
+   "doi": "https://doi.org/10.48550/arxiv.2011.10077",
+   "title": "Error-Bounded Correction of Noisy Labels",
+   "year": 2020,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 150,
+   "abstract": "To collect large scale annotated data, it is inevitable to introduce label noise, i.e., incorrect class labels. To be robust against label noise, many successful methods rely on the noisy classifiers (i.e., models trained on the noisy training data) to determine whether a label is trustworthy. However, it remains unknown why this heuristic works well in practice. In this paper, we provide the first theoretical explanation for these methods. We prove that the prediction of a noisy classifier can indeed be a good indicator of whether the label of a training data is clean. Based on the theoretical result, we propose a novel algorithm that corrects the labels based on the noisy classifier prediction. The corrected labels are consistent with the true Bayesian optimal classifier with high probability. We incorporate our label correction algorithm into the training of deep neural networks and train models that achieve superior testing performance on multiple public datasets.",
+   "authors": [
+    "Songzhu Zheng",
+    "Pengxiang Wu",
+    "Aman Goswami",
+    "Mayank Goswami",
+    "Dimitris N. Metaxas",
+    "Chao Chen"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2011.10077"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7238569579",
+   "doi": null,
+   "title": "Delving into Noisy Label Detection with Clean Data",
+   "year": 2023,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 15,
+   "abstract": "A critical element of learning with noisy labels is noisy label detection. Notably, numerous previous works assume that no source of labels can be clean in a noisy label detection context. In this work, we relax this assumption and assume that a small subset of the training data is clean, which enables substantial noisy label detection performance gains. Specifically, we propose a novel framework that leverages clean data by framing the problem of noisy label detection with clean data as a multiple hypothesis testing problem. Moreover, we propose BHN, a simple yet effective approach for noisy label detection that integrates the Benjamini-Hochberg (BH) procedure into deep neural networks. BHN achieves $\\textit{state-of-the-art}$ performance and outperforms baselines by $\\textbf{28.48}$% in terms of false discovery rate (FDR) and by $\\textbf{18.99}$% in terms of F1 on CIFAR-10. Extensive ablation studies further demonstrate the superiority of BHN. Our code is available at https://github.com/ChenglinYu/BHN.",
+   "authors": [
+    "Chenglin Yu",
+    "Xinsong Ma",
+    "Weiwei Liu"
+   ],
+   "url": "https://openalex.org/W7238569579"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4313135270",
+   "doi": "https://doi.org/10.1109/cvpr52688.2022.00041",
+   "title": "Selective-Supervised Contrastive Learning with Noisy Labels",
+   "year": 2022,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 376,
+   "abstract": "Deep networks have strong capacities of embedding data into latent representations and finishing following tasks. However, the capacities largely come from high-quality annotated labels, which are expensive to collect. Noisy labels are more affordable, but result in corrupted representations, leading to poor generalization performance. To learn robust representations and handle noisy labels, we propose selective-supervised contrastive learning (Sel-CL) in this paper. Specifically, Sel-CL extend supervised contrastive learning (Sup-CL), which is powerful in representation learning, but is degraded when there are noisy labels. Sel-CL tackles the direct cause of the problem of Sup-CL. That is, as Sup-CL works in a pair-wise manner, noisy pairs built by noisy labels mislead representation learning. To alleviate the issue, we select confident pairs out of noisy ones for Sup-CL without knowing noise rates. In the selection process, by measuring the agreement between learned representations and given labels, we first identify confident examples that are exploited to build confident pairs. Then, the representation similarity distribution in the built confident pairs is exploited to identify more confident pairs out of noisy pairs. All obtained confident pairs are finally used for Sup-CL to enhance representations. Experiments on multiple noisy datasets demonstrate the robustness of the learned representations by our method, following the state-of-the-art performance. Source codes are available at https://github.com/ShikunLi/Sel-Cl.",
+   "authors": [
+    "Shikun Li",
+    "Xiaobo Xia",
+    "Shiming Ge",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52688.2022.00041"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4390618169",
+   "doi": "https://doi.org/10.1007/s10994-023-06478-8",
+   "title": "No regret sample selection with noisy labels",
+   "year": 2024,
+   "venue": "Machine Learning",
+   "cited_by": 9,
+   "abstract": "",
+   "authors": [
+    "Heon Song",
+    "Nariaki Mitsuo",
+    "Seiichi Uchida",
+    "Daiki Suehiro"
+   ],
+   "url": "https://doi.org/10.1007/s10994-023-06478-8"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4312526008",
+   "doi": "https://doi.org/10.1109/cvpr52688.2022.00888",
+   "title": "Few-shot Learning with Noisy Labels",
+   "year": 2022,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 89,
+   "abstract": "Few-shot learning (FSL) methods typically assume clean support sets with accurately labeled samples when training on novel classes. This assumption can often be unrealistic: support sets, no matter how small, can still include mislabeled samples. Robustness to label noise is therefore essential for FSL methods to be practical, but this problem surprisingly remains largely unexplored. To address mislabeled samples in FSL settings, we make several technical contributions. (1) We offer simple, yet effective, feature aggregation methods, improving the prototypes used by ProtoNet, a popular FSL technique. (2) We describe a novel Transformer model for Noisy Few-Shot Learning (TraNFS). TraNFS leverages a transformer's attention mechanism to weigh mislabeled versus correct samples. (3) Finally, we extensively test these methods on noisy versions of MinilmageNet and TieredImageNet. Our results show that TraNFS is on-par with leading FSL methods on clean support sets, yet outperforms them, by far, in the presence of label noise.",
+   "authors": [
+    "Kevin J Liang",
+    "Samrudhdhi B. Rangrej",
+    "Vladan Petrović",
+    "Tal Hassner"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52688.2022.00888"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3108055363",
+   "doi": "https://doi.org/10.1109/mis.2022.3151466",
+   "title": "Robust Federated Learning With Noisy Labels",
+   "year": 2022,
+   "venue": "IEEE Intelligent Systems",
+   "cited_by": 166,
+   "abstract": "Federated learning enables local devices to jointly train the server model while keeping the data decentralized and private. In federated learning, all local data should be annotated by alternative labeling techniques since the annotator in the server cannot access the data. Therefore, it is hardly guaranteed that they are correctly annotated. Under this noisy label setting, local models form inconsistent class decision boundaries with one another, and their weights severely diverge, which are serious problems in federated learning. To solve these problems, we introduce a novel federated learning scheme that allows the server to cooperate with local models by interchanging class-wise centroids. The server aligns the class-wise centroids, which are central features of local data on each device, and broadcasts aligned centroids to selected clients every communication round. Updating local models with the aligned centroids helps us to form consistent class decision boundaries among local models, although the noise distributions in clients’ data are different from each other. Furthermore, we introduce a sample selection approach to filter out data with noisy labels and a label correction method to adjust the labels of noisy instances. Our experimental results show that our approach is noticeably effective in federated learning with noisy labels.",
+   "authors": [
+    "Seunghan Yang",
+    "Hyoungseob Park",
+    "Junyoung Byun",
+    "Changick Kim"
+   ],
+   "url": "https://doi.org/10.1109/mis.2022.3151466"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4293050728",
+   "doi": "https://doi.org/10.48550/arxiv.2208.08132",
+   "title": "Maximising the Utility of Validation Sets for Imbalanced Noisy-label Meta-learning",
+   "year": 2025,
+   "venue": "Transactions on machine learning research",
+   "cited_by": 5,
+   "abstract": "Meta-learning is an effective method to handle imbalanced and noisy-label learning, but it depends on a validation set containing randomly selected, manually labelled and balanced distributed samples. The random selection and manual labelling and balancing of this validation set is not only sub-optimal for meta-learning, but it also scales poorly with the number of classes. Hence, recent meta-learning papers have proposed ad-hoc heuristics to automatically build and label this validation set, but these heuristics are still sub-optimal for meta-learning. In this paper, we analyse the meta-learning algorithm and propose new criteria to characterise the utility of the validation set, based on: 1) the informativeness of the validation set; 2) the class distribution balance of the set; and 3) the correctness of the labels of the set. Furthermore, we propose a new imbalanced noisy-label meta-learning (INOLML) algorithm that automatically builds a validation set by maximising its utility using the criteria above. Our method shows significant improvements over previous meta-learning approaches and sets the new state-of-the-art on several benchmarks.",
+   "authors": [
+    "Hoang, Dung Anh",
+    "Cuong Cao Nguyen",
+    "Vasileios Belagiannis",
+    "Thanh-Toan Do",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2208.08132"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2963735582",
+   "doi": "https://doi.org/10.48550/arxiv.1804.06872",
+   "title": "Co-teaching: Robust Training of Deep Neural Networks with Extremely Noisy Labels",
+   "year": 2018,
+   "venue": "neural information processing systems",
+   "cited_by": 3001,
+   "abstract": "Deep learning with noisy labels is practically challenging, as the capacity of deep models is so high that they can totally memorize these noisy labels sooner or later during training. Nonetheless, recent studies on the memorization effects of deep neural networks show that they would first memorize training data of clean labels and then those of noisy labels. Therefore in this paper, we propose a new deep learning paradigm called Co-teaching for combating with noisy labels. Namely, we train two deep neural networks simultaneously, and let them teach each other given every mini-batch: firstly, each network feeds forward all data and selects some data of possibly clean labels; secondly, two networks communicate with each other what data in this mini-batch should be used for training; finally, each network back propagates the data selected by its peer network and updates itself. Empirical results on noisy versions of MNIST, CIFAR-10 and CIFAR-100 demonstrate that Co-teaching is much superior to the state-of-the-art methods in the robustness of trained deep models.",
+   "authors": [
+    "Bo Han",
+    "Quanming Yao",
+    "Xingrui Yu",
+    "Niu, Gang",
+    "Miao Xu",
+    "Weihua Hu",
+    "Ivor Wai-Hung Tsang",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1804.06872"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3173733742",
+   "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 48,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng‐Ann Heng"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3202345803",
+   "doi": "https://doi.org/10.48550/arxiv.2102.11628",
+   "title": "FINE Samples for Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "neural information processing systems",
+   "cited_by": 125,
+   "abstract": "Modern deep neural networks (DNNs) become frail when the datasets contain noisy (incorrect) class labels. Robust techniques in the presence of noisy labels can be categorized into two folds: developing noise-robust functions or using noise-cleansing methods by detecting the noisy data. Recently, noise-cleansing methods have been considered as the most competitive noisy-label learning algorithms. Despite their success, their noisy label detectors are often based on heuristics more than a theory, requiring a robust classifier to predict the noisy data with loss values. In this paper, we propose a novel detector for filtering label noise. Unlike most existing methods, we focus on each data's latent representation dynamics and measure the alignment between the latent distribution and each representation using the eigendecomposition of the data gram matrix. Our framework, coined as filtering noisy instances via their eigenvectors (FINE), provides a robust detector with derivative-free simple methods having theoretical guarantees. Under our framework, we propose three applications of the FINE: sample-selection approach, semi-supervised learning approach, and collaboration with noise-robust loss functions. Experimental results show that the proposed methods consistently outperform corresponding baselines for all three applications on various benchmark datasets.",
+   "authors": [
+    "Taehyeon Kim",
+    "Jongwoo Ko",
+    "Sangwook Cho",
+    "Jinhwan Choi",
+    "Se-Young Yun"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2102.11628"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3042609801",
+   "doi": "https://doi.org/10.1109/tnnls.2022.3152527",
+   "title": "Learning From Noisy Labels With Deep Neural Networks: A Survey",
+   "year": 2022,
+   "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+   "cited_by": 2163,
+   "abstract": "Deep learning has achieved remarkable success in numerous domains with help from large amounts of big data. However, the quality of data labels is a concern because of the lack of high-quality labels in many real-world scenarios. As noisy labels severely degrade the generalization performance of deep neural networks, learning from noisy labels (robust training) is becoming an important task in modern deep learning applications. In this survey, we first describe the problem of learning with label noise from a supervised learning perspective. Next, we provide a comprehensive review of 62 state-of-the-art robust training methods, all of which are categorized into five groups according to their methodological difference, followed by a systematic comparison of six properties used to evaluate their superiority. Subsequently, we perform an in-depth analysis of noise rate estimation and summarize the typically used evaluation methodology, including public noisy datasets and evaluation metrics. Finally, we present several promising research directions that can serve as a guideline for future studies.",
+   "authors": [
+    "Hwanjun Song",
+    "Minseok Kim",
+    "Dongmin Park",
+    "Yooju Shin",
+    "Jae-Gil Lee"
+   ],
+   "url": "https://doi.org/10.1109/tnnls.2022.3152527"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4310998087",
+   "doi": "https://doi.org/10.48550/arxiv.2212.04055",
+   "title": "Mitigating Memorization of Noisy Labels by Clipping the Model Prediction",
+   "year": 2023,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 66,
+   "abstract": "In the presence of noisy labels, designing robust loss functions is critical for securing the generalization performance of deep neural networks. Cross Entropy (CE) loss has been shown to be not robust to noisy labels due to its unboundedness. To alleviate this issue, existing works typically design specialized robust losses with the symmetric condition, which usually lead to the underfitting issue. In this paper, our key idea is to induce a loss bound at the logit level, thus universally enhancing the noise robustness of existing losses. Specifically, we propose logit clipping (LogitClip), which clamps the norm of the logit vector to ensure that it is upper bounded by a constant. In this manner, CE loss equipped with our LogitClip method is effectively bounded, mitigating the overfitting to examples with noisy labels. Moreover, we present theoretical analyses to certify the noise-tolerant ability of LogitClip. Extensive experiments show that LogitClip not only significantly improves the noise robustness of CE loss, but also broadly enhances the generalization performance of popular robust losses.",
+   "authors": [
+    "Hongxin Wei",
+    "Huiping Zhuang",
+    "Renchunzi Xie",
+    "Lei Feng",
+    "Niu, Gang",
+    "Bo An",
+    "Yixuan Li"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2212.04055"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7133243624",
+   "doi": "https://doi.org/10.52202/075280-2903",
+   "title": "Label-Retrieval-Augmented Diffusion Models for Learning from Noisy Labels",
+   "year": 2023,
+   "venue": "neural information processing systems",
+   "cited_by": 49,
+   "abstract": "Learning from noisy labels is an important and long-standing problem in machine learning for real applications. One of the main research lines focuses on learning a label corrector to purify potential noisy labels. However, these methods typically rely on strict assumptions and are limited to certain types of label noise. In this paper, we reformulate the label-noise problem from a generative-model perspective, $\\textit{i.e.}$, labels are generated by gradually refining an initial random guess. This new perspective immediately enables existing powerful diffusion models to seamlessly learn the stochastic generative process. Once the generative uncertainty is modeled, we can perform classification inference using maximum likelihood estimation of labels. To mitigate the impact of noisy labels, we propose the $\\textbf{L}$abel-$\\textbf{R}$etrieval-$\\textbf{A}$ugmented (LRA) diffusion model, which leverages neighbor consistency to effectively construct pseudo-clean labels for diffusion training. Our model is flexible and general, allowing easy incorporation of different types of conditional information, $\\textit{e.g.}$, use of pre-trained models, to further boost model performance. Extensive experiments are conducted for evaluation. Our model achieves new state-of-the-art (SOTA) results on all the standard real-world benchmark datasets. Remarkably, by incorporating conditional information from the powerful CLIP model, our method can boost the current SOTA accuracy by 10-20 absolute points in many cases.",
+   "authors": [
+    "Jian Chen",
+    "Ruiyi Zhang",
+    "Tong Yu",
+    "Rohan Sharma",
+    "Zhiqiang Xu",
+    "Tong Sun",
+    "Changyou Chen"
+   ],
+   "url": "https://doi.org/10.52202/075280-2903"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3179042185",
+   "doi": "https://doi.org/10.48550/arxiv.2107.02347",
+   "title": "An Ensemble Noise-Robust K-fold Cross-Validation Selection Method for Noisy Labels",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 7,
+   "abstract": "We consider the problem of training robust and accurate deep neural networks (DNNs) when subject to various proportions of noisy labels. Large-scale datasets tend to contain mislabeled samples that can be memorized by DNNs, impeding the performance. With appropriate handling, this degradation can be alleviated. There are two problems to consider: how to distinguish clean samples and how to deal with noisy samples. In this paper, we present Ensemble Noise-robust K-fold Cross-Validation Selection (E-NKCVS) to effectively select clean samples from noisy data, solving the first problem. For the second problem, we create a new pseudo label for any sample determined to have an uncertain or likely corrupt label. E-NKCVS obtains multiple predicted labels for each sample and the entropy of these labels is used to tune the weight given to the pseudo label and the given label. Theoretical analysis and extensive verification of the algorithms in the noisy label setting are provided. We evaluate our approach on various image and text classification tasks where the labels have been manually corrupted with different noise ratios. Additionally, two large real-world noisy datasets are also used, Clothing-1M and WebVision. E-NKCVS is empirically shown to be highly tolerant to considerable proportions of label noise and has a consistent improvement over state-of-the-art methods. Especially on more difficult datasets with higher noise ratios, we can achieve a significant improvement over the second-best model. Moreover, our proposed approach can easily be integrated into existing DNN methods to improve their robustness against label noise.",
+   "authors": [
+    "Yong Jiang Wen",
+    "Marcus Kalander",
+    "Chanfei Su",
+    "Lujia Pan"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2107.02347"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3035314656",
+   "doi": null,
+   "title": "Searching to Exploit Memorization Effect in Learning with Noisy Labels",
+   "year": 2020,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 145,
+   "abstract": "Sample selection approaches are popular in robust learning from noisy labels. However, how to properly control the selection process so that deep networks can benefit from the memorization effect is a hard problem. In this paper, motivated by the success of automated machine learning (AutoML), we model this issue as a function approximation problem. Specifically, we design a domain-specific search space based on general patterns of the memorization effect and propose a novel Newton algorithm to solve the bi-level optimization problem efficiently. We further provide a theoretical analysis of the algorithm, which ensures a good approximation to critical points. Experiments are performed on both benchmark and real-world data sets. Results demonstrate that the proposed method is much better than the state-of-the-art noisy-label-learning approaches, and also much more efficient than existing AutoML algorithms.",
+   "authors": [
+    "Quanming Yao",
+    "Hansi Yang",
+    "Bo Han",
+    "Gang Niu",
+    "James Tin-Yau Kwok"
+   ],
+   "url": "https://openalex.org/W3035314656"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7163888731",
+   "doi": "https://doi.org/10.48550/arxiv.2606.07086",
+   "title": "An Adaptive Data cleaning Framework for Noisy Label Detection",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "abstract": "Deep neural networks (DNNs) excel in computer vision tasks given large annotated datasets. In real-world applications, however, labels are often corrupted by ambiguity, human error, or dynamic environments. Over-parameterized DNNs easily memorize these noisy labels during training, degrading model accuracy and generalization. Existing data-cleaning and sample-selection strategies often rely on manually specified thresholds, prior knowledge of the noise ratio, or a single metric (either learning dynamics or geometric structure), making them unstable in complex data regimes. This paper proposes a self-adaptive data-cleaning framework that integrates local, global, and learning dynamics cues for robust noisy-label detection. Samples are mapped into a unified low-dimensional feature space through a modular feature concatenation paradigm. We provide two instantiations: a 2D metric integrating class-adaptive KNN-based local disagreement with k-means-based global centroid distance, and a 3D multi-metric that additionally incorporates a z-normalized score. Unlike conventional 1D Gaussian Mixture Models applied to a single scalar metric, our framework performs multi-metric clustering on the feature space to adaptively partition samples into clean-dominant and noise-dominant components without requiring manual thresholds or noise priors. Experiments on CIFAR-10, MNIST, and ImageNet-100 with 5% to 40% symmetric label noise show high recall across settings, including near-perfect recall (>=98%) on ImageNet-100 at 40% noise. Subsequent training yields accuracy gains across evaluated settings, especially under severe corruption on ImageNet-100. These findings suggest that multi-metric integration provides a threshold-free, practical, and low-tuning strategy for noisy label detection.",
+   "authors": [
+    "Chen-Hsuan Fang",
+    "Wei-Hsinag Chen",
+    "Pin-Hsuan Yu",
+    "Jung-Hua Wang",
+    "Tsung-Wei Pan"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2606.07086"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4221158158",
+   "doi": "https://doi.org/10.48550/arxiv.2201.10836",
+   "title": "PARS: Pseudo-Label Aware Robust Sample Selection for Learning with Noisy Labels",
+   "year": 2022,
+   "venue": "arXiv",
+   "cited_by": 16,
+   "abstract": "Acquiring accurate labels on large-scale datasets is both time consuming and expensive. To reduce the dependency of deep learning models on learning from clean labeled data, several recent research efforts are focused on learning with noisy labels. These methods typically fall into three design categories to learn a noise robust model: sample selection approaches, noise robust loss functions, or label correction methods. In this paper, we propose PARS: Pseudo-Label Aware Robust Sample Selection, a hybrid approach that combines the best from all three worlds in a joint-training framework to achieve robustness to noisy labels. Specifically, PARS exploits all training samples using both the raw/noisy labels and estimated/refurbished pseudo-labels via self-training, divides samples into an ambiguous and a noisy subset via loss analysis, and designs label-dependent noise-aware loss functions for both sets of filtered labels. Results show that PARS significantly outperforms the state of the art on extensive studies on the noisy CIFAR-10 and CIFAR-100 datasets, particularly on challenging high-noise and low-resource settings. In particular, PARS achieved an absolute 12% improvement in test accuracy on the CIFAR-100 dataset with 90% symmetric label noise, and an absolute 27% improvement in test accuracy when only 1/5 of the noisy labels are available during training as an additional restriction. On a real-world noisy dataset, Clothing1M, PARS achieves competitive results to the state of the art.",
+   "authors": [
+    "Arushi Goel",
+    "Yunlong Jiao",
+    "Jordan Massiah"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2201.10836"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4405057224",
+   "doi": "https://doi.org/10.1371/journal.pone.0309841",
+   "title": "An improved sample selection framework for learning with noisy labels",
+   "year": 2024,
+   "venue": "PLoS ONE",
+   "cited_by": 3,
+   "abstract": "Deep neural networks have powerful memory capabilities, yet they frequently suffer from overfitting to noisy labels, leading to a decline in classification and generalization performance. To address this issue, sample selection methods that filter out potentially clean labels have been proposed. However, there is a significant gap in size between the filtered, possibly clean subset and the unlabeled subset, which becomes particularly pronounced at high-noise rates. Consequently, this results in underutilizing label-free samples in sample selection methods, leaving room for performance improvement. This study introduces an enhanced sample selection framework with an oversampling strategy (SOS) to overcome this limitation. This framework leverages the valuable information contained in label-free instances to enhance model performance by combining an SOS with state-of-the-art sample selection methods. We validate the effectiveness of SOS through extensive experiments conducted on both synthetic noisy datasets and real-world datasets such as CIFAR, WebVision, and Clothing1M. The source code for SOS will be made available at https://github.com/LanXiaoPang613/SOS.",
+   "authors": [
+    "Qian Zhang",
+    "Yi Zhu",
+    "Ming Yang",
+    "Ge Jin",
+    "Yingwen Zhu",
+    "Yanjun Lu",
+    "Yu Feng Zou",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.1371/journal.pone.0309841"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2996060033",
+   "doi": "https://doi.org/10.1016/j.knosys.2021.106771",
+   "title": "Image classification with deep learning in the presence of noisy labels: A survey",
+   "year": 2021,
+   "venue": "Knowledge-Based Systems",
+   "cited_by": 456,
+   "abstract": "",
+   "authors": [
+    "Görkem Algan",
+    "İlkay Ulusoy"
+   ],
+   "url": "https://doi.org/10.1016/j.knosys.2021.106771"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4402727610",
+   "doi": "https://doi.org/10.1109/cvpr52733.2024.02152",
+   "title": "Estimating Noisy Class Posterior with Part-level Labels for Noisy Label Learning",
+   "year": 2024,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 30,
+   "abstract": "In noisy label learning, estimating noisy class posteriors plays a fundamental role for developing consistent classifiers, as it forms the basis for estimating clean class posteriors and the transition matrix. Existing methods typically learn noisy class posteriors by training a classification model with noisy labels. However, when labels are incorrect, these models may be misled to overemphasize the feature parts that do not reflect the instance characteristics, resulting in significant errors in estimating noisy class posteriors. To address this issue, this paper proposes to augment the supervised information with part-level labels, encouraging the model to focus on and integrate richer information from various parts. Specifically, our method first partitions features into distinct parts by cropping instances, yielding part-level labels associated with these various parts. Subsequently, we introduce a novel single-to-multiple transition matrix to model the relationship between the noisy and part-level labels, which incorporates part-level labels into a classifier-consistent framework. Utilizing this framework with part-level labels, we can learn the noisy class posteriors more precisely by guiding the model to integrate information from various parts, ultimately improving the classification performance. Our method is theoretically sound, while experiments show that it is empirically effective in synthetic and real-world noisy benchmarks.",
+   "authors": [
+    "Rui Zhao",
+    "Bin Shi",
+    "Jianfei Ruan",
+    "Tianze Pan",
+    "Bo Dong"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52733.2024.02152"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7196980030",
+   "doi": "https://doi.org/10.52202/085713-2803",
+   "title": "Learning to Clean: Reinforcement Learning for Noisy Label Correction",
+   "year": 2025,
+   "venue": "neural information processing systems",
+   "cited_by": 0,
+   "abstract": "The challenge of learning with noisy labels is significant in machine learning, as it can severely degrade the performance of prediction models if not addressed properly. This paper introduces a novel framework that conceptualizes noisy label correction as a reinforcement learning (RL) problem. The proposed approach, Reinforcement Learning for Noisy Label Correction (RLNLC), defines a comprehensive state space representing data and their associated labels, an action space that indicates possible label corrections, and a reward mechanism that evaluates the efficacy of label corrections. RLNLC learns a deep feature representation based policy network to perform label correction through reinforcement learning, utilizing an actor-critic method. The learned policy is subsequently deployed to iteratively correct noisy training labels and facilitate the training of the prediction model. The effectiveness of RLNLC is demonstrated through extensive experiments on multiple benchmark datasets, where it consistently outperforms existing state-of-the-art techniques for learning with noisy labels.",
+   "authors": [
+    "Marzi Heidari",
+    "Hanping Zhang",
+    "Yuhong Guo"
+   ],
+   "url": "https://doi.org/10.52202/085713-2803"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7133263669",
+   "doi": "https://doi.org/10.52202/068431-1756",
+   "title": "Estimating Noise Transition Matrix with Label Correlations for Noisy Multi-Label Learning",
+   "year": 2022,
+   "venue": "neural information processing systems",
+   "cited_by": 114,
+   "abstract": "In label-noise learning, the noise transition matrix, bridging the class posterior for noisy and clean data, has been widely exploited to learn statistically consistent classifiers. The effectiveness of these algorithms relies heavily on estimating the transition matrix. Recently, the problem of label-noise learning in multi-label classification has received increasing attention, and these consistent algorithms can be applied in multi-label cases. However, the estimation of transition matrices in noisy multi-label learning has not been studied and remains challenging, since most of the existing estimators in noisy multi-class learning depend on the existence of anchor points and the accurate fitting of noisy class posterior. To address this problem, in this paper, we first study the identifiability problem of the class-dependent transition matrix in noisy multi-label learning, and then inspired by the identifiability results, we propose a new estimator by exploiting label correlations without neither anchor points nor accurate fitting of noisy class posterior. Specifically, we estimate the occurrence probability of two noisy labels to get noisy label correlations. Then, we perform sample selection to further extract information that implies clean label correlations, which is used to estimate the occurrence probability of one noisy label when a certain clean label appears. By utilizing the mismatch of label correlations implied in these occurrence probabilities, the transition matrix is identifiable, and can then be acquired by solving a simple bilinear decomposition problem. Empirical results demonstrate the effectiveness of our estimator to estimate the transition matrix with label correlations, leading to better classification performance. Source codes are available at https://github.com/tmllab/Multi-Label-T.",
+   "authors": [
+    "Shikun Li",
+    "Xiaobo Xia",
+    "Hansong Zhang",
+    "Yibing Zhan",
+    "Shiming Ge",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.52202/068431-1756"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4225394309",
+   "doi": "https://doi.org/10.48550/arxiv.2205.00690",
+   "title": "From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model",
+   "year": 2022,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 40,
+   "abstract": "Noisy labels are inevitable yet problematic in machine learning society. It ruins the generalization of a classifier by making the classifier over-fitted to noisy labels. Existing methods on noisy label have focused on modifying the classifier during the training procedure. It has two potential problems. First, these methods are not applicable to a pre-trained classifier without further access to training. Second, it is not easy to train a classifier and regularize all negative effects from noisy labels, simultaneously. We suggest a new branch of method, Noisy Prediction Calibration (NPC) in learning with noisy labels. Through the introduction and estimation of a new type of transition matrix via generative model, NPC corrects the noisy prediction from the pre-trained classifier to the true label as a post-processing scheme. We prove that NPC theoretically aligns with the transition matrix based methods. Yet, NPC empirically provides more accurate pathway to estimate true label, even without involvement in classifier learning. Also, NPC is applicable to any classifier trained with noisy label methods, if training instances and its predictions are available. Our method, NPC, boosts the classification performances of all baseline models on both synthetic and real-world datasets. The implemented code is available at https://github.com/BaeHeeSun/NPC.",
+   "authors": [
+    "HeeSun Bae",
+    "Seungjae Shin",
+    "Byeonghu Na",
+    "JoonHo Jang",
+    "Kyungwoo Song",
+    "Il‐Chul Moon"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2205.00690"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2995349754",
+   "doi": "https://doi.org/10.48550/arxiv.2004.12289",
+   "title": "Deep k-NN for Noisy Labels",
+   "year": 2020,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 69,
+   "abstract": "Modern machine learning models are often trained on examples with noisy labels that hurt performance and are hard to identify. In this paper, we provide an empirical study showing that a simple $k$-nearest neighbor-based filtering approach on the logit layer of a preliminary model can remove mislabeled training data and produce more accurate models than many recently proposed methods. We also provide new statistical guarantees into its efficacy.",
+   "authors": [
+    "Dara Bahri",
+    "Heinrich Jiang",
+    "Maya R. Gupta"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2004.12289"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3034185248",
+   "doi": "https://doi.org/10.1109/cvpr42600.2020.01374",
+   "title": "Combating Noisy Labels by Agreement: A Joint Training Method with Co-Regularization",
+   "year": 2020,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 905,
+   "abstract": "Deep Learning with noisy labels is a practically challenging problem in weakly-supervised learning. The state-of-the-art approaches \"Decoupling\" and \"Co-teaching+\" claim that the \"disagreement\" strategy is crucial for alleviating the problem of learning with noisy labels. In this paper, we start from a different perspective and propose a robust learning paradigm called JoCoR, which aims to reduce the diversity of two networks during training. Specifically, we first use two networks to make predictions on the same mini-batch data and calculate a joint loss with Co-Regularization for each training example. Then we select small-loss examples to update the parameters of both two networks simultaneously. Trained by the joint loss, these two networks would be more and more similar due to the effect of Co-Regularization. Extensive experimental results on corrupted data from benchmark datasets including MNIST, CIFAR-10, CIFAR-100 and Clothing1M demonstrate that JoCoR is superior to many state-of-the-art approaches for learning with noisy labels.",
+   "authors": [
+    "Hongxin Wei",
+    "Lei Feng",
+    "Xiangyu Chen",
+    "Bo An"
+   ],
+   "url": "https://doi.org/10.1109/cvpr42600.2020.01374"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4313068152",
+   "doi": "https://doi.org/10.1007/978-3-031-19806-9_2",
+   "title": "Centrality and Consistency: Two-Stage Clean Samples Identification for Learning with Instance-Dependent Noisy Labels",
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 60,
+   "abstract": "",
+   "authors": [
+    "Ganlong Zhao",
+    "Guanbin Li",
+    "Yipeng Qin",
+    "Feng Liu",
+    "Yizhou Yu"
+   ],
+   "url": "https://doi.org/10.1007/978-3-031-19806-9_2"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4387460392",
+   "doi": "https://doi.org/10.1145/3626242",
+   "title": "Labeling Chaos to Learning Harmony: Federated Learning with Noisy Labels",
+   "year": 2024,
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "cited_by": 58,
+   "abstract": "Federated Learning (FL) is a distributed machine learning paradigm that enables learning models from decentralized private datasets where the labeling effort is entrusted to the clients. While most existing FL approaches assume high-quality labels are readily available on users’ devices, in reality, label noise can naturally occur in FL and is closely related to clients’ characteristics. Due to scarcity of available data and significant label noise variations among clients in FL, existing state-of-the-art centralized approaches exhibit unsatisfactory performance, whereas prior FL studies rely on excessive on-device computational schemes or additional clean data available on the server. We propose FedLN, a framework to deal with label noise across different FL training stages, namely FL initialization, on-device model training, and server model aggregation, able to accommodate the diverse computational capabilities of devices in an FL system. Specifically, FedLN computes per-client noise level estimation in a single federated round and improves the models’ performance by either correcting or mitigating the effect of noisy samples. Our evaluation on various publicly available vision and audio datasets demonstrates a 22% improvement on average compared to other existing methods for a label noise level of 60%. We further validate the efficiency of FedLN in human-annotated real-world noisy datasets and report a 4.8% increase on average in models’ recognition performance, highlighting that FedLN can be useful for improving FL services provided to everyday users.",
+   "authors": [
+    "Vasileios Tsouvalas",
+    "Aaqib Saeed",
+    "Tanır Özçelebi",
+    "Nirvana Meratnia"
+   ],
+   "url": "https://doi.org/10.1145/3626242"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4391271974",
+   "doi": "https://doi.org/10.48550/arxiv.2401.13360",
+   "title": "Understanding and Mitigating the Bias in Sample Selection for Learning with Noisy Labels",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 11,
+   "abstract": "Learning with noisy labels aims to ensure model generalization given a label-corrupted training set. The sample selection strategy achieves promising performance by selecting a label-reliable subset for model training. In this paper, we empirically reveal that existing sample selection methods suffer from both data and training bias that are represented as imbalanced selected sets and accumulation errors in practice, respectively. However, only the training bias was handled in previous studies. To address this limitation, we propose a noIse-Tolerant Expert Model (ITEM) for debiased learning in sample selection. Specifically, to mitigate the training bias, we design a robust network architecture that integrates with multiple experts. Compared with the prevailing double-branch network, our network exhibits better performance of selection and prediction by ensembling these experts while training with fewer parameters. Meanwhile, to mitigate the data bias, we propose a mixed sampling strategy based on two weight-based data samplers. By training on the mixture of two class-discriminative mini-batches, the model mitigates the effect of the imbalanced training set while avoiding sparse representations that are easily caused by sampling strategies. Extensive experiments and analyses demonstrate the effectiveness of ITEM. Our code is available at this url \\href{https://github.com/1998v7/ITEM}{ITEM}.",
+   "authors": [
+    "Qi Wei",
+    "Lei Feng",
+    "Haobo Wang",
+    "Bo An"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2401.13360"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3046688540",
+   "doi": "https://doi.org/10.1609/aaai.v35i12.17244",
+   "title": "Learning to Purify Noisy Labels via Meta Soft Label Corrector",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 118,
+   "abstract": "Recent deep neural networks (DNNs) can easily overfit to biased training data with noisy labels. Label correction strategy is commonly used to alleviate this issue by identifying suspected noisy labels and then correcting them. Current approaches to correcting corrupted labels usually need manually pre-defined label correction rules, which makes it hard to apply in practice due to the large variations of such manual strategies with respect to different problems. To address this issue, we propose a meta-learning model, aiming at attaining an automatic scheme which can estimate soft labels through meta-gradient descent step under the guidance of a small amount of noise-free meta data. By viewing the label correction procedure as a meta-process and using a meta-learner to automatically correct labels, our method can adaptively obtain rectified soft labels gradually in iteration according to current training problems. Besides, our method is model-agnostic and can be combined with any other existing classification models with ease to make it available to noisy label cases. Comprehensive experiments substantiate the superiority of our method in both synthetic and real-world problems with noisy labels compared with current state-of-the-art label correction strategies.",
+   "authors": [
+    "Yichen Wu",
+    "Jun Shu",
+    "Qi Xie",
+    "Qian Zhao",
+    "Deyu Meng"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i12.17244"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7214775615",
+   "doi": "https://doi.org/10.48550/arxiv.2609.32976",
+   "title": "Adaptive Ensemble Selection for Noisy Labels on Tabular Data",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Incorrect or corrupted labels in tabular datasets can significantly degrade supervised learning performance, particularly when mislabeling is subtle and not easily detectable from feature space alone. In the context of automated or AI-augmented data science workflows, robust detection of such label noise is critical for building reliable models. We propose a data-centric reasoning module for AI data science systems that automatically diagnoses dataset quality and selects appropriate cleaning strategies. Given a dataset, a meta-model predicts weights over a diverse set of detectors, including confidence-based, neighborhood-based, and distributional methods. Across benchmark datasets with controlled noise, our approach achieves performance comparable to a Confident Learning baseline on average, with dataset-dependent gains and losses, particularly in heterogeneous regimes. We further show that detector effectiveness is systematically linked to dataset properties. These results demonstrate the value of descriptor-driven, data-centric ensembling as a component of AI-assisted data-science pipelines for robust dataset assessment and model reliability.",
+   "authors": [
+    "Faizaan Ali",
+    "Inwon Kang",
+    "Oshani Wasana Seneviratne"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2609.32976"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3171815127",
+   "doi": "https://doi.org/10.48550/arxiv.2106.00455",
+   "title": "Instance Correction for Learning with Open-set Noisy Labels",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 14,
+   "abstract": "The problem of open-set noisy labels denotes that part of training data have a different label space that does not contain the true class. Lots of approaches, e.g., loss correction and label correction, cannot handle such open-set noisy labels well, since they need training data and test data to share the same label space, which does not hold for learning with open-set noisy labels. The state-of-the-art methods thus employ the sample selection approach to handle open-set noisy labels, which tries to select clean data from noisy data for network parameters updates. The discarded data are seen to be mislabeled and do not participate in training. Such an approach is intuitive and reasonable at first glance. However, a natural question could be raised \"can such data only be discarded during training?\". In this paper, we show that the answer is no. Specifically, we discuss that the instances of discarded data could consist of some meaningful information for generalization. For this reason, we do not abandon such data, but use instance correction to modify the instances of the discarded data, which makes the predictions for the discarded data consistent with given labels. Instance correction are performed by targeted adversarial attacks. The corrected data are then exploited for training to help generalization. In addition to the analytical results, a series of empirical evidences are provided to justify our claims.",
+   "authors": [
+    "Xiaobo Xia",
+    "Tongliang Liu",
+    "Bo Han",
+    "Mingming Gong",
+    "Jun Yu",
+    "Niu, Gang",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2106.00455"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4385767824",
+   "doi": "https://doi.org/10.24963/ijcai.2023/92",
+   "title": "MILD: Modeling the Instance Learning Dynamics for Learning with Noisy Labels",
+   "year": 2023,
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "cited_by": 12,
+   "abstract": "Despite deep learning has achieved great success, it often relies on a large amount of training data with accurate labels, which are expensive and time-consuming to collect. A prominent direction to reduce the cost is to learn with noisy labels, which are ubiquitous in the real-world applications. A critical challenge for such a learning task is to reduce the effect of network memorization on the falsely-labeled data. In this work, we propose an iterative selection approach based on the Weibull mixture model, which identifies clean data by considering the overall learning dynamics of each data instance. In contrast to the previous small-loss heuristics, we leverage the observation that deep network is easy to memorize and hard to forget clean data. In particular, we measure the difficulty of memorization and forgetting for each instance via the transition times between being misclassified and being memorized in training, and integrate them into a novel metric for selection. Based on the proposed metric, we retain a subset of identified clean data and repeat the selection procedure to iteratively refine the clean subset, which is finally used for model training. To validate our method, we perform extensive experiments on synthetic noisy datasets and real-world web data, and our strategy outperforms existing noisy-label learning methods.",
+   "authors": [
+    "Chuanyang Hu",
+    "Shipeng Yan",
+    "Zhitong Gao",
+    "Xuming He"
+   ],
+   "url": "https://doi.org/10.24963/ijcai.2023/92"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4403620919",
+   "doi": "https://doi.org/10.48550/arxiv.2409.06830",
+   "title": "Noisy Early Stopping for Noisy Labels",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 3,
+   "abstract": "Training neural network classifiers on datasets contaminated with noisy labels significantly increases the risk of overfitting. Thus, effectively implementing Early Stopping in noisy label environments is crucial. Under ideal circumstances, Early Stopping utilises a validation set uncorrupted by label noise to effectively monitor generalisation during training. However, obtaining a noise-free validation dataset can be costly and challenging to obtain. This study establishes that, in many typical learning environments, a noise-free validation set is not necessary for effective Early Stopping. Instead, near-optimal results can be achieved by monitoring accuracy on a noisy dataset - drawn from the same distribution as the noisy training set. Referred to as `Noisy Early Stopping' (NES), this method simplifies and reduces the cost of implementing Early Stopping. We provide theoretical insights into the conditions under which this method is effective and empirically demonstrate its robust performance across standard benchmarks using common loss functions.",
+   "authors": [
+    "William Toner",
+    "Amos J. Storkey"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2409.06830"
+  }
+ ]
+}

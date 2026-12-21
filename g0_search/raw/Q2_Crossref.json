@@ -1,0 +1,1205 @@
+{
+ "query": "noisy validation labels hyperparameter selection",
+ "meta": {
+  "url": "https://api.crossref.org/works?query.bibliographic=noisy+validation+labels+hyperparameter+selection&rows=40&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cis-referenced-by-count%2Cabstract%2Cauthor",
+  "count": 916349,
+  "items": [
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4683589",
+    "doi": "https://doi.org/10.2139/ssrn.4683589",
+    "title": "Anne: Adaptive Nearest Neighbors and Eigenvector-Based Sample Selection for Robust Learning with Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Filipe Cordeiro",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4683589"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4782767",
+    "doi": "https://doi.org/10.2139/ssrn.4782767",
+    "title": "Psscl: A Progressive Sample Selection Framework with Contrastive Loss Designed for Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Yi Zhu",
+     "Filipe Cordeiro",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4782767"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4903866",
+    "doi": "https://doi.org/10.2139/ssrn.4903866",
+    "title": "Psscl: A Progressive Sample Selection Framework with Contrastive Loss Designed for Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Yi Zhu",
+     "Filipe Cordeiro",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4903866"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/ijcnn54540.2023.10191077",
+    "doi": "https://doi.org/10.1109/ijcnn54540.2023.10191077",
+    "title": "Solving Continual Learning with Noisy Labels by Sample Selection and Replay",
+    "year": 2023,
+    "venue": "2023 International Joint Conference on Neural Networks (IJCNN)",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Yiwei Luo",
+     "Min Jiang"
+    ],
+    "url": "https://doi.org/10.1109/ijcnn54540.2023.10191077"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4990549",
+    "doi": "https://doi.org/10.2139/ssrn.4990549",
+    "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance Dependent Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Arpit Garg",
+     "Cuong Nguyen",
+     "Rafael Felix",
+     "Thanh-Toan Do",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4990549"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5018092",
+    "doi": "https://doi.org/10.2139/ssrn.5018092",
+    "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance Dependent Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Arpit Garg",
+     "Cuong Nguyen",
+     "Rafael Felix",
+     "Thanh-Toan Do",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5018092"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.54014/fkzt-kjxg",
+    "doi": "https://doi.org/10.54014/fkzt-kjxg",
+    "title": "Learning from hierarchical and noisy labels",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "",
+     "Wenting Qi"
+    ],
+    "url": "https://doi.org/10.54014/fkzt-kjxg"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4873632",
+    "doi": "https://doi.org/10.2139/ssrn.4873632",
+    "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance-Dependent Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Arpit Garg",
+     "Cuong Nguyen",
+     "Rafael Felix",
+     "Thanh-Toan Do",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4873632"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2026.113595",
+    "doi": "https://doi.org/10.1016/j.patcog.2026.113595",
+    "title": "DS3: Dual-space sample selection for speaker representation learning with noisy labels",
+    "year": 2026,
+    "venue": "Pattern Recognition",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Zhihua Fang",
+     "Liang He"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2026.113595"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.22215/etd/2020-14143",
+    "doi": "https://doi.org/10.22215/etd/2020-14143",
+    "title": "Text Classification with Noisy Class Labels",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Andrea Pagotto"
+    ],
+    "url": "https://doi.org/10.22215/etd/2020-14143"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00013-7",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7",
+    "title": "Noisy-label learning techniques",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/c2022-0-01210-1",
+    "doi": "https://doi.org/10.1016/c2022-0-01210-1",
+    "title": "Machine Learning with Noisy Labels",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/c2022-0-01210-1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/cvpr54509.2026.02989",
+    "doi": "https://doi.org/10.1109/cvpr54509.2026.02989",
+    "title": "Debiased Sample Selection for Learning with Noisy Labels",
+    "year": 2026,
+    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Weiran Pan",
+     "Wei Wei",
+     "Wenfeng Xie"
+    ],
+    "url": "https://doi.org/10.1109/cvpr54509.2026.02989"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00011-3",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00011-3",
+    "title": "Noisy-label problems and datasets",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00011-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4654403",
+    "doi": "https://doi.org/10.2139/ssrn.4654403",
+    "title": "An Improved Sample Selection Framework for Learning with Noisy Labels",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Yi Zhu",
+     "Ming Yang",
+     "Ge Jin",
+     "Yingwen Zhu",
+     "Yanjun Lu",
+     "Yu Zou",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4654403"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4639753",
+    "doi": "https://doi.org/10.2139/ssrn.4639753",
+    "title": "An Improved Sample Selection Framework for Learning with Noisy Labels",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Yi Zhu",
+     "Ming Yang",
+     "Ge Jin",
+     "Yingwen Zhu",
+     "Yanjun Lu",
+     "Yu Zou",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4639753"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.2761/table-2",
+    "doi": "https://doi.org/10.7717/peerj-cs.2761/table-2",
+    "title": "Table 2: Hyperparameter selection range.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.2761/table-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00006-x",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00006-x",
+    "title": "Biography",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00006-x"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s10994-023-06478-8",
+    "doi": "https://doi.org/10.1007/s10994-023-06478-8",
+    "title": "No regret sample selection with noisy labels",
+    "year": 2024,
+    "venue": "Machine Learning",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Heon Song",
+     "Nariaki Mitsuo",
+     "Seiichi Uchida",
+     "Daiki Suehiro"
+    ],
+    "url": "https://doi.org/10.1007/s10994-023-06478-8"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00004-6",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00004-6",
+    "title": "Dedication",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00004-6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4613201",
+    "doi": "https://doi.org/10.2139/ssrn.4613201",
+    "title": "Learning with Noisy Labels Using Collaborative Sample Selection and Contrastive Semi-Supervised Learning",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Qing Miao",
+     "Xiaohe Wu",
+     "Chao Xu",
+     "Yanli Ji",
+     "Wangmeng Zuo",
+     "Yiwen Guo",
+     "Zhaopeng Meng"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4613201"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00012-5",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00012-5",
+    "title": "Theoretical aspects of noisy-label learning",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00012-5"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3403/30154607u",
+    "doi": "https://doi.org/10.3403/30154607u",
+    "title": "Medical devices. Symbols to be used with medical device labels, labelling, and information to be supplied",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.3403/30154607u"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00003-4",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00003-4",
+    "title": "Copyright",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00003-4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3403/30154607",
+    "doi": "https://doi.org/10.3403/30154607",
+    "title": "Medical devices. Symbols to be used with medical device labels, labelling, and information to be supplied",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.3403/30154607"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/electronics10161973",
+    "doi": "https://doi.org/10.3390/electronics10161973",
+    "title": "Greed Is Good: Rapid Hyperparameter Optimization and Model Selection Using Greedy k-Fold Cross Validation",
+    "year": 2021,
+    "venue": "Electronics",
+    "cited_by": 89,
+    "abstract": "Selecting a final machine learning (ML) model typically occurs after a process of hyperparameter optimization in which many candidate models with varying structural properties and algorithmic settings are evaluated and compared. Evaluating each candidate model commonly relies on k-fold cross validation, wherein the data are randomly subdivided into k folds, with each fold being iteratively used as a validation set for a model that has been trained using the remaining folds. While many research studies have sought to accelerate ML model selection by applying metaheuristic and other search methods to the hyperparameter space, no consideration has been given to the k-fold cross validation process itself as a means of rapidly identifying the best-performing model. The current study rectifies this oversight by introducing a greedy k-fold cross validation method and demonstrating that greedy k-fold cross validation can vastly reduce the average time required to identify the best-performing model when given a fixed computational budget and a set of candidate models. This improved search time is shown to hold across a variety of ML algorithms and real-world datasets. For scenarios without a computational budget, this paper also introduces an early stopping algorithm based on the greedy cross validation method. The greedy early stopping method is shown to outperform a competing, state-of-the-art early stopping method both in terms of search time and the quality of the ML models selected by the algorithm. Since hyperparameter optimization is among the most time-consuming, computationally intensive, and monetarily expensive tasks in the broader process of developing ML-based solutions, the ability to rapidly identify optimal machine learning models using greedy cross validation has obvious and substantial benefits to organizations and researchers alike.",
+    "authors": [
+     "Daniel S. Soper"
+    ],
+    "url": "https://doi.org/10.3390/electronics10161973"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/ijcnn64981.2025.11227346",
+    "doi": "https://doi.org/10.1109/ijcnn64981.2025.11227346",
+    "title": "CoCF: Consistent Selection and Flexible Masking for Learning with Noisy Labels",
+    "year": 2025,
+    "venue": "2025 International Joint Conference on Neural Networks (IJCNN)",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Zhen Wang",
+     "Shaoqian Tao",
+     "Wenxin Zhao",
+     "Yongfeng Dong"
+    ],
+    "url": "https://doi.org/10.1109/ijcnn64981.2025.11227346"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00017-4",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00017-4",
+    "title": "Index",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00017-4"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/access.2021.3119582",
+    "doi": "https://doi.org/10.1109/access.2021.3119582",
+    "title": "Training Robust Deep Neural Networks on Noisy Labels Using Adaptive Sample Selection With Disagreement",
+    "year": 2021,
+    "venue": "IEEE Access",
+    "cited_by": 7,
+    "abstract": "",
+    "authors": [
+     "Hiroshi Takeda",
+     "Soh Yoshida",
+     "Mitsuji Muneyasu"
+    ],
+    "url": "https://doi.org/10.1109/access.2021.3119582"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2024.111132",
+    "doi": "https://doi.org/10.1016/j.patcog.2024.111132",
+    "title": "ANNE: Adaptive Nearest Neighbours and Eigenvector-based sample selection for robust learning with noisy labels",
+    "year": 2025,
+    "venue": "Pattern Recognition",
+    "cited_by": 21,
+    "abstract": "",
+    "authors": [
+     "Filipe R. Cordeiro",
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2024.111132"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00005-8",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00005-8",
+    "title": "Contents",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00005-8"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tnnls.2024.3389676/mm1",
+    "doi": "https://doi.org/10.1109/tnnls.2024.3389676/mm1",
+    "title": "Learning With Noisy Labels Over Imbalanced Subpopulations_supp1-3389676.pdf",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "mingcai chen"
+    ],
+    "url": "https://doi.org/10.1109/tnnls.2024.3389676/mm1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00007-1",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00007-1",
+    "title": "Preface",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00007-1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2345/9781570203879.ch1",
+    "doi": "https://doi.org/10.2345/9781570203879.ch1",
+    "title": "Medical devices—Symbols to be used with medical device labels, labeling, and information to be supplied—Part 2: Symbol development, selection and validation",
+    "year": 2010,
+    "venue": "ANSI/AAMI/ISO 15223-2:2010/(R)2016; Medical devices—Symbols to be used with medical device labels, labeling, and information to be supplied—Part 2: Symbol development, selection and validation",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.2345/9781570203879.ch1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00016-2",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00016-2",
+    "title": "Bibliography",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00016-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/ijcnn60899.2024.10651351",
+    "doi": "https://doi.org/10.1109/ijcnn60899.2024.10651351",
+    "title": "Learning with Noisy Labels: A Novel Meta Label Corrector without Clean Validation Data",
+    "year": 2024,
+    "venue": "2024 International Joint Conference on Neural Networks (IJCNN)",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Kai Jiang",
+     "Bin Cao",
+     "Yuqi Liu",
+     "Jing Fan"
+    ],
+    "url": "https://doi.org/10.1109/ijcnn60899.2024.10651351"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00002-2",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00002-2",
+    "title": "Front Matter",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00002-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.3335/table-1",
+    "doi": "https://doi.org/10.7717/peerj-cs.3335/table-1",
+    "title": "Algorithm 1: Bayesian optimization for hyperparameter selection.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.3335/table-1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2024.110803",
+    "doi": "https://doi.org/10.1016/j.patcog.2024.110803",
+    "title": "Dynamic selection for reconstructing instance-dependent noisy labels",
+    "year": 2024,
+    "venue": "Pattern Recognition",
+    "cited_by": 12,
+    "abstract": "",
+    "authors": [
+     "Jie Yang",
+     "Xiaoguang Niu",
+     "Yuanzhuo Xu",
+     "Zejun Zhang",
+     "Guangyi Guo",
+     "Steve Drew",
+     "Ruizhi Chen"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2024.110803"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2024.111284",
+    "doi": "https://doi.org/10.1016/j.patcog.2024.111284",
+    "title": "PSSCL: A progressive sample selection framework with contrastive loss designed for noisy labels",
+    "year": 2025,
+    "venue": "Pattern Recognition",
+    "cited_by": 95,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Yi Zhu",
+     "Filipe R. Cordeiro",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2024.111284"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4683589",
+   "doi": "https://doi.org/10.2139/ssrn.4683589",
+   "title": "Anne: Adaptive Nearest Neighbors and Eigenvector-Based Sample Selection for Robust Learning with Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Filipe Cordeiro",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4683589"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4782767",
+   "doi": "https://doi.org/10.2139/ssrn.4782767",
+   "title": "Psscl: A Progressive Sample Selection Framework with Contrastive Loss Designed for Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Yi Zhu",
+    "Filipe Cordeiro",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4782767"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4903866",
+   "doi": "https://doi.org/10.2139/ssrn.4903866",
+   "title": "Psscl: A Progressive Sample Selection Framework with Contrastive Loss Designed for Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Yi Zhu",
+    "Filipe Cordeiro",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4903866"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/ijcnn54540.2023.10191077",
+   "doi": "https://doi.org/10.1109/ijcnn54540.2023.10191077",
+   "title": "Solving Continual Learning with Noisy Labels by Sample Selection and Replay",
+   "year": 2023,
+   "venue": "2023 International Joint Conference on Neural Networks (IJCNN)",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Yiwei Luo",
+    "Min Jiang"
+   ],
+   "url": "https://doi.org/10.1109/ijcnn54540.2023.10191077"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4990549",
+   "doi": "https://doi.org/10.2139/ssrn.4990549",
+   "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance Dependent Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Arpit Garg",
+    "Cuong Nguyen",
+    "Rafael Felix",
+    "Thanh-Toan Do",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4990549"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5018092",
+   "doi": "https://doi.org/10.2139/ssrn.5018092",
+   "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance Dependent Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Arpit Garg",
+    "Cuong Nguyen",
+    "Rafael Felix",
+    "Thanh-Toan Do",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5018092"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.54014/fkzt-kjxg",
+   "doi": "https://doi.org/10.54014/fkzt-kjxg",
+   "title": "Learning from hierarchical and noisy labels",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "",
+    "Wenting Qi"
+   ],
+   "url": "https://doi.org/10.54014/fkzt-kjxg"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4873632",
+   "doi": "https://doi.org/10.2139/ssrn.4873632",
+   "title": "Pass: Peer-Agreement Based Sample Selection for Training with Instance-Dependent Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Arpit Garg",
+    "Cuong Nguyen",
+    "Rafael Felix",
+    "Thanh-Toan Do",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4873632"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2026.113595",
+   "doi": "https://doi.org/10.1016/j.patcog.2026.113595",
+   "title": "DS3: Dual-space sample selection for speaker representation learning with noisy labels",
+   "year": 2026,
+   "venue": "Pattern Recognition",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Zhihua Fang",
+    "Liang He"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2026.113595"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.22215/etd/2020-14143",
+   "doi": "https://doi.org/10.22215/etd/2020-14143",
+   "title": "Text Classification with Noisy Class Labels",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Andrea Pagotto"
+   ],
+   "url": "https://doi.org/10.22215/etd/2020-14143"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00013-7",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7",
+   "title": "Noisy-label learning techniques",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/c2022-0-01210-1",
+   "doi": "https://doi.org/10.1016/c2022-0-01210-1",
+   "title": "Machine Learning with Noisy Labels",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/c2022-0-01210-1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/cvpr54509.2026.02989",
+   "doi": "https://doi.org/10.1109/cvpr54509.2026.02989",
+   "title": "Debiased Sample Selection for Learning with Noisy Labels",
+   "year": 2026,
+   "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Weiran Pan",
+    "Wei Wei",
+    "Wenfeng Xie"
+   ],
+   "url": "https://doi.org/10.1109/cvpr54509.2026.02989"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00011-3",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00011-3",
+   "title": "Noisy-label problems and datasets",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00011-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4654403",
+   "doi": "https://doi.org/10.2139/ssrn.4654403",
+   "title": "An Improved Sample Selection Framework for Learning with Noisy Labels",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Yi Zhu",
+    "Ming Yang",
+    "Ge Jin",
+    "Yingwen Zhu",
+    "Yanjun Lu",
+    "Yu Zou",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4654403"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4639753",
+   "doi": "https://doi.org/10.2139/ssrn.4639753",
+   "title": "An Improved Sample Selection Framework for Learning with Noisy Labels",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Yi Zhu",
+    "Ming Yang",
+    "Ge Jin",
+    "Yingwen Zhu",
+    "Yanjun Lu",
+    "Yu Zou",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4639753"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.2761/table-2",
+   "doi": "https://doi.org/10.7717/peerj-cs.2761/table-2",
+   "title": "Table 2: Hyperparameter selection range.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.2761/table-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00006-x",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00006-x",
+   "title": "Biography",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00006-x"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s10994-023-06478-8",
+   "doi": "https://doi.org/10.1007/s10994-023-06478-8",
+   "title": "No regret sample selection with noisy labels",
+   "year": 2024,
+   "venue": "Machine Learning",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Heon Song",
+    "Nariaki Mitsuo",
+    "Seiichi Uchida",
+    "Daiki Suehiro"
+   ],
+   "url": "https://doi.org/10.1007/s10994-023-06478-8"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00004-6",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00004-6",
+   "title": "Dedication",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00004-6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4613201",
+   "doi": "https://doi.org/10.2139/ssrn.4613201",
+   "title": "Learning with Noisy Labels Using Collaborative Sample Selection and Contrastive Semi-Supervised Learning",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Qing Miao",
+    "Xiaohe Wu",
+    "Chao Xu",
+    "Yanli Ji",
+    "Wangmeng Zuo",
+    "Yiwen Guo",
+    "Zhaopeng Meng"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4613201"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00012-5",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00012-5",
+   "title": "Theoretical aspects of noisy-label learning",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00012-5"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3403/30154607u",
+   "doi": "https://doi.org/10.3403/30154607u",
+   "title": "Medical devices. Symbols to be used with medical device labels, labelling, and information to be supplied",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.3403/30154607u"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00003-4",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00003-4",
+   "title": "Copyright",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00003-4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3403/30154607",
+   "doi": "https://doi.org/10.3403/30154607",
+   "title": "Medical devices. Symbols to be used with medical device labels, labelling, and information to be supplied",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.3403/30154607"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/electronics10161973",
+   "doi": "https://doi.org/10.3390/electronics10161973",
+   "title": "Greed Is Good: Rapid Hyperparameter Optimization and Model Selection Using Greedy k-Fold Cross Validation",
+   "year": 2021,
+   "venue": "Electronics",
+   "cited_by": 89,
+   "abstract": "Selecting a final machine learning (ML) model typically occurs after a process of hyperparameter optimization in which many candidate models with varying structural properties and algorithmic settings are evaluated and compared. Evaluating each candidate model commonly relies on k-fold cross validation, wherein the data are randomly subdivided into k folds, with each fold being iteratively used as a validation set for a model that has been trained using the remaining folds. While many research studies have sought to accelerate ML model selection by applying metaheuristic and other search methods to the hyperparameter space, no consideration has been given to the k-fold cross validation process itself as a means of rapidly identifying the best-performing model. The current study rectifies this oversight by introducing a greedy k-fold cross validation method and demonstrating that greedy k-fold cross validation can vastly reduce the average time required to identify the best-performing model when given a fixed computational budget and a set of candidate models. This improved search time is shown to hold across a variety of ML algorithms and real-world datasets. For scenarios without a computational budget, this paper also introduces an early stopping algorithm based on the greedy cross validation method. The greedy early stopping method is shown to outperform a competing, state-of-the-art early stopping method both in terms of search time and the quality of the ML models selected by the algorithm. Since hyperparameter optimization is among the most time-consuming, computationally intensive, and monetarily expensive tasks in the broader process of developing ML-based solutions, the ability to rapidly identify optimal machine learning models using greedy cross validation has obvious and substantial benefits to organizations and researchers alike.",
+   "authors": [
+    "Daniel S. Soper"
+   ],
+   "url": "https://doi.org/10.3390/electronics10161973"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/ijcnn64981.2025.11227346",
+   "doi": "https://doi.org/10.1109/ijcnn64981.2025.11227346",
+   "title": "CoCF: Consistent Selection and Flexible Masking for Learning with Noisy Labels",
+   "year": 2025,
+   "venue": "2025 International Joint Conference on Neural Networks (IJCNN)",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Zhen Wang",
+    "Shaoqian Tao",
+    "Wenxin Zhao",
+    "Yongfeng Dong"
+   ],
+   "url": "https://doi.org/10.1109/ijcnn64981.2025.11227346"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00017-4",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00017-4",
+   "title": "Index",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00017-4"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/access.2021.3119582",
+   "doi": "https://doi.org/10.1109/access.2021.3119582",
+   "title": "Training Robust Deep Neural Networks on Noisy Labels Using Adaptive Sample Selection With Disagreement",
+   "year": 2021,
+   "venue": "IEEE Access",
+   "cited_by": 7,
+   "abstract": "",
+   "authors": [
+    "Hiroshi Takeda",
+    "Soh Yoshida",
+    "Mitsuji Muneyasu"
+   ],
+   "url": "https://doi.org/10.1109/access.2021.3119582"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2024.111132",
+   "doi": "https://doi.org/10.1016/j.patcog.2024.111132",
+   "title": "ANNE: Adaptive Nearest Neighbours and Eigenvector-based sample selection for robust learning with noisy labels",
+   "year": 2025,
+   "venue": "Pattern Recognition",
+   "cited_by": 21,
+   "abstract": "",
+   "authors": [
+    "Filipe R. Cordeiro",
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2024.111132"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00005-8",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00005-8",
+   "title": "Contents",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00005-8"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tnnls.2024.3389676/mm1",
+   "doi": "https://doi.org/10.1109/tnnls.2024.3389676/mm1",
+   "title": "Learning With Noisy Labels Over Imbalanced Subpopulations_supp1-3389676.pdf",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "mingcai chen"
+   ],
+   "url": "https://doi.org/10.1109/tnnls.2024.3389676/mm1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00007-1",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00007-1",
+   "title": "Preface",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00007-1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2345/9781570203879.ch1",
+   "doi": "https://doi.org/10.2345/9781570203879.ch1",
+   "title": "Medical devices—Symbols to be used with medical device labels, labeling, and information to be supplied—Part 2: Symbol development, selection and validation",
+   "year": 2010,
+   "venue": "ANSI/AAMI/ISO 15223-2:2010/(R)2016; Medical devices—Symbols to be used with medical device labels, labeling, and information to be supplied—Part 2: Symbol development, selection and validation",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.2345/9781570203879.ch1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00016-2",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00016-2",
+   "title": "Bibliography",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00016-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/ijcnn60899.2024.10651351",
+   "doi": "https://doi.org/10.1109/ijcnn60899.2024.10651351",
+   "title": "Learning with Noisy Labels: A Novel Meta Label Corrector without Clean Validation Data",
+   "year": 2024,
+   "venue": "2024 International Joint Conference on Neural Networks (IJCNN)",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Kai Jiang",
+    "Bin Cao",
+    "Yuqi Liu",
+    "Jing Fan"
+   ],
+   "url": "https://doi.org/10.1109/ijcnn60899.2024.10651351"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00002-2",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00002-2",
+   "title": "Front Matter",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00002-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.3335/table-1",
+   "doi": "https://doi.org/10.7717/peerj-cs.3335/table-1",
+   "title": "Algorithm 1: Bayesian optimization for hyperparameter selection.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.3335/table-1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2024.110803",
+   "doi": "https://doi.org/10.1016/j.patcog.2024.110803",
+   "title": "Dynamic selection for reconstructing instance-dependent noisy labels",
+   "year": 2024,
+   "venue": "Pattern Recognition",
+   "cited_by": 12,
+   "abstract": "",
+   "authors": [
+    "Jie Yang",
+    "Xiaoguang Niu",
+    "Yuanzhuo Xu",
+    "Zejun Zhang",
+    "Guangyi Guo",
+    "Steve Drew",
+    "Ruizhi Chen"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2024.110803"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2024.111284",
+   "doi": "https://doi.org/10.1016/j.patcog.2024.111284",
+   "title": "PSSCL: A progressive sample selection framework with contrastive loss designed for noisy labels",
+   "year": 2025,
+   "venue": "Pattern Recognition",
+   "cited_by": 95,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Yi Zhu",
+    "Filipe R. Cordeiro",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2024.111284"
+  }
+ ]
+}

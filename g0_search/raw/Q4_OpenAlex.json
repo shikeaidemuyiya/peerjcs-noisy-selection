@@ -1,0 +1,1667 @@
+{
+ "query": "noise transition matrix model selection",
+ "meta": {
+  "url": "https://api.openalex.org/works?search=noise+transition+matrix+model+selection&per-page=50&mailto=peerjcs.audit%40example.org",
+  "count": 397830,
+  "items": [
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4387031423",
+    "doi": "https://doi.org/10.48550/arxiv.2309.12706",
+    "title": "Multi-Label Noise Transition Matrix Estimation with Label Correlations: Theory and Algorithm",
+    "year": 2023,
+    "venue": "arXiv",
+    "cited_by": 3,
+    "abstract": "Noisy multi-label learning has garnered increasing attention due to the challenges posed by collecting large-scale accurate labels, making noisy labels a more practical alternative. Motivated by noisy multi-class learning, the introduction of transition matrices can help model multi-label noise and enable the development of statistically consistent algorithms for noisy multi-label learning. However, estimating multi-label noise transition matrices remains a challenging task, as most existing estimators in noisy multi-class learning rely on anchor points and accurate fitting of noisy class posteriors, which is hard to satisfy in noisy multi-label learning. In this paper, we address this problem by first investigating the identifiability of class-dependent transition matrices in noisy multi-label learning. Building upon the identifiability results, we propose a novel estimator that leverages label correlations without the need for anchor points or precise fitting of noisy class posteriors. Specifically, we first estimate the occurrence probability of two noisy labels to capture noisy label correlations. Subsequently, we employ sample selection techniques to extract information implying clean label correlations, which are then used to estimate the occurrence probability of one noisy label when a certain clean label appears. By exploiting the mismatches in label correlations implied by these occurrence probabilities, we demonstrate that the transition matrix becomes identifiable and can be acquired by solving a bilinear decomposition problem. Theoretically, we establish an estimation error bound for our multi-label transition matrix estimator and derive a generalization error bound for our statistically consistent algorithm. Empirically, we validate the effectiveness of our estimator in estimating multi-label noise transition matrices, leading to excellent classification performance.",
+    "authors": [
+     "Shikun Li",
+     "Xiaobo Xia",
+     "Hansong Zhang",
+     "Shiming Ge",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2309.12706"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7133263669",
+    "doi": "https://doi.org/10.52202/068431-1756",
+    "title": "Estimating Noise Transition Matrix with Label Correlations for Noisy Multi-Label Learning",
+    "year": 2022,
+    "venue": "neural information processing systems",
+    "cited_by": 114,
+    "abstract": "In label-noise learning, the noise transition matrix, bridging the class posterior for noisy and clean data, has been widely exploited to learn statistically consistent classifiers. The effectiveness of these algorithms relies heavily on estimating the transition matrix. Recently, the problem of label-noise learning in multi-label classification has received increasing attention, and these consistent algorithms can be applied in multi-label cases. However, the estimation of transition matrices in noisy multi-label learning has not been studied and remains challenging, since most of the existing estimators in noisy multi-class learning depend on the existence of anchor points and the accurate fitting of noisy class posterior. To address this problem, in this paper, we first study the identifiability problem of the class-dependent transition matrix in noisy multi-label learning, and then inspired by the identifiability results, we propose a new estimator by exploiting label correlations without neither anchor points nor accurate fitting of noisy class posterior. Specifically, we estimate the occurrence probability of two noisy labels to get noisy label correlations. Then, we perform sample selection to further extract information that implies clean label correlations, which is used to estimate the occurrence probability of one noisy label when a certain clean label appears. By utilizing the mismatch of label correlations implied in these occurrence probabilities, the transition matrix is identifiable, and can then be acquired by solving a simple bilinear decomposition problem. Empirical results demonstrate the effectiveness of our estimator to estimate the transition matrix with label correlations, leading to better classification performance. Source codes are available at https://github.com/tmllab/Multi-Label-T.",
+    "authors": [
+     "Shikun Li",
+     "Xiaobo Xia",
+     "Hansong Zhang",
+     "Yibing Zhan",
+     "Shiming Ge",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.52202/068431-1756"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4312440249",
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.01613",
+    "title": "Instance-Dependent Label-Noise Learning with Manifold-Regularized Transition Matrix Estimation",
+    "year": 2022,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 130,
+    "abstract": "In label-noise learning, estimating the transition matrix has attracted more and more attention as the matrix plays an important role in building statistically consistent classifiers. However, it is very challenging to estimate the transition matrix T(x), where x denotes the instance, because it is unidentifiable under the instance-dependent noise (IDN). To address this problem, we have noticed that, there are psychological and physiological evidences showing that we humans are more likely to annotate instances of similar appearances to the same classes, and thus poor-quality or ambiguous instances of similar appearances are easier to be mislabeled to the correlated or same noisy classes. Therefore, we propose assumption on the geometry of T(x) that “the closer two instances are, the more similar their corresponding transition matrices should be”. More specifically, we formulate above assumption into the manifold embedding, to effectively reduce the degree of freedom of T(x) and make it stably estimable in practice. The proposed manifold-regularized technique works by directly reducing the estimation error without hurting the approximation error about the estimation problem of T(x). Experimental evaluations on four synthetic and two real-world datasets demonstrate that our method is superior to state-of-the-art approaches for label-noise learning under the challenging IDN.",
+    "authors": [
+     "De Cheng",
+     "Tongliang Liu",
+     "Yixiong Ning",
+     "Nannan Wang",
+     "Bo Han",
+     "Gang Niu",
+     "Xinbo Gao",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52688.2022.01613"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4415593693",
+    "doi": "https://doi.org/10.1109/access.2025.3626158",
+    "title": "A Noise-Resilient Auto-Labeling Framework With Transition Matrix",
+    "year": 2025,
+    "venue": "IEEE Access",
+    "cited_by": 0,
+    "abstract": "Recently, auto-labeling framework has been applied in a lot of applications across various industries. Pseudo-labeling is the most common auto-labeling method and this method is to convert unlabeled data into labeled data by assigning pseudo-labels. Unless we have a perfect model for pseudo-labeling, the additional labeled data we get from unlabeled data always include noisy labels. However, this problem has not been studied by many researchers yet. Addressing this problem, we propose a noise-resilient auto-labeling framework using a transition matrix to mitigate the impact of label noise. The framework consists of three main stages: generating pseudo-labels for unlabeled data, identifying noisy samples based on KL-divergence between estimated transition vectors and model outputs, and using noisy samples as unlabeled data and clean samples as labeled data in semi-supervised learning for training the final model. We also show how much noise is added through pseudo-labeling depending on the initial model’s accuracy. Our experiments demonstrate the proposed method outperforms the state-of-the-art methods for handling noisy labels on both standard classification benchmarks (e.g., CIFAR-10 and CIFAR-100) and real-world datasets (e.g., Clothing100K, Food-101).",
+    "authors": [
+     "W Lee",
+     "Youngbum Hur"
+    ],
+    "url": "https://doi.org/10.1109/access.2025.3626158"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2164595191",
+    "doi": "https://doi.org/10.1109/tit.2011.2165823",
+    "title": "The Noise-Sensitivity Phase Transition in Compressed Sensing",
+    "year": 2011,
+    "venue": "IEEE Transactions on Information Theory",
+    "cited_by": 307,
+    "abstract": "Consider the noisy underdetermined system of linear equations: y = Ax0+ z, with A an n × N measurement matrix, n2I) a Gaussian white noise. Both y and A are known, both x0and z are unknown, and we seek an approximation to x0. When x0has few nonzeros, useful approximations are often obtained by ℓ1-penalized ℓ2minimization, in which the reconstruction x̂1,λsolves min{||y - Ax||22/2 + λ||x||1}. Consider the reconstruction mean-squared error MSE = E|| x̂1,λ- x0||22/N, and define the ratio MSE/σ2as the noise sensitivity. Consider matrices A with i.i.d. Gaussian entries and a large-system limit in which n, N → ∞ with n/N → δ and k/n → ρ. We develop exact expressions for the asymptotic MSE of x̂1,λ, and evaluate its worst-case noise sensitivity over all types of k-sparse signals. The phase space 0 ≤ 8, ρ ≤ 1 is partitioned by the curve ρ = ρMSE(δ) into two regions. Formal noise sensitivity is bounded throughout the region ρ = ρMSE(δ) and is unbounded throughout the region ρ = ρMSE(δ). The phase boundary ρ = ρMSE(δ) is identical to the previously known phase transition curve for equivalence of ℓ1- ℓ0minimization in the k-sparse noiseless case. Hence, a single phase boundary describes the fundamental phase transitions both for the noise less and noisy cases. Extensive computational experiments validate these predictions, including the existence of game-theoretical structures underlying it (saddlepoints in the payoff, least-favorable signals and maximin penalization). Underlying our formalism is an approximate message passing soft thresholding algorithm (AMP) introduced earlier by the authors. Other papers by the authors detail expressions for the formal MSE of AMP and its close connection to ℓ1-penalized reconstruction. The focus of the present paper is on computing the minimax formal MSE within the class of sparse signals x0.",
+    "authors": [
+     "David L. Donoho",
+     "Arian Maleki",
+     "Andrea Montanari"
+    ],
+    "url": "https://doi.org/10.1109/tit.2011.2165823"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3126748415",
+    "doi": "https://doi.org/10.48550/arxiv.2102.02414",
+    "title": "Learning Noise Transition Matrix from Only Noisy Labels via Total Variation Regularization",
+    "year": 2021,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 115,
+    "abstract": "Many weakly supervised classification methods employ a noise transition matrix to capture the class-conditional label corruption. To estimate the transition matrix from noisy data, existing methods often need to estimate the noisy class-posterior, which could be unreliable due to the overconfidence of neural networks. In this work, we propose a theoretically grounded method that can estimate the noise transition matrix and learn a classifier simultaneously, without relying on the error-prone noisy class-posterior estimation. Concretely, inspired by the characteristics of the stochastic label corruption process, we propose total variation regularization, which encourages the predicted probabilities to be more distinguishable from each other. Under mild assumptions, the proposed method yields a consistent estimator of the transition matrix. We show the effectiveness of the proposed method through experiments on benchmark and real-world datasets.",
+    "authors": [
+     "Yivan Zhang",
+     "Niu, Gang",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2102.02414"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4409364159",
+    "doi": "https://doi.org/10.1609/aaai.v39i17.34014",
+    "title": "Learning Causal Transition Matrix for Instance-dependent Label Noise",
+    "year": 2025,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 9,
+    "abstract": "Noisy labels are both inevitable and problematic in machine learning methods, as they negatively impact models' generalization ability by causing overfitting. In the context of learning with noise, the transition matrix plays a crucial role in the design of statistically consistent algorithms. However, the transition matrix is often considered unidentifiable. One strand of methods typically addresses this problem by assuming that the transition matrix is instance-independent; that is, the probability of mislabeling a particular instance is not influenced by its characteristics or attributes. This assumption is clearly invalid in complex real-world scenarios. To better understand the transition relationship and relax this assumption, we propose to study the data generation process of noisy labels from a causal perspective. We discover that an unobservable latent variable can affect either the instance itself, the label annotation procedure, or both, which complicates the identification of the transition matrix. To address various scenarios, we have unified these observations within a new causal graph. In this graph, the input instance is divided into a noise-resistant component and a noise-sensitive component based on whether they are affected by the latent variable. These two components contribute to identifying the “causal transition matrix”, which approximates the true transition matrix with theoretical guarantee. In line with this, we have designed a novel training framework that explicitly models this causal relationship and, as a result, achieves a more accurate model for inferring the clean label.",
+    "authors": [
+     "Jiahui Li",
+     "Tai-Wei Chang",
+     "Kun Kuang",
+     "Ximing Li",
+     "Long Chen",
+     "Jun Zhou"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v39i17.34014"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2103286460",
+    "doi": "https://doi.org/10.1109/tsp.2007.914311",
+    "title": "Performance Analysis of Covariance Matrix Estimates in Impulsive Noise",
+    "year": 2008,
+    "venue": "IEEE Transactions on Signal Processing",
+    "cited_by": 222,
+    "abstract": "This paper deals with covariance matrix estimates in impulsive noise environments. Physical models based on compound noise modeling [spherically invariant random vectors (SIRV), compound Gaussian processes] allow to correctly describe reality (e.g., range power variations or clutter transitions areas in radar problems). However, these models depend on several unknown parameters (covariance matrix, statistical distribution of the texture, disturbance parameters) that have to be estimated. Based on these noise models, this paper presents a complete analysis of the main covariance matrix estimates used in the literature. Four estimates are studied: the well-known sample covariance matrix MSCMand a normalized version MN, the fixed-point (FP) estimate MFP, and a theoretical benchmark MTFP. Among these estimates, the only one of practical interest in impulsive noise is the FP. The three others, which could be used in a Gaussian context, are, in this paper, only of academic interest, i.e., for comparison with the FP. A statistical study of these estimates is performed through bias analysis, consistency, and asymptotic distribution. This study allows to compare the performance of the estimates and to establish simple relationships between them. Finally, theoretical results are emphasized by several simulations corresponding to real situations.",
+    "authors": [
+     "Frédéric Pascal",
+     "Philippe Forster",
+     "Jean‐Philippe Ovarlez",
+     "Pascal Larzabal"
+    ],
+    "url": "https://doi.org/10.1109/tsp.2007.914311"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4221142263",
+    "doi": "https://doi.org/10.48550/arxiv.2202.01273",
+    "title": "Beyond Images: Label Noise Transition Matrix Estimation for Tasks with Lower-Quality Features",
+    "year": 2022,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 53,
+    "abstract": "The label noise transition matrix, denoting the transition probabilities from clean labels to noisy labels, is crucial for designing statistically robust solutions. Existing estimators for noise transition matrices, e.g., using either anchor points or clusterability, focus on computer vision tasks that are relatively easier to obtain high-quality representations. We observe that tasks with lower-quality features fail to meet the anchor-point or clusterability condition, due to the coexistence of both uninformative and informative representations. To handle this issue, we propose a generic and practical information-theoretic approach to down-weight the less informative parts of the lower-quality features. This improvement is crucial to identifying and estimating the label noise transition matrix. The salient technical challenge is to compute the relevant information-theoretical metrics using only noisy labels instead of clean ones. We prove that the celebrated $f$-mutual information measure can often preserve the order when calculated using noisy labels. We then build our transition matrix estimator using this distilled version of features. The necessity and effectiveness of the proposed method are also demonstrated by evaluating the estimation error on a varied set of tabular data and text classification tasks with lower-quality features. Code is available at github.com/UCSC-REAL/BeyondImages.",
+    "authors": [
+     "Zhaowei Zhu",
+     "Jialu Wang",
+     "Yang Liu"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2202.01273"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7236674813",
+    "doi": "https://doi.org/10.1109/ccpqt71140.2026.11780344",
+    "title": "Contrastive Learning of Dynamic Transition Matrix for Noisy Labels",
+    "year": 2026,
+    "venue": "International Conference on Computing, Communication, Perception and Quantum Technology (CCPQT)",
+    "cited_by": 0,
+    "abstract": "Learning with noisy labels remains a major challenge in real-world applications, as annotation errors can significantly degrade model performance. Existing approaches, including static transition matrix estimation and sample selection strategies, often rely on strong assumptions and fail to capture the dynamic nature of label noise during training. To address these limitations, we propose a unified framework that integrates dynamic transition matrix modeling with supervised contrastive learning. Specifically, a dual-head architecture is designed to decouple noisy supervision from representation learning, while a dynamically updated transition matrix progressively refines noisy labels throughout the training process. Meanwhile, supervised contrastive learning enhances feature discrimination and improves robustness against label corruption. Extensive experiments conducted on CIFAR-10, CIFAR-100, Clothing1M, and ANIMAL-10N demonstrate that the proposed method consistently outperforms state-of-the-art approaches, particularly under high-noise settings, highlighting its effectiveness and robustness for learning with noisy labels.",
+    "authors": [
+     "Hailong Liu",
+     "Qingling Liu",
+     "Zizhao Wang"
+    ],
+    "url": "https://doi.org/10.1109/ccpqt71140.2026.11780344"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7213016725",
+    "doi": "https://doi.org/10.48550/arxiv.2609.12073",
+    "title": "Modeling Quantum Error Detection with Transition Matrices",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "We construct an explicit transition matrix that exactly describes code-adapted basis-population dynamics of stabilizer codes under circuit-level stochastic Pauli noise. The matrix is expressed in a code-adapted basis that captures probability flow between logical-basis labels and syndrome sectors. For quantum error detection (QED), we incorporate post-selection by aggregating rejected outcomes into an absorbing state, so that a single transition matrix represents a full clock cycle of gates, syndrome extraction, and post-selection. Additionally, we characterize when protocol symmetries permit exact lumping to simpler, more interpretable models. The transition matrix framework enables direct application of classical stochastic-matrix techniques to analyze multi-cycle QED protocols. First, we identify a leading-order obstruction to a stationary logical-only accepted-map description, and quantify the accepted leakage injection from QED-check imperfections that causes it. Second, we express leading-order QED efficiency as a function of check frequency in terms of physically meaningful parameters, and prove that less frequent checks improve efficiency to leading order. We evaluate the framework on the $[[4,2,2]]$ and $[[5,1,3]]$ codes under depolarizing gate noise and readout errors: transition-matrix predictions agree with million-shot Stim Monte Carlo at the scale of the reported confidence intervals, and matrix-computed results illustrate the first-cycle transient and interval-dependent efficiency. More broadly, the transition-matrix formalism provides both an analytical foundation for QED analysis and an interpretable tool for understanding code behavior under realistic noise.",
+    "authors": [
+     "Rohan S. Kumar",
+     "Ben Foxman",
+     "Yongshan Ding"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2609.12073"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4417539199",
+    "doi": "https://doi.org/10.48550/arxiv.2506.16715",
+    "title": "Transition of AI Models in dependence of noise",
+    "year": 2025,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "We investigate the dependence of the score on noise in the data, and on the network size. As a result, we obtain the so-called \"cognition transition\" from good performance to zero with increasing noise. The understanding of this transition is of fundamental scientific and practical interest. We use concepts from statistical mechanics to understand how a changing finite size of models affects the cognition ability under the presence or corrupted data. On one hand, we study if there is a universal aspect in the transition to several models, on the other hand we go into detail how the approach of the cognition transition point can be captured quantitatively. Therefore, we use the so-called scaling approach from statistical mechanics and find a power-law behaviour of the transition width with increasing model size. Since our study is aimed at universal aspects we use well-know models and data for image classification. That way we avoid uncertainties in data handling or model setup. The practical implication of our results is a tool to estimate model sizes for a certain \"universality class\" of models, without the need to investigate large sizes, just by extrapolating the scaling results. In turn, that allows for cost reduction in hyperparameter studies. Here, we present first results on a concrete setup; we think that the understanding the mechanics of large system sizes is of fundamental interest for a further exploration of even larger models.",
+    "authors": [
+     "Thomas Seidler",
+     "Markus Abel"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2506.16715"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2081940622",
+    "doi": "https://doi.org/10.1016/j.jmva.2013.03.005",
+    "title": "Reconstruction of a low-rank matrix in the presence of Gaussian noise",
+    "year": 2013,
+    "venue": "Journal of Multivariate Analysis",
+    "cited_by": 172,
+    "abstract": "",
+    "authors": [
+     "Andrey A. Shabalin",
+     "Andrew B. Nobel"
+    ],
+    "url": "https://doi.org/10.1016/j.jmva.2013.03.005"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W1539880046",
+    "doi": "https://doi.org/10.1186/s13408-015-0021-x",
+    "title": "Noise-Induced Precursors of State Transitions in the Stochastic Wilson–Cowan Model",
+    "year": 2015,
+    "venue": "The Journal of Mathematical Neuroscience",
+    "cited_by": 43,
+    "abstract": "The Wilson-Cowan neural field equations describe the dynamical behavior of a 1-D continuum of excitatory and inhibitory cortical neural aggregates, using a pair of coupled integro-differential equations. Here we use bifurcation theory and small-noise linear stochastics to study the range of a phase transitions-sudden qualitative changes in the state of a dynamical system emerging from a bifurcation-accessible to the Wilson-Cowan network. Specifically, we examine saddle-node, Hopf, Turing, and Turing-Hopf instabilities. We introduce stochasticity by adding small-amplitude spatio-temporal white noise, and analyze the resulting subthreshold fluctuations using an Ornstein-Uhlenbeck linearization. This analysis predicts divergent changes in correlation and spectral characteristics of neural activity during close approach to bifurcation from below. We validate these theoretical predictions using numerical simulations. The results demonstrate the role of noise in the emergence of critically slowed precursors in both space and time, and suggest that these early-warning signals are a universal feature of a neural system close to bifurcation. In particular, these precursor signals are likely to have neurobiological significance as early warnings of impending state change in the cortex. We support this claim with an analysis of the in vitro local field potentials recorded from slices of mouse-brain tissue. We show that in the period leading up to emergence of spontaneous seizure-like events, the mouse field potentials show a characteristic spectral focusing toward lower frequencies concomitant with a growth in fluctuation variance, consistent with critical slowing near a bifurcation point. This observation of biological criticality has clear implications regarding the feasibility of seizure prediction.",
+    "authors": [
+     "Ehsan Negahbani",
+     "D. Alistair Steyn‐Ross",
+     "Moira L. Steyn‐Ross",
+     "Marcus Thomas Wilson",
+     "Jamie W. Sleigh"
+    ],
+    "url": "https://doi.org/10.1186/s13408-015-0021-x"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2162309869",
+    "doi": "https://doi.org/10.1103/physrevb.76.024310",
+    "title": "Fast quantum noise in the Landau-Zener transition",
+    "year": 2007,
+    "venue": "Physical Review B",
+    "cited_by": 69,
+    "abstract": "We show by direct calculation starting from a microscopic model that the two-state system with time-dependent energy levels in the presence of fast quantum noise obeys the master equation. The solution of master equation is found analytically and analyzed in a broad range of parameters. The fast transverse noise affects the transition probability during much longer time (the accumulation time) than the longitudinal one. The action of the fast longitudinal noise is restricted by the shorter Landau-Zener time, the same as in the regular Landau-Zener process. The large ratio of time scales allows solving the Landau-Zener problem with longitudinal noise only, and then solving the same problem with the transverse noise only and matching the two solutions. The correlation of the longitudinal and transverse noise renormalizes the Landau-Zener transition matrix element and can strongly enhance the survival probability, whereas the transverse noise always reduces it. If the noise is fast, its intensity at which the multiquantum processes become essential corresponds to a deeply adiabatic regime. We briefly discuss possible applications of the general theory to the molecular magnets.",
+    "authors": [
+     "Valery L. Pokrovsky",
+     "Dong Sun"
+    ],
+    "url": "https://doi.org/10.1103/physrevb.76.024310"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4393379746",
+    "doi": "https://doi.org/10.1109/tim.2024.3383497",
+    "title": "Markov Modeling of Signal Condition Transitions for Bearing Diagnostics Under External Interference Conditions",
+    "year": 2024,
+    "venue": "IEEE Transactions on Instrumentation and Measurement",
+    "cited_by": 26,
+    "abstract": "In real-world scenarios, the performance of rolling bearings can be significantly affected by frequent environmental disturbances, including high-energy fluctuations, transient noises, unintended collisions, or sudden variations in loading. These disturbances have the potential to obscure signs of damage, posing a challenge to the identification of failures. Traditional techniques for selecting demodulation band encounter challenges due to inherent complexity and parameter sensitivity. These methods, which heavily rely on post-processing signal analysis involving interference components, prove ill-suited for complex scenarios, especially faced with multivariate random pulse noise. To address these challenges, the paper proposes a method for Markov modeling of signal condition transitions to mitigate transient noise interference at its source. This method aims to improve insensitivity for external transient noise, enabling a more accurate and reliable selection of demodulation bands. The proposed method employs a signal transition model grounded in a Markov transition matrix, coupled with wavelet transforms and reconstruction. It improves the identification of anomalous signal components and leverages the transition matrix to track temporal state changes. Additionally, an amplitude interference-limiting mechanism is designed to identify and mitigating transient noise that may adversely affect the demodulation band selection process. The study’s results demonstrate that this mechanism allows typical Kurtogram techniques to accurately identify bearing fault-characteristic bands, and the experimental results validate the effectiveness of the proposed methodology for fault diagnosis of rolling bearings.",
+    "authors": [
+     "Peng Chen",
+     "Yuhao Wu",
+     "Chaojun Xu",
+     "Yaqiang Jin",
+     "Chengning Zhou"
+    ],
+    "url": "https://doi.org/10.1109/tim.2024.3383497"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2443927096",
+    "doi": "https://doi.org/10.3808/jei.201500295",
+    "title": "A Bayesian Method for Model Selection in Environmental Noise Prediction",
+    "year": 2016,
+    "venue": "Journal of Environmental Informatics",
+    "cited_by": 16,
+    "abstract": "Environmental noise prediction and modeling are key factors for addressing a proper planning and management of urban sound environments. In this paper we propose a maximum a posteriori (MAP) method to compare nonlinear state-space models that describe the problem of predicting environmental sound levels. The numerical implementation of this method is based on particle filtering and we use a Markov chain Monte Carlo technique to improve the resampling step. In order to demonstrate the validity of the proposed approach for this particular problem, we have conducted a set of experiments where two prediction models are quantitatively compared using real noise measurement data collected in different urban areas.",
+    "authors": [
+     "L. Martín-Fernández",
+     "Diego Pablo Ruiz",
+     "Antonio J. Torija",
+     "Joaquín Míguez"
+    ],
+    "url": "https://doi.org/10.3808/jei.201500295"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7133194137",
+    "doi": "https://doi.org/10.52202/075280-0018",
+    "title": "Label Correction of Crowdsourced Noisy Annotations with an Instance-Dependent Noise Transition Model",
+    "year": 2023,
+    "venue": "neural information processing systems",
+    "cited_by": 31,
+    "abstract": "The predictive ability of supervised learning algorithms hinges on the quality of annotated examples, whose labels often come from multiple crowdsourced annotators with diverse expertise. To aggregate noisy crowdsourced annotations, many existing methods employ an annotator-specific instance-independent noise transition matrix to characterize the labeling skills of each annotator. Learning an instance-dependent noise transition model, however, is challenging and remains relatively less explored. To address this problem, in this paper, we formulate the noise transition model in a Bayesian framework and subsequently design a new label correction algorithm. Specifically, we approximate the instance-dependent noise transition matrices using a Bayesian network with a hierarchical spike and slab prior. To theoretically characterize the distance between the noise transition model and the true instance-dependent noise transition matrix, we provide a posterior-concentration theorem that ensures the posterior consistency in terms of the Hellinger distance. We further formulate the label correction process as a hypothesis testing problem and propose a novel algorithm to infer the true label from the noisy annotations based on the pairwise likelihood ratio test. Moreover, we establish an information-theoretic bound on the Bayes error for the proposed method. We validate the effectiveness of our approach through experiments on benchmark and real-world datasets.",
+    "authors": [
+     "Hui Guo",
+     "Boyu Wang",
+     "Grace Yi"
+    ],
+    "url": "https://doi.org/10.52202/075280-0018"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2053961053",
+    "doi": "https://doi.org/10.1016/j.jbankfin.2006.12.003",
+    "title": "Noise sensitivity of portfolio selection under various risk measures",
+    "year": 2007,
+    "venue": "Journal of Banking & Finance",
+    "cited_by": 148,
+    "abstract": "",
+    "authors": [
+     "Imre Kondor",
+     "Szilárd Pafka",
+     "Gábor Nagy"
+    ],
+    "url": "https://doi.org/10.1016/j.jbankfin.2006.12.003"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2505348534",
+    "doi": "https://doi.org/10.1073/pnas.1603693113",
+    "title": "Demographic noise can reverse the direction of deterministic selection",
+    "year": 2016,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "cited_by": 139,
+    "abstract": "Deterministic evolutionary theory robustly predicts that populations displaying altruistic behaviors will be driven to extinction by mutant cheats that absorb common benefits but do not themselves contribute. Here we show that when demographic stochasticity is accounted for, selection can in fact act in the reverse direction to that predicted deterministically, instead favoring cooperative behaviors that appreciably increase the carrying capacity of the population. Populations that exist in larger numbers experience a selective advantage by being more stochastically robust to invasions than smaller populations, and this advantage can persist even in the presence of reproductive costs. We investigate this general effect in the specific context of public goods production and find conditions for stochastic selection reversal leading to the success of public good producers. This insight, developed here analytically, is missed by the deterministic analysis as well as by standard game theoretic models that enforce a fixed population size. The effect is found to be amplified by space; in this scenario we find that selection reversal occurs within biologically reasonable parameter regimes for microbial populations. Beyond the public good problem, we formulate a general mathematical framework for models that may exhibit stochastic selection reversal. In this context, we describe a stochastic analog to [Formula: see text] theory, by which small populations can evolve to higher densities in the absence of disturbance.",
+    "authors": [
+     "George W. A. Constable",
+     "Tim Rogers",
+     "Alan J. McKane",
+     "Corina E. Tarnita"
+    ],
+    "url": "https://doi.org/10.1073/pnas.1603693113"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2118332007",
+    "doi": "https://doi.org/10.3109/14992027.2015.1061709",
+    "title": "An Italian matrix sentence test for the evaluation of speech intelligibility in noise",
+    "year": 2015,
+    "venue": "International Journal of Audiology",
+    "cited_by": 143,
+    "abstract": "OBJECTIVE: Development of an Italian matrix sentence test for the assessment of speech intelligibility in noise. DESIGN: The development of the test included the selection, recording, optimization with level adjustment, and evaluation of speech material. The training effect was assessed adaptively during the evaluation measurements with six lists of 20 sentences, using open- and closed-set response formats. Reference data were established for normal-hearing listeners with adaptive measurements. Equivalence of the test lists was investigated using the open-set response format at three signal-to-noise ratios (SNRs). STUDY SAMPLE: A total of 55 normal-hearing Italian mother-tongue listeners. RESULTS: The evaluation measurements at fixed SNRs resulted in a mean speech reception threshold (SRT) of -7.3 ± 0.2 dB SNR and slope of 13.3 ± 1.2 %/dB. The major training effect of 1.5 dB was observed for the first two consecutive measurements. Mean SRTs of -6.7 ± 0.7 dB SNR and -7.4 ± 0.7 dB SNR were found from the third to the sixth adaptive measurement for open- and closed-set test response formats, respectively. CONCLUSIONS: A good agreement has been found between the SRTs and slope and those of other matrix tests. Since sentences are difficult to memorize, the Italian matrix test is suitable for repeated measurements.",
+    "authors": [
+     "Giuseppina Emma Puglisi",
+     "Anna Warzybok",
+     "Sabine Hochmuth",
+     "Chiara Visentin",
+     "Arianna Astolfi",
+     "Nicola Prodi",
+     "Birger Kollmeier"
+    ],
+    "url": "https://doi.org/10.3109/14992027.2015.1061709"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W1983654632",
+    "doi": "https://doi.org/10.1121/1.2026628",
+    "title": "A switched-source model for simulating Arctic undersea noise",
+    "year": 1989,
+    "venue": "The Journal of the Acoustical Society of America",
+    "cited_by": 0,
+    "abstract": "A switched-source model is developed for simulating the impulsive character of Arctic undersea noise. The model is based on one proposed by S. V. Czarnecki [“Nearly optimal detection of signals in non-Gaussian noise,” Ph.D. thesis, Dept. of EECS, Princeton Univ. (October 1983)] where impulsive and normal background noise regions are treated as coming from two independent Gaussian sources with differing variance. P. K. Willet and J. B. Thomas [IEEE J. Ocean. Eng. OE-12, 29–37 (1987)] have suggested that the dual mode noise sequence can be treated as stationary and dependent if the state of the source selection switch is governed by a two-state Markov process. In this paper a statistical analysis is conducted on a 10-min time series of Fram 2 noise data in order to provide a complete stochastic description of real noise data within the framework of such a model. An earlier point process analysis is extended by examining the duration and amplitude of burst events. Results of the analysis are used to specify the dual source characteristics, and the terms of the transition matrix for the Markov process.",
+    "authors": [
+     "Samuel M. Nagle"
+    ],
+    "url": "https://doi.org/10.1121/1.2026628"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2142735201",
+    "doi": "https://doi.org/10.1101/gr.6036807",
+    "title": "Functionality or transcriptional noise? Evidence for selection within long noncoding RNAs",
+    "year": 2007,
+    "venue": "Genome Research",
+    "cited_by": 812,
+    "abstract": "Long transcripts that do not encode protein have only rarely been the subject of experimental scrutiny. Presumably, this is owing to the current lack of evidence of their functionality, thereby leaving an impression that, instead, they represent \"transcriptional noise.\" Here, we describe an analysis of 3122 long and full-length, noncoding RNAs (\"macroRNAs\") from the mouse, and compare their sequences and their promoters with orthologous sequence from human and from rat. We considered three independent signatures of purifying selection related to substitutions, sequence insertions and deletions, and splicing. We find that the evolution of the set of noncoding RNAs is not consistent with neutralist explanations. Rather, our results indicate that purifying selection has acted on the macroRNAs' promoters, primary sequence, and consensus splice site motifs. Promoters have experienced the greatest elimination of nucleotide substitutions, insertions, and deletions. The proportion of conserved sequence (4.1%-5.5%) in these macroRNAs is comparable to the density of exons within protein-coding transcripts (5.2%). These macroRNAs, taken together, thus possess the imprint of purifying selection, thereby indicating their functionality. Our findings should now provide an incentive for the experimental investigation of these macroRNAs' functions.",
+    "authors": [
+     "Jasmina Ponjavic",
+     "Chris P. Ponting",
+     "Gerton A. Lunter"
+    ],
+    "url": "https://doi.org/10.1101/gr.6036807"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4312464225",
+    "doi": "https://doi.org/10.1007/978-3-031-20056-4_30",
+    "title": "Self-Filtering: A Noise-Aware Sample Selection for Label Noise with Confidence Penalization",
+    "year": 2022,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 84,
+    "abstract": "",
+    "authors": [
+     "Qi Wei",
+     "Haoliang Sun",
+     "Xiankai Lu",
+     "Yilong Yin"
+    ],
+    "url": "https://doi.org/10.1007/978-3-031-20056-4_30"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3185108371",
+    "doi": "https://doi.org/10.23919/acc50511.2021.9483371",
+    "title": "Causation Entropy Method for Covariate Selection in Dynamic Models",
+    "year": 2021,
+    "venue": "Proceedings of the American Control Conference",
+    "cited_by": 11,
+    "abstract": "When constructing models from data, it is often desirable to employ regression techniques that identify the important predictors of model behavior. This process of covariate selection enables construction of models with reduced size that may also be more accurate. LASSO and elastic net regularization are common techniques that are employed to shrink the size of a model by eliminating covariates that do not have a significant effect on predictive performance. However, these methods are subject to well-known limitations in that shrinkage performance must be controlled through the tuning of hyperparameters. This paper introduces a new technique for covariate selection for discrete-time dynamic models using an information theoretic quantity called causation entropy. The algorithm selects important state transition functions in the dynamic model from a set of candidates through the specially-formulated Causation Entropy Matrix (CEM). Unlike other covariate selection methods, the CEM technique does not require tuning but is seen to produce analogous results to LASSO and elastic net in many cases. While the basic structure of the CEM was introduced in prior work, this paper evaluates model shrinkage performance in the presence of varying levels of noise and training data. Performance comparisons are shown between the CEM method and LASSO and elastic net, highlighting the tradeoffs in terms of the effect of data length and robustness to noise. Overall, the CEM method is shown to be a useful technique for covariate selection in cases where limited training data is available and/or noise in the data is relatively low.",
+    "authors": [
+     "Jared Elinger",
+     "Jonathan Rogers"
+    ],
+    "url": "https://doi.org/10.23919/acc50511.2021.9483371"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4405833985",
+    "doi": "https://doi.org/10.1007/s11263-024-02324-z",
+    "title": "Combating Label Noise with a General Surrogate Model for Sample Selection",
+    "year": 2024,
+    "venue": "International Journal of Computer Vision",
+    "cited_by": 13,
+    "abstract": "",
+    "authors": [
+     "Chao Liang",
+     "Linchao Zhu",
+     "Humphrey Shi",
+     "Yi Yang"
+    ],
+    "url": "https://doi.org/10.1007/s11263-024-02324-z"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4387726231",
+    "doi": "https://doi.org/10.48550/arxiv.2310.08735",
+    "title": "Noise driven phase transitions in eco-evolutionary systems",
+    "year": 2023,
+    "venue": "PubMed Central",
+    "cited_by": 0,
+    "abstract": "In complex ecosystems such as microbial communities, there is constant ecological and evolutionary feedback between the residing species and the environment occurring on concurrent timescales. Species respond and adapt to their surroundings by modifying their phenotypic traits, which in turn alters their environment and the resources available. To study this interplay between ecological and evolutionary mechanisms, we develop a consumer-resource model that incorporates phenotypic mutations. In the absence of noise, we find that phase transitions require finely-tuned interaction kernels. Additionally, we quantify the effects of noise on frequency dependent selection by defining a time-integrated mutation current, which accounts for the rate at which mutations and speciation occurs. We find three distinct phases: homogeneous, patterned, and patterned traveling waves. The last phase represents one way in which co-evolution of species can happen in a fluctuating environment. Our results highlight the principal roles that noise and non-reciprocal interactions between resources and consumers play in phase transitions within eco-evolutionary systems.",
+    "authors": [
+     "Jim Wu",
+     "David J. Schwab",
+     "Trevor GrandPre"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2310.08735"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2921647412",
+    "doi": "https://doi.org/10.5220/0007314100830093",
+    "title": "Eliminating Noise in the Matrix Profile",
+    "year": 2019,
+    "venue": "International Conference on Pattern Recognition Applications and Methods",
+    "cited_by": 15,
+    "abstract": "As companies are increasingly measuring their products and services, the amount of time series data is rising and techniques to extract usable information are needed. One recently developed data mining technique for time series is the Matrix Profile. It consists of the smallest z-normalized Euclidean distance of each subsequence of a time series to all other subsequences of another series. It has been used for motif and discord discovery, for segmentation and as building block for other techniques. One side effect of the z-normalization used is that small fluctuations on flat signals are upscaled. This can lead to high and unintuitive distances for very similar subsequences from noisy data. We determined an analytic method to estimate and remove the effects of this noise, adding only a single, intuitive parameter to the calculation of the Matrix Profile. This paper explains our method and demonstrates it by performing discord discovery on the Numenta Anomaly Benchmark and by segmenting the PAMAP2 activity dataset. We find that our technique results in a more intuitive Matrix Profile and provides improved results in both usecases for series containing many flat, noisy subsequences. Since our technique is an extension of the Matrix Profile, it can be applied to any of the various tasks that could be solved by it, improving results where data contains flat and noisy sequences.",
+    "authors": [
+     "Dieter De Paepe",
+     "Olivier Janssens",
+     "Sofie Van Hoecke"
+    ],
+    "url": "https://doi.org/10.5220/0007314100830093"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7215062549",
+    "doi": "https://doi.org/10.48550/arxiv.2609.39829",
+    "title": "Estimation of the Label-Noise Transition Matrix with Performance Guarantees via Selective Classification",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Modern machine learning depends heavily on massive datasets, but obtaining high-quality annotations at scale is often expensive. As a result, learning from noisily-labeled data has become common, making accurate estimation of the label-noise transition matrix crucial. However, existing transition matrix estimators rely on the fragile estimation of class-posteriors and do not provide finite-sample performance guarantees. In this work, we propose a novel methodology to estimate the transition matrix based on one-sided selective classification. This approach bypasses class-posterior estimation, provides finite-sample performance guarantees, and leverages flexible learning methods for binary classification. Moreover, we introduce effective algorithms to implement the proposed methodology and provide their refined finite-sample performance bounds.",
+    "authors": [
+     "Xabier de Juan",
+     "Santiago Mazuelas",
+     "Yilun Zhu",
+     "Clayton D. Scott"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2609.39829"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4312601326",
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.00945",
+    "title": "UNICON: Combating Label Noise Through Uniform Selection and Contrastive Learning",
+    "year": 2022,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "cited_by": 315,
+    "abstract": "Supervised deep learning methods require a large repository of annotated data; hence, label noise is inevitable. Training with such noisy data negatively impacts the generalization performance of deep neural networks. To combat label noise, recent state-of-the-art methods employ some sort of sample selection mechanism to select a possibly clean subset of data. Next, an off-the-shelf semi-supervised learning method is used for training where rejected samples are treated as unlabeled data. Our comprehensive analysis shows that current selection methods disproportionately select samples from easy (fast learnable) classes while rejecting those from relatively harder ones. This creates class imbalance in the selected clean set and in turn, deteriorates performance under high label noise. In this work, we propose UNICON, a simple yet effective sample selection method which is robust to high label noise. To address the disproportionate selection of easy and hard samples, we introduce a Jensen-Shannon divergence based uniform selection mechanism which does not require any probabilistic modeling and hyperparameter tuning. We complement our selection method with contrastive learning to further combat the memorization of noisy labels. Extensive experimentation on multiple benchmark datasets demonstrates the effectiveness of UNICON; we obtain an 11.4% improvement over the current state-of-the-art on CIFAR100 dataset with a 90% noise rate. Our code is publicly available.11https://github.com/nazmul-karim170/UNICON-Noisy-Label",
+    "authors": [
+     "Nazmul Karim",
+     "Mamshad Nayeem Rizve",
+     "Nazanin Rahnavard",
+     "Ajmal Saeed Mian",
+     "Mubarak A. Shah"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52688.2022.00945"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2144092436",
+    "doi": "https://doi.org/10.1002/jae.778",
+    "title": "Modelling low income transitions",
+    "year": 2004,
+    "venue": "Journal of Applied Econometrics",
+    "cited_by": 356,
+    "abstract": "We examine the determinants of low income transitions using first‐order Markov models that control for initial conditions effects (those found to be poor in the base year may be a non‐random sample) and for attrition (panel retention may also be non‐random). The model estimates, derived from British panel data for the 1990s, indicate that there is substantial state dependence in poverty, separate from persistence induced by heterogeneity. We also provide estimates of low income transition rates and lengths of poverty and non‐poverty spells for persons of different types. Copyright © 2004 John Wiley & Sons, Ltd.",
+    "authors": [
+     "Lorenzo Cappellari",
+     "Stephen P. Jenkins"
+    ],
+    "url": "https://doi.org/10.1002/jae.778"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W1873500983",
+    "doi": "https://doi.org/10.1098/rsta.2012.0503",
+    "title": "Freezing transitions and extreme values: random matrix theory, and disordered landscapes",
+    "year": 2014,
+    "venue": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+    "cited_by": 202,
+    "abstract": "We argue that the freezing transition scenario, previously conjectured to occur in the statistical mechanics of 1/f-noise random energy models, governs, after reinterpretation, the value distribution of the maximum of the modulus of the characteristic polynomials pN(θ) of large N×N random unitary (circular unitary ensemble) matrices UN; i.e. the extreme value statistics of pN(θ) when N → ∞. In addition, we argue that it leads to multi-fractal-like behaviour in the total length μN(x) of the intervals in which |pN(θ)|>N(x), x>0, in the same limit. We speculate that our results extend to the large values taken by the Riemann zeta function ζ(s) over stretches of the critical line s = 1/2 + it of given constant length and present the results of numerical computations of the large values of ζ(1/2 + it). Our main purpose is to draw attention to the unexpected connections between these different extreme value problems.",
+    "authors": [
+     "Yan V. Fyodorov",
+     "Jonathan P. Keating"
+    ],
+    "url": "https://doi.org/10.1098/rsta.2012.0503"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2031696998",
+    "doi": "https://doi.org/10.1155/2009/785152",
+    "title": "Bayesian Inference for Nonnegative Matrix Factorisation Models",
+    "year": 2009,
+    "venue": "Computational Intelligence and Neuroscience",
+    "cited_by": 439,
+    "abstract": "We describe nonnegative matrix factorisation (NMF) with a Kullback-Leibler (KL) error measure in a statistical framework, with a hierarchical generative model consisting of an observation and a prior component. Omitting the prior leads to the standard KL-NMF algorithms as special cases, where maximum likelihood parameter estimation is carried out via the Expectation-Maximisation (EM) algorithm. Starting from this view, we develop full Bayesian inference via variational Bayes or Monte Carlo. Our construction retains conjugacy and enables us to develop more powerful models while retaining attractive features of standard NMF such as monotonic convergence and easy implementation. We illustrate our approach on model order selection and image reconstruction.",
+    "authors": [
+     "Ali Taylan Cemgil"
+    ],
+    "url": "https://doi.org/10.1155/2009/785152"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4281400618",
+    "doi": "https://doi.org/10.1007/s00186-022-00784-y",
+    "title": "Signal-to-noise matrix and model reduction in continuous-time hidden Markov models",
+    "year": 2022,
+    "venue": "Mathematical Methods of Operations Research",
+    "cited_by": 0,
+    "abstract": "Continuous-time regime-switching models are a very popular class of models for financial applications. In this work the so-called signal-to-noise matrix is introduced for hidden Markov models where the switching is driven by an unobservable Markov chain. Its relations to filtering, i.e. state estimation of the chain given the available observations, and portfolio optimization are investigated. A convergence result for the filter is derived: The filter converges to its invariant distribution if the eigenvalues of the signal-to-noise matrix converge to zero. This matrix is then also used to prove a mutual fund representation for regime-switching models and a corresponding market reduction which is consistent with filtering and portfolio optimization. Two canonical cases for the reduction are analyzed in more detail, the first based on the market regimes and the second depending on the eigenvalues. These considerations are presented both for observable and unobservable Markov chains. The results are illustrated by numerical simulations.",
+    "authors": [
+     "Elisabeth Leoff",
+     "Leonie Ruderer",
+     "Jörn Saß"
+    ],
+    "url": "https://doi.org/10.1007/s00186-022-00784-y"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7131064612",
+    "doi": "https://doi.org/10.1063/5.0286088",
+    "title": "Dynamics of attractor transitions in Boolean networks under noise",
+    "year": 2026,
+    "venue": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+    "cited_by": 2,
+    "abstract": "Biological systems operate under persistent noise, which can alter system states and induce transitions between attractors. Here, we study the attractor dynamics of Boolean networks focusing on the transitions between attractors induced by noise. By computing transition probabilities between attractors, we present methods at the attractor level to determine dominance, stability, and diversity of attractors and systematically compare local and global noise. Although global noise leads to attractor behavior dictated primarily by basin sizes, local noise produces structured transition patterns characterized by enhanced stability, non-trivial dominance patterns, and broader exploration of the attractor space. Our work offers insight into the dynamics of attractors, showing the importance of transition patterns under noise.",
+    "authors": [
+     "Byungjoon Min",
+     "Jeehye Choi",
+     "Reinhard C. Laubenbacher"
+    ],
+    "url": "https://doi.org/10.1063/5.0286088"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W1998872132",
+    "doi": "https://doi.org/10.1103/physreve.80.056112",
+    "title": "Selection of noise level in strategy adoption for spatial social dilemmas",
+    "year": 2009,
+    "venue": "Physical Review E",
+    "cited_by": 143,
+    "abstract": "We studied spatial Prisoner's Dilemma and Stag Hunt games where both the strategy distribution and the players' individual noise level could evolve to reach higher individual payoff. Players are located on the sites of different two-dimensional lattices and gain their payoff from games with their neighbors by choosing unconditional cooperation or defection. The way of strategy adoption can be characterized by a single K (temperaturelike) parameter describing how strongly adoptions depend on the payoff difference. If we start the system from a random strategy distribution with many different player specific K parameters, the simultaneous evolution of strategies and K parameters drives the system to a final stationary state where only one K value remains. In the coexistence phase of cooperator and defector strategies the surviving K parameter is in good agreement with the noise level that ensures the highest cooperation level if uniform K is supposed for all players. In this paper we give a thorough overview about the properties of this evolutionary process.",
+    "authors": [
+     "Attila Szolnoki",
+     "Jeromos Vukov",
+     "György Szabó"
+    ],
+    "url": "https://doi.org/10.1103/physreve.80.056112"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2015205311",
+    "doi": "https://doi.org/10.1103/physrevlett.77.63",
+    "title": "Noise and Dynamical Pattern Selection",
+    "year": 1996,
+    "venue": "Physical Review Letters",
+    "cited_by": 14,
+    "abstract": "In pattern-forming systems, such as Rayleigh-B\\'enard convection or directional solidification, a large number of linearly stable, patterned steady states exist when the basic, simple steady state is unstable. Which of these steady states will be realized in a given experiment appears to depend on unobservable details of the system's initial conditions. We show, however, that weak, Gaussian white noise drives such a system toward a preferred wave number which depends only on the system parameters and is independent of initial conditions. We give a prescription for calculating this wave number, analytically near the onset of instability and numerically otherwise.",
+    "authors": [
+     "Douglas A. Kurtze"
+    ],
+    "url": "https://doi.org/10.1103/physrevlett.77.63"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W1567373114",
+    "doi": null,
+    "title": "Panel Smooth Transition Regression Models",
+    "year": 2005,
+    "venue": "RePEc: Research Papers in Economics",
+    "cited_by": 823,
+    "abstract": "We introduce the panel smooth transition regression model. This new model is intended for characterizing heterogeneous panels, allowing the regression coefficients to vary both across individuals and over time. Specifically, heterogeneity is allowed for by assuming that these coefficients are bounded continuous functions of an observable variable and fluctuate between a limited number of \"extreme regimes\". The model can be viewed as a generalization of the threshold panel model of Hansen (1999). We extend the modelling strategy originally designed for univariate smooth transition regression models to the panel context. The strategy consists of model specification based on homogeneity tests, parameter estimation, and model evaluation, including tests of parameter constancy and no remaining heterogeneity. The model is applied to describing firms' investment decisions in the presence of capital market imperfections.",
+    "authors": [
+     "Andrés González",
+     "Timo Teräsvirta",
+     "Dick J.C. van Dijk",
+     "Yukai Yang"
+    ],
+    "url": "https://openalex.org/W1567373114"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4394663818",
+    "doi": "https://doi.org/10.48550/arxiv.2404.04800",
+    "title": "Coordinated Sparse Recovery of Label Noise",
+    "year": 2024,
+    "venue": "arXiv",
+    "cited_by": 0,
+    "abstract": "Label noise is a common issue in real-world datasets that inevitably impacts the generalization of models. This study focuses on robust classification tasks where the label noise is instance-dependent. Estimating the transition matrix accurately in this task is challenging, and methods based on sample selection often exhibit confirmation bias to varying degrees. Sparse over-parameterized training (SOP) has been theoretically effective in estimating and recovering label noise, offering a novel solution for noise-label learning. However, this study empirically observes and verifies a technical flaw of SOP: the lack of coordination between model predictions and noise recovery leads to increased generalization error. To address this, we propose a method called Coordinated Sparse Recovery (CSR). CSR introduces a collaboration matrix and confidence weights to coordinate model predictions and noise recovery, reducing error leakage. Based on CSR, this study designs a joint sample selection strategy and constructs a comprehensive and powerful learning framework called CSR+. CSR+ significantly reduces confirmation bias, especially for datasets with more classes and a high proportion of instance-specific noise. Experimental results on simulated and real-world noisy datasets demonstrate that both CSR and CSR+ achieve outstanding performance compared to methods at the same level.",
+    "authors": [
+     "Yukun Yang",
+     "Naihao Wang",
+     "Haixin Yang",
+     "Ruirui Li"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2404.04800"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W3104255659",
+    "doi": "https://doi.org/10.48550/arxiv.2006.07836",
+    "title": "Part-dependent Label Noise: Towards Instance-dependent Label Noise",
+    "year": 2020,
+    "venue": "neural information processing systems",
+    "cited_by": 379,
+    "abstract": "Learning with the \\textit{instance-dependent} label noise is challenging, because it is hard to model such real-world noise. Note that there are psychological and physiological evidences showing that we humans perceive instances by decomposing them into parts. Annotators are therefore more likely to annotate instances based on the parts rather than the whole instances, where a wrong mapping from parts to classes may cause the instance-dependent label noise. Motivated by this human cognition, in this paper, we approximate the instance-dependent label noise by exploiting \\textit{part-dependent} label noise. Specifically, since instances can be approximately reconstructed by a combination of parts, we approximate the instance-dependent \\textit{transition matrix} for an instance by a combination of the transition matrices for the parts of the instance. The transition matrices for parts can be learned by exploiting anchor points (i.e., data points that belong to a specific class almost surely). Empirical evaluations on synthetic and real-world datasets demonstrate our method is superior to the state-of-the-art approaches for learning from the instance-dependent label noise.",
+    "authors": [
+     "Xiaobo Xia",
+     "Tongliang Liu",
+     "Bo Han",
+     "Nannan Wang",
+     "Mingming Gong",
+     "Haifeng Liu",
+     "Niu, Gang",
+     "Dacheng Tao"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2006.07836"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7225431000",
+    "doi": "https://doi.org/10.5281/zenodo.24012377",
+    "title": "Matter, Geometry and Noise: Linked Predictions from an Octonionic Matrix Model",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "cited_by": 0,
+    "abstract": "Matter changes the medium whose fluctuations it probes. Taking this backreaction seriously can turn an assumed noise law into a calculable relation between forces and loss of interference. We study an octonionic $N=2$ matrix model motivated by generalised trace dynamics (GTD) and solve its full classical source-loaded equilibrium. Every nonzero uniform source selects an $S^3$ family of minima. Three modes remain gapless, while the leading weak-loading squared gaps of eight orbit modes occur in the ratio $2:3:4:6$. Relaxation of the massive amplitudes derives a derivative current whose coupling is fixed by the stiffness response. In a specified three-dimensional thermal continuum, this one current determines a $T^7$ point-probe noise law, a $2.1375\\%$ spatial dephasing overshoot, a normalized momentum-cumulant coefficient $240/77$, and the matched-probe relation $\\Gamma(\\ell_T)=33.7363\\,\\ell_T|F(\\ell_T)|/\\hbar$, where $\\ell_T=\\hbar v/(k_BT)$ is the thermal length for mode speed $v$. We give conditional SI benchmarks, finite-body corrections and a joint temperature--separation test. A canonical matter completion also determines a mean source self-consistently. The calculation is placed within a self-contained seven-point PREDICT programme connecting laboratory fluctuations to records, geometry and cosmological observables. The thermal signatures belong to the derivative-scalar class; the matrix phase and stiffness relation supply the model-specific content. Together they provide a constructive benchmark; identifying the physical current, spatial preparation and clock conversion remains essential for a GTD interpretation. The ensemble calculation does not by itself select individual objective-collapse histories.",
+    "authors": [
+     "Tejinder P. Singh"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.24012377"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4205942999",
+    "doi": "https://doi.org/10.1111/j.1096-0031.1999.tb00394.x",
+    "title": "Noise",
+    "year": 1999,
+    "venue": "Cladistics",
+    "cited_by": 175,
+    "abstract": "The proliferation of DNA sequence data has generated a concern about the effects of “noise” on phylogeny reconstruction. This concern has led to various recommendations for weighting schemes and for separating data types prior to analysis. A new technique is explored to examine directly how noise influences the stability of parsimony reconstruction. By appending purely random characters onto a matrix of pure signal, or by replacing characters in a matrix of signal by random states, one can measure the degree to which a matrix is robust against noise. Reconstructions were sensitive to tree topology and clade size when noise was added, but were less so when character states were replaced with noise. When a signal matrix is complemented with a noise matrix of equal size, parsimony will trace the original signal about half the time when there is only one synapomorphy per node, and about 90% of the time when there are three synapomorphies per node. Similar results obtain when 20% of a matrix is replaced by noise. Successive weighting does not improve performance. Adding noise to only some taxa is more damaging, but replacing characters in only some taxa is less so. The bootstrap and g1 (tree skewness) statistics are shown to be uninterpretable measures of noise or departures from randomness. Empirical data sets illustrate that commonly recommended schemes of differential weighting (e.g. downweighting third positions) are not well supported from the point of view of reducing the influence of noise nor are more noisy data sets likely to degrade signal found in less noisy data sets.",
+    "authors": [
+     "John Warren Wenzel",
+     "Mark E. Siddall"
+    ],
+    "url": "https://doi.org/10.1111/j.1096-0031.1999.tb00394.x"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4319299742",
+    "doi": "https://doi.org/10.1109/wacv56688.2023.00392",
+    "title": "Adaptive Sample Selection for Robust Learning under Label Noise",
+    "year": 2023,
+    "venue": "IEEE Winter Conference on Applications of Computer Vision",
+    "cited_by": 96,
+    "abstract": "Deep Neural Networks (DNNs) have been shown to be susceptible to memorization or overfitting in the presence of noisily-labelled data. For the problem of robust learning under such noisy data, several algorithms have been proposed. A prominent class of algorithms rely on sample selection strategies wherein, essentially, a fraction of samples with loss values below a certain threshold are selected for training. These algorithms are sensitive to such thresholds, and it is difficult to fix or learn these thresholds. Often, these algorithms also require information such as label noise rates which are typically unavailable in practice. In this paper, we propose an adaptive sample selection strategy that relies only on batch statistics of a given mini-batch to provide robustness against label noise. The algorithm does not have any additional hyperparameters for sample selection, does not need any information on noise rates and does not need access to separate data with clean labels. We empirically demonstrate the effectiveness of our algorithm on benchmark datasets.1",
+    "authors": [
+     "Deep Patel",
+     "P. Seshadri Sastry"
+    ],
+    "url": "https://doi.org/10.1109/wacv56688.2023.00392"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4407742619",
+    "doi": "https://doi.org/10.1016/j.engappai.2025.110157",
+    "title": "A survey on learning with noisy labels in Natural Language Processing: How to train models with label noise",
+    "year": 2025,
+    "venue": "Engineering Applications of Artificial Intelligence",
+    "cited_by": 20,
+    "abstract": "",
+    "authors": [
+     "Han Zhang",
+     "Yazhou Zhang",
+     "Jiajun Li",
+     "Junxiu Liu",
+     "Lixia Ji"
+    ],
+    "url": "https://doi.org/10.1016/j.engappai.2025.110157"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4413136072",
+    "doi": "https://doi.org/10.1088/1361-6501/adf90a",
+    "title": "An adaptive Kalman filter with inaccurate noise covariance matrix and abnormal dynamic model",
+    "year": 2025,
+    "venue": "Measurement Science and Technology",
+    "cited_by": 5,
+    "abstract": "This paper proposes an adaptive Kalman filter (AKF) that can track state changes and estimate noise covariance matrix (NCM) to address the poor performance issue of existing AKFs in handling abnormal dynamic models when the initial NCM is inaccurate. This algorithm establishes an adaptive correction model for innovation, which corrects innovation contaminated by abnormal dynamic model to resist the effect of abnormal innovation on NCM estimation. A more robust and accurate estimation framework is then provided by fusing fading Kalman filter and autocovariance least squares for systems affected by abnormal dynamic model and inaccurate NCM. Simulation and experimental results from measured data both demonstrate that the proposed algorithm can simultaneously resist the effects of abnormal dynamic models and imprecise NCM on the filter, exhibiting better performance than existing AKFs.",
+    "authors": [
+     "Lin Cheng",
+     "Xu Lin",
+     "Jun Cao",
+     "Zhengdao Yuan",
+     "Can Liu"
+    ],
+    "url": "https://doi.org/10.1088/1361-6501/adf90a"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2015170649",
+    "doi": "https://doi.org/10.1103/physreve.69.026107",
+    "title": "Calculation of the transition matrix and of the occupation probabilities for the states of the Oslo sandpile model",
+    "year": 2004,
+    "venue": "Physical Review E",
+    "cited_by": 14,
+    "abstract": "The Oslo sandpile model, or if one wants to be precise, ricepile model, is a cellular automaton designed to model experiments on granular piles displaying self-organized criticality. We present an analytic treatment that allows the calculation of the transition probabilities between the different configurations of the system; from here, using the theory of Markov chains, we can obtain the stationary occupation distribution, which tells us that the phase space is occupied with probabilities that vary in many orders of magnitude from one state to another. Our results show how the complexity of this simple model is built as the number of elements increases, and allow, for small system sizes, the exact calculation of the avalanche-size distribution and other properties related to the profile of the pile.",
+    "authors": [
+     "Álvaro José Corral"
+    ],
+    "url": "https://doi.org/10.1103/physreve.69.026107"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W1967219047",
+    "doi": "https://doi.org/10.1063/1.4861704",
+    "title": "Time series, correlation matrices and random matrix models",
+    "year": 2014,
+    "venue": "AIP conference proceedings",
+    "cited_by": 25,
+    "abstract": "In this set of five lectures the authors have presented techniques to analyze open classical and quantum systems using correlation matrices. For diverse reasons we shall see that random matrices play an important role to describe a null hypothesis or a minimum information hypothesis for the description of a quantum system or subsystem. In the former case various forms of correlation matrices of time series associated with the classical observables of some system. The fact that such series are necessarily finite, inevitably introduces noise and this finite time influence lead to a random or stochastic component in these time series. By consequence random correlation matrices have a random component, and corresponding ensembles are used. In the latter we use random matrices to describe high temperature environment or uncontrolled perturbations, ensembles of differing chaotic systems etc. The common theme of the lectures is thus the importance of random matrix theory in a wide range of fields in and around physics.",
+    "authors": [
+     "Vinayak",
+     "T. H. Seligman"
+    ],
+    "url": "https://doi.org/10.1063/1.4861704"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W7221801247",
+    "doi": "https://doi.org/10.48550/arxiv.2610.16797",
+    "title": "Information-Theoretic Limits for Rectangular Spiked Matrix Models with Rotationally Invariant Noise",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 1,
+    "abstract": "We study the information-theoretic limits of inference in rectangular rank-one spiked matrix models with additive rotationally invariant noise, thereby going beyond the standard assumption of independent noise entries. Using the replica method from statistical physics, we derive a variational formula for the mutual information between the signal and the data, together with a system of saddle point equations predicting the minimum mean squared error in estimating the rank-one spike. We further show that, in the Bayes-optimal setting, these saddle point equations coincide with the fixed point equations of the state evolution of a recently proposed orthogonal approximate message passing algorithm with Bayes-optimal denoisers. This equivalence provides an algorithmic interpretation of the replica prediction and supports the Bayes-optimality of orthogonal approximate message passing whenever the relevant fixed point is unique. Numerical evaluations of the saddle point equations for several rotationally invariant noise ensembles and signal priors, together with finite-size simulations of the algorithm, confirm the asymptotic predictions. They illustrate both regimes with a unique informative fixed point, where orthogonal approximate message passing is predicted to attain the minimum mean squared error, and regimes with multiple fixed points, where a statistical-to-computational gap exists.",
+    "authors": [
+     "Qun Chen",
+     "Rudy Skerk",
+     "Jean Barbier",
+     "Francesco Camilli",
+     "Junjie Ma",
+     "Haochuan Zhang"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2610.16797"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W4396665659",
+    "doi": "https://doi.org/10.1021/acsami.4c02616",
+    "title": "Efficient Modeling of Water Adsorption in MOFs Using Interpolated Transition Matrix Monte Carlo",
+    "year": 2024,
+    "venue": "ACS Applied Materials & Interfaces",
+    "cited_by": 33,
+    "abstract": "With the specter of accelerating climate change, securing access to potable water has become a critical global challenge. Atmospheric water harvesting (AWH) through metal-organic frameworks (MOFs) emerges as one of the promising solutions. The standard numerical methods applied for rapid and efficient screening for optimal sorbents face significant limitations in the case of water adsorption (slow convergence and inability to overcome high energy barriers). To address these challenges, we employed grand canonical transition matrix Monte Carlo (GC-TMMC) methodology and proposed an efficient interpolation scheme that significantly reduces the number of required simulations while maintaining accuracy of the results. Through the example of water adsorption in three MOFs: MOF-303, MOF-LA2-1, and NU-1000, we show that the extrapolation of the free energy landscape allows for prediction of the adsorption properties over a continuous range of pressure and temperature. This innovative and versatile method provides rich thermodynamic information, enabling rapid, large-scale computational screening of sorbents for adsorption, applicable for a variety of sorbents and gases. As the presented methodology holds strong applicative potential, we provide alongside this paper a modified version of the RASPA2 code with a ghost swap move implementation and a Python library designed to minimize the user's input for analyzing data derived from the TMMC simulations.",
+    "authors": [
+     "Bartosz Mazur",
+     "Lucyna Firlej",
+     "Bogdan Kuchta"
+    ],
+    "url": "https://doi.org/10.1021/acsami.4c02616"
+   },
+   {
+    "source": "OpenAlex",
+    "id": "https://openalex.org/W2038151181",
+    "doi": "https://doi.org/10.1088/1742-5468/2014/05/p05007",
+    "title": "Model selection for degree-corrected block models",
+    "year": 2014,
+    "venue": "Journal of Statistical Mechanics: Theory and Experiment",
+    "cited_by": 145,
+    "abstract": "The proliferation of models for networks raises challenging problems of model selection: the data are sparse and globally dependent, and models are typically high-dimensional and have large numbers of latent variables. Together, these issues mean that the usual model-selection criteria do not work properly for networks. We illustrate these challenges, and show one way to resolve them, by considering the key network-analysis problem of dividing a graph into communities or blocks of nodes with homogeneous patterns of links to the rest of the network. The standard tool for undertaking this is the stochastic block model, under which the probability of a link between two nodes is a function solely of the blocks to which they belong. This imposes a homogeneous degree distribution within each block; this can be unrealistic, so degree-corrected block models add a parameter for each node, modulating its overall degree. The choice between ordinary and degree-corrected block models matters because they make very different inferences about communities. We present the first principled and tractable approach to model selection between standard and degree-corrected block models, based on new large-graph asymptotics for the distribution of log-likelihood ratios under the stochastic block model, finding substantial departures from classical results for sparse graphs. We also develop linear-time approximations for log-likelihoods under both the stochastic block model and the degree-corrected model, using belief propagation. Applications to simulated and real networks show excellent agreement with our approximations. Our results thus both solve the practical problem of deciding on degree correction and point to a general approach to model selection in network analysis.",
+    "authors": [
+     "Xiaoran Yan",
+     "Cosma Rohilla Shalizi",
+     "Jacob E Jensen",
+     "Florent Krząkała",
+     "Cristopher Moore",
+     "Lenka Zdeborová",
+     "Pan Zhang",
+     "Yaojia Zhu"
+    ],
+    "url": "https://doi.org/10.1088/1742-5468/2014/05/p05007"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4387031423",
+   "doi": "https://doi.org/10.48550/arxiv.2309.12706",
+   "title": "Multi-Label Noise Transition Matrix Estimation with Label Correlations: Theory and Algorithm",
+   "year": 2023,
+   "venue": "arXiv",
+   "cited_by": 3,
+   "abstract": "Noisy multi-label learning has garnered increasing attention due to the challenges posed by collecting large-scale accurate labels, making noisy labels a more practical alternative. Motivated by noisy multi-class learning, the introduction of transition matrices can help model multi-label noise and enable the development of statistically consistent algorithms for noisy multi-label learning. However, estimating multi-label noise transition matrices remains a challenging task, as most existing estimators in noisy multi-class learning rely on anchor points and accurate fitting of noisy class posteriors, which is hard to satisfy in noisy multi-label learning. In this paper, we address this problem by first investigating the identifiability of class-dependent transition matrices in noisy multi-label learning. Building upon the identifiability results, we propose a novel estimator that leverages label correlations without the need for anchor points or precise fitting of noisy class posteriors. Specifically, we first estimate the occurrence probability of two noisy labels to capture noisy label correlations. Subsequently, we employ sample selection techniques to extract information implying clean label correlations, which are then used to estimate the occurrence probability of one noisy label when a certain clean label appears. By exploiting the mismatches in label correlations implied by these occurrence probabilities, we demonstrate that the transition matrix becomes identifiable and can be acquired by solving a bilinear decomposition problem. Theoretically, we establish an estimation error bound for our multi-label transition matrix estimator and derive a generalization error bound for our statistically consistent algorithm. Empirically, we validate the effectiveness of our estimator in estimating multi-label noise transition matrices, leading to excellent classification performance.",
+   "authors": [
+    "Shikun Li",
+    "Xiaobo Xia",
+    "Hansong Zhang",
+    "Shiming Ge",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2309.12706"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7133263669",
+   "doi": "https://doi.org/10.52202/068431-1756",
+   "title": "Estimating Noise Transition Matrix with Label Correlations for Noisy Multi-Label Learning",
+   "year": 2022,
+   "venue": "neural information processing systems",
+   "cited_by": 114,
+   "abstract": "In label-noise learning, the noise transition matrix, bridging the class posterior for noisy and clean data, has been widely exploited to learn statistically consistent classifiers. The effectiveness of these algorithms relies heavily on estimating the transition matrix. Recently, the problem of label-noise learning in multi-label classification has received increasing attention, and these consistent algorithms can be applied in multi-label cases. However, the estimation of transition matrices in noisy multi-label learning has not been studied and remains challenging, since most of the existing estimators in noisy multi-class learning depend on the existence of anchor points and the accurate fitting of noisy class posterior. To address this problem, in this paper, we first study the identifiability problem of the class-dependent transition matrix in noisy multi-label learning, and then inspired by the identifiability results, we propose a new estimator by exploiting label correlations without neither anchor points nor accurate fitting of noisy class posterior. Specifically, we estimate the occurrence probability of two noisy labels to get noisy label correlations. Then, we perform sample selection to further extract information that implies clean label correlations, which is used to estimate the occurrence probability of one noisy label when a certain clean label appears. By utilizing the mismatch of label correlations implied in these occurrence probabilities, the transition matrix is identifiable, and can then be acquired by solving a simple bilinear decomposition problem. Empirical results demonstrate the effectiveness of our estimator to estimate the transition matrix with label correlations, leading to better classification performance. Source codes are available at https://github.com/tmllab/Multi-Label-T.",
+   "authors": [
+    "Shikun Li",
+    "Xiaobo Xia",
+    "Hansong Zhang",
+    "Yibing Zhan",
+    "Shiming Ge",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.52202/068431-1756"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4312440249",
+   "doi": "https://doi.org/10.1109/cvpr52688.2022.01613",
+   "title": "Instance-Dependent Label-Noise Learning with Manifold-Regularized Transition Matrix Estimation",
+   "year": 2022,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 130,
+   "abstract": "In label-noise learning, estimating the transition matrix has attracted more and more attention as the matrix plays an important role in building statistically consistent classifiers. However, it is very challenging to estimate the transition matrix T(x), where x denotes the instance, because it is unidentifiable under the instance-dependent noise (IDN). To address this problem, we have noticed that, there are psychological and physiological evidences showing that we humans are more likely to annotate instances of similar appearances to the same classes, and thus poor-quality or ambiguous instances of similar appearances are easier to be mislabeled to the correlated or same noisy classes. Therefore, we propose assumption on the geometry of T(x) that “the closer two instances are, the more similar their corresponding transition matrices should be”. More specifically, we formulate above assumption into the manifold embedding, to effectively reduce the degree of freedom of T(x) and make it stably estimable in practice. The proposed manifold-regularized technique works by directly reducing the estimation error without hurting the approximation error about the estimation problem of T(x). Experimental evaluations on four synthetic and two real-world datasets demonstrate that our method is superior to state-of-the-art approaches for label-noise learning under the challenging IDN.",
+   "authors": [
+    "De Cheng",
+    "Tongliang Liu",
+    "Yixiong Ning",
+    "Nannan Wang",
+    "Bo Han",
+    "Gang Niu",
+    "Xinbo Gao",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52688.2022.01613"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4415593693",
+   "doi": "https://doi.org/10.1109/access.2025.3626158",
+   "title": "A Noise-Resilient Auto-Labeling Framework With Transition Matrix",
+   "year": 2025,
+   "venue": "IEEE Access",
+   "cited_by": 0,
+   "abstract": "Recently, auto-labeling framework has been applied in a lot of applications across various industries. Pseudo-labeling is the most common auto-labeling method and this method is to convert unlabeled data into labeled data by assigning pseudo-labels. Unless we have a perfect model for pseudo-labeling, the additional labeled data we get from unlabeled data always include noisy labels. However, this problem has not been studied by many researchers yet. Addressing this problem, we propose a noise-resilient auto-labeling framework using a transition matrix to mitigate the impact of label noise. The framework consists of three main stages: generating pseudo-labels for unlabeled data, identifying noisy samples based on KL-divergence between estimated transition vectors and model outputs, and using noisy samples as unlabeled data and clean samples as labeled data in semi-supervised learning for training the final model. We also show how much noise is added through pseudo-labeling depending on the initial model’s accuracy. Our experiments demonstrate the proposed method outperforms the state-of-the-art methods for handling noisy labels on both standard classification benchmarks (e.g., CIFAR-10 and CIFAR-100) and real-world datasets (e.g., Clothing100K, Food-101).",
+   "authors": [
+    "W Lee",
+    "Youngbum Hur"
+   ],
+   "url": "https://doi.org/10.1109/access.2025.3626158"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2164595191",
+   "doi": "https://doi.org/10.1109/tit.2011.2165823",
+   "title": "The Noise-Sensitivity Phase Transition in Compressed Sensing",
+   "year": 2011,
+   "venue": "IEEE Transactions on Information Theory",
+   "cited_by": 307,
+   "abstract": "Consider the noisy underdetermined system of linear equations: y = Ax0+ z, with A an n × N measurement matrix, n2I) a Gaussian white noise. Both y and A are known, both x0and z are unknown, and we seek an approximation to x0. When x0has few nonzeros, useful approximations are often obtained by ℓ1-penalized ℓ2minimization, in which the reconstruction x̂1,λsolves min{||y - Ax||22/2 + λ||x||1}. Consider the reconstruction mean-squared error MSE = E|| x̂1,λ- x0||22/N, and define the ratio MSE/σ2as the noise sensitivity. Consider matrices A with i.i.d. Gaussian entries and a large-system limit in which n, N → ∞ with n/N → δ and k/n → ρ. We develop exact expressions for the asymptotic MSE of x̂1,λ, and evaluate its worst-case noise sensitivity over all types of k-sparse signals. The phase space 0 ≤ 8, ρ ≤ 1 is partitioned by the curve ρ = ρMSE(δ) into two regions. Formal noise sensitivity is bounded throughout the region ρ = ρMSE(δ) and is unbounded throughout the region ρ = ρMSE(δ). The phase boundary ρ = ρMSE(δ) is identical to the previously known phase transition curve for equivalence of ℓ1- ℓ0minimization in the k-sparse noiseless case. Hence, a single phase boundary describes the fundamental phase transitions both for the noise less and noisy cases. Extensive computational experiments validate these predictions, including the existence of game-theoretical structures underlying it (saddlepoints in the payoff, least-favorable signals and maximin penalization). Underlying our formalism is an approximate message passing soft thresholding algorithm (AMP) introduced earlier by the authors. Other papers by the authors detail expressions for the formal MSE of AMP and its close connection to ℓ1-penalized reconstruction. The focus of the present paper is on computing the minimax formal MSE within the class of sparse signals x0.",
+   "authors": [
+    "David L. Donoho",
+    "Arian Maleki",
+    "Andrea Montanari"
+   ],
+   "url": "https://doi.org/10.1109/tit.2011.2165823"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3126748415",
+   "doi": "https://doi.org/10.48550/arxiv.2102.02414",
+   "title": "Learning Noise Transition Matrix from Only Noisy Labels via Total Variation Regularization",
+   "year": 2021,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 115,
+   "abstract": "Many weakly supervised classification methods employ a noise transition matrix to capture the class-conditional label corruption. To estimate the transition matrix from noisy data, existing methods often need to estimate the noisy class-posterior, which could be unreliable due to the overconfidence of neural networks. In this work, we propose a theoretically grounded method that can estimate the noise transition matrix and learn a classifier simultaneously, without relying on the error-prone noisy class-posterior estimation. Concretely, inspired by the characteristics of the stochastic label corruption process, we propose total variation regularization, which encourages the predicted probabilities to be more distinguishable from each other. Under mild assumptions, the proposed method yields a consistent estimator of the transition matrix. We show the effectiveness of the proposed method through experiments on benchmark and real-world datasets.",
+   "authors": [
+    "Yivan Zhang",
+    "Niu, Gang",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2102.02414"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4409364159",
+   "doi": "https://doi.org/10.1609/aaai.v39i17.34014",
+   "title": "Learning Causal Transition Matrix for Instance-dependent Label Noise",
+   "year": 2025,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 9,
+   "abstract": "Noisy labels are both inevitable and problematic in machine learning methods, as they negatively impact models' generalization ability by causing overfitting. In the context of learning with noise, the transition matrix plays a crucial role in the design of statistically consistent algorithms. However, the transition matrix is often considered unidentifiable. One strand of methods typically addresses this problem by assuming that the transition matrix is instance-independent; that is, the probability of mislabeling a particular instance is not influenced by its characteristics or attributes. This assumption is clearly invalid in complex real-world scenarios. To better understand the transition relationship and relax this assumption, we propose to study the data generation process of noisy labels from a causal perspective. We discover that an unobservable latent variable can affect either the instance itself, the label annotation procedure, or both, which complicates the identification of the transition matrix. To address various scenarios, we have unified these observations within a new causal graph. In this graph, the input instance is divided into a noise-resistant component and a noise-sensitive component based on whether they are affected by the latent variable. These two components contribute to identifying the “causal transition matrix”, which approximates the true transition matrix with theoretical guarantee. In line with this, we have designed a novel training framework that explicitly models this causal relationship and, as a result, achieves a more accurate model for inferring the clean label.",
+   "authors": [
+    "Jiahui Li",
+    "Tai-Wei Chang",
+    "Kun Kuang",
+    "Ximing Li",
+    "Long Chen",
+    "Jun Zhou"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v39i17.34014"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2103286460",
+   "doi": "https://doi.org/10.1109/tsp.2007.914311",
+   "title": "Performance Analysis of Covariance Matrix Estimates in Impulsive Noise",
+   "year": 2008,
+   "venue": "IEEE Transactions on Signal Processing",
+   "cited_by": 222,
+   "abstract": "This paper deals with covariance matrix estimates in impulsive noise environments. Physical models based on compound noise modeling [spherically invariant random vectors (SIRV), compound Gaussian processes] allow to correctly describe reality (e.g., range power variations or clutter transitions areas in radar problems). However, these models depend on several unknown parameters (covariance matrix, statistical distribution of the texture, disturbance parameters) that have to be estimated. Based on these noise models, this paper presents a complete analysis of the main covariance matrix estimates used in the literature. Four estimates are studied: the well-known sample covariance matrix MSCMand a normalized version MN, the fixed-point (FP) estimate MFP, and a theoretical benchmark MTFP. Among these estimates, the only one of practical interest in impulsive noise is the FP. The three others, which could be used in a Gaussian context, are, in this paper, only of academic interest, i.e., for comparison with the FP. A statistical study of these estimates is performed through bias analysis, consistency, and asymptotic distribution. This study allows to compare the performance of the estimates and to establish simple relationships between them. Finally, theoretical results are emphasized by several simulations corresponding to real situations.",
+   "authors": [
+    "Frédéric Pascal",
+    "Philippe Forster",
+    "Jean‐Philippe Ovarlez",
+    "Pascal Larzabal"
+   ],
+   "url": "https://doi.org/10.1109/tsp.2007.914311"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4221142263",
+   "doi": "https://doi.org/10.48550/arxiv.2202.01273",
+   "title": "Beyond Images: Label Noise Transition Matrix Estimation for Tasks with Lower-Quality Features",
+   "year": 2022,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 53,
+   "abstract": "The label noise transition matrix, denoting the transition probabilities from clean labels to noisy labels, is crucial for designing statistically robust solutions. Existing estimators for noise transition matrices, e.g., using either anchor points or clusterability, focus on computer vision tasks that are relatively easier to obtain high-quality representations. We observe that tasks with lower-quality features fail to meet the anchor-point or clusterability condition, due to the coexistence of both uninformative and informative representations. To handle this issue, we propose a generic and practical information-theoretic approach to down-weight the less informative parts of the lower-quality features. This improvement is crucial to identifying and estimating the label noise transition matrix. The salient technical challenge is to compute the relevant information-theoretical metrics using only noisy labels instead of clean ones. We prove that the celebrated $f$-mutual information measure can often preserve the order when calculated using noisy labels. We then build our transition matrix estimator using this distilled version of features. The necessity and effectiveness of the proposed method are also demonstrated by evaluating the estimation error on a varied set of tabular data and text classification tasks with lower-quality features. Code is available at github.com/UCSC-REAL/BeyondImages.",
+   "authors": [
+    "Zhaowei Zhu",
+    "Jialu Wang",
+    "Yang Liu"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2202.01273"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7236674813",
+   "doi": "https://doi.org/10.1109/ccpqt71140.2026.11780344",
+   "title": "Contrastive Learning of Dynamic Transition Matrix for Noisy Labels",
+   "year": 2026,
+   "venue": "International Conference on Computing, Communication, Perception and Quantum Technology (CCPQT)",
+   "cited_by": 0,
+   "abstract": "Learning with noisy labels remains a major challenge in real-world applications, as annotation errors can significantly degrade model performance. Existing approaches, including static transition matrix estimation and sample selection strategies, often rely on strong assumptions and fail to capture the dynamic nature of label noise during training. To address these limitations, we propose a unified framework that integrates dynamic transition matrix modeling with supervised contrastive learning. Specifically, a dual-head architecture is designed to decouple noisy supervision from representation learning, while a dynamically updated transition matrix progressively refines noisy labels throughout the training process. Meanwhile, supervised contrastive learning enhances feature discrimination and improves robustness against label corruption. Extensive experiments conducted on CIFAR-10, CIFAR-100, Clothing1M, and ANIMAL-10N demonstrate that the proposed method consistently outperforms state-of-the-art approaches, particularly under high-noise settings, highlighting its effectiveness and robustness for learning with noisy labels.",
+   "authors": [
+    "Hailong Liu",
+    "Qingling Liu",
+    "Zizhao Wang"
+   ],
+   "url": "https://doi.org/10.1109/ccpqt71140.2026.11780344"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7213016725",
+   "doi": "https://doi.org/10.48550/arxiv.2609.12073",
+   "title": "Modeling Quantum Error Detection with Transition Matrices",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "We construct an explicit transition matrix that exactly describes code-adapted basis-population dynamics of stabilizer codes under circuit-level stochastic Pauli noise. The matrix is expressed in a code-adapted basis that captures probability flow between logical-basis labels and syndrome sectors. For quantum error detection (QED), we incorporate post-selection by aggregating rejected outcomes into an absorbing state, so that a single transition matrix represents a full clock cycle of gates, syndrome extraction, and post-selection. Additionally, we characterize when protocol symmetries permit exact lumping to simpler, more interpretable models. The transition matrix framework enables direct application of classical stochastic-matrix techniques to analyze multi-cycle QED protocols. First, we identify a leading-order obstruction to a stationary logical-only accepted-map description, and quantify the accepted leakage injection from QED-check imperfections that causes it. Second, we express leading-order QED efficiency as a function of check frequency in terms of physically meaningful parameters, and prove that less frequent checks improve efficiency to leading order. We evaluate the framework on the $[[4,2,2]]$ and $[[5,1,3]]$ codes under depolarizing gate noise and readout errors: transition-matrix predictions agree with million-shot Stim Monte Carlo at the scale of the reported confidence intervals, and matrix-computed results illustrate the first-cycle transient and interval-dependent efficiency. More broadly, the transition-matrix formalism provides both an analytical foundation for QED analysis and an interpretable tool for understanding code behavior under realistic noise.",
+   "authors": [
+    "Rohan S. Kumar",
+    "Ben Foxman",
+    "Yongshan Ding"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2609.12073"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4417539199",
+   "doi": "https://doi.org/10.48550/arxiv.2506.16715",
+   "title": "Transition of AI Models in dependence of noise",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "We investigate the dependence of the score on noise in the data, and on the network size. As a result, we obtain the so-called \"cognition transition\" from good performance to zero with increasing noise. The understanding of this transition is of fundamental scientific and practical interest. We use concepts from statistical mechanics to understand how a changing finite size of models affects the cognition ability under the presence or corrupted data. On one hand, we study if there is a universal aspect in the transition to several models, on the other hand we go into detail how the approach of the cognition transition point can be captured quantitatively. Therefore, we use the so-called scaling approach from statistical mechanics and find a power-law behaviour of the transition width with increasing model size. Since our study is aimed at universal aspects we use well-know models and data for image classification. That way we avoid uncertainties in data handling or model setup. The practical implication of our results is a tool to estimate model sizes for a certain \"universality class\" of models, without the need to investigate large sizes, just by extrapolating the scaling results. In turn, that allows for cost reduction in hyperparameter studies. Here, we present first results on a concrete setup; we think that the understanding the mechanics of large system sizes is of fundamental interest for a further exploration of even larger models.",
+   "authors": [
+    "Thomas Seidler",
+    "Markus Abel"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2506.16715"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2081940622",
+   "doi": "https://doi.org/10.1016/j.jmva.2013.03.005",
+   "title": "Reconstruction of a low-rank matrix in the presence of Gaussian noise",
+   "year": 2013,
+   "venue": "Journal of Multivariate Analysis",
+   "cited_by": 172,
+   "abstract": "",
+   "authors": [
+    "Andrey A. Shabalin",
+    "Andrew B. Nobel"
+   ],
+   "url": "https://doi.org/10.1016/j.jmva.2013.03.005"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W1539880046",
+   "doi": "https://doi.org/10.1186/s13408-015-0021-x",
+   "title": "Noise-Induced Precursors of State Transitions in the Stochastic Wilson–Cowan Model",
+   "year": 2015,
+   "venue": "The Journal of Mathematical Neuroscience",
+   "cited_by": 43,
+   "abstract": "The Wilson-Cowan neural field equations describe the dynamical behavior of a 1-D continuum of excitatory and inhibitory cortical neural aggregates, using a pair of coupled integro-differential equations. Here we use bifurcation theory and small-noise linear stochastics to study the range of a phase transitions-sudden qualitative changes in the state of a dynamical system emerging from a bifurcation-accessible to the Wilson-Cowan network. Specifically, we examine saddle-node, Hopf, Turing, and Turing-Hopf instabilities. We introduce stochasticity by adding small-amplitude spatio-temporal white noise, and analyze the resulting subthreshold fluctuations using an Ornstein-Uhlenbeck linearization. This analysis predicts divergent changes in correlation and spectral characteristics of neural activity during close approach to bifurcation from below. We validate these theoretical predictions using numerical simulations. The results demonstrate the role of noise in the emergence of critically slowed precursors in both space and time, and suggest that these early-warning signals are a universal feature of a neural system close to bifurcation. In particular, these precursor signals are likely to have neurobiological significance as early warnings of impending state change in the cortex. We support this claim with an analysis of the in vitro local field potentials recorded from slices of mouse-brain tissue. We show that in the period leading up to emergence of spontaneous seizure-like events, the mouse field potentials show a characteristic spectral focusing toward lower frequencies concomitant with a growth in fluctuation variance, consistent with critical slowing near a bifurcation point. This observation of biological criticality has clear implications regarding the feasibility of seizure prediction.",
+   "authors": [
+    "Ehsan Negahbani",
+    "D. Alistair Steyn‐Ross",
+    "Moira L. Steyn‐Ross",
+    "Marcus Thomas Wilson",
+    "Jamie W. Sleigh"
+   ],
+   "url": "https://doi.org/10.1186/s13408-015-0021-x"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2162309869",
+   "doi": "https://doi.org/10.1103/physrevb.76.024310",
+   "title": "Fast quantum noise in the Landau-Zener transition",
+   "year": 2007,
+   "venue": "Physical Review B",
+   "cited_by": 69,
+   "abstract": "We show by direct calculation starting from a microscopic model that the two-state system with time-dependent energy levels in the presence of fast quantum noise obeys the master equation. The solution of master equation is found analytically and analyzed in a broad range of parameters. The fast transverse noise affects the transition probability during much longer time (the accumulation time) than the longitudinal one. The action of the fast longitudinal noise is restricted by the shorter Landau-Zener time, the same as in the regular Landau-Zener process. The large ratio of time scales allows solving the Landau-Zener problem with longitudinal noise only, and then solving the same problem with the transverse noise only and matching the two solutions. The correlation of the longitudinal and transverse noise renormalizes the Landau-Zener transition matrix element and can strongly enhance the survival probability, whereas the transverse noise always reduces it. If the noise is fast, its intensity at which the multiquantum processes become essential corresponds to a deeply adiabatic regime. We briefly discuss possible applications of the general theory to the molecular magnets.",
+   "authors": [
+    "Valery L. Pokrovsky",
+    "Dong Sun"
+   ],
+   "url": "https://doi.org/10.1103/physrevb.76.024310"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4393379746",
+   "doi": "https://doi.org/10.1109/tim.2024.3383497",
+   "title": "Markov Modeling of Signal Condition Transitions for Bearing Diagnostics Under External Interference Conditions",
+   "year": 2024,
+   "venue": "IEEE Transactions on Instrumentation and Measurement",
+   "cited_by": 26,
+   "abstract": "In real-world scenarios, the performance of rolling bearings can be significantly affected by frequent environmental disturbances, including high-energy fluctuations, transient noises, unintended collisions, or sudden variations in loading. These disturbances have the potential to obscure signs of damage, posing a challenge to the identification of failures. Traditional techniques for selecting demodulation band encounter challenges due to inherent complexity and parameter sensitivity. These methods, which heavily rely on post-processing signal analysis involving interference components, prove ill-suited for complex scenarios, especially faced with multivariate random pulse noise. To address these challenges, the paper proposes a method for Markov modeling of signal condition transitions to mitigate transient noise interference at its source. This method aims to improve insensitivity for external transient noise, enabling a more accurate and reliable selection of demodulation bands. The proposed method employs a signal transition model grounded in a Markov transition matrix, coupled with wavelet transforms and reconstruction. It improves the identification of anomalous signal components and leverages the transition matrix to track temporal state changes. Additionally, an amplitude interference-limiting mechanism is designed to identify and mitigating transient noise that may adversely affect the demodulation band selection process. The study’s results demonstrate that this mechanism allows typical Kurtogram techniques to accurately identify bearing fault-characteristic bands, and the experimental results validate the effectiveness of the proposed methodology for fault diagnosis of rolling bearings.",
+   "authors": [
+    "Peng Chen",
+    "Yuhao Wu",
+    "Chaojun Xu",
+    "Yaqiang Jin",
+    "Chengning Zhou"
+   ],
+   "url": "https://doi.org/10.1109/tim.2024.3383497"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2443927096",
+   "doi": "https://doi.org/10.3808/jei.201500295",
+   "title": "A Bayesian Method for Model Selection in Environmental Noise Prediction",
+   "year": 2016,
+   "venue": "Journal of Environmental Informatics",
+   "cited_by": 16,
+   "abstract": "Environmental noise prediction and modeling are key factors for addressing a proper planning and management of urban sound environments. In this paper we propose a maximum a posteriori (MAP) method to compare nonlinear state-space models that describe the problem of predicting environmental sound levels. The numerical implementation of this method is based on particle filtering and we use a Markov chain Monte Carlo technique to improve the resampling step. In order to demonstrate the validity of the proposed approach for this particular problem, we have conducted a set of experiments where two prediction models are quantitatively compared using real noise measurement data collected in different urban areas.",
+   "authors": [
+    "L. Martín-Fernández",
+    "Diego Pablo Ruiz",
+    "Antonio J. Torija",
+    "Joaquín Míguez"
+   ],
+   "url": "https://doi.org/10.3808/jei.201500295"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7133194137",
+   "doi": "https://doi.org/10.52202/075280-0018",
+   "title": "Label Correction of Crowdsourced Noisy Annotations with an Instance-Dependent Noise Transition Model",
+   "year": 2023,
+   "venue": "neural information processing systems",
+   "cited_by": 31,
+   "abstract": "The predictive ability of supervised learning algorithms hinges on the quality of annotated examples, whose labels often come from multiple crowdsourced annotators with diverse expertise. To aggregate noisy crowdsourced annotations, many existing methods employ an annotator-specific instance-independent noise transition matrix to characterize the labeling skills of each annotator. Learning an instance-dependent noise transition model, however, is challenging and remains relatively less explored. To address this problem, in this paper, we formulate the noise transition model in a Bayesian framework and subsequently design a new label correction algorithm. Specifically, we approximate the instance-dependent noise transition matrices using a Bayesian network with a hierarchical spike and slab prior. To theoretically characterize the distance between the noise transition model and the true instance-dependent noise transition matrix, we provide a posterior-concentration theorem that ensures the posterior consistency in terms of the Hellinger distance. We further formulate the label correction process as a hypothesis testing problem and propose a novel algorithm to infer the true label from the noisy annotations based on the pairwise likelihood ratio test. Moreover, we establish an information-theoretic bound on the Bayes error for the proposed method. We validate the effectiveness of our approach through experiments on benchmark and real-world datasets.",
+   "authors": [
+    "Hui Guo",
+    "Boyu Wang",
+    "Grace Yi"
+   ],
+   "url": "https://doi.org/10.52202/075280-0018"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2053961053",
+   "doi": "https://doi.org/10.1016/j.jbankfin.2006.12.003",
+   "title": "Noise sensitivity of portfolio selection under various risk measures",
+   "year": 2007,
+   "venue": "Journal of Banking & Finance",
+   "cited_by": 148,
+   "abstract": "",
+   "authors": [
+    "Imre Kondor",
+    "Szilárd Pafka",
+    "Gábor Nagy"
+   ],
+   "url": "https://doi.org/10.1016/j.jbankfin.2006.12.003"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2505348534",
+   "doi": "https://doi.org/10.1073/pnas.1603693113",
+   "title": "Demographic noise can reverse the direction of deterministic selection",
+   "year": 2016,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "cited_by": 139,
+   "abstract": "Deterministic evolutionary theory robustly predicts that populations displaying altruistic behaviors will be driven to extinction by mutant cheats that absorb common benefits but do not themselves contribute. Here we show that when demographic stochasticity is accounted for, selection can in fact act in the reverse direction to that predicted deterministically, instead favoring cooperative behaviors that appreciably increase the carrying capacity of the population. Populations that exist in larger numbers experience a selective advantage by being more stochastically robust to invasions than smaller populations, and this advantage can persist even in the presence of reproductive costs. We investigate this general effect in the specific context of public goods production and find conditions for stochastic selection reversal leading to the success of public good producers. This insight, developed here analytically, is missed by the deterministic analysis as well as by standard game theoretic models that enforce a fixed population size. The effect is found to be amplified by space; in this scenario we find that selection reversal occurs within biologically reasonable parameter regimes for microbial populations. Beyond the public good problem, we formulate a general mathematical framework for models that may exhibit stochastic selection reversal. In this context, we describe a stochastic analog to [Formula: see text] theory, by which small populations can evolve to higher densities in the absence of disturbance.",
+   "authors": [
+    "George W. A. Constable",
+    "Tim Rogers",
+    "Alan J. McKane",
+    "Corina E. Tarnita"
+   ],
+   "url": "https://doi.org/10.1073/pnas.1603693113"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2118332007",
+   "doi": "https://doi.org/10.3109/14992027.2015.1061709",
+   "title": "An Italian matrix sentence test for the evaluation of speech intelligibility in noise",
+   "year": 2015,
+   "venue": "International Journal of Audiology",
+   "cited_by": 143,
+   "abstract": "OBJECTIVE: Development of an Italian matrix sentence test for the assessment of speech intelligibility in noise. DESIGN: The development of the test included the selection, recording, optimization with level adjustment, and evaluation of speech material. The training effect was assessed adaptively during the evaluation measurements with six lists of 20 sentences, using open- and closed-set response formats. Reference data were established for normal-hearing listeners with adaptive measurements. Equivalence of the test lists was investigated using the open-set response format at three signal-to-noise ratios (SNRs). STUDY SAMPLE: A total of 55 normal-hearing Italian mother-tongue listeners. RESULTS: The evaluation measurements at fixed SNRs resulted in a mean speech reception threshold (SRT) of -7.3 ± 0.2 dB SNR and slope of 13.3 ± 1.2 %/dB. The major training effect of 1.5 dB was observed for the first two consecutive measurements. Mean SRTs of -6.7 ± 0.7 dB SNR and -7.4 ± 0.7 dB SNR were found from the third to the sixth adaptive measurement for open- and closed-set test response formats, respectively. CONCLUSIONS: A good agreement has been found between the SRTs and slope and those of other matrix tests. Since sentences are difficult to memorize, the Italian matrix test is suitable for repeated measurements.",
+   "authors": [
+    "Giuseppina Emma Puglisi",
+    "Anna Warzybok",
+    "Sabine Hochmuth",
+    "Chiara Visentin",
+    "Arianna Astolfi",
+    "Nicola Prodi",
+    "Birger Kollmeier"
+   ],
+   "url": "https://doi.org/10.3109/14992027.2015.1061709"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W1983654632",
+   "doi": "https://doi.org/10.1121/1.2026628",
+   "title": "A switched-source model for simulating Arctic undersea noise",
+   "year": 1989,
+   "venue": "The Journal of the Acoustical Society of America",
+   "cited_by": 0,
+   "abstract": "A switched-source model is developed for simulating the impulsive character of Arctic undersea noise. The model is based on one proposed by S. V. Czarnecki [“Nearly optimal detection of signals in non-Gaussian noise,” Ph.D. thesis, Dept. of EECS, Princeton Univ. (October 1983)] where impulsive and normal background noise regions are treated as coming from two independent Gaussian sources with differing variance. P. K. Willet and J. B. Thomas [IEEE J. Ocean. Eng. OE-12, 29–37 (1987)] have suggested that the dual mode noise sequence can be treated as stationary and dependent if the state of the source selection switch is governed by a two-state Markov process. In this paper a statistical analysis is conducted on a 10-min time series of Fram 2 noise data in order to provide a complete stochastic description of real noise data within the framework of such a model. An earlier point process analysis is extended by examining the duration and amplitude of burst events. Results of the analysis are used to specify the dual source characteristics, and the terms of the transition matrix for the Markov process.",
+   "authors": [
+    "Samuel M. Nagle"
+   ],
+   "url": "https://doi.org/10.1121/1.2026628"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2142735201",
+   "doi": "https://doi.org/10.1101/gr.6036807",
+   "title": "Functionality or transcriptional noise? Evidence for selection within long noncoding RNAs",
+   "year": 2007,
+   "venue": "Genome Research",
+   "cited_by": 812,
+   "abstract": "Long transcripts that do not encode protein have only rarely been the subject of experimental scrutiny. Presumably, this is owing to the current lack of evidence of their functionality, thereby leaving an impression that, instead, they represent \"transcriptional noise.\" Here, we describe an analysis of 3122 long and full-length, noncoding RNAs (\"macroRNAs\") from the mouse, and compare their sequences and their promoters with orthologous sequence from human and from rat. We considered three independent signatures of purifying selection related to substitutions, sequence insertions and deletions, and splicing. We find that the evolution of the set of noncoding RNAs is not consistent with neutralist explanations. Rather, our results indicate that purifying selection has acted on the macroRNAs' promoters, primary sequence, and consensus splice site motifs. Promoters have experienced the greatest elimination of nucleotide substitutions, insertions, and deletions. The proportion of conserved sequence (4.1%-5.5%) in these macroRNAs is comparable to the density of exons within protein-coding transcripts (5.2%). These macroRNAs, taken together, thus possess the imprint of purifying selection, thereby indicating their functionality. Our findings should now provide an incentive for the experimental investigation of these macroRNAs' functions.",
+   "authors": [
+    "Jasmina Ponjavic",
+    "Chris P. Ponting",
+    "Gerton A. Lunter"
+   ],
+   "url": "https://doi.org/10.1101/gr.6036807"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4312464225",
+   "doi": "https://doi.org/10.1007/978-3-031-20056-4_30",
+   "title": "Self-Filtering: A Noise-Aware Sample Selection for Label Noise with Confidence Penalization",
+   "year": 2022,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 84,
+   "abstract": "",
+   "authors": [
+    "Qi Wei",
+    "Haoliang Sun",
+    "Xiankai Lu",
+    "Yilong Yin"
+   ],
+   "url": "https://doi.org/10.1007/978-3-031-20056-4_30"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3185108371",
+   "doi": "https://doi.org/10.23919/acc50511.2021.9483371",
+   "title": "Causation Entropy Method for Covariate Selection in Dynamic Models",
+   "year": 2021,
+   "venue": "Proceedings of the American Control Conference",
+   "cited_by": 11,
+   "abstract": "When constructing models from data, it is often desirable to employ regression techniques that identify the important predictors of model behavior. This process of covariate selection enables construction of models with reduced size that may also be more accurate. LASSO and elastic net regularization are common techniques that are employed to shrink the size of a model by eliminating covariates that do not have a significant effect on predictive performance. However, these methods are subject to well-known limitations in that shrinkage performance must be controlled through the tuning of hyperparameters. This paper introduces a new technique for covariate selection for discrete-time dynamic models using an information theoretic quantity called causation entropy. The algorithm selects important state transition functions in the dynamic model from a set of candidates through the specially-formulated Causation Entropy Matrix (CEM). Unlike other covariate selection methods, the CEM technique does not require tuning but is seen to produce analogous results to LASSO and elastic net in many cases. While the basic structure of the CEM was introduced in prior work, this paper evaluates model shrinkage performance in the presence of varying levels of noise and training data. Performance comparisons are shown between the CEM method and LASSO and elastic net, highlighting the tradeoffs in terms of the effect of data length and robustness to noise. Overall, the CEM method is shown to be a useful technique for covariate selection in cases where limited training data is available and/or noise in the data is relatively low.",
+   "authors": [
+    "Jared Elinger",
+    "Jonathan Rogers"
+   ],
+   "url": "https://doi.org/10.23919/acc50511.2021.9483371"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4405833985",
+   "doi": "https://doi.org/10.1007/s11263-024-02324-z",
+   "title": "Combating Label Noise with a General Surrogate Model for Sample Selection",
+   "year": 2024,
+   "venue": "International Journal of Computer Vision",
+   "cited_by": 13,
+   "abstract": "",
+   "authors": [
+    "Chao Liang",
+    "Linchao Zhu",
+    "Humphrey Shi",
+    "Yi Yang"
+   ],
+   "url": "https://doi.org/10.1007/s11263-024-02324-z"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4387726231",
+   "doi": "https://doi.org/10.48550/arxiv.2310.08735",
+   "title": "Noise driven phase transitions in eco-evolutionary systems",
+   "year": 2023,
+   "venue": "PubMed Central",
+   "cited_by": 0,
+   "abstract": "In complex ecosystems such as microbial communities, there is constant ecological and evolutionary feedback between the residing species and the environment occurring on concurrent timescales. Species respond and adapt to their surroundings by modifying their phenotypic traits, which in turn alters their environment and the resources available. To study this interplay between ecological and evolutionary mechanisms, we develop a consumer-resource model that incorporates phenotypic mutations. In the absence of noise, we find that phase transitions require finely-tuned interaction kernels. Additionally, we quantify the effects of noise on frequency dependent selection by defining a time-integrated mutation current, which accounts for the rate at which mutations and speciation occurs. We find three distinct phases: homogeneous, patterned, and patterned traveling waves. The last phase represents one way in which co-evolution of species can happen in a fluctuating environment. Our results highlight the principal roles that noise and non-reciprocal interactions between resources and consumers play in phase transitions within eco-evolutionary systems.",
+   "authors": [
+    "Jim Wu",
+    "David J. Schwab",
+    "Trevor GrandPre"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2310.08735"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2921647412",
+   "doi": "https://doi.org/10.5220/0007314100830093",
+   "title": "Eliminating Noise in the Matrix Profile",
+   "year": 2019,
+   "venue": "International Conference on Pattern Recognition Applications and Methods",
+   "cited_by": 15,
+   "abstract": "As companies are increasingly measuring their products and services, the amount of time series data is rising and techniques to extract usable information are needed. One recently developed data mining technique for time series is the Matrix Profile. It consists of the smallest z-normalized Euclidean distance of each subsequence of a time series to all other subsequences of another series. It has been used for motif and discord discovery, for segmentation and as building block for other techniques. One side effect of the z-normalization used is that small fluctuations on flat signals are upscaled. This can lead to high and unintuitive distances for very similar subsequences from noisy data. We determined an analytic method to estimate and remove the effects of this noise, adding only a single, intuitive parameter to the calculation of the Matrix Profile. This paper explains our method and demonstrates it by performing discord discovery on the Numenta Anomaly Benchmark and by segmenting the PAMAP2 activity dataset. We find that our technique results in a more intuitive Matrix Profile and provides improved results in both usecases for series containing many flat, noisy subsequences. Since our technique is an extension of the Matrix Profile, it can be applied to any of the various tasks that could be solved by it, improving results where data contains flat and noisy sequences.",
+   "authors": [
+    "Dieter De Paepe",
+    "Olivier Janssens",
+    "Sofie Van Hoecke"
+   ],
+   "url": "https://doi.org/10.5220/0007314100830093"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7215062549",
+   "doi": "https://doi.org/10.48550/arxiv.2609.39829",
+   "title": "Estimation of the Label-Noise Transition Matrix with Performance Guarantees via Selective Classification",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Modern machine learning depends heavily on massive datasets, but obtaining high-quality annotations at scale is often expensive. As a result, learning from noisily-labeled data has become common, making accurate estimation of the label-noise transition matrix crucial. However, existing transition matrix estimators rely on the fragile estimation of class-posteriors and do not provide finite-sample performance guarantees. In this work, we propose a novel methodology to estimate the transition matrix based on one-sided selective classification. This approach bypasses class-posterior estimation, provides finite-sample performance guarantees, and leverages flexible learning methods for binary classification. Moreover, we introduce effective algorithms to implement the proposed methodology and provide their refined finite-sample performance bounds.",
+   "authors": [
+    "Xabier de Juan",
+    "Santiago Mazuelas",
+    "Yilun Zhu",
+    "Clayton D. Scott"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2609.39829"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4312601326",
+   "doi": "https://doi.org/10.1109/cvpr52688.2022.00945",
+   "title": "UNICON: Combating Label Noise Through Uniform Selection and Contrastive Learning",
+   "year": 2022,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "cited_by": 315,
+   "abstract": "Supervised deep learning methods require a large repository of annotated data; hence, label noise is inevitable. Training with such noisy data negatively impacts the generalization performance of deep neural networks. To combat label noise, recent state-of-the-art methods employ some sort of sample selection mechanism to select a possibly clean subset of data. Next, an off-the-shelf semi-supervised learning method is used for training where rejected samples are treated as unlabeled data. Our comprehensive analysis shows that current selection methods disproportionately select samples from easy (fast learnable) classes while rejecting those from relatively harder ones. This creates class imbalance in the selected clean set and in turn, deteriorates performance under high label noise. In this work, we propose UNICON, a simple yet effective sample selection method which is robust to high label noise. To address the disproportionate selection of easy and hard samples, we introduce a Jensen-Shannon divergence based uniform selection mechanism which does not require any probabilistic modeling and hyperparameter tuning. We complement our selection method with contrastive learning to further combat the memorization of noisy labels. Extensive experimentation on multiple benchmark datasets demonstrates the effectiveness of UNICON; we obtain an 11.4% improvement over the current state-of-the-art on CIFAR100 dataset with a 90% noise rate. Our code is publicly available.11https://github.com/nazmul-karim170/UNICON-Noisy-Label",
+   "authors": [
+    "Nazmul Karim",
+    "Mamshad Nayeem Rizve",
+    "Nazanin Rahnavard",
+    "Ajmal Saeed Mian",
+    "Mubarak A. Shah"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52688.2022.00945"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2144092436",
+   "doi": "https://doi.org/10.1002/jae.778",
+   "title": "Modelling low income transitions",
+   "year": 2004,
+   "venue": "Journal of Applied Econometrics",
+   "cited_by": 356,
+   "abstract": "We examine the determinants of low income transitions using first‐order Markov models that control for initial conditions effects (those found to be poor in the base year may be a non‐random sample) and for attrition (panel retention may also be non‐random). The model estimates, derived from British panel data for the 1990s, indicate that there is substantial state dependence in poverty, separate from persistence induced by heterogeneity. We also provide estimates of low income transition rates and lengths of poverty and non‐poverty spells for persons of different types. Copyright © 2004 John Wiley & Sons, Ltd.",
+   "authors": [
+    "Lorenzo Cappellari",
+    "Stephen P. Jenkins"
+   ],
+   "url": "https://doi.org/10.1002/jae.778"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W1873500983",
+   "doi": "https://doi.org/10.1098/rsta.2012.0503",
+   "title": "Freezing transitions and extreme values: random matrix theory, and disordered landscapes",
+   "year": 2014,
+   "venue": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+   "cited_by": 202,
+   "abstract": "We argue that the freezing transition scenario, previously conjectured to occur in the statistical mechanics of 1/f-noise random energy models, governs, after reinterpretation, the value distribution of the maximum of the modulus of the characteristic polynomials pN(θ) of large N×N random unitary (circular unitary ensemble) matrices UN; i.e. the extreme value statistics of pN(θ) when N → ∞. In addition, we argue that it leads to multi-fractal-like behaviour in the total length μN(x) of the intervals in which |pN(θ)|>N(x), x>0, in the same limit. We speculate that our results extend to the large values taken by the Riemann zeta function ζ(s) over stretches of the critical line s = 1/2 + it of given constant length and present the results of numerical computations of the large values of ζ(1/2 + it). Our main purpose is to draw attention to the unexpected connections between these different extreme value problems.",
+   "authors": [
+    "Yan V. Fyodorov",
+    "Jonathan P. Keating"
+   ],
+   "url": "https://doi.org/10.1098/rsta.2012.0503"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2031696998",
+   "doi": "https://doi.org/10.1155/2009/785152",
+   "title": "Bayesian Inference for Nonnegative Matrix Factorisation Models",
+   "year": 2009,
+   "venue": "Computational Intelligence and Neuroscience",
+   "cited_by": 439,
+   "abstract": "We describe nonnegative matrix factorisation (NMF) with a Kullback-Leibler (KL) error measure in a statistical framework, with a hierarchical generative model consisting of an observation and a prior component. Omitting the prior leads to the standard KL-NMF algorithms as special cases, where maximum likelihood parameter estimation is carried out via the Expectation-Maximisation (EM) algorithm. Starting from this view, we develop full Bayesian inference via variational Bayes or Monte Carlo. Our construction retains conjugacy and enables us to develop more powerful models while retaining attractive features of standard NMF such as monotonic convergence and easy implementation. We illustrate our approach on model order selection and image reconstruction.",
+   "authors": [
+    "Ali Taylan Cemgil"
+   ],
+   "url": "https://doi.org/10.1155/2009/785152"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4281400618",
+   "doi": "https://doi.org/10.1007/s00186-022-00784-y",
+   "title": "Signal-to-noise matrix and model reduction in continuous-time hidden Markov models",
+   "year": 2022,
+   "venue": "Mathematical Methods of Operations Research",
+   "cited_by": 0,
+   "abstract": "Continuous-time regime-switching models are a very popular class of models for financial applications. In this work the so-called signal-to-noise matrix is introduced for hidden Markov models where the switching is driven by an unobservable Markov chain. Its relations to filtering, i.e. state estimation of the chain given the available observations, and portfolio optimization are investigated. A convergence result for the filter is derived: The filter converges to its invariant distribution if the eigenvalues of the signal-to-noise matrix converge to zero. This matrix is then also used to prove a mutual fund representation for regime-switching models and a corresponding market reduction which is consistent with filtering and portfolio optimization. Two canonical cases for the reduction are analyzed in more detail, the first based on the market regimes and the second depending on the eigenvalues. These considerations are presented both for observable and unobservable Markov chains. The results are illustrated by numerical simulations.",
+   "authors": [
+    "Elisabeth Leoff",
+    "Leonie Ruderer",
+    "Jörn Saß"
+   ],
+   "url": "https://doi.org/10.1007/s00186-022-00784-y"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7131064612",
+   "doi": "https://doi.org/10.1063/5.0286088",
+   "title": "Dynamics of attractor transitions in Boolean networks under noise",
+   "year": 2026,
+   "venue": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+   "cited_by": 2,
+   "abstract": "Biological systems operate under persistent noise, which can alter system states and induce transitions between attractors. Here, we study the attractor dynamics of Boolean networks focusing on the transitions between attractors induced by noise. By computing transition probabilities between attractors, we present methods at the attractor level to determine dominance, stability, and diversity of attractors and systematically compare local and global noise. Although global noise leads to attractor behavior dictated primarily by basin sizes, local noise produces structured transition patterns characterized by enhanced stability, non-trivial dominance patterns, and broader exploration of the attractor space. Our work offers insight into the dynamics of attractors, showing the importance of transition patterns under noise.",
+   "authors": [
+    "Byungjoon Min",
+    "Jeehye Choi",
+    "Reinhard C. Laubenbacher"
+   ],
+   "url": "https://doi.org/10.1063/5.0286088"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W1998872132",
+   "doi": "https://doi.org/10.1103/physreve.80.056112",
+   "title": "Selection of noise level in strategy adoption for spatial social dilemmas",
+   "year": 2009,
+   "venue": "Physical Review E",
+   "cited_by": 143,
+   "abstract": "We studied spatial Prisoner's Dilemma and Stag Hunt games where both the strategy distribution and the players' individual noise level could evolve to reach higher individual payoff. Players are located on the sites of different two-dimensional lattices and gain their payoff from games with their neighbors by choosing unconditional cooperation or defection. The way of strategy adoption can be characterized by a single K (temperaturelike) parameter describing how strongly adoptions depend on the payoff difference. If we start the system from a random strategy distribution with many different player specific K parameters, the simultaneous evolution of strategies and K parameters drives the system to a final stationary state where only one K value remains. In the coexistence phase of cooperator and defector strategies the surviving K parameter is in good agreement with the noise level that ensures the highest cooperation level if uniform K is supposed for all players. In this paper we give a thorough overview about the properties of this evolutionary process.",
+   "authors": [
+    "Attila Szolnoki",
+    "Jeromos Vukov",
+    "György Szabó"
+   ],
+   "url": "https://doi.org/10.1103/physreve.80.056112"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2015205311",
+   "doi": "https://doi.org/10.1103/physrevlett.77.63",
+   "title": "Noise and Dynamical Pattern Selection",
+   "year": 1996,
+   "venue": "Physical Review Letters",
+   "cited_by": 14,
+   "abstract": "In pattern-forming systems, such as Rayleigh-B\\'enard convection or directional solidification, a large number of linearly stable, patterned steady states exist when the basic, simple steady state is unstable. Which of these steady states will be realized in a given experiment appears to depend on unobservable details of the system's initial conditions. We show, however, that weak, Gaussian white noise drives such a system toward a preferred wave number which depends only on the system parameters and is independent of initial conditions. We give a prescription for calculating this wave number, analytically near the onset of instability and numerically otherwise.",
+   "authors": [
+    "Douglas A. Kurtze"
+   ],
+   "url": "https://doi.org/10.1103/physrevlett.77.63"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W1567373114",
+   "doi": null,
+   "title": "Panel Smooth Transition Regression Models",
+   "year": 2005,
+   "venue": "RePEc: Research Papers in Economics",
+   "cited_by": 823,
+   "abstract": "We introduce the panel smooth transition regression model. This new model is intended for characterizing heterogeneous panels, allowing the regression coefficients to vary both across individuals and over time. Specifically, heterogeneity is allowed for by assuming that these coefficients are bounded continuous functions of an observable variable and fluctuate between a limited number of \"extreme regimes\". The model can be viewed as a generalization of the threshold panel model of Hansen (1999). We extend the modelling strategy originally designed for univariate smooth transition regression models to the panel context. The strategy consists of model specification based on homogeneity tests, parameter estimation, and model evaluation, including tests of parameter constancy and no remaining heterogeneity. The model is applied to describing firms' investment decisions in the presence of capital market imperfections.",
+   "authors": [
+    "Andrés González",
+    "Timo Teräsvirta",
+    "Dick J.C. van Dijk",
+    "Yukai Yang"
+   ],
+   "url": "https://openalex.org/W1567373114"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4394663818",
+   "doi": "https://doi.org/10.48550/arxiv.2404.04800",
+   "title": "Coordinated Sparse Recovery of Label Noise",
+   "year": 2024,
+   "venue": "arXiv",
+   "cited_by": 0,
+   "abstract": "Label noise is a common issue in real-world datasets that inevitably impacts the generalization of models. This study focuses on robust classification tasks where the label noise is instance-dependent. Estimating the transition matrix accurately in this task is challenging, and methods based on sample selection often exhibit confirmation bias to varying degrees. Sparse over-parameterized training (SOP) has been theoretically effective in estimating and recovering label noise, offering a novel solution for noise-label learning. However, this study empirically observes and verifies a technical flaw of SOP: the lack of coordination between model predictions and noise recovery leads to increased generalization error. To address this, we propose a method called Coordinated Sparse Recovery (CSR). CSR introduces a collaboration matrix and confidence weights to coordinate model predictions and noise recovery, reducing error leakage. Based on CSR, this study designs a joint sample selection strategy and constructs a comprehensive and powerful learning framework called CSR+. CSR+ significantly reduces confirmation bias, especially for datasets with more classes and a high proportion of instance-specific noise. Experimental results on simulated and real-world noisy datasets demonstrate that both CSR and CSR+ achieve outstanding performance compared to methods at the same level.",
+   "authors": [
+    "Yukun Yang",
+    "Naihao Wang",
+    "Haixin Yang",
+    "Ruirui Li"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2404.04800"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W3104255659",
+   "doi": "https://doi.org/10.48550/arxiv.2006.07836",
+   "title": "Part-dependent Label Noise: Towards Instance-dependent Label Noise",
+   "year": 2020,
+   "venue": "neural information processing systems",
+   "cited_by": 379,
+   "abstract": "Learning with the \\textit{instance-dependent} label noise is challenging, because it is hard to model such real-world noise. Note that there are psychological and physiological evidences showing that we humans perceive instances by decomposing them into parts. Annotators are therefore more likely to annotate instances based on the parts rather than the whole instances, where a wrong mapping from parts to classes may cause the instance-dependent label noise. Motivated by this human cognition, in this paper, we approximate the instance-dependent label noise by exploiting \\textit{part-dependent} label noise. Specifically, since instances can be approximately reconstructed by a combination of parts, we approximate the instance-dependent \\textit{transition matrix} for an instance by a combination of the transition matrices for the parts of the instance. The transition matrices for parts can be learned by exploiting anchor points (i.e., data points that belong to a specific class almost surely). Empirical evaluations on synthetic and real-world datasets demonstrate our method is superior to the state-of-the-art approaches for learning from the instance-dependent label noise.",
+   "authors": [
+    "Xiaobo Xia",
+    "Tongliang Liu",
+    "Bo Han",
+    "Nannan Wang",
+    "Mingming Gong",
+    "Haifeng Liu",
+    "Niu, Gang",
+    "Dacheng Tao"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2006.07836"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7225431000",
+   "doi": "https://doi.org/10.5281/zenodo.24012377",
+   "title": "Matter, Geometry and Noise: Linked Predictions from an Octonionic Matrix Model",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 0,
+   "abstract": "Matter changes the medium whose fluctuations it probes. Taking this backreaction seriously can turn an assumed noise law into a calculable relation between forces and loss of interference. We study an octonionic $N=2$ matrix model motivated by generalised trace dynamics (GTD) and solve its full classical source-loaded equilibrium. Every nonzero uniform source selects an $S^3$ family of minima. Three modes remain gapless, while the leading weak-loading squared gaps of eight orbit modes occur in the ratio $2:3:4:6$. Relaxation of the massive amplitudes derives a derivative current whose coupling is fixed by the stiffness response. In a specified three-dimensional thermal continuum, this one current determines a $T^7$ point-probe noise law, a $2.1375\\%$ spatial dephasing overshoot, a normalized momentum-cumulant coefficient $240/77$, and the matched-probe relation $\\Gamma(\\ell_T)=33.7363\\,\\ell_T|F(\\ell_T)|/\\hbar$, where $\\ell_T=\\hbar v/(k_BT)$ is the thermal length for mode speed $v$. We give conditional SI benchmarks, finite-body corrections and a joint temperature--separation test. A canonical matter completion also determines a mean source self-consistently. The calculation is placed within a self-contained seven-point PREDICT programme connecting laboratory fluctuations to records, geometry and cosmological observables. The thermal signatures belong to the derivative-scalar class; the matrix phase and stiffness relation supply the model-specific content. Together they provide a constructive benchmark; identifying the physical current, spatial preparation and clock conversion remains essential for a GTD interpretation. The ensemble calculation does not by itself select individual objective-collapse histories.",
+   "authors": [
+    "Tejinder P. Singh"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.24012377"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4205942999",
+   "doi": "https://doi.org/10.1111/j.1096-0031.1999.tb00394.x",
+   "title": "Noise",
+   "year": 1999,
+   "venue": "Cladistics",
+   "cited_by": 175,
+   "abstract": "The proliferation of DNA sequence data has generated a concern about the effects of “noise” on phylogeny reconstruction. This concern has led to various recommendations for weighting schemes and for separating data types prior to analysis. A new technique is explored to examine directly how noise influences the stability of parsimony reconstruction. By appending purely random characters onto a matrix of pure signal, or by replacing characters in a matrix of signal by random states, one can measure the degree to which a matrix is robust against noise. Reconstructions were sensitive to tree topology and clade size when noise was added, but were less so when character states were replaced with noise. When a signal matrix is complemented with a noise matrix of equal size, parsimony will trace the original signal about half the time when there is only one synapomorphy per node, and about 90% of the time when there are three synapomorphies per node. Similar results obtain when 20% of a matrix is replaced by noise. Successive weighting does not improve performance. Adding noise to only some taxa is more damaging, but replacing characters in only some taxa is less so. The bootstrap and g1 (tree skewness) statistics are shown to be uninterpretable measures of noise or departures from randomness. Empirical data sets illustrate that commonly recommended schemes of differential weighting (e.g. downweighting third positions) are not well supported from the point of view of reducing the influence of noise nor are more noisy data sets likely to degrade signal found in less noisy data sets.",
+   "authors": [
+    "John Warren Wenzel",
+    "Mark E. Siddall"
+   ],
+   "url": "https://doi.org/10.1111/j.1096-0031.1999.tb00394.x"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4319299742",
+   "doi": "https://doi.org/10.1109/wacv56688.2023.00392",
+   "title": "Adaptive Sample Selection for Robust Learning under Label Noise",
+   "year": 2023,
+   "venue": "IEEE Winter Conference on Applications of Computer Vision",
+   "cited_by": 96,
+   "abstract": "Deep Neural Networks (DNNs) have been shown to be susceptible to memorization or overfitting in the presence of noisily-labelled data. For the problem of robust learning under such noisy data, several algorithms have been proposed. A prominent class of algorithms rely on sample selection strategies wherein, essentially, a fraction of samples with loss values below a certain threshold are selected for training. These algorithms are sensitive to such thresholds, and it is difficult to fix or learn these thresholds. Often, these algorithms also require information such as label noise rates which are typically unavailable in practice. In this paper, we propose an adaptive sample selection strategy that relies only on batch statistics of a given mini-batch to provide robustness against label noise. The algorithm does not have any additional hyperparameters for sample selection, does not need any information on noise rates and does not need access to separate data with clean labels. We empirically demonstrate the effectiveness of our algorithm on benchmark datasets.1",
+   "authors": [
+    "Deep Patel",
+    "P. Seshadri Sastry"
+   ],
+   "url": "https://doi.org/10.1109/wacv56688.2023.00392"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4407742619",
+   "doi": "https://doi.org/10.1016/j.engappai.2025.110157",
+   "title": "A survey on learning with noisy labels in Natural Language Processing: How to train models with label noise",
+   "year": 2025,
+   "venue": "Engineering Applications of Artificial Intelligence",
+   "cited_by": 20,
+   "abstract": "",
+   "authors": [
+    "Han Zhang",
+    "Yazhou Zhang",
+    "Jiajun Li",
+    "Junxiu Liu",
+    "Lixia Ji"
+   ],
+   "url": "https://doi.org/10.1016/j.engappai.2025.110157"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4413136072",
+   "doi": "https://doi.org/10.1088/1361-6501/adf90a",
+   "title": "An adaptive Kalman filter with inaccurate noise covariance matrix and abnormal dynamic model",
+   "year": 2025,
+   "venue": "Measurement Science and Technology",
+   "cited_by": 5,
+   "abstract": "This paper proposes an adaptive Kalman filter (AKF) that can track state changes and estimate noise covariance matrix (NCM) to address the poor performance issue of existing AKFs in handling abnormal dynamic models when the initial NCM is inaccurate. This algorithm establishes an adaptive correction model for innovation, which corrects innovation contaminated by abnormal dynamic model to resist the effect of abnormal innovation on NCM estimation. A more robust and accurate estimation framework is then provided by fusing fading Kalman filter and autocovariance least squares for systems affected by abnormal dynamic model and inaccurate NCM. Simulation and experimental results from measured data both demonstrate that the proposed algorithm can simultaneously resist the effects of abnormal dynamic models and imprecise NCM on the filter, exhibiting better performance than existing AKFs.",
+   "authors": [
+    "Lin Cheng",
+    "Xu Lin",
+    "Jun Cao",
+    "Zhengdao Yuan",
+    "Can Liu"
+   ],
+   "url": "https://doi.org/10.1088/1361-6501/adf90a"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2015170649",
+   "doi": "https://doi.org/10.1103/physreve.69.026107",
+   "title": "Calculation of the transition matrix and of the occupation probabilities for the states of the Oslo sandpile model",
+   "year": 2004,
+   "venue": "Physical Review E",
+   "cited_by": 14,
+   "abstract": "The Oslo sandpile model, or if one wants to be precise, ricepile model, is a cellular automaton designed to model experiments on granular piles displaying self-organized criticality. We present an analytic treatment that allows the calculation of the transition probabilities between the different configurations of the system; from here, using the theory of Markov chains, we can obtain the stationary occupation distribution, which tells us that the phase space is occupied with probabilities that vary in many orders of magnitude from one state to another. Our results show how the complexity of this simple model is built as the number of elements increases, and allow, for small system sizes, the exact calculation of the avalanche-size distribution and other properties related to the profile of the pile.",
+   "authors": [
+    "Álvaro José Corral"
+   ],
+   "url": "https://doi.org/10.1103/physreve.69.026107"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W1967219047",
+   "doi": "https://doi.org/10.1063/1.4861704",
+   "title": "Time series, correlation matrices and random matrix models",
+   "year": 2014,
+   "venue": "AIP conference proceedings",
+   "cited_by": 25,
+   "abstract": "In this set of five lectures the authors have presented techniques to analyze open classical and quantum systems using correlation matrices. For diverse reasons we shall see that random matrices play an important role to describe a null hypothesis or a minimum information hypothesis for the description of a quantum system or subsystem. In the former case various forms of correlation matrices of time series associated with the classical observables of some system. The fact that such series are necessarily finite, inevitably introduces noise and this finite time influence lead to a random or stochastic component in these time series. By consequence random correlation matrices have a random component, and corresponding ensembles are used. In the latter we use random matrices to describe high temperature environment or uncontrolled perturbations, ensembles of differing chaotic systems etc. The common theme of the lectures is thus the importance of random matrix theory in a wide range of fields in and around physics.",
+   "authors": [
+    "Vinayak",
+    "T. H. Seligman"
+   ],
+   "url": "https://doi.org/10.1063/1.4861704"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W7221801247",
+   "doi": "https://doi.org/10.48550/arxiv.2610.16797",
+   "title": "Information-Theoretic Limits for Rectangular Spiked Matrix Models with Rotationally Invariant Noise",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "abstract": "We study the information-theoretic limits of inference in rectangular rank-one spiked matrix models with additive rotationally invariant noise, thereby going beyond the standard assumption of independent noise entries. Using the replica method from statistical physics, we derive a variational formula for the mutual information between the signal and the data, together with a system of saddle point equations predicting the minimum mean squared error in estimating the rank-one spike. We further show that, in the Bayes-optimal setting, these saddle point equations coincide with the fixed point equations of the state evolution of a recently proposed orthogonal approximate message passing algorithm with Bayes-optimal denoisers. This equivalence provides an algorithmic interpretation of the replica prediction and supports the Bayes-optimality of orthogonal approximate message passing whenever the relevant fixed point is unique. Numerical evaluations of the saddle point equations for several rotationally invariant noise ensembles and signal priors, together with finite-size simulations of the algorithm, confirm the asymptotic predictions. They illustrate both regimes with a unique informative fixed point, where orthogonal approximate message passing is predicted to attain the minimum mean squared error, and regimes with multiple fixed points, where a statistical-to-computational gap exists.",
+   "authors": [
+    "Qun Chen",
+    "Rudy Skerk",
+    "Jean Barbier",
+    "Francesco Camilli",
+    "Junjie Ma",
+    "Haochuan Zhang"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2610.16797"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W4396665659",
+   "doi": "https://doi.org/10.1021/acsami.4c02616",
+   "title": "Efficient Modeling of Water Adsorption in MOFs Using Interpolated Transition Matrix Monte Carlo",
+   "year": 2024,
+   "venue": "ACS Applied Materials & Interfaces",
+   "cited_by": 33,
+   "abstract": "With the specter of accelerating climate change, securing access to potable water has become a critical global challenge. Atmospheric water harvesting (AWH) through metal-organic frameworks (MOFs) emerges as one of the promising solutions. The standard numerical methods applied for rapid and efficient screening for optimal sorbents face significant limitations in the case of water adsorption (slow convergence and inability to overcome high energy barriers). To address these challenges, we employed grand canonical transition matrix Monte Carlo (GC-TMMC) methodology and proposed an efficient interpolation scheme that significantly reduces the number of required simulations while maintaining accuracy of the results. Through the example of water adsorption in three MOFs: MOF-303, MOF-LA2-1, and NU-1000, we show that the extrapolation of the free energy landscape allows for prediction of the adsorption properties over a continuous range of pressure and temperature. This innovative and versatile method provides rich thermodynamic information, enabling rapid, large-scale computational screening of sorbents for adsorption, applicable for a variety of sorbents and gases. As the presented methodology holds strong applicative potential, we provide alongside this paper a modified version of the RASPA2 code with a ghost swap move implementation and a Python library designed to minimize the user's input for analyzing data derived from the TMMC simulations.",
+   "authors": [
+    "Bartosz Mazur",
+    "Lucyna Firlej",
+    "Bogdan Kuchta"
+   ],
+   "url": "https://doi.org/10.1021/acsami.4c02616"
+  },
+  {
+   "source": "OpenAlex",
+   "id": "https://openalex.org/W2038151181",
+   "doi": "https://doi.org/10.1088/1742-5468/2014/05/p05007",
+   "title": "Model selection for degree-corrected block models",
+   "year": 2014,
+   "venue": "Journal of Statistical Mechanics: Theory and Experiment",
+   "cited_by": 145,
+   "abstract": "The proliferation of models for networks raises challenging problems of model selection: the data are sparse and globally dependent, and models are typically high-dimensional and have large numbers of latent variables. Together, these issues mean that the usual model-selection criteria do not work properly for networks. We illustrate these challenges, and show one way to resolve them, by considering the key network-analysis problem of dividing a graph into communities or blocks of nodes with homogeneous patterns of links to the rest of the network. The standard tool for undertaking this is the stochastic block model, under which the probability of a link between two nodes is a function solely of the blocks to which they belong. This imposes a homogeneous degree distribution within each block; this can be unrealistic, so degree-corrected block models add a parameter for each node, modulating its overall degree. The choice between ordinary and degree-corrected block models matters because they make very different inferences about communities. We present the first principled and tractable approach to model selection between standard and degree-corrected block models, based on new large-graph asymptotics for the distribution of log-likelihood ratios under the stochastic block model, finding substantial departures from classical results for sparse graphs. We also develop linear-time approximations for log-likelihoods under both the stochastic block model and the degree-corrected model, using belief propagation. Applications to simulated and real networks show excellent agreement with our approximations. Our results thus both solve the practical problem of deciding on degree correction and point to a general approach to model selection in network analysis.",
+   "authors": [
+    "Xiaoran Yan",
+    "Cosma Rohilla Shalizi",
+    "Jacob E Jensen",
+    "Florent Krząkała",
+    "Cristopher Moore",
+    "Lenka Zdeborová",
+    "Pan Zhang",
+    "Yaojia Zhu"
+   ],
+   "url": "https://doi.org/10.1088/1742-5468/2014/05/p05007"
+  }
+ ]
+}

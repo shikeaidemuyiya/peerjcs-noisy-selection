@@ -1,0 +1,38 @@
+{
+ "wdbc": {
+  "n": 569,
+  "v3_oracle_error": 0.02212389380530977,
+  "v1_oracle_error": 0.017543859649122806,
+  "diff_pp_v3_minus_v1": 0.4580034156186963,
+  "trigger_gt_1pp": false,
+  "per_seed_v3": [
+   {
+    "seed": 0,
+    "oracle_error": 0.017699115044247815,
+    "mean_error": 0.040390288177898775,
+    "config": "c13"
+   },
+   {
+    "seed": 1,
+    "oracle_error": 0.026548672566371723,
+    "mean_error": 0.0465169049239846,
+    "config": "c07"
+   }
+  ],
+  "per_seed_v1": [
+   {
+    "seed": 0,
+    "oracle_error": 0.0,
+    "mean_error": 0.02699055330634279,
+    "config": "c03"
+   },
+   {
+    "seed": 1,
+    "oracle_error": 0.03508771929824561,
+    "mean_error": 0.05578047683310844,
+    "config": "c33"
+   }
+  ],
+  "seconds": 38.548831939697266
+ }
+}

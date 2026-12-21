@@ -1,0 +1,19 @@
+{
+ "name": "kc1",
+ "openml_id": 1067,
+ "version": "1",
+ "target": "defects",
+ "parquet_url": "https://data.openml.org/datasets/0000/1067/dataset_1067.pq",
+ "parquet_sha256": "43c67f536e42f5bf4aef18fcd5cf1635b01bad2e09d5b60bbce5c155c722fc4b",
+ "openml_md5": "bcc004464934075ecaf54d84e45c427a",
+ "n": 2109,
+ "d_raw": 21,
+ "d_used": 21,
+ "K": 2,
+ "num_cols": 21,
+ "cat_cols": 0,
+ "class_counts": {
+  "False": 1783,
+  "True": 326
+ }
+}

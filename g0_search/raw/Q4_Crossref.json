@@ -1,0 +1,1129 @@
+{
+ "query": "noise transition matrix model selection",
+ "meta": {
+  "url": "https://api.crossref.org/works?query.bibliographic=noise+transition+matrix+model+selection&rows=40&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cis-referenced-by-count%2Cabstract%2Cauthor",
+  "count": 4883002,
+  "items": [
+   {
+    "source": "Crossref",
+    "id": "10.1142/s0217984993001272",
+    "doi": "https://doi.org/10.1142/s0217984993001272",
+    "title": "PURELY NOISE-INDUCED PHASE TRANSITION IN THE MODEL OF GENE SELECTION WITH COLORED NOISE TERM",
+    "year": 1993,
+    "venue": "Modern Physics Letters B",
+    "cited_by": 20,
+    "abstract": "Gene selection model with colored noise term is investigated by means of a new version of approximate effective Markovian equation proposed earlier. The steady-state probability density is derived for the whole range of model and noise parameters. It is proved that at least for the so-called symmetric case, the increase of the colored noise correlation time τ c  while the noise intensity D being fixed leads to the same noise-induced transition as the increase of the noise intensity for the white noise case.",
+    "authors": [
+     "A. V. SOLDATOV"
+    ],
+    "url": "https://doi.org/10.1142/s0217984993001272"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5237992",
+    "doi": "https://doi.org/10.2139/ssrn.5237992",
+    "title": "A Noise-Resilient Auto-Labeling Framework with Transition Matrix",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Wonhee Lee",
+     "Youngbum Hur"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5237992"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.16501/fig-9",
+    "doi": "https://doi.org/10.7717/peerj.16501/fig-9",
+    "title": "Figure 9: Confusion matrix of the KNN model using GALGO selection.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.16501/fig-9"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.16501/fig-6",
+    "doi": "https://doi.org/10.7717/peerj.16501/fig-6",
+    "title": "Figure 6: Confusion matrix of the KNN model using LASSO selection.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.16501/fig-6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.16501/fig-7",
+    "doi": "https://doi.org/10.7717/peerj.16501/fig-7",
+    "title": "Figure 7: Confusion matrix of the XGBoost model using LASSO selection.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.16501/fig-7"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.16501/fig-10",
+    "doi": "https://doi.org/10.7717/peerj.16501/fig-10",
+    "title": "Figure 10: Confusion matrix of the XGBoost model using GALGO selection.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.16501/fig-10"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.16501/fig-5",
+    "doi": "https://doi.org/10.7717/peerj.16501/fig-5",
+    "title": "Figure 5: Confusion matrix of the logistic regression model using LASSO selection.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.16501/fig-5"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.16501/fig-8",
+    "doi": "https://doi.org/10.7717/peerj.16501/fig-8",
+    "title": "Figure 8: Confusion matrix of the logistic regression model using GALGO selection.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.16501/fig-8"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7733459",
+    "doi": "https://doi.org/10.2139/ssrn.7733459",
+    "title": "Quantum Noise-Model Selection Using Random and Mirror Validation Circuits",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Validation can guide a choice among quantum noise models only when its observations distinguish the candidates. For Clifford circuits with Pauli noise, backward propagation identifies probes whose probabilities are exactly one-half for every candidate. We examine this structural blindness and its consequences for attenuation correction in a simulation with six devices, two noise classes, and two training budgets. Recording one marginal per depth-24 random circuit leaves three of six validation sets blind; in a six-qubit sweep at that depth, 54.6% of sets are blind. Recording complete computational-basis outcomes on those circuit designs exposes informative parities and removes blindness in the six sets. It does not ensure agreement with the target task. For one low-budget Pauli-Lindblad fit, the informative random rule selects the best correction for mirror targets in 44.6% of acquisitions at 1,024 shots and 21.9% at 8,192 shots. Its exact limit favors the other candidate in 286 of 400 redrawn validation sets. A second fit disagrees in 15 of 400 sets; the other ten cases agree throughout the redraws. Mirror validation scored by total variation (TV) selects the lowest-risk candidate in at least 97.1% of acquisitions at 1,024 shots, but the lowest-risk candidate changes in two cases when target depth doubles. Full-distribution plug-in TV also exhibits a finite-shot ranking reversal that empiricalbootstrap correction only partly resolves. These results separate structural sensitivity, finite-shot selection, and agreement with target correction risk, conditional on the evaluated fits and targets.",
+    "authors": [
+     "Kevin Walczak"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7733459"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.346/fig-14",
+    "doi": "https://doi.org/10.7717/peerj-cs.346/fig-14",
+    "title": "Figure 14: The confusion matrix of the CNN model with best data noise injection ratio.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.346/fig-14"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.14386/table-1",
+    "doi": "https://doi.org/10.7717/peerj.14386/table-1",
+    "title": "Table 1: Transition matrix of the empirical model of recruit growth and survival.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.14386/table-1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/cvpr52733.2024.02294",
+    "doi": "https://doi.org/10.1109/cvpr52733.2024.02294",
+    "title": "Efficient Model Stealing Defense with Noise Transition Matrix",
+    "year": 2024,
+    "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "cited_by": 10,
+    "abstract": "",
+    "authors": [
+     "Dong-Dong Wu",
+     "Chilin Fu",
+     "Weichang Wu",
+     "Wenwen Xia",
+     "Xiaolu Zhang",
+     "Jun Zhou",
+     "Min-Ling Zhang"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52733.2024.02294"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7554/elife.38465.025",
+    "doi": "https://doi.org/10.7554/elife.38465.025",
+    "title": "Source data 1. Zipped archive containing the Markov state model, including a transition probability matrix, a transition counts matrix, and state populations.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7554/elife.38465.025"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/access.2025.3626158",
+    "doi": "https://doi.org/10.1109/access.2025.3626158",
+    "title": "A Noise-Resilient Auto-Labeling Framework With Transition Matrix",
+    "year": 2025,
+    "venue": "IEEE Access",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Wonhee Lee",
+     "Youngbum Hur"
+    ],
+    "url": "https://doi.org/10.1109/access.2025.3626158"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21275/2015143",
+    "doi": "https://doi.org/10.21275/2015143",
+    "title": "Multi Model Approach for Money Laundering Identification Using Fund Transition Matrix",
+    "year": 2014,
+    "venue": "International Journal of Science and Research (IJSR)",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "G Krishnapriya",
+     "M Prabakaran"
+    ],
+    "url": "https://doi.org/10.21275/2015143"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21236/ad0688044",
+    "doi": "https://doi.org/10.21236/ad0688044",
+    "title": "SIMULATION WITH MARKOV TRANSITION MATRIX MODEL OF A REQUISITION PROCESSING SYSTEM",
+    "year": 1969,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Irwin F. Goodman"
+    ],
+    "url": "https://doi.org/10.21236/ad0688044"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4357095",
+    "doi": "https://doi.org/10.2139/ssrn.4357095",
+    "title": "Selection and the Roy Model in the Neolithic Transition",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 2,
+    "abstract": "We model the evolution of the distribution of genotypes in European populations over the past 14 thousand years. In our model, the evolution is driven by selection operating after a shift in the productivity of agriculture, induced by a well-documented climate change, in  a standard Roy model in which individuals self-select into one of two sectors (agriculture or hunter-gathering). &lt;br&gt;&lt;br&gt;We then test the model in two data sets, one of ancient and one of modern DNA datasets, matching the observed distributions of genetic variables of interest (allele frequencies and lineages). The model extends a standard Wright-Fisher model. We estimate the model and find support for our main  hypothesis, namely that a major shift in the distribution of allele frequencies (in a direction favouring higher cognitive skills) occurred after the climate warming at the end of the Younger Dryas (11,600 years BPE) made agriculture more productive than hunter-gathering.&lt;br&gt;&lt;br&gt;The general implication we draw is that historical transformations (in our case climate change and technological change) can affect the distribution of genotype and thus institutions, rather than the other way round.",
+    "authors": [
+     "Nurfatima Jandarova",
+     "Aldo Rustichini"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4357095"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7621258",
+    "doi": "https://doi.org/10.2139/ssrn.7621258",
+    "title": "N. Thirugnanamuthu's MB-Universal Matrix: Global Economic &amp;amp; Tech Transition Model",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "We present the MB-Universal Matrix, a matrix framework for modelling how global economic, technological, social and environmental indicators evolve and respond to external actors. The framework has three parts: a column-stochastic transition matrix A, a thirdorder impact tensor T that perturbs A, and a stochastic simulation layer. We prove that ρ(A) = 1, give a spectral convergence bound, and derive the ordinary and ridge least-squares estimators step by step. As a first empirical test, a ridge VAR(1) is fitted to five World Bank world-aggregate indicators for 2005-2023 (n = 17 transitions). Rolling-origin validation shows no forecasting skill over a mean baseline (overall skill +0.001), the fitted spectral radius is 0.094 (90% bootstrap interval 0.049-0.204), and the headline GDP lag-1 coefficient b =-0.516 (t =-2.33) falls to b =-0.273 (t =-1.11) when three COVID-affected pairs are removed. We therefore report the framework as a validated mathematical model and a negative first empirical result: world-aggregate annual data are too short to identify cross-indicator dynamics. A panel extension is proposed.",
+    "authors": [
+     "N. Thirugnanamuthu"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7621258"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.14386/table-2",
+    "doi": "https://doi.org/10.7717/peerj.14386/table-2",
+    "title": "Table 2: Transition matrix, sensitivity, and elasticity of the growth model of recruit growth and survival.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.14386/table-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.neunet.2025.107464",
+    "doi": "https://doi.org/10.1016/j.neunet.2025.107464",
+    "title": "Adaptive estimation of instance-dependent noise transition matrix for learning with instance-dependent label noise",
+    "year": 2025,
+    "venue": "Neural Networks",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Yuan Wang",
+     "Huaxin Pang",
+     "Ying Qin",
+     "Shikui Wei",
+     "Yao Zhao"
+    ],
+    "url": "https://doi.org/10.1016/j.neunet.2025.107464"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.18558/table-2",
+    "doi": "https://doi.org/10.7717/peerj.18558/table-2",
+    "title": "Table 2: Model selection table for variables explaining provisioning behavior in response to short-term traffic noise playback.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.18558/table-2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.14357/19922264220307",
+    "doi": "https://doi.org/10.14357/19922264220307",
+    "title": "MODEL SELECTION FOR MATRIX FACTORIZATION WITH MISSING COMPONENTS",
+    "year": 2022,
+    "venue": "Informatics and Applications",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.14357/19922264220307"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1142/s0219477514500047",
+    "doi": "https://doi.org/10.1142/s0219477514500047",
+    "title": "NOISE-INDUCED OSCILLATING BISTABILITY AND TRANSITION TO CHAOS IN FITZHUGH–NAGUMO MODEL",
+    "year": 2014,
+    "venue": "Fluctuation and Noise Letters",
+    "cited_by": 41,
+    "abstract": "Stochastic dynamics of the FitzHugh–Nagumo (FHN) neuron model in the limit cycles zone is studied. For weak noise, random trajectories are concentrated in the small neighborhood of the unforced deterministic cycle. As the noise intensity increases, in the Canard-like cycles zone of the FHN model, a bundle of the stochastic trajectories begins to split into two parts. This phenomenon is investigated using probability density functions for the distribution of random trajectories. It is shown that the intensity of noise generating this splitting bifurcation significantly depends on the stochastic sensitivity of cycles. Using the stochastic sensitivity function (SSF) technique, we find a critical value of the parameter corresponding to the supersensitive cycle. For the neighborhood of this critical value, a comparative parametrical analysis of the phenomenon of the stochastic cycle splitting is performed. To predict the splitting bifurcation and estimate a threshold value of the noise intensity, we use a confidence domains method based on SSF. A phenomenon of the noise-induced chaotization is studied. We show that P-bifurcation of the splitting of stochastic cycles implies a D-bifurcation of a noise-induced chaotization.",
+    "authors": [
+     "IRINA BASHKIRTSEVA",
+     "LEV RYASHKO",
+     "EUDOKIA SLEPUKHINA"
+    ],
+    "url": "https://doi.org/10.1142/s0219477514500047"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1142/s0219477519500251",
+    "doi": "https://doi.org/10.1142/s0219477519500251",
+    "title": "Smooth Transition HYGARCH Model: Stability and Testing",
+    "year": 2019,
+    "venue": "Fluctuation and Noise Letters",
+    "cited_by": 0,
+    "abstract": "HYGARCH process is commonly used for modeling long memory volatility. Many financial time series are characterized by transition between different levels of volatilities. Smooth transition HYGARCH (ST-HYGARCH) model is proposed to model smooth transition between components of HYGARCH process. The behavior of the conditional variance in the ST-HYGARCH are allowed to change smoothly over time. The asymptotic finiteness of the second moment is studied. A score test is developed to check the smooth transition property. The performance of the new proposed model and the score test are examined by some simulations. Applying the log returns of some part of S&amp;P500 and Dow Jones industrial average indexes, we show the competing performance of the ST-HYGARCH model in comparison to HYGARCH and ST-GARCH models in forecasting volatility and value-at-risk.",
+    "authors": [
+     "Ferdous Mohammadi Basatini",
+     "Saeid Rezakhah"
+    ],
+    "url": "https://doi.org/10.1142/s0219477519500251"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.37247/etni.1.2020.10",
+    "doi": "https://doi.org/10.37247/etni.1.2020.10",
+    "title": "Learning Coefficient of Vandermonde Matrix-Type Singularities in Model Selection",
+    "year": 2020,
+    "venue": "Entropy: Theory and New Insights",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Miki Aoyagi"
+    ],
+    "url": "https://doi.org/10.37247/etni.1.2020.10"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/icspcc.2012.6335728",
+    "doi": "https://doi.org/10.1109/icspcc.2012.6335728",
+    "title": "A reliable data selection for model-based noise suppression using unsupervised joint speaker adaptation and noise model estimation",
+    "year": 2012,
+    "venue": "2012 IEEE International Conference on Signal Processing, Communication and Computing (ICSPCC 2012)",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Fujimoto Masakiyo",
+     "Nakatani Tomohiro"
+    ],
+    "url": "https://doi.org/10.1109/icspcc.2012.6335728"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1117/12.598442",
+    "doi": "https://doi.org/10.1117/12.598442",
+    "title": "Effect of data selection and noise on goodness of OPC model fit",
+    "year": 2005,
+    "venue": "Optical Microlithography XVIII",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "Ralph E. Schlief"
+    ],
+    "url": "https://doi.org/10.1117/12.598442"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/acc.2009.5159860",
+    "doi": "https://doi.org/10.1109/acc.2009.5159860",
+    "title": "Nonlinear Active Noise Control using NARX model structure selection",
+    "year": 2009,
+    "venue": "2009 American Control Conference",
+    "cited_by": 5,
+    "abstract": "",
+    "authors": [
+     "R. Napoli",
+     "L. Piroddi"
+    ],
+    "url": "https://doi.org/10.1109/acc.2009.5159860"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3397/no_2023_0030",
+    "doi": "https://doi.org/10.3397/no_2023_0030",
+    "title": "Impact sound insulation prediction and uncertainty quantification using a detailed source model in the modal Transfer Matrix Method",
+    "year": 2023,
+    "venue": "INTER-NOISE and NOISE-CON Congress and Conference Proceedings",
+    "cited_by": 0,
+    "abstract": "The main goal of this work is to provide an efficient and accurate prediction of the impact sound insulation of layered structures for the entire building acoustics frequency range (50-5000 Hz). To this end, the modal Transfer Matrix Method (mTMM) has been developed to predict the impact\n sound radiation from layered floors resulting from tapping machine impacts, while accounting for simply supported boundary conditions. A detailed source model is presented which accounts for both the impact locations of the individual hammers and the discrete 2 Hz force spectrum. It is also\n discussed how this detailed source model can be implemented into the mTMM. Monte Carlo simulations provide insight into the uncertainty of the radiated sound power and the impact sound insulation improvement for bare and layered floors, resulting from the impact force location. Numerical validation\n is provided by comparison to finite element models of various floors. Narrow-band sound pressure level measurements on a layered floor have been performed to validate the detailed source model and its use in the mTMM. A comparison of measured and predicted results indicates the importance\n of a detailed source approach, especially at low frequencies",
+    "authors": [
+     "Jasper Vastiau"
+    ],
+    "url": "https://doi.org/10.3397/no_2023_0030"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3397/nc_2024_0121",
+    "doi": "https://doi.org/10.3397/nc_2024_0121",
+    "title": "Active noise control without tap length selection: a model order weighting method",
+    "year": 2024,
+    "venue": "INTER-NOISE and NOISE-CON Congress and Conference Proceedings",
+    "cited_by": 2,
+    "abstract": "Conventional active noise control systems typically rely on fixed tap lengths in control filters. Determining an appropriate tap length is challenging, even within a straightforward time-invariant environment. This challenge is exacerbated when essential system responses, such as primary\n noise characteristics or primary path responses, remain partially unknown and necessitate the use of an adaptive filter. A trade-off emerges between convergence rate and steady-state performance when selecting a fixed tap length in adaptive filters. In time-varying environments, the optimal\n tap length may even dynamically shift over time. Thus, prior attempts have been made to introduce variable tap length algorithms to dynamically adapt tap length in real time. However, the performance of variable tap length algorithms can be sensitive to the choice of additional parameters\n and noise level. This paper exploits a model order weighting approach by combining the outputs of filters of different tap lengths based on their predicted noise control performance. This proposed method demands minimal additional prior information compared to the variable tap length methods.\n The noise control performance, as demonstrated by specific examples of active noise control, is presented and analyzed.",
+    "authors": [
+     "Yongjie Zhuang",
+     "Manan Mittal",
+     "Rashen Fernando",
+     "Ryan M. Corey",
+     "Andrew C. Singer"
+    ],
+    "url": "https://doi.org/10.3397/nc_2024_0121"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7554/elife.42906.033",
+    "doi": "https://doi.org/10.7554/elife.42906.033",
+    "title": "Appendix 1—figure 16. Super-resolution images generated with different transition matrices.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7554/elife.42906.033"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7551/978-0-262-29714-1-ch132",
+    "doi": "https://doi.org/10.7551/978-0-262-29714-1-ch132",
+    "title": "Evolutionary transition through a new multilevel selection model",
+    "year": 2011,
+    "venue": "ECAL 2011: The 11th European Conference on Artificial\n                    Life",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7551/978-0-262-29714-1-ch132"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/e21060561",
+    "doi": "https://doi.org/10.3390/e21060561",
+    "title": "Learning Coefficient of Vandermonde Matrix-Type Singularities in Model Selection",
+    "year": 2019,
+    "venue": "Entropy",
+    "cited_by": 3,
+    "abstract": "In recent years, selecting appropriate learning models has become more important with the increased need to analyze learning systems, and many model selection methods have been developed. The learning coefficient in Bayesian estimation, which serves to measure the learning efficiency in singular learning models, has an important role in several information criteria. The learning coefficient in regular models is known as the dimension of the parameter space over two, while that in singular models is smaller and varies in learning models. The learning coefficient is known mathematically as the log canonical threshold. In this paper, we provide a new rational blowing-up method for obtaining these coefficients. In the application to Vandermonde matrix-type singularities, we show the efficiency of such methods.",
+    "authors": [
+     "Miki Aoyagi"
+    ],
+    "url": "https://doi.org/10.3390/e21060561"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/milcom.2014.83",
+    "doi": "https://doi.org/10.1109/milcom.2014.83",
+    "title": "Model Order Selection in Presence of Unknown Colored Noise",
+    "year": 2014,
+    "venue": "2014 IEEE Military Communications Conference",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Farzad Talebi",
+     "Thomas Pratt"
+    ],
+    "url": "https://doi.org/10.1109/milcom.2014.83"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3397/in_2022_0520",
+    "doi": "https://doi.org/10.3397/in_2022_0520",
+    "title": "Green transition and noise transition - Europe's first Living Lab on traffic noise",
+    "year": 2023,
+    "venue": "INTER-NOISE and NOISE-CON Congress and Conference Proceedings",
+    "cited_by": 0,
+    "abstract": "Around Copenhagen, in the most noise emission plagued areas in Denmark, nine municipalities have joined forces to improve citizens' health and quality of life. Traffic noise is one of the largest environmental problems in our society. In Denmark, over 1.3 million people are estimated\n to be affected by traffic noise. Silent City works on several levels with political influence, opinion-making, competence development and the establishment of a Living Lab. Since the start in 2015, the partnership has managed to put traffic noise on the agenda, and on that basis implemented\n several concrete initiatives, including a public consultation at the Danish parliament, preparation of a white paper, targeted press efforts and concrete demonstration projects in a single Living Lab. Together we are stronger, and wiser. When municipalities, companies, citizens, regions, and\n research institutions work together to reduce traffic noise, promote citizens' quality of life. In the next couple of years, we will use the growing attention on traffic noise and continue to test and develop innovative solutions for combating traffic noise on a 1: 1 scale in natural urban\n environments.",
+    "authors": [
+     "Karolina Huss",
+     "Sif Enevold"
+    ],
+    "url": "https://doi.org/10.3397/in_2022_0520"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.25144/14519",
+    "doi": "https://doi.org/10.25144/14519",
+    "title": "GREEN TRANSITION AND SOUND TRANSITION EUROPE'S FIRST LIVING LAB FOR TRAFFIC NOISE",
+    "year": 2023,
+    "venue": "Inter-Noise 2022",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "S ENEVOLD"
+    ],
+    "url": "https://doi.org/10.25144/14519"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4784364",
+    "doi": "https://doi.org/10.2139/ssrn.4784364",
+    "title": "How Digital Economy Index Selection and Model Uncertainty Will Affect Energy Green Transition",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Boqiang Lin",
+     "Chenchen Huang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4784364"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7206198",
+    "doi": "https://doi.org/10.2139/ssrn.7206198",
+    "title": "Beyond the Gate and Matrix of Pain: A Unified Metabolic and Temporal Model of Chronic Transition",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Pain is an evolved, life-sustaining defence mechanism rather than an isolated symptomatic pathology. While classical models like the spinal Gate Control Theory and brain-wide Neuromatrix framework describe regional neural processing, they lack an underlying metabolic engine to explain the transition from acute defence to chronic chronicity. This article presents a unified metabolic theory proposing that acute and chronic pain represent continuous stages of the same underlying pathology: real or threatened tissue damage. Chronicity occurs when persistent cellular stress outpaces homeostatic repair networks, resulting in an energydependent failure of functional recovery. At the sub-cellular level, this failure is characterized by an intracellular mitochondrial adenosine triphosphate (ATP) deficiency that stalls tissue healing. Concurrently, injured cells continuously leak ATP into the interstitium. This persistent accumulation of extracellular ATP serves as a sustained danger signal, driving purinergic nociceptor activation, sympathetic overdrive, and nociplastic central sensitization. By framing pain along an energy and temporal axis, we contextualize how targeted cognitive counselling and psychological interventions can reframe cortical interpretation, downregulate autonomic distress, and accelerate the shift from metabolic suffering to functional healing.",
+    "authors": [
+     "Rajendra Prasad"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7206198"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/globecom38437.2019.9013189",
+    "doi": "https://doi.org/10.1109/globecom38437.2019.9013189",
+    "title": "Phase Noise Model Selection for Sub-THz Communications",
+    "year": 2019,
+    "venue": "2019 IEEE Global Communications Conference (GLOBECOM)",
+    "cited_by": 52,
+    "abstract": "",
+    "authors": [
+     "Simon Bicais",
+     "Jean-Baptiste Dore"
+    ],
+    "url": "https://doi.org/10.1109/globecom38437.2019.9013189"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/math14183350",
+    "doi": "https://doi.org/10.3390/math14183350",
+    "title": "Value Matrix Dynamics and Attractor Selection in a Reduced Transformer Model",
+    "year": 2026,
+    "venue": "Mathematics",
+    "cited_by": 1,
+    "abstract": "We study an interacting particle system on the unit sphere Sd−1 motivated by the forward-pass dynamics of a transformer model that combines a value matrix V and a u-aligned multi-layer perceptron (MLP) Φ, a particular form of MLP specified below. For a symmetric value matrix and this MLP, the one-cluster dynamic is the Riemannian gradient flow of an explicit Lyapunov function L=fV+g, which combines the Rayleigh quotient of V with the MLP potential. Every trajectory converges to a fixed point, limit cycles are excluded, and the fixed points are the critical points of L: local maxima are stable attractors and saddles are unstable. Isolating the value matrix (Φ≡0, with V possibly non-symmetric and a real strictly dominant eigenvalue λ1), we show that the dominant eigenvector v1 is the selected attractor and that its basin is almost the whole sphere, the two basins of ±v1 being separated by an invariant subsphere carried by the left eigenvector of V. The subdominant eigenvectors form a hierarchical structure of saddles, and a complex dominant pair replaces the point attractor by a great-circle limit cycle. When the tokens move independently, softmax attention contributes no first-order clustering force: the tokens collapse to ±v1 at a consensus rate equal to λ1 and independent of the attention matrix, and whether two clusters in opposite basins coexist or merge is governed by the single order parameter s=v1⊤Av1. Thus, the value matrix, rather than the attention, controls the location and the selection of the limiting cluster. All results are confirmed by numerical integration of the continuous-time ordinary differential equation (ODE).",
+    "authors": [
+     "Vitaly Volpert"
+    ],
+    "url": "https://doi.org/10.3390/math14183350"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "Crossref",
+   "id": "10.1142/s0217984993001272",
+   "doi": "https://doi.org/10.1142/s0217984993001272",
+   "title": "PURELY NOISE-INDUCED PHASE TRANSITION IN THE MODEL OF GENE SELECTION WITH COLORED NOISE TERM",
+   "year": 1993,
+   "venue": "Modern Physics Letters B",
+   "cited_by": 20,
+   "abstract": "Gene selection model with colored noise term is investigated by means of a new version of approximate effective Markovian equation proposed earlier. The steady-state probability density is derived for the whole range of model and noise parameters. It is proved that at least for the so-called symmetric case, the increase of the colored noise correlation time τ c  while the noise intensity D being fixed leads to the same noise-induced transition as the increase of the noise intensity for the white noise case.",
+   "authors": [
+    "A. V. SOLDATOV"
+   ],
+   "url": "https://doi.org/10.1142/s0217984993001272"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5237992",
+   "doi": "https://doi.org/10.2139/ssrn.5237992",
+   "title": "A Noise-Resilient Auto-Labeling Framework with Transition Matrix",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Wonhee Lee",
+    "Youngbum Hur"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5237992"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.16501/fig-9",
+   "doi": "https://doi.org/10.7717/peerj.16501/fig-9",
+   "title": "Figure 9: Confusion matrix of the KNN model using GALGO selection.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.16501/fig-9"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.16501/fig-6",
+   "doi": "https://doi.org/10.7717/peerj.16501/fig-6",
+   "title": "Figure 6: Confusion matrix of the KNN model using LASSO selection.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.16501/fig-6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.16501/fig-7",
+   "doi": "https://doi.org/10.7717/peerj.16501/fig-7",
+   "title": "Figure 7: Confusion matrix of the XGBoost model using LASSO selection.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.16501/fig-7"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.16501/fig-10",
+   "doi": "https://doi.org/10.7717/peerj.16501/fig-10",
+   "title": "Figure 10: Confusion matrix of the XGBoost model using GALGO selection.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.16501/fig-10"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.16501/fig-5",
+   "doi": "https://doi.org/10.7717/peerj.16501/fig-5",
+   "title": "Figure 5: Confusion matrix of the logistic regression model using LASSO selection.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.16501/fig-5"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.16501/fig-8",
+   "doi": "https://doi.org/10.7717/peerj.16501/fig-8",
+   "title": "Figure 8: Confusion matrix of the logistic regression model using GALGO selection.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.16501/fig-8"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7733459",
+   "doi": "https://doi.org/10.2139/ssrn.7733459",
+   "title": "Quantum Noise-Model Selection Using Random and Mirror Validation Circuits",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Validation can guide a choice among quantum noise models only when its observations distinguish the candidates. For Clifford circuits with Pauli noise, backward propagation identifies probes whose probabilities are exactly one-half for every candidate. We examine this structural blindness and its consequences for attenuation correction in a simulation with six devices, two noise classes, and two training budgets. Recording one marginal per depth-24 random circuit leaves three of six validation sets blind; in a six-qubit sweep at that depth, 54.6% of sets are blind. Recording complete computational-basis outcomes on those circuit designs exposes informative parities and removes blindness in the six sets. It does not ensure agreement with the target task. For one low-budget Pauli-Lindblad fit, the informative random rule selects the best correction for mirror targets in 44.6% of acquisitions at 1,024 shots and 21.9% at 8,192 shots. Its exact limit favors the other candidate in 286 of 400 redrawn validation sets. A second fit disagrees in 15 of 400 sets; the other ten cases agree throughout the redraws. Mirror validation scored by total variation (TV) selects the lowest-risk candidate in at least 97.1% of acquisitions at 1,024 shots, but the lowest-risk candidate changes in two cases when target depth doubles. Full-distribution plug-in TV also exhibits a finite-shot ranking reversal that empiricalbootstrap correction only partly resolves. These results separate structural sensitivity, finite-shot selection, and agreement with target correction risk, conditional on the evaluated fits and targets.",
+   "authors": [
+    "Kevin Walczak"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7733459"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.346/fig-14",
+   "doi": "https://doi.org/10.7717/peerj-cs.346/fig-14",
+   "title": "Figure 14: The confusion matrix of the CNN model with best data noise injection ratio.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.346/fig-14"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.14386/table-1",
+   "doi": "https://doi.org/10.7717/peerj.14386/table-1",
+   "title": "Table 1: Transition matrix of the empirical model of recruit growth and survival.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.14386/table-1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/cvpr52733.2024.02294",
+   "doi": "https://doi.org/10.1109/cvpr52733.2024.02294",
+   "title": "Efficient Model Stealing Defense with Noise Transition Matrix",
+   "year": 2024,
+   "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "cited_by": 10,
+   "abstract": "",
+   "authors": [
+    "Dong-Dong Wu",
+    "Chilin Fu",
+    "Weichang Wu",
+    "Wenwen Xia",
+    "Xiaolu Zhang",
+    "Jun Zhou",
+    "Min-Ling Zhang"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52733.2024.02294"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7554/elife.38465.025",
+   "doi": "https://doi.org/10.7554/elife.38465.025",
+   "title": "Source data 1. Zipped archive containing the Markov state model, including a transition probability matrix, a transition counts matrix, and state populations.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7554/elife.38465.025"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/access.2025.3626158",
+   "doi": "https://doi.org/10.1109/access.2025.3626158",
+   "title": "A Noise-Resilient Auto-Labeling Framework With Transition Matrix",
+   "year": 2025,
+   "venue": "IEEE Access",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Wonhee Lee",
+    "Youngbum Hur"
+   ],
+   "url": "https://doi.org/10.1109/access.2025.3626158"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21275/2015143",
+   "doi": "https://doi.org/10.21275/2015143",
+   "title": "Multi Model Approach for Money Laundering Identification Using Fund Transition Matrix",
+   "year": 2014,
+   "venue": "International Journal of Science and Research (IJSR)",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "G Krishnapriya",
+    "M Prabakaran"
+   ],
+   "url": "https://doi.org/10.21275/2015143"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21236/ad0688044",
+   "doi": "https://doi.org/10.21236/ad0688044",
+   "title": "SIMULATION WITH MARKOV TRANSITION MATRIX MODEL OF A REQUISITION PROCESSING SYSTEM",
+   "year": 1969,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Irwin F. Goodman"
+   ],
+   "url": "https://doi.org/10.21236/ad0688044"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4357095",
+   "doi": "https://doi.org/10.2139/ssrn.4357095",
+   "title": "Selection and the Roy Model in the Neolithic Transition",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 2,
+   "abstract": "We model the evolution of the distribution of genotypes in European populations over the past 14 thousand years. In our model, the evolution is driven by selection operating after a shift in the productivity of agriculture, induced by a well-documented climate change, in  a standard Roy model in which individuals self-select into one of two sectors (agriculture or hunter-gathering). &lt;br&gt;&lt;br&gt;We then test the model in two data sets, one of ancient and one of modern DNA datasets, matching the observed distributions of genetic variables of interest (allele frequencies and lineages). The model extends a standard Wright-Fisher model. We estimate the model and find support for our main  hypothesis, namely that a major shift in the distribution of allele frequencies (in a direction favouring higher cognitive skills) occurred after the climate warming at the end of the Younger Dryas (11,600 years BPE) made agriculture more productive than hunter-gathering.&lt;br&gt;&lt;br&gt;The general implication we draw is that historical transformations (in our case climate change and technological change) can affect the distribution of genotype and thus institutions, rather than the other way round.",
+   "authors": [
+    "Nurfatima Jandarova",
+    "Aldo Rustichini"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4357095"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7621258",
+   "doi": "https://doi.org/10.2139/ssrn.7621258",
+   "title": "N. Thirugnanamuthu's MB-Universal Matrix: Global Economic &amp;amp; Tech Transition Model",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "We present the MB-Universal Matrix, a matrix framework for modelling how global economic, technological, social and environmental indicators evolve and respond to external actors. The framework has three parts: a column-stochastic transition matrix A, a thirdorder impact tensor T that perturbs A, and a stochastic simulation layer. We prove that ρ(A) = 1, give a spectral convergence bound, and derive the ordinary and ridge least-squares estimators step by step. As a first empirical test, a ridge VAR(1) is fitted to five World Bank world-aggregate indicators for 2005-2023 (n = 17 transitions). Rolling-origin validation shows no forecasting skill over a mean baseline (overall skill +0.001), the fitted spectral radius is 0.094 (90% bootstrap interval 0.049-0.204), and the headline GDP lag-1 coefficient b =-0.516 (t =-2.33) falls to b =-0.273 (t =-1.11) when three COVID-affected pairs are removed. We therefore report the framework as a validated mathematical model and a negative first empirical result: world-aggregate annual data are too short to identify cross-indicator dynamics. A panel extension is proposed.",
+   "authors": [
+    "N. Thirugnanamuthu"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7621258"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.14386/table-2",
+   "doi": "https://doi.org/10.7717/peerj.14386/table-2",
+   "title": "Table 2: Transition matrix, sensitivity, and elasticity of the growth model of recruit growth and survival.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.14386/table-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.neunet.2025.107464",
+   "doi": "https://doi.org/10.1016/j.neunet.2025.107464",
+   "title": "Adaptive estimation of instance-dependent noise transition matrix for learning with instance-dependent label noise",
+   "year": 2025,
+   "venue": "Neural Networks",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Yuan Wang",
+    "Huaxin Pang",
+    "Ying Qin",
+    "Shikui Wei",
+    "Yao Zhao"
+   ],
+   "url": "https://doi.org/10.1016/j.neunet.2025.107464"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.18558/table-2",
+   "doi": "https://doi.org/10.7717/peerj.18558/table-2",
+   "title": "Table 2: Model selection table for variables explaining provisioning behavior in response to short-term traffic noise playback.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.18558/table-2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.14357/19922264220307",
+   "doi": "https://doi.org/10.14357/19922264220307",
+   "title": "MODEL SELECTION FOR MATRIX FACTORIZATION WITH MISSING COMPONENTS",
+   "year": 2022,
+   "venue": "Informatics and Applications",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.14357/19922264220307"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1142/s0219477514500047",
+   "doi": "https://doi.org/10.1142/s0219477514500047",
+   "title": "NOISE-INDUCED OSCILLATING BISTABILITY AND TRANSITION TO CHAOS IN FITZHUGH–NAGUMO MODEL",
+   "year": 2014,
+   "venue": "Fluctuation and Noise Letters",
+   "cited_by": 41,
+   "abstract": "Stochastic dynamics of the FitzHugh–Nagumo (FHN) neuron model in the limit cycles zone is studied. For weak noise, random trajectories are concentrated in the small neighborhood of the unforced deterministic cycle. As the noise intensity increases, in the Canard-like cycles zone of the FHN model, a bundle of the stochastic trajectories begins to split into two parts. This phenomenon is investigated using probability density functions for the distribution of random trajectories. It is shown that the intensity of noise generating this splitting bifurcation significantly depends on the stochastic sensitivity of cycles. Using the stochastic sensitivity function (SSF) technique, we find a critical value of the parameter corresponding to the supersensitive cycle. For the neighborhood of this critical value, a comparative parametrical analysis of the phenomenon of the stochastic cycle splitting is performed. To predict the splitting bifurcation and estimate a threshold value of the noise intensity, we use a confidence domains method based on SSF. A phenomenon of the noise-induced chaotization is studied. We show that P-bifurcation of the splitting of stochastic cycles implies a D-bifurcation of a noise-induced chaotization.",
+   "authors": [
+    "IRINA BASHKIRTSEVA",
+    "LEV RYASHKO",
+    "EUDOKIA SLEPUKHINA"
+   ],
+   "url": "https://doi.org/10.1142/s0219477514500047"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1142/s0219477519500251",
+   "doi": "https://doi.org/10.1142/s0219477519500251",
+   "title": "Smooth Transition HYGARCH Model: Stability and Testing",
+   "year": 2019,
+   "venue": "Fluctuation and Noise Letters",
+   "cited_by": 0,
+   "abstract": "HYGARCH process is commonly used for modeling long memory volatility. Many financial time series are characterized by transition between different levels of volatilities. Smooth transition HYGARCH (ST-HYGARCH) model is proposed to model smooth transition between components of HYGARCH process. The behavior of the conditional variance in the ST-HYGARCH are allowed to change smoothly over time. The asymptotic finiteness of the second moment is studied. A score test is developed to check the smooth transition property. The performance of the new proposed model and the score test are examined by some simulations. Applying the log returns of some part of S&amp;P500 and Dow Jones industrial average indexes, we show the competing performance of the ST-HYGARCH model in comparison to HYGARCH and ST-GARCH models in forecasting volatility and value-at-risk.",
+   "authors": [
+    "Ferdous Mohammadi Basatini",
+    "Saeid Rezakhah"
+   ],
+   "url": "https://doi.org/10.1142/s0219477519500251"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.37247/etni.1.2020.10",
+   "doi": "https://doi.org/10.37247/etni.1.2020.10",
+   "title": "Learning Coefficient of Vandermonde Matrix-Type Singularities in Model Selection",
+   "year": 2020,
+   "venue": "Entropy: Theory and New Insights",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Miki Aoyagi"
+   ],
+   "url": "https://doi.org/10.37247/etni.1.2020.10"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/icspcc.2012.6335728",
+   "doi": "https://doi.org/10.1109/icspcc.2012.6335728",
+   "title": "A reliable data selection for model-based noise suppression using unsupervised joint speaker adaptation and noise model estimation",
+   "year": 2012,
+   "venue": "2012 IEEE International Conference on Signal Processing, Communication and Computing (ICSPCC 2012)",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Fujimoto Masakiyo",
+    "Nakatani Tomohiro"
+   ],
+   "url": "https://doi.org/10.1109/icspcc.2012.6335728"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1117/12.598442",
+   "doi": "https://doi.org/10.1117/12.598442",
+   "title": "Effect of data selection and noise on goodness of OPC model fit",
+   "year": 2005,
+   "venue": "Optical Microlithography XVIII",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "Ralph E. Schlief"
+   ],
+   "url": "https://doi.org/10.1117/12.598442"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/acc.2009.5159860",
+   "doi": "https://doi.org/10.1109/acc.2009.5159860",
+   "title": "Nonlinear Active Noise Control using NARX model structure selection",
+   "year": 2009,
+   "venue": "2009 American Control Conference",
+   "cited_by": 5,
+   "abstract": "",
+   "authors": [
+    "R. Napoli",
+    "L. Piroddi"
+   ],
+   "url": "https://doi.org/10.1109/acc.2009.5159860"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3397/no_2023_0030",
+   "doi": "https://doi.org/10.3397/no_2023_0030",
+   "title": "Impact sound insulation prediction and uncertainty quantification using a detailed source model in the modal Transfer Matrix Method",
+   "year": 2023,
+   "venue": "INTER-NOISE and NOISE-CON Congress and Conference Proceedings",
+   "cited_by": 0,
+   "abstract": "The main goal of this work is to provide an efficient and accurate prediction of the impact sound insulation of layered structures for the entire building acoustics frequency range (50-5000 Hz). To this end, the modal Transfer Matrix Method (mTMM) has been developed to predict the impact\n sound radiation from layered floors resulting from tapping machine impacts, while accounting for simply supported boundary conditions. A detailed source model is presented which accounts for both the impact locations of the individual hammers and the discrete 2 Hz force spectrum. It is also\n discussed how this detailed source model can be implemented into the mTMM. Monte Carlo simulations provide insight into the uncertainty of the radiated sound power and the impact sound insulation improvement for bare and layered floors, resulting from the impact force location. Numerical validation\n is provided by comparison to finite element models of various floors. Narrow-band sound pressure level measurements on a layered floor have been performed to validate the detailed source model and its use in the mTMM. A comparison of measured and predicted results indicates the importance\n of a detailed source approach, especially at low frequencies",
+   "authors": [
+    "Jasper Vastiau"
+   ],
+   "url": "https://doi.org/10.3397/no_2023_0030"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3397/nc_2024_0121",
+   "doi": "https://doi.org/10.3397/nc_2024_0121",
+   "title": "Active noise control without tap length selection: a model order weighting method",
+   "year": 2024,
+   "venue": "INTER-NOISE and NOISE-CON Congress and Conference Proceedings",
+   "cited_by": 2,
+   "abstract": "Conventional active noise control systems typically rely on fixed tap lengths in control filters. Determining an appropriate tap length is challenging, even within a straightforward time-invariant environment. This challenge is exacerbated when essential system responses, such as primary\n noise characteristics or primary path responses, remain partially unknown and necessitate the use of an adaptive filter. A trade-off emerges between convergence rate and steady-state performance when selecting a fixed tap length in adaptive filters. In time-varying environments, the optimal\n tap length may even dynamically shift over time. Thus, prior attempts have been made to introduce variable tap length algorithms to dynamically adapt tap length in real time. However, the performance of variable tap length algorithms can be sensitive to the choice of additional parameters\n and noise level. This paper exploits a model order weighting approach by combining the outputs of filters of different tap lengths based on their predicted noise control performance. This proposed method demands minimal additional prior information compared to the variable tap length methods.\n The noise control performance, as demonstrated by specific examples of active noise control, is presented and analyzed.",
+   "authors": [
+    "Yongjie Zhuang",
+    "Manan Mittal",
+    "Rashen Fernando",
+    "Ryan M. Corey",
+    "Andrew C. Singer"
+   ],
+   "url": "https://doi.org/10.3397/nc_2024_0121"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7554/elife.42906.033",
+   "doi": "https://doi.org/10.7554/elife.42906.033",
+   "title": "Appendix 1—figure 16. Super-resolution images generated with different transition matrices.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7554/elife.42906.033"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7551/978-0-262-29714-1-ch132",
+   "doi": "https://doi.org/10.7551/978-0-262-29714-1-ch132",
+   "title": "Evolutionary transition through a new multilevel selection model",
+   "year": 2011,
+   "venue": "ECAL 2011: The 11th European Conference on Artificial\n                    Life",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7551/978-0-262-29714-1-ch132"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/e21060561",
+   "doi": "https://doi.org/10.3390/e21060561",
+   "title": "Learning Coefficient of Vandermonde Matrix-Type Singularities in Model Selection",
+   "year": 2019,
+   "venue": "Entropy",
+   "cited_by": 3,
+   "abstract": "In recent years, selecting appropriate learning models has become more important with the increased need to analyze learning systems, and many model selection methods have been developed. The learning coefficient in Bayesian estimation, which serves to measure the learning efficiency in singular learning models, has an important role in several information criteria. The learning coefficient in regular models is known as the dimension of the parameter space over two, while that in singular models is smaller and varies in learning models. The learning coefficient is known mathematically as the log canonical threshold. In this paper, we provide a new rational blowing-up method for obtaining these coefficients. In the application to Vandermonde matrix-type singularities, we show the efficiency of such methods.",
+   "authors": [
+    "Miki Aoyagi"
+   ],
+   "url": "https://doi.org/10.3390/e21060561"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/milcom.2014.83",
+   "doi": "https://doi.org/10.1109/milcom.2014.83",
+   "title": "Model Order Selection in Presence of Unknown Colored Noise",
+   "year": 2014,
+   "venue": "2014 IEEE Military Communications Conference",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Farzad Talebi",
+    "Thomas Pratt"
+   ],
+   "url": "https://doi.org/10.1109/milcom.2014.83"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3397/in_2022_0520",
+   "doi": "https://doi.org/10.3397/in_2022_0520",
+   "title": "Green transition and noise transition - Europe's first Living Lab on traffic noise",
+   "year": 2023,
+   "venue": "INTER-NOISE and NOISE-CON Congress and Conference Proceedings",
+   "cited_by": 0,
+   "abstract": "Around Copenhagen, in the most noise emission plagued areas in Denmark, nine municipalities have joined forces to improve citizens' health and quality of life. Traffic noise is one of the largest environmental problems in our society. In Denmark, over 1.3 million people are estimated\n to be affected by traffic noise. Silent City works on several levels with political influence, opinion-making, competence development and the establishment of a Living Lab. Since the start in 2015, the partnership has managed to put traffic noise on the agenda, and on that basis implemented\n several concrete initiatives, including a public consultation at the Danish parliament, preparation of a white paper, targeted press efforts and concrete demonstration projects in a single Living Lab. Together we are stronger, and wiser. When municipalities, companies, citizens, regions, and\n research institutions work together to reduce traffic noise, promote citizens' quality of life. In the next couple of years, we will use the growing attention on traffic noise and continue to test and develop innovative solutions for combating traffic noise on a 1: 1 scale in natural urban\n environments.",
+   "authors": [
+    "Karolina Huss",
+    "Sif Enevold"
+   ],
+   "url": "https://doi.org/10.3397/in_2022_0520"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.25144/14519",
+   "doi": "https://doi.org/10.25144/14519",
+   "title": "GREEN TRANSITION AND SOUND TRANSITION EUROPE'S FIRST LIVING LAB FOR TRAFFIC NOISE",
+   "year": 2023,
+   "venue": "Inter-Noise 2022",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "S ENEVOLD"
+   ],
+   "url": "https://doi.org/10.25144/14519"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4784364",
+   "doi": "https://doi.org/10.2139/ssrn.4784364",
+   "title": "How Digital Economy Index Selection and Model Uncertainty Will Affect Energy Green Transition",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Boqiang Lin",
+    "Chenchen Huang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4784364"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7206198",
+   "doi": "https://doi.org/10.2139/ssrn.7206198",
+   "title": "Beyond the Gate and Matrix of Pain: A Unified Metabolic and Temporal Model of Chronic Transition",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Pain is an evolved, life-sustaining defence mechanism rather than an isolated symptomatic pathology. While classical models like the spinal Gate Control Theory and brain-wide Neuromatrix framework describe regional neural processing, they lack an underlying metabolic engine to explain the transition from acute defence to chronic chronicity. This article presents a unified metabolic theory proposing that acute and chronic pain represent continuous stages of the same underlying pathology: real or threatened tissue damage. Chronicity occurs when persistent cellular stress outpaces homeostatic repair networks, resulting in an energydependent failure of functional recovery. At the sub-cellular level, this failure is characterized by an intracellular mitochondrial adenosine triphosphate (ATP) deficiency that stalls tissue healing. Concurrently, injured cells continuously leak ATP into the interstitium. This persistent accumulation of extracellular ATP serves as a sustained danger signal, driving purinergic nociceptor activation, sympathetic overdrive, and nociplastic central sensitization. By framing pain along an energy and temporal axis, we contextualize how targeted cognitive counselling and psychological interventions can reframe cortical interpretation, downregulate autonomic distress, and accelerate the shift from metabolic suffering to functional healing.",
+   "authors": [
+    "Rajendra Prasad"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7206198"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/globecom38437.2019.9013189",
+   "doi": "https://doi.org/10.1109/globecom38437.2019.9013189",
+   "title": "Phase Noise Model Selection for Sub-THz Communications",
+   "year": 2019,
+   "venue": "2019 IEEE Global Communications Conference (GLOBECOM)",
+   "cited_by": 52,
+   "abstract": "",
+   "authors": [
+    "Simon Bicais",
+    "Jean-Baptiste Dore"
+   ],
+   "url": "https://doi.org/10.1109/globecom38437.2019.9013189"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/math14183350",
+   "doi": "https://doi.org/10.3390/math14183350",
+   "title": "Value Matrix Dynamics and Attractor Selection in a Reduced Transformer Model",
+   "year": 2026,
+   "venue": "Mathematics",
+   "cited_by": 1,
+   "abstract": "We study an interacting particle system on the unit sphere Sd−1 motivated by the forward-pass dynamics of a transformer model that combines a value matrix V and a u-aligned multi-layer perceptron (MLP) Φ, a particular form of MLP specified below. For a symmetric value matrix and this MLP, the one-cluster dynamic is the Riemannian gradient flow of an explicit Lyapunov function L=fV+g, which combines the Rayleigh quotient of V with the MLP potential. Every trajectory converges to a fixed point, limit cycles are excluded, and the fixed points are the critical points of L: local maxima are stable attractors and saddles are unstable. Isolating the value matrix (Φ≡0, with V possibly non-symmetric and a real strictly dominant eigenvalue λ1), we show that the dominant eigenvector v1 is the selected attractor and that its basin is almost the whole sphere, the two basins of ±v1 being separated by an invariant subsphere carried by the left eigenvector of V. The subdominant eigenvectors form a hierarchical structure of saddles, and a complex dominant pair replaces the point attractor by a great-circle limit cycle. When the tokens move independently, softmax attention contributes no first-order clustering force: the tokens collapse to ±v1 at a consensus rate equal to λ1 and independent of the attention matrix, and whether two clusters in opposite basins coexist or merge is governed by the single order parameter s=v1⊤Av1. Thus, the value matrix, rather than the attention, controls the location and the selection of the limiting cluster. All results are confirmed by numerical integration of the continuous-time ordinary differential equation (ODE).",
+   "authors": [
+    "Vitaly Volpert"
+   ],
+   "url": "https://doi.org/10.3390/math14183350"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+﻿[Q1] OpenAlex: noisy validation model selection tabular label noise
+   -> count=15093 n=50 (2.25s)
+[Q1] Crossref: noisy validation model selection tabular label noise
+   -> count=4427624 n=40 (5.24s)
+[Q1] SemanticScholar: noisy validation model selection tabular label noise
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+   -> count=None n=0 (13.8s)
+[Q1] arXiv: noisy validation model selection tabular label noise
+   -> count=1 n=1 (1.57s)
+[Q2] OpenAlex: noisy validation labels hyperparameter selection
+   -> count=99178 n=50 (2.15s)
+[Q2] Crossref: noisy validation labels hyperparameter selection
+   -> count=916349 n=40 (3.27s)
+[Q2] SemanticScholar: noisy validation labels hyperparameter selection
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+   -> count=None n=0 (15.04s)
+[Q2] arXiv: noisy validation labels hyperparameter selection
+   -> count=7 n=7 (1.28s)
+[Q3] OpenAlex: label noise model selection early stopping validation
+   -> count=84079 n=50 (2.35s)
+[Q3] Crossref: label noise model selection early stopping validation
+   -> count=5793328 n=40 (3.7s)
+[Q3] SemanticScholar: label noise model selection early stopping validation
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+   -> count=None n=0 (14.47s)
+[Q3] arXiv: label noise model selection early stopping validation
+   -> count=4 n=4 (1.34s)
+[Q4] OpenAlex: noise transition matrix model selection
+   -> count=397830 n=50 (2.58s)
+[Q4] Crossref: noise transition matrix model selection
+   -> count=4883002 n=40 (3.45s)
+[Q4] SemanticScholar: noise transition matrix model selection
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+   -> count=None n=0 (14.09s)
+[Q4] arXiv: noise transition matrix model selection
+   -> count=10 n=10 (5.1s)
+[Q5] OpenAlex: corrupted validation labels model selection
+   -> count=79789 n=50 (1.96s)
+[Q5] Crossref: corrupted validation labels model selection
+   -> count=4009095 n=40 (4.38s)
+[Q5] SemanticScholar: corrupted validation labels model selection
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+   -> count=None n=0 (14.19s)
+[Q5] arXiv: corrupted validation labels model selection
+   -> count=12 n=12 (2.67s)
+[Q6] OpenAlex: confident learning label errors model selection
+   -> count=150746 n=50 (2.57s)
+[Q6] Crossref: confident learning label errors model selection
+   -> count=6448884 n=40 (4.63s)
+[Q6] SemanticScholar: confident learning label errors model selection
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+   -> count=None n=0 (14.08s)
+[Q6] arXiv: confident learning label errors model selection
+   -> count=50 n=50 (2.48s)
+[Q7] OpenAlex: clean validation set noisy labels model selection
+   -> count=86683 n=50 (2.13s)
+[Q7] Crossref: clean validation set noisy labels model selection
+   -> count=4327194 n=40 (3.51s)
+[Q7] SemanticScholar: clean validation set noisy labels model selection
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+   -> count=None n=0 (14.95s)
+[Q7] arXiv: clean validation set noisy labels model selection
+   -> count=4 n=4 (1.48s)
+[Q8] OpenAlex: label noise tabular data model selection benchmark
+   -> count=25735 n=50 (2.0s)
+[Q8] Crossref: label noise tabular data model selection benchmark
+   -> count=7024320 n=40 (5.73s)
+[Q8] SemanticScholar: label noise tabular data model selection benchmark
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+   -> count=None n=0 (14.03s)
+[Q8] arXiv: label noise tabular data model selection benchmark
+   -> count=3 n=3 (2.29s)
+[Q9] OpenAlex: T-revision anchor points label noise transition matrix
+   -> count=6372 n=50 (2.4s)
+[Q9] Crossref: T-revision anchor points label noise transition matrix
+   -> count=1655489 n=40 (4.17s)
+[Q9] SemanticScholar: T-revision anchor points label noise transition matrix
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+   -> count=21 n=21 (3.81s)
+[Q9] arXiv: T-revision anchor points label noise transition matrix
+   -> count=2 n=2 (1.25s)
+[Q10] OpenAlex: validation accuracy misleading noisy labels hyperparameter tuning
+   -> count=14270 n=50 (2.33s)
+[Q10] Crossref: validation accuracy misleading noisy labels hyperparameter tuning
+   -> count=793586 n=40 (3.81s)
+[Q10] SemanticScholar: validation accuracy misleading noisy labels hyperparameter tuning
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+  HTTP 429 https://api.semanticscholar.org/graph/v1/paper/search
+   -> count=None n=0 (13.92s)
+[Q10] arXiv: validation accuracy misleading noisy labels hyperparameter tuning
+   -> count=0 n=0 (1.24s)
+TOTAL unique: 817

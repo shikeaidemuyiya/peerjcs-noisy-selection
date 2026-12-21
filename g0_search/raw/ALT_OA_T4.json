@@ -1,0 +1,915 @@
+{
+ "query": "\"label noise\" AND \"model selection\"",
+ "meta": {
+  "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22label+noise%22+AND+%22model+selection%22&per-page=100&mailto=peerjcs.audit%40example.org&sort=cited_by_count%3Adesc",
+  "count": 28,
+  "items": [
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2362855512",
+    "doi": "https://doi.org/10.1145/2939672.2939756",
+    "title": "Extreme Multi-label Loss Functions for Recommendation, Tagging, Ranking & Other Missing Label Applications",
+    "year": 2016,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "cited_by": 405,
+    "abstract": "The choice of the loss function is critical in extreme multi-label learning where the objective is to annotate each data point with the most relevant subset of labels from an extremely large label set. Unfortunately, existing loss functions, such as the Hamming loss, are unsuitable for learning, model selection, hyperparameter tuning and performance evaluation. This paper addresses the issue by developing propensity scored losses which: (a) prioritize predicting the few relevant labels over the large number of irrelevant ones; (b) do not erroneously treat missing labels as irrelevant but instead provide unbiased estimates of the true loss function even when ground truth labels go missing under arbitrary probabilistic label noise models; and (c) promote the accurate prediction of infrequently occurring, hard to predict, but rewarding tail labels. Another contribution is the development of algorithms which efficiently scale to extremely large datasets with up to 9 million labels, 70 million points and 2 million dimensions and which give significant improvements over the state-of-the-art. This paper's results also apply to tagging, recommendation and ranking which are the motivating applications for extreme multi-label learning. They generalize previous attempts at deriving unbiased losses under the restrictive assumption that labels go missing uniformly at random from the ground truth. Furthermore, they provide a sound theoretical justification for popular label weighting heuristics used to recommend rare items. Finally, they demonstrate that the proposed contributions align with real world applications by achieving superior clickthrough rates on sponsored search advertising in Bing.",
+    "authors": [
+     "Himanshu Jain",
+     "Yashoteja Prabhu",
+     "Manik Varma"
+    ],
+    "url": "https://doi.org/10.1145/2939672.2939756"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2062896907",
+    "doi": "https://doi.org/10.1214/10-aos843",
+    "title": "Rates of convergence in active learning",
+    "year": 2010,
+    "venue": "The Annals of Statistics",
+    "cited_by": 172,
+    "abstract": "We study the rates of convergence in generalization error achievable by active learning under various types of label noise. Additionally, we study the general problem of model selection for active learning with a nested hierarchy of hypothesis classes and propose an algorithm whose error rate provably converges to the best achievable error among classifiers in the hierarchy at a rate adaptive to both the complexity of the optimal classifier and the noise conditions. In particular, we state sufficient conditions for these rates to be dramatically faster than those achievable by passive learning.",
+    "authors": [
+     "Steve Hanneke"
+    ],
+    "url": "https://doi.org/10.1214/10-aos843"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3173733742",
+    "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 48,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng‐Ann Heng"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2206862709",
+    "doi": "https://doi.org/10.1016/j.neucom.2014.10.095",
+    "title": "A Robust Extreme Learning Machine for pattern classification with outliers",
+    "year": 2015,
+    "venue": "Neurocomputing",
+    "cited_by": 44,
+    "abstract": "",
+    "authors": [
+     "Guilherme A. Barreto",
+     "Ana Luiza B. P. Barros"
+    ],
+    "url": "https://doi.org/10.1016/j.neucom.2014.10.095"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7133187838",
+    "doi": "https://doi.org/10.52202/075280-3494",
+    "title": "AQuA: A Benchmarking Tool for Label Quality Assessment",
+    "year": 2023,
+    "venue": "neural information processing systems",
+    "cited_by": 27,
+    "abstract": "Machine learning (ML) models are only as good as the data they are trained on. But recent studies have found datasets widely used to train and evaluate ML models, e.g. ImageNet, to have pervasive labeling errors. Erroneous labels on the train set hurt ML models' ability to generalize, and they impact evaluation and model selection using the test set. Consequently, learning in the presence of labeling errors is an active area of research, yet this field lacks a comprehensive benchmark to evaluate these methods. Most of these methods are evaluated on a few computer vision datasets with significant variance in the experimental protocols. With such a large pool of methods and inconsistent evaluation, it is also unclear how ML practitioners can choose the right models to assess label quality in their data. To this end, we propose a benchmarking environment AQuA to rigorously evaluate methods that enable machine learning in the presence of label noise. We also introduce a design space to delineate concrete design choices of label error detection models. We hope that our proposed design space and benchmark enable practitioners to choose the right tools to improve their label quality and that our benchmark enables objective and rigorous evaluation of machine learning tools facing mislabeled data.",
+    "authors": [
+     "Mononito Goswami",
+     "Vedant Sanil",
+     "Arjun Choudhry",
+     "Arvind Srinivasan",
+     "Chalisa Udompanyawit",
+     "Artur W. Dubrawski"
+    ],
+    "url": "https://doi.org/10.52202/075280-3494"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W1493136357",
+    "doi": "https://doi.org/10.1007/978-3-540-89689-0_93",
+    "title": "Outlier Robust Gaussian Process Classification",
+    "year": 2008,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 27,
+    "abstract": "",
+    "authors": [
+     "Hyun-Chul Kim",
+     "Zoubin Ghahramani"
+    ],
+    "url": "https://doi.org/10.1007/978-3-540-89689-0_93"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2156622608",
+    "doi": null,
+    "title": "The Kernel Gibbs Sampler",
+    "year": 2000,
+    "venue": "neural information processing systems",
+    "cited_by": 24,
+    "abstract": "We present an algorithm that samples the hypothesis space of kernel classifiers. Given a uniform prior over normalised weight vectors and a likelihood based on a model of label noise leads to a piecewise constant posterior that can be sampled by the kernel Gibbs sampler (KGS). The KGS is a Markov Chain Monte Carlo method that chooses a random direction in parameter space and samples from the resulting piecewise constant density along the line chosen. The KGS can be used as an analytical tool for the exploration of Bayesian transduction, Bayes point machines, active learning, and evidence-based model selection on small data sets that are contaminated with label noise. For a simple toy example we demonstrate experimentally how a Bayes point machine based on the KGS outperforms an SVM that is incapable of taking into account label noise. 1 Introduction Two great ideas have dominated recent developments in machine learning: the application of kernel methods and the popularis...",
+    "authors": [
+     "Thore Graepel",
+     "Ralf Herbrich"
+    ],
+    "url": "https://openalex.org/W2156622608"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2938890375",
+    "doi": "https://doi.org/10.1007/s11634-019-00371-w",
+    "title": "A robust approach to model-based classification based on trimming and constraints: Semi-supervised learning in presence of outliers and label noise",
+    "year": 2019,
+    "venue": "Advances in Data Analysis and Classification",
+    "cited_by": 23,
+    "abstract": "",
+    "authors": [
+     "Andrea Cappozzo",
+     "Francesca Greselin",
+     "Thomas Brendan Murphy"
+    ],
+    "url": "https://doi.org/10.1007/s11634-019-00371-w"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4385767972",
+    "doi": "https://doi.org/10.24963/ijcai.2023/450",
+    "title": "CTW: Confident Time-Warping for Time-Series Label-Noise Learning",
+    "year": 2023,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "cited_by": 22,
+    "abstract": "Noisy labels seriously degrade the generalization ability of Deep Neural Networks (DNNs) in various classification tasks. Existing studies on label-noise learning mainly focus on computer vision, while time series also suffer from the same issue. Directly applying the methods from computer vision to time series may reduce the temporal dependency due to different data characteristics. How to make use of the properties of time series to enable DNNs to learn robust representations in the presence of noisy labels has not been fully explored. To this end, this paper proposes a method that expands the distribution of Confident instances by Time-Warping (CTW) to learn robust representations of time series. Specifically, since applying the augmentation method to all data may introduce extra mislabeled data, we select confident instances to implement Time-Warping. In addition, we normalize the distribution of the training loss of each class to eliminate the model's selection preference for instances of different classes, alleviating the class imbalance caused by sample selection. Extensive experimental results show that CTW achieves state-of-the-art performance on the UCR datasets when dealing with different types of noise. Besides, the t-SNE visualization of our method verifies that augmenting confident data improves the generalization ability. Our code is available at https://github.com/qianlima-lab/CTW.",
+    "authors": [
+     "Peitian Ma",
+     "Zhen Liu",
+     "Junhao Zheng",
+     "Linghao Wang",
+     "Qianli Ma"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2023/450"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2888294544",
+    "doi": "https://doi.org/10.1007/s12021-018-9396-7",
+    "title": "Characterizing Regularization Techniques for Spatial Filter Optimization in Oscillatory EEG Regression Problems: Guidelines Derived from Simulation and Real-World Data",
+    "year": 2018,
+    "venue": "Neuroinformatics",
+    "cited_by": 20,
+    "abstract": "",
+    "authors": [
+     "Andreas Meinel",
+     "Sebastián Castaño-Candamil",
+     "Benjamin Blankertz",
+     "Fabien Lotte",
+     "Michael Tangermann"
+    ],
+    "url": "https://doi.org/10.1007/s12021-018-9396-7"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4404346056",
+    "doi": "https://doi.org/10.3390/app142210507",
+    "title": "Enhanced Plant Leaf Classification over a Large Number of Classes Using Machine Learning",
+    "year": 2024,
+    "venue": "Applied Sciences",
+    "cited_by": 16,
+    "abstract": "In botany and agriculture, classifying leaves is a crucial process that yields vital information for studies on biodiversity, ecological studies, and the identification of plant species. The Cope Leaf Dataset offers a comprehensive collection of leaf images from various plant species, enabling the development and evaluation of advanced classification algorithms. This study presents a robust methodology for classifying leaf images within the Cope Leaf Dataset by enhancing the feature extraction and selection process. Cope Leaf Dataset has 99 classes and 64 features with 1584 records. Features are extracted based on the margin, texture, and shape of the leaves. It is challenging to classify a large number of labels because of class imbalance, feature complexity, overfitting, and label noise. Our approach combines advanced feature selection techniques with robust preprocessing methods, including normalization, imputation, and noise reduction. By systematically integrating these techniques, we aim to reduce dimensionality, eliminate irrelevant or redundant features, and improve data quality. Increasing accuracy in classification, especially when dealing with large datasets and many classes, involves a combination of data preprocessing, model selection, regularization techniques, and fine-tuning. The results indicate that the Multilayer Perception algorithm gives 89.48%, the Naïve Bayes Classifier gives 89.63%, Convolutional Neural Networks has 88.72%, and the Hoeffding Tree algorithm gives 89.92% accuracy for the classification of 99 label plant leaf classification problems.",
+    "authors": [
+     "Ersin Elbasi Α",
+     "Ahmet Ercan Topcu",
+     "Elda Cina",
+     "Aymen I. Zreikat",
+     "Ahmed Younes Shdefat",
+     "Chamseddine Zaki",
+     "Wiem Abdelbaki"
+    ],
+    "url": "https://doi.org/10.3390/app142210507"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3199296934",
+    "doi": "https://doi.org/10.1007/s13042-021-01423-4",
+    "title": "Towards an improved label noise proportion estimation in small data: a Bayesian approach",
+    "year": 2021,
+    "venue": "International Journal of Machine Learning and Cybernetics",
+    "cited_by": 7,
+    "abstract": "",
+    "authors": [
+     "Jakramate Bootkrajang",
+     "Jeerayut Chaijaruwanich"
+    ],
+    "url": "https://doi.org/10.1007/s13042-021-01423-4"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4318147603",
+    "doi": "https://doi.org/10.1109/bigdata55660.2022.10020164",
+    "title": "Peaks Fusion assisted Early-stopping Strategy for Overhead Imagery Segmentation with Noisy Labels",
+    "year": 2022,
+    "venue": "IEEE International Conference on Big Data (BigData)",
+    "cited_by": 5,
+    "abstract": "Automatic label generation systems, which are capable to generate huge amounts of labels with limited human efforts, enjoy lots of potential in the deep learning era. These easy-to-come-by labels inevitably bear label noises due to a lack of human supervision and can bias model training to some inferior solutions. However, models can still learn some plausible features, before they start to overfit on noisy patterns. Inspired by this phenomenon, we propose a new Peaks fusion assisted EArly-Stopping (PEAS) approach for imagery segmentation with noisy labels, which is mainly composed of two parts. First, a fitting based early-stopping criterion is used to detect the turning phase from which models are about to mimic noise details. After that, a peaks fusion strategy is applied to select reliable models in the detection zone to generate final fusion results. Here, validation accuracies are utilized as indicators in model selection. The proposed method was evaluated on New York City dataset whose labels were automatically collected by a rule-based label generation system, thus noisy to some extent due to a lack of human supervision. The experimental results showed that the proposed PEAS method can achieve both promising statistical and visual results when trained with noisy labels.",
+    "authors": [
+     "Chenying Liu",
+     "Conrad M Albrecht",
+     "Yi Tong Wang",
+     "Xiao Xiang Zhu"
+    ],
+    "url": "https://doi.org/10.1109/bigdata55660.2022.10020164"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7118076346",
+    "doi": "https://doi.org/10.1016/j.eswa.2026.131087",
+    "title": "Contrastive domain adaptation with time-lag attention for wearable sensor time-series",
+    "year": 2026,
+    "venue": "Expert Systems with Applications",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "Guozhi Zhang",
+     "Hongpeng Zhang",
+     "Mengying Jia",
+     "Zixuan Liu"
+    ],
+    "url": "https://doi.org/10.1016/j.eswa.2026.131087"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7143517553",
+    "doi": "https://doi.org/10.21037/qims-2025-1-2782",
+    "title": "Foundation models for X-ray interpretation: a narrative review of current techniques and future perspectives in diagnostic imaging",
+    "year": 2026,
+    "venue": "Quantitative Imaging in Medicine and Surgery",
+    "cited_by": 2,
+    "abstract": "Background and Objective: The scarcity of high-quality annotated data is a primary bottleneck in developing artificial intelligence (AI) for chest X-ray (CXR) interpretation. Foundation models (FMs), trained on broad datasets via self-supervision, present a transformative solution. This narrative review analyzes the current state of vision and vision-language foundation models (VLFMs) specifically for CXR, evaluating their potential to bridge research and clinical practice through a novel analytical framework. Methods: Following PRISMA 2020 guidelines, we conducted a narrative review of literature from 2021-2025. We introduced and applied a novel four-pillar analytical taxonomy to structure the field: (I) core model architecture; (II) training framework; (III) clinical application adaptation; and (IV) quality assurance (QA). This framework guided the synthesis of evidence from over 150 studies, enabling a structured analysis of model designs, training paradigms, adaptation strategies, and evaluation metrics. Key Content and Findings: The four-pillar taxonomy provides a critical lens to deconstruct the FM development pipeline. Our analysis reveals distinct maturity levels across pillars: while architectural innovation and training strategies are advanced, rigorous QA and adaptation for real-world heterogeneity (e.g., portable vs. stationary imaging, device/site shifts) are underdeveloped. We identify domain-specific challenges, including bias propagation from limited public datasets, label noise in report-mined supervision, and a significant gap between retrospective benchmark performance and prospective clinical utility. Evidence-based recommendations are provided for model selection, efficient adaptation via parameter-efficient fine-tuning (PEFT), and the implementation of stratified evaluation. Conclusions: CXR-FMs offer a path toward more generalizable and data-efficient diagnostic AI. However, successful clinical translation is contingent upon coordinated advances across all four pillars of the proposed framework, moving beyond architectural scaling to prioritize data diversity, robustness auditing, and seamless workflow integration. This taxonomy provides researchers and clinicians with an actionable framework to develop and evaluate models whose impact will be determined by demonstrated fairness, reliability, and utility in diverse clinical environments.",
+    "authors": [
+     "Isah Salim Ahmad",
+     "Rabiatu Bako Suleiman",
+     "Tian Yu",
+     "Rongbo Lin",
+     "Cailei Zhao",
+     "Jianxiang Liao",
+     "Benqing Wu",
+     "Yaoqin Xie"
+    ],
+    "url": "https://doi.org/10.21037/qims-2025-1-2782"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4411089383",
+    "doi": "https://doi.org/10.1016/j.patcog.2025.111887",
+    "title": "A multi-model dynamic filtering of label noise for regression",
+    "year": 2025,
+    "venue": "Pattern Recognition",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Gaoxia Jiang",
+     "Fan Lei",
+     "Wenjian Wang"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2025.111887"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7236630379",
+    "doi": "https://doi.org/10.48550/arxiv.2611.23630",
+    "title": "What Interpolators Store and What They Express: An Information-Theoretic Framework for Benign Overfitting and Label-Free Model Selection",
+    "year": 2026,
+    "venue": "arXiv",
+    "cited_by": 1,
+    "abstract": "Overparameterized learners can fit noisy training labels perfectly and still predict well, which neither classical complexity measures nor information-theoretic generalization bounds explain. We develop an information-theoretic framework that separates two things an interpolating learner does with its sample: storage, the information the trained model retains about its training labels, and expression, the information about the sample that reaches its predictions at fresh inputs. We first characterize the ideal model: for a loss l, the least complex l-sufficient representation is the Bayes act, whose entropy is the minimal sufficient complexity; this generalizes, and corrects, an earlier \"lossless maximal compression\" view of boosting. We then show that every interpolator stores exactly nH(Y|X) bits of label noise, so storage, and bounds built on it (including CMI bounds), cannot tell interpolators apart. Expression can: excess risk is bounded above and below by the expressed information V, the entropy over training samples of the prediction at an input, plus a modal-bias term, exactly so for binary labels. Benign overfitting is therefore vanishing expression, a picture that covers nearest-neighbour rules, averaging, minimum-norm least squares and double descent, and that links V to classical bias-variance decompositions and to model disagreement. Finally, V gives a model-selection criterion that needs no held-out labels. Among overparameterized learners on 15 noisy datasets, V estimated from two disjoint halves has 60% less regret than holdout validation at the same cost and matches 5-fold cross-validation at a quarter of its cost; at matched cost it also beats selection by conditional mutual information. We characterize when it fails and give remedies. Code: https://github.com/nnikolaou/GLMC",
+    "authors": [
+     "Νικόλαος Νικολάου"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2611.23630"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7138849918",
+    "doi": "https://doi.org/10.14778/3785297.3785308",
+    "title": "Fault Lines: Benchmarking the Impact of Label Data Quality on ML Robustness and Fairness",
+    "year": 2025,
+    "venue": "Proceedings of the VLDB Endowment",
+    "cited_by": 1,
+    "abstract": "Artificial intelligence systems depend critically on high-quality data, yet real-world datasets are often imperfect. Label noise, such as incorrect or biased labels, can lead to suboptimal model decisions. While label noise has garnered increasing attention, existing research primarily examines random noise, employs simpler models, or relies on limited evaluation criteria. To address this, we introduce Fault Lines, a comprehensive, model-agnostic benchmark comprising 15 datasets systematically corrupted with diverse types of label noise, paired with an evaluation framework. This resource supports the evaluation of data cleaning pipelines and guides the design of models that are robust, in both performance and fairness, to label noise. We benchmark the robustness to label noise of 22 state-of-the-art classification models, including gradient boosting, transformers, and fairness-oriented models. Our findings show that many models maintain strong performance under high random noise (e.g., up to 40% noise leads to only a modest reduction in Robust GBDT performance). However, these models are significantly less robust to even small amounts of biased noise (<10%), which can cause substantial performance drops (e.g., 7% noise reduces ResNet's AUC by 4.4% on average) or maintain apparent stability at the expense of severe fairness degradation (e.g., MLP's Predictive Parity difference increases by 700% under 30% biased noise in the ACS Unemployment dataset). We investigate how different model architectures handle the impact of biased noise. Notably, transformer-based models appear more robust than boosting models when handling biased noise, though this advantage depends on tuning and comes with higher variance. Finally, we identify key factors for ML practitioners to mitigate the effects of label noise, including model selection, dataset analysis, and preprocessing.",
+    "authors": [
+     "David Jackson",
+     "Paul Groth",
+     "Hazar Harmouch"
+    ],
+    "url": "https://doi.org/10.14778/3785297.3785308"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4402526976",
+    "doi": "https://doi.org/10.1007/978-3-031-71736-9_12",
+    "title": "De-noising Document Classification Benchmarks via Prompt-Based Rank Pruning: A Case Study",
+    "year": 2024,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Matti Wiegmann",
+     "Benno Stein",
+     "Martin Potthast"
+    ],
+    "url": "https://doi.org/10.1007/978-3-031-71736-9_12"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7243538693",
+    "doi": "https://doi.org/10.5281/zenodo.24860457",
+    "title": "PolyFold: a negative-results study of AlphaFold2-style modelling for polymers",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "cited_by": 0,
+    "abstract": "A reproducible glass-transition-temperature (Tg) baseline for polymers, evaluated under ten balanced random scaffold draws and one archived deterministic split, plus six attempted negative results about transferring AlphaFold2 methodology. Result. On 7,367 curated experimental Tg records, a 157k-parameter port-closed GNN scores 27.57 +/- 0.99 K MAE over ten balanced random scaffold draws (range 26.28-29.62 K) and 33.10 K on the archived deterministic split. With corpus and recipe fixed, the protocol alone is worth 3.1 K; the draw and the weight initialisation are worth about 1 K each; the GNN-versus-XGBoost gap is -0.23 +/- 1.30 K over the same ten draws (5 of 10 favouring the tree), so no architecture advantage is claimed in either direction. A histogram gradient booster reports 28.5 K on a scaffold holdout of the same records (Han et al. 2026) and 23.9 K under random cross-validation: this model is level with the first and behind the second, and the protocols differ, so neither comparison is a ranking. Variance hierarchy. Near-duplicate label noise in the source table (115 H-capped InChIKey clusters, median within-cluster spread 23 K, an upper bound) exceeds the split protocol (3.1 K), which exceeds the draw (1.0 K sd) and the initialisation (0.66 K sd), which exceed the architecture difference (0.23 K, confidence interval covering zero). What survives replication. (1) Scaling the pretraining corpus 6.7x left downstream accuracy unchanged (+0.08 +/- 1.66 K paired, three seeds) while masked-atom accuracy rose 1.6 points, so pretraining loss is not a model-selection signal. (2) No accessible public Tg dataset carries degree of polymerisation, which removes Fox-Flory as a testable relationship. (3) Conformal coverage fails on the archived deterministic holdout (87.6% at the 95% level) and is close to nominal on the ten balanced draws (0.936-0.973), so the failure is a property of that holdout, not of the procedure. One positive result with its confound resolved. On 42,966 DFT copolymer EA/IP rows, a variance decomposition attributes roughly four fifths of the loss from removing the chain condition to composition and one fifth to sequence architecture (EA 3.8:1, IP 4.0:1). Contents. Package source, training and evaluation scripts, twelve tests, every JSON artifact behind the reported numbers (27 runs), and 26 committed checkpoints that scripts/verify_artifacts.py re-derives field by field. The README table is generated from the reports by scripts/make_tables.py. The two curated tables are redistributed under CC-BY-4.0 with SHA-256 and attribution in data/ATTRIBUTION.md; the PI1M corpus is fetched and checksum-verified rather than bundled.",
+    "authors": [
+     "Oneone12345"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.24860457"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7223263547",
+    "doi": "https://doi.org/10.63158/journalisi.v8i5.1823",
+    "title": "Software Defect Prediction: A Systematic Review and a Conceptual Framework for Stable, Actionable Explanations (AISD-F)",
+    "year": 2026,
+    "venue": "Journal of Information Systems and Informatics",
+    "cited_by": 0,
+    "abstract": "Machine learning-based Software Defect Prediction (SDP) has largely focused on improving prediction accuracy, but recent research has placed greater emphasis on making predictions understandable and useful to developers. This systematic review examines the use of Explainable Artificial Intelligence (XAI) in SDP and the evidence supporting its reliability in practice. Following PRISMA guidelines, 40 peer-reviewed studies, primarily published between 2020 and 2025, were selected from IEEE Xplore, SpringerLink, ScienceDirect, Google Scholar, and Scopus. The studies were examined in terms of XAI methods, explanation reliability and stability, dataset quality, and model selection. LIME and SHAP were the most frequently used methods, yet multi-run evaluations showed changes in their feature rankings across configurations, in contrast to the reliability reported by many single-run studies. Data-quality problems, particularly SZZ-related label noise, class imbalance, and multicollinearity, often had a greater effect on prediction reliability than model architecture. The review also found growing use of line-level and just-in-time prediction, although consistent validation at industrial scale remains limited. Within the reviewed corpus, no study provides controlled evidence that XAI explanations improve developers' ability to resolve software defects, and the field currently lacks industrial-scale validation and controlled developer studies of XAI-assisted defect resolution. Based on these findings, this paper proposes the Actionable and Interpretable Software Defect Framework (AISD-F), a conceptual, five-stage modular architecture (not yet empirically validated) that is intended to integrate data quality assurance, hybrid model selection, dual-layer explanation, and CI/CD into a unified research agenda for explainable SDP, rather than a deployment-ready solution.",
+    "authors": [
+     "Dikeledi Irene Thubisi",
+     "Bassey Isong",
+     "Rodney Buang Sebopelo"
+    ],
+    "url": "https://doi.org/10.63158/journalisi.v8i5.1823"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7223058097",
+    "doi": "https://doi.org/10.5281/zenodo.23494299",
+    "title": "In-context degrees of freedom show noise-adaptive smoothing in tabular foundation models for regression",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "cited_by": 0,
+    "abstract": "Analysis code, the frozen experiment card and analysis plan with all amendments and their SHA-256 hashes, the data manifest, the run outputs of the confirmatory analysis, the scripts that generate every number, table and figure, and the LaTeX source of the manuscript \"In-context degrees of freedom separate adaptive smoothers from near-interpolators among tabular foundation models\" (Shlok Goenka and Ganesh Khekare, Vellore Institute of Technology). The study measures the in-context degrees of freedom of tabular foundation models (TabPFN v2, TabPFN-3, TabICL v2, TabDPT, LimiX, Mitra) with a Monte-Carlo Stein estimator on held-out OpenML regression datasets. It classifies each model's response to label noise and tests the estimate as a penalty for validation-free model selection against cross-validation. OpenML datasets and model weights are not redistributed. data/manifest.jsonl and fetch_openml.py give the source and SHA-256 of every dataset file. The contexts/ folders of the OpenML-based runs are left out for licence reasons; the statistics do not read them, and they are regenerated from the seeds. Verify the archive with sha256sum -c SHA256SUMS. Code is released under the MIT License; run outputs, tables, figures and documents under CC BY 4.0 (see LICENSE and LICENSE-DATA.md).",
+    "authors": [
+     "Shlok Goenka",
+     "Ganesh S. Khekare"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.23494299"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7115603752",
+    "doi": "https://doi.org/10.48550/arxiv.2512.11089",
+    "title": "TPV: Parameter Perturbations Through the Lens of Test Prediction Variance",
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 0,
+    "abstract": "We introduce test prediction variance (TPV)--the first-order sensitivity of a trained model's outputs to parameter perturbations--as a unifying framework for analyzing post-training robustness. TPV is a fully label-free object whose trace form separates the geometry of the trained model from the specific perturbation mechanism, placing SGD noise, label noise, quantization, and pruning under a single lens. The resulting expressions recover the wide-minima hypothesis for SGD and quantization noise, and yield a distinct Jacobian-spectral characterization for label noise connecting label-noise TPV with benign overfitting in nonlinear networks. Theoretically, we prove that training-set TPV converges to its test-set counterpart in the overparameterized limit, irrespective of generalization performance, providing the first result that prediction variance under local parameter perturbations can be inferred from training inputs alone. Empirically, this stability holds far more broadly, including at very low widths. Further, TPV correlates well with test loss, enabling practical applications: JBR, a label-free pruning criterion derived from TPV geometry matching state-of-the-art baselines; and training-set based model selection signal for in-distribution and transfer learning scenarios. Code available at github.com/devansharpit/TPV.",
+    "authors": [
+     "Devansh Arpit"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2512.11089"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7204123580",
+    "doi": "https://doi.org/10.5281/zenodo.22081807",
+    "title": "Empirical Analysis of Model Selection and Augmentation Limits on Small Tabular Datasets",
+    "year": 2026,
+    "venue": null,
+    "cited_by": 0,
+    "abstract": "Machine learning pipelines often fail when applied to small tabular datasets (N <= 150) with high feature-to-sample ratios (P/N >= 0.1). While practitioners frequently default to tree ensembles like Random Forests or oversampling techniques like SMOTE, these methods degrade under severe sample sparsity. In this work, we systematically evaluate model stability across three distinct benchmark datasets using Stratified 5-Fold Cross-Validation. Our experiments show that margin-based classifiers (specifically RBF SVMs) outperform Random Forests by 5.7% in weighted F1-score when P/N = 0.600. Additionally, we show that standard SMOTE oversampling introduces label noise in sparse feature spaces, whereas local Gaussian jittering maintains boundary stability. We synthesize these findings into a practical Data Geometry Scanner that inspects basic dataset properties to recommend suitable model families prior to training.",
+    "authors": [
+     "Anantdeep Singh"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.22081807"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7164879268",
+    "doi": "https://doi.org/10.66571/tsarka-3134-6057-07",
+    "title": "Review of Machine Learning Methods for Preventing False-Positive SQL Injection Detections",
+    "year": 2026,
+    "venue": "TSARKA Science",
+    "cited_by": 0,
+    "abstract": "SQL injection remains a persistent web-application threat, yet practical detection systems often suffer from false positives that disrupt legitimate traffic and cause analyst fatigue. This review surveys machine learning methods for SQL injection detection with a focus on preventing false-positive outcomes in deployment, especially in Web Application Firewall (WAF) contexts. We define the scope across three observation layers—SQL query strings, HTTP request payloads/parameters, and derived network-flow features—and analyze how dataset design, feature engineering, and model selection influence false-positive behavior. We describe commonly used benchmark datasets and highlight limitations that hinder generalization, including synthetic traffic generation, label noise, multi-label ambiguity, and extreme class imbalance in web-attack traces. We compare classical machine learning models, deep learning approaches, hybrid systems, and anomaly-detection pipelines, emphasizing techniques that explicitly target false-positive reduction: threshold and risk-score tuning, probability calibration, cost-sensitive learning, ensemble strategies, adversarial training, and explainability for rule refinement. We summarize evaluation practices, recommending metrics suitable for imbalanced, low-base-rate settings and cost-aware decision-making. Finally, we discuss deployment constraints (latency, throughput, online learning, and concept drift) and articulate open research challenges and concrete recommendations for building reproducible, robust, low-false-positive SQL injection defenses.",
+    "authors": [
+     "Anuar Askarov",
+     "Samat B. Mukhanov"
+    ],
+    "url": "https://doi.org/10.66571/tsarka-3134-6057-07"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7169850154",
+    "doi": "https://doi.org/10.1109/prmvai70103.2026.11605714",
+    "title": "Semi-Supervised vs. Fully Supervised: Performance Heterogeneity of Pathology Foundation Models for IHC Prediction from Lung Cancer H&E Images Under Varying Annotation Ratios",
+    "year": 2026,
+    "venue": "IEEE International Conference on Pattern Recognition, Machine Vision and Artificial Intelligence (PRMVAI)",
+    "cited_by": 0,
+    "abstract": "Accurate prediction of immunohistochemical (IHC) markers is a critical downstream task in computational pathology for lung cancer analysis. Conventional IHC assays rely on cumbersome experimental procedures that limit their efficiency. This work presents a systematic benchmark study of four state-of-the-art pathology foundation models for IHC marker prediction directly from H&E-stained whole slide images (WSIs). Experiments are conducted under both fully supervised and self-training-based semi-supervised paradigms, with annotation ratios varied from 25% to 100% on a dataset of 346 lung cancer WSIs. Without proposing novel methodologies, this study focuses on fair, standardized evaluation using common pipelines (frozen feature extractors + MLP and conventional self-training) to reveal practical model behaviors. Results show distinct performance heterogeneity: UNI achieves superior performance in data-rich supervised settings but experiences severe performance degradation at the 25% annotation ratio due to pseudo-label noise during self-training. In contrast, H-optimus-0 and Prov-GigaPath demonstrate robust feature learning under label-scarce conditions, yielding comparable or even better performance at 25% annotation. Phikon also shows relative resilience to low annotation ratios. These benchmarking results highlight a critical trade-off for model selection: UNI is preferred for data-sufficient supervised workflows, whereas H-optimus-0 and Prov-GigaPath are more suitable for annotation-efficient semi-supervised pipelines. This study provides evidence-based practical guidance for developing low-annotation deep learning systems in computational pathology.",
+    "authors": [
+     "Zhenhao Guo",
+     "Huan Yang",
+     "Mengdan Qi",
+     "Wayit Abliz"
+    ],
+    "url": "https://doi.org/10.1109/prmvai70103.2026.11605714"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7163506830",
+    "doi": "https://doi.org/10.12700/aph.23.7.2026.7.4",
+    "title": "Effectiveness of Machine Learning Algorithms in Detecting and Predicting Malware",
+    "year": 2026,
+    "venue": "Acta Polytechnica Hungarica",
+    "cited_by": 0,
+    "abstract": "Signature-based malware detection struggles with rapidly evolving threats, motivating machine learning (ML) approaches based on static PE features. We compare common ML classifiers on the EMBER2018 dataset, focusing on four families-Zusy, Ramnit, Sality, and Adposhel. After filtering and relabeling via avclass, we constructed a balanced set of 34,280 benign and 34,280 malware samples, applied a 70/30 train-test split, and injected 4.9% label noise to mimic real-world imperfections. We trained Decision Tree, Random Forest, XGBoost, LightGBM, a PyTorch neural network, and an SVM, and evaluated precision, recall, F1-score per class, and overall accuracy. LightGBM achieved the highest overall accuracy (95%), outperforming XGBoost and Random Forest (93%), the neural network (93%), and Decision Tree and SVM (92%). For the Benign class, LightGBM reached F1 = 0.96. Per-family analysis showed SVM provided the best balance on Zusy (recall 0.90, F1 0.92), while LightGBM best detected Ramnit (precision/recall/F1 = 0.95/0.90/0.92)and Sality (0.94/0.90/0.92);Adposhel was consistently easy to classify across models (F1=0.94).These results indicate that ML-based classification effectively detects malware families from static PE features: LightGBM is the most reliable overall, yet familyspecific model selection can further improve deployment performance.",
+    "authors": [
+     "Dušan Čatloch",
+     "Eva Chovancová",
+     "Martin Chovanec",
+     "Branislav Madoš"
+    ],
+    "url": "https://doi.org/10.12700/aph.23.7.2026.7.4"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7236049460",
+    "doi": "https://doi.org/10.2139/ssrn.7700238",
+    "title": "When the best Model Stops Being the Best: Evaluating Machine Learning Model-selection Stability under Changing Data Conditions",
+    "year": 2026,
+    "venue": "SSRN Electronic Journal",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Sanaz Pahlavani"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7700238"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2362855512",
+   "doi": "https://doi.org/10.1145/2939672.2939756",
+   "title": "Extreme Multi-label Loss Functions for Recommendation, Tagging, Ranking & Other Missing Label Applications",
+   "year": 2016,
+   "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+   "cited_by": 405,
+   "abstract": "The choice of the loss function is critical in extreme multi-label learning where the objective is to annotate each data point with the most relevant subset of labels from an extremely large label set. Unfortunately, existing loss functions, such as the Hamming loss, are unsuitable for learning, model selection, hyperparameter tuning and performance evaluation. This paper addresses the issue by developing propensity scored losses which: (a) prioritize predicting the few relevant labels over the large number of irrelevant ones; (b) do not erroneously treat missing labels as irrelevant but instead provide unbiased estimates of the true loss function even when ground truth labels go missing under arbitrary probabilistic label noise models; and (c) promote the accurate prediction of infrequently occurring, hard to predict, but rewarding tail labels. Another contribution is the development of algorithms which efficiently scale to extremely large datasets with up to 9 million labels, 70 million points and 2 million dimensions and which give significant improvements over the state-of-the-art. This paper's results also apply to tagging, recommendation and ranking which are the motivating applications for extreme multi-label learning. They generalize previous attempts at deriving unbiased losses under the restrictive assumption that labels go missing uniformly at random from the ground truth. Furthermore, they provide a sound theoretical justification for popular label weighting heuristics used to recommend rare items. Finally, they demonstrate that the proposed contributions align with real world applications by achieving superior clickthrough rates on sponsored search advertising in Bing.",
+   "authors": [
+    "Himanshu Jain",
+    "Yashoteja Prabhu",
+    "Manik Varma"
+   ],
+   "url": "https://doi.org/10.1145/2939672.2939756"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2062896907",
+   "doi": "https://doi.org/10.1214/10-aos843",
+   "title": "Rates of convergence in active learning",
+   "year": 2010,
+   "venue": "The Annals of Statistics",
+   "cited_by": 172,
+   "abstract": "We study the rates of convergence in generalization error achievable by active learning under various types of label noise. Additionally, we study the general problem of model selection for active learning with a nested hierarchy of hypothesis classes and propose an algorithm whose error rate provably converges to the best achievable error among classifiers in the hierarchy at a rate adaptive to both the complexity of the optimal classifier and the noise conditions. In particular, we state sufficient conditions for these rates to be dramatically faster than those achievable by passive learning.",
+   "authors": [
+    "Steve Hanneke"
+   ],
+   "url": "https://doi.org/10.1214/10-aos843"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3173733742",
+   "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 48,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng‐Ann Heng"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2206862709",
+   "doi": "https://doi.org/10.1016/j.neucom.2014.10.095",
+   "title": "A Robust Extreme Learning Machine for pattern classification with outliers",
+   "year": 2015,
+   "venue": "Neurocomputing",
+   "cited_by": 44,
+   "abstract": "",
+   "authors": [
+    "Guilherme A. Barreto",
+    "Ana Luiza B. P. Barros"
+   ],
+   "url": "https://doi.org/10.1016/j.neucom.2014.10.095"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7133187838",
+   "doi": "https://doi.org/10.52202/075280-3494",
+   "title": "AQuA: A Benchmarking Tool for Label Quality Assessment",
+   "year": 2023,
+   "venue": "neural information processing systems",
+   "cited_by": 27,
+   "abstract": "Machine learning (ML) models are only as good as the data they are trained on. But recent studies have found datasets widely used to train and evaluate ML models, e.g. ImageNet, to have pervasive labeling errors. Erroneous labels on the train set hurt ML models' ability to generalize, and they impact evaluation and model selection using the test set. Consequently, learning in the presence of labeling errors is an active area of research, yet this field lacks a comprehensive benchmark to evaluate these methods. Most of these methods are evaluated on a few computer vision datasets with significant variance in the experimental protocols. With such a large pool of methods and inconsistent evaluation, it is also unclear how ML practitioners can choose the right models to assess label quality in their data. To this end, we propose a benchmarking environment AQuA to rigorously evaluate methods that enable machine learning in the presence of label noise. We also introduce a design space to delineate concrete design choices of label error detection models. We hope that our proposed design space and benchmark enable practitioners to choose the right tools to improve their label quality and that our benchmark enables objective and rigorous evaluation of machine learning tools facing mislabeled data.",
+   "authors": [
+    "Mononito Goswami",
+    "Vedant Sanil",
+    "Arjun Choudhry",
+    "Arvind Srinivasan",
+    "Chalisa Udompanyawit",
+    "Artur W. Dubrawski"
+   ],
+   "url": "https://doi.org/10.52202/075280-3494"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W1493136357",
+   "doi": "https://doi.org/10.1007/978-3-540-89689-0_93",
+   "title": "Outlier Robust Gaussian Process Classification",
+   "year": 2008,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 27,
+   "abstract": "",
+   "authors": [
+    "Hyun-Chul Kim",
+    "Zoubin Ghahramani"
+   ],
+   "url": "https://doi.org/10.1007/978-3-540-89689-0_93"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2156622608",
+   "doi": null,
+   "title": "The Kernel Gibbs Sampler",
+   "year": 2000,
+   "venue": "neural information processing systems",
+   "cited_by": 24,
+   "abstract": "We present an algorithm that samples the hypothesis space of kernel classifiers. Given a uniform prior over normalised weight vectors and a likelihood based on a model of label noise leads to a piecewise constant posterior that can be sampled by the kernel Gibbs sampler (KGS). The KGS is a Markov Chain Monte Carlo method that chooses a random direction in parameter space and samples from the resulting piecewise constant density along the line chosen. The KGS can be used as an analytical tool for the exploration of Bayesian transduction, Bayes point machines, active learning, and evidence-based model selection on small data sets that are contaminated with label noise. For a simple toy example we demonstrate experimentally how a Bayes point machine based on the KGS outperforms an SVM that is incapable of taking into account label noise. 1 Introduction Two great ideas have dominated recent developments in machine learning: the application of kernel methods and the popularis...",
+   "authors": [
+    "Thore Graepel",
+    "Ralf Herbrich"
+   ],
+   "url": "https://openalex.org/W2156622608"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2938890375",
+   "doi": "https://doi.org/10.1007/s11634-019-00371-w",
+   "title": "A robust approach to model-based classification based on trimming and constraints: Semi-supervised learning in presence of outliers and label noise",
+   "year": 2019,
+   "venue": "Advances in Data Analysis and Classification",
+   "cited_by": 23,
+   "abstract": "",
+   "authors": [
+    "Andrea Cappozzo",
+    "Francesca Greselin",
+    "Thomas Brendan Murphy"
+   ],
+   "url": "https://doi.org/10.1007/s11634-019-00371-w"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4385767972",
+   "doi": "https://doi.org/10.24963/ijcai.2023/450",
+   "title": "CTW: Confident Time-Warping for Time-Series Label-Noise Learning",
+   "year": 2023,
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "cited_by": 22,
+   "abstract": "Noisy labels seriously degrade the generalization ability of Deep Neural Networks (DNNs) in various classification tasks. Existing studies on label-noise learning mainly focus on computer vision, while time series also suffer from the same issue. Directly applying the methods from computer vision to time series may reduce the temporal dependency due to different data characteristics. How to make use of the properties of time series to enable DNNs to learn robust representations in the presence of noisy labels has not been fully explored. To this end, this paper proposes a method that expands the distribution of Confident instances by Time-Warping (CTW) to learn robust representations of time series. Specifically, since applying the augmentation method to all data may introduce extra mislabeled data, we select confident instances to implement Time-Warping. In addition, we normalize the distribution of the training loss of each class to eliminate the model's selection preference for instances of different classes, alleviating the class imbalance caused by sample selection. Extensive experimental results show that CTW achieves state-of-the-art performance on the UCR datasets when dealing with different types of noise. Besides, the t-SNE visualization of our method verifies that augmenting confident data improves the generalization ability. Our code is available at https://github.com/qianlima-lab/CTW.",
+   "authors": [
+    "Peitian Ma",
+    "Zhen Liu",
+    "Junhao Zheng",
+    "Linghao Wang",
+    "Qianli Ma"
+   ],
+   "url": "https://doi.org/10.24963/ijcai.2023/450"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2888294544",
+   "doi": "https://doi.org/10.1007/s12021-018-9396-7",
+   "title": "Characterizing Regularization Techniques for Spatial Filter Optimization in Oscillatory EEG Regression Problems: Guidelines Derived from Simulation and Real-World Data",
+   "year": 2018,
+   "venue": "Neuroinformatics",
+   "cited_by": 20,
+   "abstract": "",
+   "authors": [
+    "Andreas Meinel",
+    "Sebastián Castaño-Candamil",
+    "Benjamin Blankertz",
+    "Fabien Lotte",
+    "Michael Tangermann"
+   ],
+   "url": "https://doi.org/10.1007/s12021-018-9396-7"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4404346056",
+   "doi": "https://doi.org/10.3390/app142210507",
+   "title": "Enhanced Plant Leaf Classification over a Large Number of Classes Using Machine Learning",
+   "year": 2024,
+   "venue": "Applied Sciences",
+   "cited_by": 16,
+   "abstract": "In botany and agriculture, classifying leaves is a crucial process that yields vital information for studies on biodiversity, ecological studies, and the identification of plant species. The Cope Leaf Dataset offers a comprehensive collection of leaf images from various plant species, enabling the development and evaluation of advanced classification algorithms. This study presents a robust methodology for classifying leaf images within the Cope Leaf Dataset by enhancing the feature extraction and selection process. Cope Leaf Dataset has 99 classes and 64 features with 1584 records. Features are extracted based on the margin, texture, and shape of the leaves. It is challenging to classify a large number of labels because of class imbalance, feature complexity, overfitting, and label noise. Our approach combines advanced feature selection techniques with robust preprocessing methods, including normalization, imputation, and noise reduction. By systematically integrating these techniques, we aim to reduce dimensionality, eliminate irrelevant or redundant features, and improve data quality. Increasing accuracy in classification, especially when dealing with large datasets and many classes, involves a combination of data preprocessing, model selection, regularization techniques, and fine-tuning. The results indicate that the Multilayer Perception algorithm gives 89.48%, the Naïve Bayes Classifier gives 89.63%, Convolutional Neural Networks has 88.72%, and the Hoeffding Tree algorithm gives 89.92% accuracy for the classification of 99 label plant leaf classification problems.",
+   "authors": [
+    "Ersin Elbasi Α",
+    "Ahmet Ercan Topcu",
+    "Elda Cina",
+    "Aymen I. Zreikat",
+    "Ahmed Younes Shdefat",
+    "Chamseddine Zaki",
+    "Wiem Abdelbaki"
+   ],
+   "url": "https://doi.org/10.3390/app142210507"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3199296934",
+   "doi": "https://doi.org/10.1007/s13042-021-01423-4",
+   "title": "Towards an improved label noise proportion estimation in small data: a Bayesian approach",
+   "year": 2021,
+   "venue": "International Journal of Machine Learning and Cybernetics",
+   "cited_by": 7,
+   "abstract": "",
+   "authors": [
+    "Jakramate Bootkrajang",
+    "Jeerayut Chaijaruwanich"
+   ],
+   "url": "https://doi.org/10.1007/s13042-021-01423-4"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4318147603",
+   "doi": "https://doi.org/10.1109/bigdata55660.2022.10020164",
+   "title": "Peaks Fusion assisted Early-stopping Strategy for Overhead Imagery Segmentation with Noisy Labels",
+   "year": 2022,
+   "venue": "IEEE International Conference on Big Data (BigData)",
+   "cited_by": 5,
+   "abstract": "Automatic label generation systems, which are capable to generate huge amounts of labels with limited human efforts, enjoy lots of potential in the deep learning era. These easy-to-come-by labels inevitably bear label noises due to a lack of human supervision and can bias model training to some inferior solutions. However, models can still learn some plausible features, before they start to overfit on noisy patterns. Inspired by this phenomenon, we propose a new Peaks fusion assisted EArly-Stopping (PEAS) approach for imagery segmentation with noisy labels, which is mainly composed of two parts. First, a fitting based early-stopping criterion is used to detect the turning phase from which models are about to mimic noise details. After that, a peaks fusion strategy is applied to select reliable models in the detection zone to generate final fusion results. Here, validation accuracies are utilized as indicators in model selection. The proposed method was evaluated on New York City dataset whose labels were automatically collected by a rule-based label generation system, thus noisy to some extent due to a lack of human supervision. The experimental results showed that the proposed PEAS method can achieve both promising statistical and visual results when trained with noisy labels.",
+   "authors": [
+    "Chenying Liu",
+    "Conrad M Albrecht",
+    "Yi Tong Wang",
+    "Xiao Xiang Zhu"
+   ],
+   "url": "https://doi.org/10.1109/bigdata55660.2022.10020164"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7118076346",
+   "doi": "https://doi.org/10.1016/j.eswa.2026.131087",
+   "title": "Contrastive domain adaptation with time-lag attention for wearable sensor time-series",
+   "year": 2026,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "Guozhi Zhang",
+    "Hongpeng Zhang",
+    "Mengying Jia",
+    "Zixuan Liu"
+   ],
+   "url": "https://doi.org/10.1016/j.eswa.2026.131087"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7143517553",
+   "doi": "https://doi.org/10.21037/qims-2025-1-2782",
+   "title": "Foundation models for X-ray interpretation: a narrative review of current techniques and future perspectives in diagnostic imaging",
+   "year": 2026,
+   "venue": "Quantitative Imaging in Medicine and Surgery",
+   "cited_by": 2,
+   "abstract": "Background and Objective: The scarcity of high-quality annotated data is a primary bottleneck in developing artificial intelligence (AI) for chest X-ray (CXR) interpretation. Foundation models (FMs), trained on broad datasets via self-supervision, present a transformative solution. This narrative review analyzes the current state of vision and vision-language foundation models (VLFMs) specifically for CXR, evaluating their potential to bridge research and clinical practice through a novel analytical framework. Methods: Following PRISMA 2020 guidelines, we conducted a narrative review of literature from 2021-2025. We introduced and applied a novel four-pillar analytical taxonomy to structure the field: (I) core model architecture; (II) training framework; (III) clinical application adaptation; and (IV) quality assurance (QA). This framework guided the synthesis of evidence from over 150 studies, enabling a structured analysis of model designs, training paradigms, adaptation strategies, and evaluation metrics. Key Content and Findings: The four-pillar taxonomy provides a critical lens to deconstruct the FM development pipeline. Our analysis reveals distinct maturity levels across pillars: while architectural innovation and training strategies are advanced, rigorous QA and adaptation for real-world heterogeneity (e.g., portable vs. stationary imaging, device/site shifts) are underdeveloped. We identify domain-specific challenges, including bias propagation from limited public datasets, label noise in report-mined supervision, and a significant gap between retrospective benchmark performance and prospective clinical utility. Evidence-based recommendations are provided for model selection, efficient adaptation via parameter-efficient fine-tuning (PEFT), and the implementation of stratified evaluation. Conclusions: CXR-FMs offer a path toward more generalizable and data-efficient diagnostic AI. However, successful clinical translation is contingent upon coordinated advances across all four pillars of the proposed framework, moving beyond architectural scaling to prioritize data diversity, robustness auditing, and seamless workflow integration. This taxonomy provides researchers and clinicians with an actionable framework to develop and evaluate models whose impact will be determined by demonstrated fairness, reliability, and utility in diverse clinical environments.",
+   "authors": [
+    "Isah Salim Ahmad",
+    "Rabiatu Bako Suleiman",
+    "Tian Yu",
+    "Rongbo Lin",
+    "Cailei Zhao",
+    "Jianxiang Liao",
+    "Benqing Wu",
+    "Yaoqin Xie"
+   ],
+   "url": "https://doi.org/10.21037/qims-2025-1-2782"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4411089383",
+   "doi": "https://doi.org/10.1016/j.patcog.2025.111887",
+   "title": "A multi-model dynamic filtering of label noise for regression",
+   "year": 2025,
+   "venue": "Pattern Recognition",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Gaoxia Jiang",
+    "Fan Lei",
+    "Wenjian Wang"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2025.111887"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7236630379",
+   "doi": "https://doi.org/10.48550/arxiv.2611.23630",
+   "title": "What Interpolators Store and What They Express: An Information-Theoretic Framework for Benign Overfitting and Label-Free Model Selection",
+   "year": 2026,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "abstract": "Overparameterized learners can fit noisy training labels perfectly and still predict well, which neither classical complexity measures nor information-theoretic generalization bounds explain. We develop an information-theoretic framework that separates two things an interpolating learner does with its sample: storage, the information the trained model retains about its training labels, and expression, the information about the sample that reaches its predictions at fresh inputs. We first characterize the ideal model: for a loss l, the least complex l-sufficient representation is the Bayes act, whose entropy is the minimal sufficient complexity; this generalizes, and corrects, an earlier \"lossless maximal compression\" view of boosting. We then show that every interpolator stores exactly nH(Y|X) bits of label noise, so storage, and bounds built on it (including CMI bounds), cannot tell interpolators apart. Expression can: excess risk is bounded above and below by the expressed information V, the entropy over training samples of the prediction at an input, plus a modal-bias term, exactly so for binary labels. Benign overfitting is therefore vanishing expression, a picture that covers nearest-neighbour rules, averaging, minimum-norm least squares and double descent, and that links V to classical bias-variance decompositions and to model disagreement. Finally, V gives a model-selection criterion that needs no held-out labels. Among overparameterized learners on 15 noisy datasets, V estimated from two disjoint halves has 60% less regret than holdout validation at the same cost and matches 5-fold cross-validation at a quarter of its cost; at matched cost it also beats selection by conditional mutual information. We characterize when it fails and give remedies. Code: https://github.com/nnikolaou/GLMC",
+   "authors": [
+    "Νικόλαος Νικολάου"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2611.23630"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7138849918",
+   "doi": "https://doi.org/10.14778/3785297.3785308",
+   "title": "Fault Lines: Benchmarking the Impact of Label Data Quality on ML Robustness and Fairness",
+   "year": 2025,
+   "venue": "Proceedings of the VLDB Endowment",
+   "cited_by": 1,
+   "abstract": "Artificial intelligence systems depend critically on high-quality data, yet real-world datasets are often imperfect. Label noise, such as incorrect or biased labels, can lead to suboptimal model decisions. While label noise has garnered increasing attention, existing research primarily examines random noise, employs simpler models, or relies on limited evaluation criteria. To address this, we introduce Fault Lines, a comprehensive, model-agnostic benchmark comprising 15 datasets systematically corrupted with diverse types of label noise, paired with an evaluation framework. This resource supports the evaluation of data cleaning pipelines and guides the design of models that are robust, in both performance and fairness, to label noise. We benchmark the robustness to label noise of 22 state-of-the-art classification models, including gradient boosting, transformers, and fairness-oriented models. Our findings show that many models maintain strong performance under high random noise (e.g., up to 40% noise leads to only a modest reduction in Robust GBDT performance). However, these models are significantly less robust to even small amounts of biased noise (<10%), which can cause substantial performance drops (e.g., 7% noise reduces ResNet's AUC by 4.4% on average) or maintain apparent stability at the expense of severe fairness degradation (e.g., MLP's Predictive Parity difference increases by 700% under 30% biased noise in the ACS Unemployment dataset). We investigate how different model architectures handle the impact of biased noise. Notably, transformer-based models appear more robust than boosting models when handling biased noise, though this advantage depends on tuning and comes with higher variance. Finally, we identify key factors for ML practitioners to mitigate the effects of label noise, including model selection, dataset analysis, and preprocessing.",
+   "authors": [
+    "David Jackson",
+    "Paul Groth",
+    "Hazar Harmouch"
+   ],
+   "url": "https://doi.org/10.14778/3785297.3785308"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4402526976",
+   "doi": "https://doi.org/10.1007/978-3-031-71736-9_12",
+   "title": "De-noising Document Classification Benchmarks via Prompt-Based Rank Pruning: A Case Study",
+   "year": 2024,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Matti Wiegmann",
+    "Benno Stein",
+    "Martin Potthast"
+   ],
+   "url": "https://doi.org/10.1007/978-3-031-71736-9_12"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7243538693",
+   "doi": "https://doi.org/10.5281/zenodo.24860457",
+   "title": "PolyFold: a negative-results study of AlphaFold2-style modelling for polymers",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 0,
+   "abstract": "A reproducible glass-transition-temperature (Tg) baseline for polymers, evaluated under ten balanced random scaffold draws and one archived deterministic split, plus six attempted negative results about transferring AlphaFold2 methodology. Result. On 7,367 curated experimental Tg records, a 157k-parameter port-closed GNN scores 27.57 +/- 0.99 K MAE over ten balanced random scaffold draws (range 26.28-29.62 K) and 33.10 K on the archived deterministic split. With corpus and recipe fixed, the protocol alone is worth 3.1 K; the draw and the weight initialisation are worth about 1 K each; the GNN-versus-XGBoost gap is -0.23 +/- 1.30 K over the same ten draws (5 of 10 favouring the tree), so no architecture advantage is claimed in either direction. A histogram gradient booster reports 28.5 K on a scaffold holdout of the same records (Han et al. 2026) and 23.9 K under random cross-validation: this model is level with the first and behind the second, and the protocols differ, so neither comparison is a ranking. Variance hierarchy. Near-duplicate label noise in the source table (115 H-capped InChIKey clusters, median within-cluster spread 23 K, an upper bound) exceeds the split protocol (3.1 K), which exceeds the draw (1.0 K sd) and the initialisation (0.66 K sd), which exceed the architecture difference (0.23 K, confidence interval covering zero). What survives replication. (1) Scaling the pretraining corpus 6.7x left downstream accuracy unchanged (+0.08 +/- 1.66 K paired, three seeds) while masked-atom accuracy rose 1.6 points, so pretraining loss is not a model-selection signal. (2) No accessible public Tg dataset carries degree of polymerisation, which removes Fox-Flory as a testable relationship. (3) Conformal coverage fails on the archived deterministic holdout (87.6% at the 95% level) and is close to nominal on the ten balanced draws (0.936-0.973), so the failure is a property of that holdout, not of the procedure. One positive result with its confound resolved. On 42,966 DFT copolymer EA/IP rows, a variance decomposition attributes roughly four fifths of the loss from removing the chain condition to composition and one fifth to sequence architecture (EA 3.8:1, IP 4.0:1). Contents. Package source, training and evaluation scripts, twelve tests, every JSON artifact behind the reported numbers (27 runs), and 26 committed checkpoints that scripts/verify_artifacts.py re-derives field by field. The README table is generated from the reports by scripts/make_tables.py. The two curated tables are redistributed under CC-BY-4.0 with SHA-256 and attribution in data/ATTRIBUTION.md; the PI1M corpus is fetched and checksum-verified rather than bundled.",
+   "authors": [
+    "Oneone12345"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.24860457"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7223263547",
+   "doi": "https://doi.org/10.63158/journalisi.v8i5.1823",
+   "title": "Software Defect Prediction: A Systematic Review and a Conceptual Framework for Stable, Actionable Explanations (AISD-F)",
+   "year": 2026,
+   "venue": "Journal of Information Systems and Informatics",
+   "cited_by": 0,
+   "abstract": "Machine learning-based Software Defect Prediction (SDP) has largely focused on improving prediction accuracy, but recent research has placed greater emphasis on making predictions understandable and useful to developers. This systematic review examines the use of Explainable Artificial Intelligence (XAI) in SDP and the evidence supporting its reliability in practice. Following PRISMA guidelines, 40 peer-reviewed studies, primarily published between 2020 and 2025, were selected from IEEE Xplore, SpringerLink, ScienceDirect, Google Scholar, and Scopus. The studies were examined in terms of XAI methods, explanation reliability and stability, dataset quality, and model selection. LIME and SHAP were the most frequently used methods, yet multi-run evaluations showed changes in their feature rankings across configurations, in contrast to the reliability reported by many single-run studies. Data-quality problems, particularly SZZ-related label noise, class imbalance, and multicollinearity, often had a greater effect on prediction reliability than model architecture. The review also found growing use of line-level and just-in-time prediction, although consistent validation at industrial scale remains limited. Within the reviewed corpus, no study provides controlled evidence that XAI explanations improve developers' ability to resolve software defects, and the field currently lacks industrial-scale validation and controlled developer studies of XAI-assisted defect resolution. Based on these findings, this paper proposes the Actionable and Interpretable Software Defect Framework (AISD-F), a conceptual, five-stage modular architecture (not yet empirically validated) that is intended to integrate data quality assurance, hybrid model selection, dual-layer explanation, and CI/CD into a unified research agenda for explainable SDP, rather than a deployment-ready solution.",
+   "authors": [
+    "Dikeledi Irene Thubisi",
+    "Bassey Isong",
+    "Rodney Buang Sebopelo"
+   ],
+   "url": "https://doi.org/10.63158/journalisi.v8i5.1823"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7223058097",
+   "doi": "https://doi.org/10.5281/zenodo.23494299",
+   "title": "In-context degrees of freedom show noise-adaptive smoothing in tabular foundation models for regression",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 0,
+   "abstract": "Analysis code, the frozen experiment card and analysis plan with all amendments and their SHA-256 hashes, the data manifest, the run outputs of the confirmatory analysis, the scripts that generate every number, table and figure, and the LaTeX source of the manuscript \"In-context degrees of freedom separate adaptive smoothers from near-interpolators among tabular foundation models\" (Shlok Goenka and Ganesh Khekare, Vellore Institute of Technology). The study measures the in-context degrees of freedom of tabular foundation models (TabPFN v2, TabPFN-3, TabICL v2, TabDPT, LimiX, Mitra) with a Monte-Carlo Stein estimator on held-out OpenML regression datasets. It classifies each model's response to label noise and tests the estimate as a penalty for validation-free model selection against cross-validation. OpenML datasets and model weights are not redistributed. data/manifest.jsonl and fetch_openml.py give the source and SHA-256 of every dataset file. The contexts/ folders of the OpenML-based runs are left out for licence reasons; the statistics do not read them, and they are regenerated from the seeds. Verify the archive with sha256sum -c SHA256SUMS. Code is released under the MIT License; run outputs, tables, figures and documents under CC BY 4.0 (see LICENSE and LICENSE-DATA.md).",
+   "authors": [
+    "Shlok Goenka",
+    "Ganesh S. Khekare"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.23494299"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7115603752",
+   "doi": "https://doi.org/10.48550/arxiv.2512.11089",
+   "title": "TPV: Parameter Perturbations Through the Lens of Test Prediction Variance",
+   "year": 2026,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 0,
+   "abstract": "We introduce test prediction variance (TPV)--the first-order sensitivity of a trained model's outputs to parameter perturbations--as a unifying framework for analyzing post-training robustness. TPV is a fully label-free object whose trace form separates the geometry of the trained model from the specific perturbation mechanism, placing SGD noise, label noise, quantization, and pruning under a single lens. The resulting expressions recover the wide-minima hypothesis for SGD and quantization noise, and yield a distinct Jacobian-spectral characterization for label noise connecting label-noise TPV with benign overfitting in nonlinear networks. Theoretically, we prove that training-set TPV converges to its test-set counterpart in the overparameterized limit, irrespective of generalization performance, providing the first result that prediction variance under local parameter perturbations can be inferred from training inputs alone. Empirically, this stability holds far more broadly, including at very low widths. Further, TPV correlates well with test loss, enabling practical applications: JBR, a label-free pruning criterion derived from TPV geometry matching state-of-the-art baselines; and training-set based model selection signal for in-distribution and transfer learning scenarios. Code available at github.com/devansharpit/TPV.",
+   "authors": [
+    "Devansh Arpit"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2512.11089"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7204123580",
+   "doi": "https://doi.org/10.5281/zenodo.22081807",
+   "title": "Empirical Analysis of Model Selection and Augmentation Limits on Small Tabular Datasets",
+   "year": 2026,
+   "venue": null,
+   "cited_by": 0,
+   "abstract": "Machine learning pipelines often fail when applied to small tabular datasets (N <= 150) with high feature-to-sample ratios (P/N >= 0.1). While practitioners frequently default to tree ensembles like Random Forests or oversampling techniques like SMOTE, these methods degrade under severe sample sparsity. In this work, we systematically evaluate model stability across three distinct benchmark datasets using Stratified 5-Fold Cross-Validation. Our experiments show that margin-based classifiers (specifically RBF SVMs) outperform Random Forests by 5.7% in weighted F1-score when P/N = 0.600. Additionally, we show that standard SMOTE oversampling introduces label noise in sparse feature spaces, whereas local Gaussian jittering maintains boundary stability. We synthesize these findings into a practical Data Geometry Scanner that inspects basic dataset properties to recommend suitable model families prior to training.",
+   "authors": [
+    "Anantdeep Singh"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.22081807"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7164879268",
+   "doi": "https://doi.org/10.66571/tsarka-3134-6057-07",
+   "title": "Review of Machine Learning Methods for Preventing False-Positive SQL Injection Detections",
+   "year": 2026,
+   "venue": "TSARKA Science",
+   "cited_by": 0,
+   "abstract": "SQL injection remains a persistent web-application threat, yet practical detection systems often suffer from false positives that disrupt legitimate traffic and cause analyst fatigue. This review surveys machine learning methods for SQL injection detection with a focus on preventing false-positive outcomes in deployment, especially in Web Application Firewall (WAF) contexts. We define the scope across three observation layers—SQL query strings, HTTP request payloads/parameters, and derived network-flow features—and analyze how dataset design, feature engineering, and model selection influence false-positive behavior. We describe commonly used benchmark datasets and highlight limitations that hinder generalization, including synthetic traffic generation, label noise, multi-label ambiguity, and extreme class imbalance in web-attack traces. We compare classical machine learning models, deep learning approaches, hybrid systems, and anomaly-detection pipelines, emphasizing techniques that explicitly target false-positive reduction: threshold and risk-score tuning, probability calibration, cost-sensitive learning, ensemble strategies, adversarial training, and explainability for rule refinement. We summarize evaluation practices, recommending metrics suitable for imbalanced, low-base-rate settings and cost-aware decision-making. Finally, we discuss deployment constraints (latency, throughput, online learning, and concept drift) and articulate open research challenges and concrete recommendations for building reproducible, robust, low-false-positive SQL injection defenses.",
+   "authors": [
+    "Anuar Askarov",
+    "Samat B. Mukhanov"
+   ],
+   "url": "https://doi.org/10.66571/tsarka-3134-6057-07"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7169850154",
+   "doi": "https://doi.org/10.1109/prmvai70103.2026.11605714",
+   "title": "Semi-Supervised vs. Fully Supervised: Performance Heterogeneity of Pathology Foundation Models for IHC Prediction from Lung Cancer H&E Images Under Varying Annotation Ratios",
+   "year": 2026,
+   "venue": "IEEE International Conference on Pattern Recognition, Machine Vision and Artificial Intelligence (PRMVAI)",
+   "cited_by": 0,
+   "abstract": "Accurate prediction of immunohistochemical (IHC) markers is a critical downstream task in computational pathology for lung cancer analysis. Conventional IHC assays rely on cumbersome experimental procedures that limit their efficiency. This work presents a systematic benchmark study of four state-of-the-art pathology foundation models for IHC marker prediction directly from H&E-stained whole slide images (WSIs). Experiments are conducted under both fully supervised and self-training-based semi-supervised paradigms, with annotation ratios varied from 25% to 100% on a dataset of 346 lung cancer WSIs. Without proposing novel methodologies, this study focuses on fair, standardized evaluation using common pipelines (frozen feature extractors + MLP and conventional self-training) to reveal practical model behaviors. Results show distinct performance heterogeneity: UNI achieves superior performance in data-rich supervised settings but experiences severe performance degradation at the 25% annotation ratio due to pseudo-label noise during self-training. In contrast, H-optimus-0 and Prov-GigaPath demonstrate robust feature learning under label-scarce conditions, yielding comparable or even better performance at 25% annotation. Phikon also shows relative resilience to low annotation ratios. These benchmarking results highlight a critical trade-off for model selection: UNI is preferred for data-sufficient supervised workflows, whereas H-optimus-0 and Prov-GigaPath are more suitable for annotation-efficient semi-supervised pipelines. This study provides evidence-based practical guidance for developing low-annotation deep learning systems in computational pathology.",
+   "authors": [
+    "Zhenhao Guo",
+    "Huan Yang",
+    "Mengdan Qi",
+    "Wayit Abliz"
+   ],
+   "url": "https://doi.org/10.1109/prmvai70103.2026.11605714"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7163506830",
+   "doi": "https://doi.org/10.12700/aph.23.7.2026.7.4",
+   "title": "Effectiveness of Machine Learning Algorithms in Detecting and Predicting Malware",
+   "year": 2026,
+   "venue": "Acta Polytechnica Hungarica",
+   "cited_by": 0,
+   "abstract": "Signature-based malware detection struggles with rapidly evolving threats, motivating machine learning (ML) approaches based on static PE features. We compare common ML classifiers on the EMBER2018 dataset, focusing on four families-Zusy, Ramnit, Sality, and Adposhel. After filtering and relabeling via avclass, we constructed a balanced set of 34,280 benign and 34,280 malware samples, applied a 70/30 train-test split, and injected 4.9% label noise to mimic real-world imperfections. We trained Decision Tree, Random Forest, XGBoost, LightGBM, a PyTorch neural network, and an SVM, and evaluated precision, recall, F1-score per class, and overall accuracy. LightGBM achieved the highest overall accuracy (95%), outperforming XGBoost and Random Forest (93%), the neural network (93%), and Decision Tree and SVM (92%). For the Benign class, LightGBM reached F1 = 0.96. Per-family analysis showed SVM provided the best balance on Zusy (recall 0.90, F1 0.92), while LightGBM best detected Ramnit (precision/recall/F1 = 0.95/0.90/0.92)and Sality (0.94/0.90/0.92);Adposhel was consistently easy to classify across models (F1=0.94).These results indicate that ML-based classification effectively detects malware families from static PE features: LightGBM is the most reliable overall, yet familyspecific model selection can further improve deployment performance.",
+   "authors": [
+    "Dušan Čatloch",
+    "Eva Chovancová",
+    "Martin Chovanec",
+    "Branislav Madoš"
+   ],
+   "url": "https://doi.org/10.12700/aph.23.7.2026.7.4"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7236049460",
+   "doi": "https://doi.org/10.2139/ssrn.7700238",
+   "title": "When the best Model Stops Being the Best: Evaluating Machine Learning Model-selection Stability under Changing Data Conditions",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Sanaz Pahlavani"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7700238"
+  }
+ ]
+}

@@ -1,0 +1,1271 @@
+{
+ "query": "abs:\"label noise\" AND abs:\"hyperparameter\"",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22label+noise%22+AND+abs%3A%22hyperparameter%22&start=0&max_results=60&sortBy=relevance",
+  "count": 35,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2508.06346v1",
+    "doi": null,
+    "title": "Introducing Fractional Classification Loss for Robust Learning with Noisy Labels",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Robust loss functions are crucial for training deep neural networks in the presence of label noise, yet existing approaches require extensive, dataset-specific hyperparameter tuning. In this work, we introduce Fractional Classification Loss (FCL), an adaptive robust loss that automatically calibrates its robustness to label noise during training. Built within the active-passive loss framework, FCL employs the fractional derivative of the Cross-Entropy (CE) loss as its active component and the Mean Absolute Error (MAE) as its passive loss component. With this formulation, we demonstrate that the fractional derivative order $μ$ spans a family of loss functions that interpolate between MAE-like robustness and CE-like fast convergence. Furthermore, we integrate $μ$ into the gradient-based optimization as a learnable parameter and automatically adjust it to optimize the trade-off between robustness and convergence speed. We reveal that FCL's unique property establishes a critical trade-off that enables the stable learning of $μ$: lower log penalties on difficult or mislabeled examples improve robustness but impose higher penalties on easy or clean data, reducing model confidence in them. Consequently, FCL can dynamically reshape its loss landscape to achieve effective classification performance under label noise. Extensive experiments on benchmark datasets show that FCL achieves state-of-the-art results without the need for manual hyperparameter tuning.",
+    "authors": [
+     "Mert Can Kurucu",
+     "Tufan Kumbasar",
+     "İbrahim Eksin",
+     "Müjde Güzelkaya"
+    ],
+    "url": "http://arxiv.org/abs/2508.06346v1",
+    "arxiv": "2508.06346v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2304.02849v2",
+    "doi": null,
+    "title": "Logistic-Normal Likelihoods for Heteroscedastic Label Noise",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "A natural way of estimating heteroscedastic label noise in regression is to model the observed (potentially noisy) target as a sample from a normal distribution, whose parameters can be learned by minimizing the negative log-likelihood. This formulation has desirable loss attenuation properties, as it reduces the contribution of high-error examples. Intuitively, this behavior can improve robustness against label noise by reducing overfitting. We propose an extension of this simple and probabilistic approach to classification that has the same desirable loss attenuation properties. Furthermore, we discuss and address some practical challenges of this extension. We evaluate the effectiveness of the method by measuring its robustness against label noise in classification. We perform enlightening experiments exploring the inner workings of the method, including sensitivity to hyperparameters, ablation studies, and other insightful analyses.",
+    "authors": [
+     "Erik Englesson",
+     "Amir Mehrpanah",
+     "Hossein Azizpour"
+    ],
+    "url": "http://arxiv.org/abs/2304.02849v2",
+    "arxiv": "2304.02849v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2605.00591v2",
+    "doi": null,
+    "title": "Intrinsic Gradient Suppression for Label-Noise Prompt Tuning in Vision-Language Models",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Contrastive vision-language models like CLIP exhibit remarkable zero-shot generalization. However, prompt tuning remains highly sensitive to label noise, as mislabeled samples generate disproportionately large gradients that can overwhelm pre-trained priors. We argue that because CLIP already provides a near-optimal initialization, adaptation should be inherently conservative, particularly against the extreme gradient updates common in noisy settings. To this end, we propose Double-Softmax Prompt Tuning (DSPT), a hyperparameter-free method for intrinsic gradient suppression. By applying a sequential probabilistic normalization, DSPT induces a self-adaptive saturation zone that suppresses gradients from high-error noisy samples while maintaining informative updates. We also provide both theoretical analysis and empirical evidence about how this mechanism achieves adaptive suppression. This design transforms ``gradient vanishing'', traditionally a training bottleneck, into a principled noise-filtering shield for label-noise prompt tuning. Extensive experiments confirm that this simple, drop-in design achieves state-of-the-art robustness across various noisy benchmarks, outperforming methods with complex architectures and handcrafted hyperparameters.",
+    "authors": [
+     "Jiayu Li",
+     "Jiaxin Qi",
+     "Sheng Zhou",
+     "Jiaqiang Huang",
+     "Xiansheng Hua"
+    ],
+    "url": "http://arxiv.org/abs/2605.00591v2",
+    "arxiv": "2605.00591v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2012.04462v2",
+    "doi": null,
+    "title": "Multi-Objective Interpolation Training for Robustness to Label Noise",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Deep neural networks trained with standard cross-entropy loss memorize noisy labels, which degrades their performance. Most research to mitigate this memorization proposes new robust classification loss functions. Conversely, we propose a Multi-Objective Interpolation Training (MOIT) approach that jointly exploits contrastive learning and classification to mutually help each other and boost performance against label noise. We show that standard supervised contrastive learning degrades in the presence of label noise and propose an interpolation training strategy to mitigate this behavior. We further propose a novel label noise detection method that exploits the robust feature representations learned via contrastive learning to estimate per-sample soft-labels whose disagreements with the original labels accurately identify noisy samples. This detection allows treating noisy samples as unlabeled and training a classifier in a semi-supervised manner to prevent noise memorization and improve representation learning. We further propose MOIT+, a refinement of MOIT by fine-tuning on detected clean samples. Hyperparameter and ablation studies verify the key components of our method. Experiments on synthetic and real-world noise benchmarks demonstrate that MOIT/MOIT+ achieves state-of-the-art results. Code is available at https://git.io/JI40X.",
+    "authors": [
+     "Diego Ortego",
+     "Eric Arazo",
+     "Paul Albert",
+     "Noel E. O'Connor",
+     "Kevin McGuinness"
+    ],
+    "url": "http://arxiv.org/abs/2012.04462v2",
+    "arxiv": "2012.04462v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2508.01239v1",
+    "doi": null,
+    "title": "OCSplats: Observation Completeness Quantification and Label Noise Separation in 3DGS",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "3D Gaussian Splatting (3DGS) has become one of the most promising 3D reconstruction technologies. However, label noise in real-world scenarios-such as moving objects, non-Lambertian surfaces, and shadows-often leads to reconstruction errors. Existing 3DGS-Bsed anti-noise reconstruction methods either fail to separate noise effectively or require scene-specific fine-tuning of hyperparameters, making them difficult to apply in practice. This paper re-examines the problem of anti-noise reconstruction from the perspective of epistemic uncertainty, proposing a novel framework, OCSplats. By combining key technologies such as hybrid noise assessment and observation-based cognitive correction, the accuracy of noise classification in areas with cognitive differences has been significantly improved. Moreover, to address the issue of varying noise proportions in different scenarios, we have designed a label noise classification pipeline based on dynamic anchor points. This pipeline enables OCSplats to be applied simultaneously to scenarios with vastly different noise proportions without adjusting parameters. Extensive experiments demonstrate that OCSplats always achieve leading reconstruction performance and precise label noise classification in scenes of different complexity levels.",
+    "authors": [
+     "Han Ling",
+     "Xian Xu",
+     "Yinghui Sun",
+     "Quansen Sun"
+    ],
+    "url": "http://arxiv.org/abs/2508.01239v1",
+    "arxiv": "2508.01239v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2203.14542v4",
+    "doi": null,
+    "title": "UNICON: Combating Label Noise Through Uniform Selection and Contrastive Learning",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Supervised deep learning methods require a large repository of annotated data; hence, label noise is inevitable. Training with such noisy data negatively impacts the generalization performance of deep neural networks. To combat label noise, recent state-of-the-art methods employ some sort of sample selection mechanism to select a possibly clean subset of data. Next, an off-the-shelf semi-supervised learning method is used for training where rejected samples are treated as unlabeled data. Our comprehensive analysis shows that current selection methods disproportionately select samples from easy (fast learnable) classes while rejecting those from relatively harder ones. This creates class imbalance in the selected clean set and in turn, deteriorates performance under high label noise. In this work, we propose UNICON, a simple yet effective sample selection method which is robust to high label noise. To address the disproportionate selection of easy and hard samples, we introduce a Jensen-Shannon divergence based uniform selection mechanism which does not require any probabilistic modeling and hyperparameter tuning. We complement our selection method with contrastive learning to further combat the memorization of noisy labels. Extensive experimentation on multiple benchmark datasets demonstrates the effectiveness of UNICON; we obtain an 11.4% improvement over the current state-of-the-art on CIFAR100 dataset with a 90% noise rate. Our code is publicly available",
+    "authors": [
+     "Nazmul Karim",
+     "Mamshad Nayeem Rizve",
+     "Nazanin Rahnavard",
+     "Ajmal Mian",
+     "Mubarak Shah"
+    ],
+    "url": "http://arxiv.org/abs/2203.14542v4",
+    "arxiv": "2203.14542v4"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2411.05939v1",
+    "doi": null,
+    "title": "GCI-ViTAL: Gradual Confidence Improvement with Vision Transformers for Active Learning on Label Noise",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Active learning aims to train accurate classifiers while minimizing labeling costs by strategically selecting informative samples for annotation. This study focuses on image classification tasks, comparing AL methods on CIFAR10, CIFAR100, Food101, and the Chest X-ray datasets under varying label noise rates. We investigate the impact of model architecture by comparing Convolutional Neural Networks (CNNs) and Vision Transformer (ViT)-based models. Additionally, we propose a novel deep active learning algorithm, GCI-ViTAL, designed to be robust to label noise. GCI-ViTAL utilizes prediction entropy and the Frobenius norm of last-layer attention vectors compared to class-centric clean set attention vectors. Our method identifies samples that are both uncertain and semantically divergent from typical images in their assigned class. This allows GCI-ViTAL to select informative data points even in the presence of label noise while flagging potentially mislabeled candidates. Label smoothing is applied to train a model that is not overly confident about potentially noisy labels. We evaluate GCI-ViTAL under varying levels of symmetric label noise and compare it to five other AL strategies. Our results demonstrate that using ViTs leads to significant performance improvements over CNNs across all AL strategies, particularly in noisy label settings. We also find that using the semantic information of images as label grounding helps in training a more robust model under label noise. Notably, we do not perform extensive hyperparameter tuning, providing an out-of-the-box comparison that addresses the common challenge practitioners face in selecting models and active learning strategies without an exhaustive literature review on training and fine-tuning vision models on real-world application data.",
+    "authors": [
+     "Moseli Mots'oehli",
+     "kyungim Baek"
+    ],
+    "url": "http://arxiv.org/abs/2411.05939v1",
+    "arxiv": "2411.05939v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2002.06541v1",
+    "doi": null,
+    "title": "Learning Not to Learn in the Presence of Noisy Labels",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Learning in the presence of label noise is a challenging yet important task: it is crucial to design models that are robust in the presence of mislabeled datasets. In this paper, we discover that a new class of loss functions called the gambler's loss provides strong robustness to label noise across various levels of corruption. We show that training with this loss function encourages the model to \"abstain\" from learning on the data points with noisy labels, resulting in a simple and effective method to improve robustness and generalization. In addition, we propose two practical extensions of the method: 1) an analytical early stopping criterion to approximately stop training before the memorization of noisy labels, as well as 2) a heuristic for setting hyperparameters which do not require knowledge of the noise corruption rate. We demonstrate the effectiveness of our method by achieving strong results across three image and text classification tasks as compared to existing baselines.",
+    "authors": [
+     "Liu Ziyin",
+     "Blair Chen",
+     "Ru Wang",
+     "Paul Pu Liang",
+     "Ruslan Salakhutdinov",
+     "Louis-Philippe Morency",
+     "Masahito Ueda"
+    ],
+    "url": "http://arxiv.org/abs/2002.06541v1",
+    "arxiv": "2002.06541v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2106.15292v3",
+    "doi": null,
+    "title": "Adaptive Sample Selection for Robust Learning under Label Noise",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Deep Neural Networks (DNNs) have been shown to be susceptible to memorization or overfitting in the presence of noisily-labelled data. For the problem of robust learning under such noisy data, several algorithms have been proposed. A prominent class of algorithms rely on sample selection strategies wherein, essentially, a fraction of samples with loss values below a certain threshold are selected for training. These algorithms are sensitive to such thresholds, and it is difficult to fix or learn these thresholds. Often, these algorithms also require information such as label noise rates which are typically unavailable in practice. In this paper, we propose an adaptive sample selection strategy that relies only on batch statistics of a given mini-batch to provide robustness against label noise. The algorithm does not have any additional hyperparameters for sample selection, does not need any information on noise rates and does not need access to separate data with clean labels. We empirically demonstrate the effectiveness of our algorithm on benchmark datasets.",
+    "authors": [
+     "Deep Patel",
+     "P. S. Sastry"
+    ],
+    "url": "http://arxiv.org/abs/2106.15292v3",
+    "arxiv": "2106.15292v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2504.11966v2",
+    "doi": null,
+    "title": "Exploring Video-Based Driver Activity Recognition under Noisy Labels",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "As an open research topic in the field of deep learning, learning with noisy labels has attracted much attention and grown rapidly over the past ten years. Learning with label noise is crucial for driver distraction behavior recognition, as real-world video data often contains mislabeled samples, impacting model reliability and performance. However, label noise learning is barely explored in the driver activity recognition field. In this paper, we propose the first label noise learning approach for the driver activity recognition task. Based on the cluster assumption, we initially enable the model to learn clustering-friendly low-dimensional representations from given videos and assign the resultant embeddings into clusters. We subsequently perform co-refinement within each cluster to smooth the classifier outputs. Furthermore, we propose a flexible sample selection strategy that combines two selection criteria without relying on any hyperparameters to filter clean samples from the training dataset. We also incorporate a self-adaptive parameter into the sample selection process to enforce balancing across classes. A comprehensive variety of experiments on the public Drive&amp;Act dataset for all granularity levels demonstrates the superior performance of our method in comparison with other label-denoising methods derived from the image classification field. The source code is available at https://github.com/ilonafan/DAR-noisy-labels.",
+    "authors": [
+     "Linjuan Fan",
+     "Di Wen",
+     "Kunyu Peng",
+     "Kailun Yang",
+     "Jiaming Zhang",
+     "Ruiping Liu",
+     "Yufan Chen",
+     "Junwei Zheng"
+    ],
+    "url": "http://arxiv.org/abs/2504.11966v2",
+    "arxiv": "2504.11966v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2609.22053v1",
+    "doi": null,
+    "title": "Particle Competition and Cooperation for Robust Graph Convolutional Network Learning Under Label Noise",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Graph Convolutional Networks (GCNs) are highly sensitive to label noise, since corrupted supervision can propagate through the graph and degrade learned node representations. This work proposes PCC+GCN, a hybrid framework that uses Particle Competition and Cooperation (PCC) as a graph-based label-refinement stage before GCN training. PCC identifies suspicious labeled nodes through particle domination dynamics and determines whether their labels should be preserved, removed, or reassigned before GCN training. The framework also allows the graph used by PCC to be augmented with feature-based $k$-nearest-neighbor edges, while the GCN itself is trained on the original graph structure and node features. The proposed method was evaluated on ten graph datasets from the NoisyGL benchmark under conventional Uniform, Pair, and Random label noise, as well as under instance-dependent label noise. A detailed hyperparameter analysis was also conducted on Cora, CiteSeer, and PubMed. Under conventional noise, PCC+GCN achieved the highest overall average accuracy and the best average rank among the evaluated methods, with an average gain of $1.67$ percentage points over the baseline GCN across the clean setting and all noisy scenarios. Under instance-dependent noise, PCC+GCN remained competitive with the best-performing robust methods while requiring substantially lower execution time, being the fastest robust method on eight of the ten datasets. The results indicate that PCC-based label refinement provides an effective and computationally efficient preprocessing strategy for improving GCN robustness under noisy supervision.",
+    "authors": [
+     "Fabricio Breve"
+    ],
+    "url": "http://arxiv.org/abs/2609.22053v1",
+    "arxiv": "2609.22053v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1809.05934v2",
+    "doi": null,
+    "title": "Maximum-Entropy Fine-Grained Classification",
+    "year": "2018",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Fine-Grained Visual Classification (FGVC) is an important computer vision problem that involves small diversity within the different classes, and often requires expert annotators to collect data. Utilizing this notion of small visual diversity, we revisit Maximum-Entropy learning in the context of fine-grained classification, and provide a training routine that maximizes the entropy of the output probability distribution for training convolutional neural networks on FGVC tasks. We provide a theoretical as well as empirical justification of our approach, and achieve state-of-the-art performance across a variety of classification tasks in FGVC, that can potentially be extended to any fine-tuning task. Our method is robust to different hyperparameter values, amount of training data and amount of training label noise and can hence be a valuable tool in many similar problems.",
+    "authors": [
+     "Abhimanyu Dubey",
+     "Otkrist Gupta",
+     "Ramesh Raskar",
+     "Nikhil Naik"
+    ],
+    "url": "http://arxiv.org/abs/1809.05934v2",
+    "arxiv": "1809.05934v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2512.13237v1",
+    "doi": null,
+    "title": "Learning to Retrieve with Weakened Labels: Robust Training under Label Noise",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Neural Encoders are frequently used in the NLP domain to perform dense retrieval tasks, for instance, to generate the candidate documents for a given query in question-answering tasks. However, sparse annotation and label noise in the training data make it challenging to train or fine-tune such retrieval models. Although existing works have attempted to mitigate these problems by incorporating modified loss functions or data cleaning, these approaches either require some hyperparameters to tune during training or add substantial complexity to the training setup. In this work, we consider a label weakening approach to generate robust retrieval models in the presence of label noise. Instead of enforcing a single, potentially erroneous label for each query document pair, we allow for a set of plausible labels derived from both the observed supervision and the model's confidence scores. We perform an extensive evaluation considering two retrieval models, one re-ranking model, considering four diverse ranking datasets. To this end, we also consider a realistic noisy setting by using a semantic-aware noise generation technique to generate different ratios of noise. Our initial results show that label weakening can improve the performance of the retrieval tasks in comparison to 10 different state-of-the-art loss functions.",
+    "authors": [
+     "Arnab Sharma"
+    ],
+    "url": "http://arxiv.org/abs/2512.13237v1",
+    "arxiv": "2512.13237v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2210.16400v2",
+    "doi": null,
+    "title": "Flatter, faster: scaling momentum for optimal speedup of SGD",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Commonly used optimization algorithms often show a trade-off between good generalization and fast training times. For instance, stochastic gradient descent (SGD) tends to have good generalization; however, adaptive gradient methods have superior training times. Momentum can help accelerate training with SGD, but so far there has been no principled way to select the momentum hyperparameter. Here we study training dynamics arising from the interplay between SGD with label noise and momentum in the training of overparametrized neural networks. We find that scaling the momentum hyperparameter $1-β$ with the learning rate to the power of $2/3$ maximally accelerates training, without sacrificing generalization. To analytically derive this result we develop an architecture-independent framework, where the main assumption is the existence of a degenerate manifold of global minimizers, as is natural in overparametrized models. Training dynamics display the emergence of two characteristic timescales that are well-separated for generic values of the hyperparameters. The maximum acceleration of training is reached when these two timescales meet, which in turn determines the scaling limit we propose. We confirm our scaling rule for synthetic regression problems (matrix sensing and teacher-student paradigm) and classification for realistic datasets (ResNet-18 on CIFAR10, 6-layer MLP on FashionMNIST), suggesting the robustness of our scaling rule to variations in architectures and datasets.",
+    "authors": [
+     "Aditya Cowsik",
+     "Tankut Can",
+     "Paolo Glorioso"
+    ],
+    "url": "http://arxiv.org/abs/2210.16400v2",
+    "arxiv": "2210.16400v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/1803.09050v3",
+    "doi": null,
+    "title": "Learning to Reweight Examples for Robust Deep Learning",
+    "year": "2018",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Deep neural networks have been shown to be very powerful modeling tools for many supervised learning tasks involving complex input patterns. However, they can also easily overfit to training set biases and label noises. In addition to various regularizers, example reweighting algorithms are popular solutions to these problems, but they require careful tuning of additional hyperparameters, such as example mining schedules and regularization hyperparameters. In contrast to past reweighting methods, which typically consist of functions of the cost value of each example, in this work we propose a novel meta-learning algorithm that learns to assign weights to training examples based on their gradient directions. To determine the example weights, our method performs a meta gradient descent step on the current mini-batch example weights (which are initialized from zero) to minimize the loss on a clean unbiased validation set. Our proposed method can be easily implemented on any type of deep network, does not require any additional hyperparameter tuning, and achieves impressive performance on class imbalance and corrupted label problems where only a small amount of clean validation data is available.",
+    "authors": [
+     "Mengye Ren",
+     "Wenyuan Zeng",
+     "Bin Yang",
+     "Raquel Urtasun"
+    ],
+    "url": "http://arxiv.org/abs/1803.09050v3",
+    "arxiv": "1803.09050v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2607.15566v2",
+    "doi": null,
+    "title": "Efficient Physiological Prior-Driven Label Refinement for Cross-Subject EEG Emotion Recognition",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Electroencephalography (EEG)-based emotion recognition captures affective neural signals with high temporal precision, but cross-subject variability and label noise remain critical challenges to its practical healthcare deployment. Existing label-denoising methods lack physiological grounding, while physiology-informed approaches rely on hand-crafted hyperparameters. To bridge these two paradigms, we propose PhyDA, a plug-and-play, tuning-free framework that unifies neurophysiological priors with data-driven label refinement. PhyDA comprises two modules. Since cross-subject variability renders global thresholds suboptimal, the Physiological Noise Quantifier (PhyNQ) exploits a spectral slope} to produce a subject-specific noise score, providing a neurophysiologically interpretable quality assessment {that naturally adapts to each individual. The Data-Adaptive Label Refiner (DALR) directly adopts this noise score as the contamination ratio to drive a label refinement pipeline that requires no additional neural network training, thereby directly mitigating the impact of inter-subject label noise. Extensive experiments on three public datasets (DEAP, SEED, SEED-IV) across seven backbone architectures under strict leave-one-subject-out cross-validation demonstrate that PhyDA consistently and significantly outperforms both general and EEG-tailored label-denoising baselines, achieving average accuracy gains of 2.76%, 2.66%, and 3.32%, respectively. Visualization further confirms its neurophysiological interpretability and practical robustness.",
+    "authors": [
+     "Hongyu Zhu",
+     "Lin Chen",
+     "Yuming Fu",
+     "Sheng Huang",
+     "Luwen Huangfu",
+     "Mounim A. El-Yacoubi",
+     "Mingsheng Shang",
+     "Dajun Zeng"
+    ],
+    "url": "http://arxiv.org/abs/2607.15566v2",
+    "arxiv": "2607.15566v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2103.05863v2",
+    "doi": null,
+    "title": "AutoDO: Robust AutoAugment for Biased Data with Label Noise via Scalable Probabilistic Implicit Differentiation",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "AutoAugment has sparked an interest in automated augmentation methods for deep learning models. These methods estimate image transformation policies for train data that improve generalization to test data. While recent papers evolved in the direction of decreasing policy search complexity, we show that those methods are not robust when applied to biased and noisy data. To overcome these limitations, we reformulate AutoAugment as a generalized automated dataset optimization (AutoDO) task that minimizes the distribution shift between test data and distorted train dataset. In our AutoDO model, we explicitly estimate a set of per-point hyperparameters to flexibly change distribution of train data. In particular, we include hyperparameters for augmentation, loss weights, and soft-labels that are jointly estimated using implicit differentiation. We develop a theoretical probabilistic interpretation of this framework using Fisher information and show that its complexity scales linearly with the dataset size. Our experiments on SVHN, CIFAR-10/100, and ImageNet classification show up to 9.3% improvement for biased datasets with label noise compared to prior methods and, importantly, up to 36.6% gain for underrepresented SVHN classes.",
+    "authors": [
+     "Denis Gudovskiy",
+     "Luca Rigazio",
+     "Shun Ishizaka",
+     "Kazuki Kozuka",
+     "Sotaro Tsukizawa"
+    ],
+    "url": "http://arxiv.org/abs/2103.05863v2",
+    "arxiv": "2103.05863v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2010.12648v1",
+    "doi": null,
+    "title": "An Investigation of how Label Smoothing Affects Generalization",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "It has been hypothesized that label smoothing can reduce overfitting and improve generalization, and current empirical evidence seems to corroborate these effects. However, there is a lack of mathematical understanding of when and why such empirical improvements occur. In this paper, as a step towards understanding why label smoothing is effective, we propose a theoretical framework to show how label smoothing provides in controlling the generalization loss. In particular, we show that this benefit can be precisely formulated and identified in the label noise setting, where the training is partially mislabeled. Our theory also predicts the existence of an optimal label smoothing point, a single value for the label smoothing hyperparameter that minimizes generalization loss. Extensive experiments are done to confirm the predictions of our theory. We believe that our findings will help both theoreticians and practitioners understand label smoothing, and better apply them to real-world datasets.",
+    "authors": [
+     "Blair Chen",
+     "Liu Ziyin",
+     "Zihao Wang",
+     "Paul Pu Liang"
+    ],
+    "url": "http://arxiv.org/abs/2010.12648v1",
+    "arxiv": "2010.12648v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2012.04193v1",
+    "doi": null,
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng-Ann Heng"
+    ],
+    "url": "http://arxiv.org/abs/2012.04193v1",
+    "arxiv": "2012.04193v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2401.14343v1",
+    "doi": null,
+    "title": "Class-attribute Priors: Adapting Optimization to Heterogeneity and Fairness Objective",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Modern classification problems exhibit heterogeneities across individual classes: Each class may have unique attributes, such as sample size, label quality, or predictability (easy vs difficult), and variable importance at test-time. Without care, these heterogeneities impede the learning process, most notably, when optimizing fairness objectives. Confirming this, under a gaussian mixture setting, we show that the optimal SVM classifier for balanced accuracy needs to be adaptive to the class attributes. This motivates us to propose CAP: An effective and general method that generates a class-specific learning strategy (e.g. hyperparameter) based on the attributes of that class. This way, optimization process better adapts to heterogeneities. CAP leads to substantial improvements over the naive approach of assigning separate hyperparameters to each class. We instantiate CAP for loss function design and post-hoc logit adjustment, with emphasis on label-imbalanced problems. We show that CAP is competitive with prior art and its flexibility unlocks clear benefits for fairness objectives beyond balanced accuracy. Finally, we evaluate CAP on problems with label noise as well as weighted test objectives to showcase how CAP can jointly adapt to different heterogeneities.",
+    "authors": [
+     "Xuechen Zhang",
+     "Mingchen Li",
+     "Jiasi Chen",
+     "Christos Thrampoulidis",
+     "Samet Oymak"
+    ],
+    "url": "http://arxiv.org/abs/2401.14343v1",
+    "arxiv": "2401.14343v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2302.09114v1",
+    "doi": null,
+    "title": "Smoothly Giving up: Robustness for Simple Models",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "There is a growing need for models that are interpretable and have reduced energy and computational cost (e.g., in health care analytics and federated learning). Examples of algorithms to train such models include logistic regression and boosting. However, one challenge facing these algorithms is that they provably suffer from label noise; this has been attributed to the joint interaction between oft-used convex loss functions and simpler hypothesis classes, resulting in too much emphasis being placed on outliers. In this work, we use the margin-based $α$-loss, which continuously tunes between canonical convex and quasi-convex losses, to robustly train simple models. We show that the $α$ hyperparameter smoothly introduces non-convexity and offers the benefit of \"giving up\" on noisy training examples. We also provide results on the Long-Servedio dataset for boosting and a COVID-19 survey dataset for logistic regression, highlighting the efficacy of our approach across multiple relevant domains.",
+    "authors": [
+     "Tyler Sypherd",
+     "Nathan Stromberg",
+     "Richard Nock",
+     "Visar Berisha",
+     "Lalitha Sankar"
+    ],
+    "url": "http://arxiv.org/abs/2302.09114v1",
+    "arxiv": "2302.09114v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2509.21748v1",
+    "doi": null,
+    "title": "SubZeroCore: A Submodular Approach with Zero Training for Coreset Selection",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "The goal of coreset selection is to identify representative subsets of datasets for efficient model training. Yet, existing approaches paradoxically require expensive training-based signals, e.g., gradients, decision boundary estimates or forgetting counts, computed over the entire dataset prior to pruning, which undermines their very purpose by requiring training on samples they aim to avoid. We introduce SubZeroCore, a novel, training-free coreset selection method that integrates submodular coverage and density into a single, unified objective. To achieve this, we introduce a sampling strategy based on a closed-form solution to optimally balance these objectives, guided by a single hyperparameter that explicitly controls the desired coverage for local density measures. Despite no training, extensive evaluations show that SubZeroCore matches training-based baselines and significantly outperforms them at high pruning rates, while dramatically reducing computational overhead. SubZeroCore also demonstrates superior robustness to label noise, highlighting its practical effectiveness and scalability for real-world scenarios.",
+    "authors": [
+     "Brian B. Moser",
+     "Tobias C. Nauen",
+     "Arundhati S. Shanbhag",
+     "Federico Raue",
+     "Stanislav Frolov",
+     "Joachim Folz",
+     "Andreas Dengel"
+    ],
+    "url": "http://arxiv.org/abs/2509.21748v1",
+    "arxiv": "2509.21748v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2509.11163v1",
+    "doi": null,
+    "title": "GK-SMOTE: A Hyperparameter-free Noise-Resilient Gaussian KDE-Based Oversampling Approach",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Imbalanced classification is a significant challenge in machine learning, especially in critical applications like medical diagnosis, fraud detection, and cybersecurity. Traditional oversampling techniques, such as SMOTE, often fail to handle label noise and complex data distributions, leading to reduced classification accuracy. In this paper, we propose GK-SMOTE, a hyperparameter-free, noise-resilient extension of SMOTE, built on Gaussian Kernel Density Estimation (KDE). GK-SMOTE enhances class separability by generating synthetic samples in high-density minority regions, while effectively avoiding noisy or ambiguous areas. This self-adaptive approach uses Gaussian KDE to differentiate between safe and noisy regions, ensuring more accurate sample generation without requiring extensive parameter tuning. Our extensive experiments on diverse binary classification datasets demonstrate that GK-SMOTE outperforms existing state-of-the-art oversampling techniques across key evaluation metrics, including MCC, Balanced Accuracy, and AUPRC. The proposed method offers a robust, efficient solution for imbalanced classification tasks, especially in noisy data environments, making it an attractive choice for real-world applications.",
+    "authors": [
+     "Mahabubur Rahman Miraj",
+     "Hongyu Huang",
+     "Ting Yang",
+     "Jinxue Zhao",
+     "Nankun Mu",
+     "Xinyu Lei"
+    ],
+    "url": "http://arxiv.org/abs/2509.11163v1",
+    "arxiv": "2509.11163v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2605.05908v1",
+    "doi": null,
+    "title": "Architecture-agnostic Lipschitz-constant Bayesian header and its application to resolve semantically proximal classification errors with vision transformers",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Label noise remains a critical bottleneck for the generalization of supervised deep learning models, particularly when errors are structured rather than random. Standard robust training methods often fail in the presence of such semantically proximal classification errors. This work presents an architecture-agnostic Lipschitz-constant Bayesian header that can be integrated into feature extractors such as vision transformers, yielding the bi-Lipschitz-constrained Bayesian Vision Transformer (LipB-ViT). In contrast to conventional Bayesian layers, our approach enforces spectral normalization on both the mean and log-variance of the variational weights, which promotes calibrated predictive uncertainty and mitigates noise amplification. We further propose a novel metric to jointly capture uncertainty and confidence across misclassification rates, as well as an adaptive arithmetic-mean fusion scheme that combines feature-space proximity with predictive uncertainty to detect corrupted labels outperforming the state of the art k-nearest neighbor based identification methods by more than 7% reaching a recall of more than 0.93 at 15% semantically misclassified labels. Although computational costs increase due to Monte Carlo sampling, the method offers plug-and-play compatibility with pre-trained backbones and consistent hyperparameters across domains, suggesting strong utility for high-stakes applications with variable annotation reliability. The stabilized confidence estimates serve as the foundation for an analysis pipeline that jointly assesses dataset quality and label noise, yielding a second novel metric for their combined quantification. Lastly, we systematically evaluate LipB-ViT under both structured (adversarial) and unstructured noise at inference time, demonstrating its robustness in realistic high-noise and attack scenarios. We compare its performance against baseline methods.",
+    "authors": [
+     "Frederik Schäfer",
+     "Luis Mandl",
+     "Lars Kälber",
+     "Tim Ricken"
+    ],
+    "url": "http://arxiv.org/abs/2605.05908v1",
+    "arxiv": "2605.05908v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2206.10011v2",
+    "doi": null,
+    "title": "When Does Re-initialization Work?",
+    "year": "2022",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Re-initializing a neural network during training has been observed to improve generalization in recent works. Yet it is neither widely adopted in deep learning practice nor is it often used in state-of-the-art training protocols. This raises the question of when re-initialization works, and whether it should be used together with regularization techniques such as data augmentation, weight decay and learning rate schedules. In this work, we conduct an extensive empirical comparison of standard training with a selection of re-initialization methods to answer this question, training over 15,000 models on a variety of image classification benchmarks. We first establish that such methods are consistently beneficial for generalization in the absence of any other regularization. However, when deployed alongside other carefully tuned regularization techniques, re-initialization methods offer little to no added benefit for generalization, although optimal generalization performance becomes less sensitive to the choice of learning rate and weight decay hyperparameters. To investigate the impact of re-initialization methods on noisy data, we also consider learning under label noise. Surprisingly, in this case, re-initialization significantly improves upon standard training, even in the presence of other carefully tuned regularization techniques.",
+    "authors": [
+     "Sheheryar Zaidi",
+     "Tudor Berariu",
+     "Hyunjik Kim",
+     "Jörg Bornschein",
+     "Claudia Clopath",
+     "Yee Whye Teh",
+     "Razvan Pascanu"
+    ],
+    "url": "http://arxiv.org/abs/2206.10011v2",
+    "arxiv": "2206.10011v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2105.08919v1",
+    "doi": null,
+    "title": "Comparing Kullback-Leibler Divergence and Mean Squared Error Loss in Knowledge Distillation",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Knowledge distillation (KD), transferring knowledge from a cumbersome teacher model to a lightweight student model, has been investigated to design efficient neural architectures. Generally, the objective function of KD is the Kullback-Leibler (KL) divergence loss between the softened probability distributions of the teacher model and the student model with the temperature scaling hyperparameter tau. Despite its widespread use, few studies have discussed the influence of such softening on generalization. Here, we theoretically show that the KL divergence loss focuses on the logit matching when tau increases and the label matching when tau goes to 0 and empirically show that the logit matching is positively correlated to performance improvement in general. From this observation, we consider an intuitive KD loss function, the mean squared error (MSE) between the logit vectors, so that the student model can directly learn the logit of the teacher model. The MSE loss outperforms the KL divergence loss, explained by the difference in the penultimate layer representations between the two losses. Furthermore, we show that sequential distillation can improve performance and that KD, particularly when using the KL divergence loss with small tau, mitigates the label noise. The code to reproduce the experiments is publicly available online at https://github.com/jhoon-oh/kd_data/.",
+    "authors": [
+     "Taehyeon Kim",
+     "Jaehoon Oh",
+     "NakYil Kim",
+     "Sangwook Cho",
+     "Se-Young Yun"
+    ],
+    "url": "http://arxiv.org/abs/2105.08919v1",
+    "arxiv": "2105.08919v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2610.04507v1",
+    "doi": null,
+    "title": "LoRA's Second Descent Extends Beyond Parameter Parity",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Double descent has sparked considerable interest, with recent work relating it to the data, the model and the learning configuration. Practical fine-tuning commonly involves training a small adapter on top of frozen pretrained weights, as in low-rank adaptation (LoRA). The adapter's rank is the hyperparameter that sets its capacity, yet how this rank relates to double descent has not been well explored. We quantify this relation under label noise on four vision backbones and a 7B language model with a module-matched rank sweep (MMRS), which extends past full rank and compares every rank with dense fine-tuning of the same modules, paired by seed. On DeiT-Tiny, risk is lowest at rank one and rises sharply as the adapter becomes able to fit the noisy labels, forming an interpolation cliff. Past the peak, risk falls again, but every tested post-peak rank that still saves parameters remains above dense risk. Rank-one LoRA outperforms dense fine-tuning on three of the four vision backbones, consistent with strong regularization at small rank. LoRA thus exhibits a second descent, but matches dense risk only after losing its parameter advantage, first on DeiT-Tiny at four times dense's projection weights. Code is available at https://anonymous.4open.science/r/lora-second-descent-C7B5.",
+    "authors": [
+     "Yueran Ma"
+    ],
+    "url": "http://arxiv.org/abs/2610.04507v1",
+    "arxiv": "2610.04507v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2603.27885v1",
+    "doi": null,
+    "title": "Spectral Signatures of Data Quality: Eigenvalue Tail Index as a Diagnostic for Label Noise in Neural Networks",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "We investigate whether spectral properties of neural network weight matrices can predict test accuracy. Under controlled label noise variation, the tail index alpha of the eigenvalue distribution at the network's bottleneck layer predicts test accuracy with leave-one-out R^2 = 0.984 (21 noise levels, 3 seeds per level), far exceeding all baselines: the best conventional metric (Frobenius norm of the optimal layer) achieves LOO R^2 = 0.149. This relationship holds across three architectures (MLP, CNN, ResNet-18) and two datasets (MNIST, CIFAR-10). However, under hyperparameter variation at fixed data quality (180 configurations varying width, depth, learning rate, and weight decay), all spectral and conventional measures are weak predictors (R^2 &lt; 0.25), with simple baselines (global L_2 norm, LOO R^2 = 0.219) slightly outperforming spectral measures (tail alpha, LOO R^2 = 0.167). We therefore frame the tail index as a data quality diagnostic: a powerful detector of label corruption and training set degradation, rather than a universal generalization predictor. A noise detector calibrated on synthetic noise successfully identifies real human annotation errors in CIFAR-10N (9% noise detected with 3% error). We identify the information-processing bottleneck layer as the locus of this signature and connect the observations to the BBP phase transition in spiked random matrix models. We also report a negative result: the level spacing ratio &lt;r&gt; is uninformative for weight matrices due to Wishart universality.",
+    "authors": [
+     "Matthew Loftus"
+    ],
+    "url": "http://arxiv.org/abs/2603.27885v1",
+    "arxiv": "2603.27885v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2306.05497v3",
+    "doi": null,
+    "title": "Enhancing Noise-Robust Losses for Large-Scale Noisy Data Learning",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Large annotated datasets inevitably contain noisy labels, which poses a major challenge for training deep neural networks as they easily memorize the labels. Noise-robust loss functions have emerged as a notable strategy to counteract this issue, but it remains challenging to create a robust loss function which is not susceptible to underfitting. Through a quantitative approach, this paper explores the limited overlap between the network output at initialization and regions of non-vanishing gradients of bounded loss functions in the initial learning phase. Using these insights, we address underfitting of several noise robust losses with a novel method denoted as logit bias, which adds a real number $ε$ to the logit at the position of the correct class. The logit bias enables these losses to achieve state-of-the-art results, even on datasets like WebVision, consisting of over a million images from 1000 classes. In addition, we demonstrate that our method can be used to determine optimal parameters for several loss functions -- without having to train networks. Remarkably, our method determines the hyperparameters based on the number of classes, resulting in loss functions which require zero dataset or noise-dependent parameters.",
+    "authors": [
+     "Max Staats",
+     "Matthias Thamm",
+     "Bernd Rosenow"
+    ],
+    "url": "http://arxiv.org/abs/2306.05497v3",
+    "arxiv": "2306.05497v3"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2409.14401v1",
+    "doi": null,
+    "title": "Investigating the Impact of Hard Samples on Accuracy Reveals In-class Data Imbalance",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "In the AutoML domain, test accuracy is heralded as the quintessential metric for evaluating model efficacy, underpinning a wide array of applications from neural architecture search to hyperparameter optimization. However, the reliability of test accuracy as the primary performance metric has been called into question, notably through research highlighting how label noise can obscure the true ranking of state-of-the-art models. We venture beyond, along another perspective where the existence of hard samples within datasets casts further doubt on the generalization capabilities inferred from test accuracy alone. Our investigation reveals that the distribution of hard samples between training and test sets affects the difficulty levels of those sets, thereby influencing the perceived generalization capability of models. We unveil two distinct generalization pathways-toward easy and hard samples-highlighting the complexity of achieving balanced model evaluation. Finally, we propose a benchmarking procedure for comparing hard sample identification methods, facilitating the advancement of more nuanced approaches in this area. Our primary goal is not to propose a definitive solution but to highlight the limitations of relying primarily on test accuracy as an evaluation metric, even when working with balanced datasets, by introducing the in-class data imbalance problem. By doing so, we aim to stimulate a critical discussion within the research community and open new avenues for research that consider a broader spectrum of model evaluation criteria. The anonymous code is available at https://github.com/PawPuk/CurvBIM blueunder the GPL-3.0 license.",
+    "authors": [
+     "Pawel Pukowski",
+     "Haiping Lu"
+    ],
+    "url": "http://arxiv.org/abs/2409.14401v1",
+    "arxiv": "2409.14401v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2107.02569v1",
+    "doi": null,
+    "title": "Self-training with noisy student model and semi-supervised loss function for dcase 2021 challenge task 4",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "This report proposes a polyphonic sound event detection (SED) method for the DCASE 2021 Challenge Task 4. The proposed SED model consists of two stages: a mean-teacher model for providing target labels regarding weakly labeled or unlabeled data and a self-training-based noisy student model for predicting strong labels for sound events. The mean-teacher model, which is based on the residual convolutional recurrent neural network (RCRNN) for the teacher and student model, is first trained using all the training data from a weakly labeled dataset, an unlabeled dataset, and a strongly labeled synthetic dataset. Then, the trained mean-teacher model predicts the strong label to each of the weakly labeled and unlabeled datasets, which is brought to the noisy student model in the second stage of the proposed SED model. Here, the structure of the noisy student model is identical to the RCRNN-based student model of the mean-teacher model in the first stage. Then, it is self-trained by adding feature noises, such as time-frequency shift, mixup, SpecAugment, and dropout-based model noise. In addition, a semi-supervised loss function is applied to train the noisy student model, which acts as label noise injection. The performance of the proposed SED model is evaluated on the validation set of the DCASE 2021 Challenge Task 4, and then, several ensemble models that combine five-fold validation models with different hyperparameters of the semi-supervised loss function are finally selected as our final models.",
+    "authors": [
+     "Nam Kyun Kim",
+     "Hong Kook Kim"
+    ],
+    "url": "http://arxiv.org/abs/2107.02569v1",
+    "arxiv": "2107.02569v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2012.10630v4",
+    "doi": null,
+    "title": "GLISTER: Generalization based Data Subset Selection for Efficient and Robust Learning",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Large scale machine learning and deep models are extremely data-hungry. Unfortunately, obtaining large amounts of labeled data is expensive, and training state-of-the-art models (with hyperparameter tuning) requires significant computing resources and time. Secondly, real-world data is noisy and imbalanced. As a result, several recent papers try to make the training process more efficient and robust. However, most existing work either focuses on robustness or efficiency, but not both. In this work, we introduce Glister, a GeneraLIzation based data Subset selecTion for Efficient and Robust learning framework. We formulate Glister as a mixed discrete-continuous bi-level optimization problem to select a subset of the training data, which maximizes the log-likelihood on a held-out validation set. Next, we propose an iterative online algorithm Glister-Online, which performs data selection iteratively along with the parameter updates and can be applied to any loss-based learning algorithm. We then show that for a rich class of loss functions including cross-entropy, hinge-loss, squared-loss, and logistic-loss, the inner discrete data selection is an instance of (weakly) submodular optimization, and we analyze conditions for which Glister-Online reduces the validation loss and converges. Finally, we propose Glister-Active, an extension to batch active learning, and we empirically demonstrate the performance of Glister on a wide range of tasks including, (a) data selection to reduce training time, (b) robust learning under label noise and imbalance settings, and (c) batch-active learning with several deep and shallow models. We show that our framework improves upon state of the art both in efficiency and accuracy (in cases (a) and (c)) and is more efficient compared to other state-of-the-art robust learning algorithms in case (b).",
+    "authors": [
+     "Krishnateja Killamsetty",
+     "Durga Sivasubramanian",
+     "Ganesh Ramakrishnan",
+     "Rishabh Iyer"
+    ],
+    "url": "http://arxiv.org/abs/2012.10630v4",
+    "arxiv": "2012.10630v4"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2001.03780v2",
+    "doi": null,
+    "title": "Intelligence, physics and information -- the tradeoff between accuracy and simplicity in machine learning",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "How can we enable machines to make sense of the world, and become better at learning? To approach this goal, I believe viewing intelligence in terms of many integral aspects, and also a universal two-term tradeoff between task performance and complexity, provides two feasible perspectives. In this thesis, I address several key questions in some aspects of intelligence, and study the phase transitions in the two-term tradeoff, using strategies and tools from physics and information. Firstly, how can we make the learning models more flexible and efficient, so that agents can learn quickly with fewer examples? Inspired by how physicists model the world, we introduce a paradigm and an AI Physicist agent for simultaneously learning many small specialized models (theories) and the domain they are accurate, which can then be simplified, unified and stored, facilitating few-shot learning in a continual way. Secondly, for representation learning, when can we learn a good representation, and how does learning depend on the structure of the dataset? We approach this question by studying phase transitions when tuning the tradeoff hyperparameter. In the information bottleneck, we theoretically show that these phase transitions are predictable and reveal structure in the relationships between the data, the model, the learned representation and the loss landscape. Thirdly, how can agents discover causality from observations? We address part of this question by introducing an algorithm that combines prediction and minimizing information from the input, for exploratory causal discovery from observational time series. Fourthly, to make models more robust to label noise, we introduce Rank Pruning, a robust algorithm for classification with noisy labels. I believe that building on the work of my thesis we will be one step closer to enable more intelligent machines that can make sense of the world.",
+    "authors": [
+     "Tailin Wu"
+    ],
+    "url": "http://arxiv.org/abs/2001.03780v2",
+    "arxiv": "2001.03780v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2111.11288v2",
+    "doi": "10.1109/TCSVT.2024.3426994",
+    "title": "SSR: An Efficient and Robust Framework for Learning with Unknown Label Noise",
+    "year": "2021",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Despite the large progress in supervised learning with neural networks, there are significant challenges in obtaining high-quality, large-scale and accurately labelled datasets. In such a context, how to learn in the presence of noisy labels has received more and more attention. As a relatively complex problem, in order to achieve good results, current approaches often integrate components from several fields, such as supervised learning, semi-supervised learning, transfer learning and resulting in complicated methods. Furthermore, they often make multiple assumptions about the type of noise of the data. This affects the model robustness and limits its performance under different noise conditions. In this paper, we consider a novel problem setting, Learning with Unknown Label Noise}(LULN), that is, learning when both the degree and the type of noise are unknown. Under this setting, unlike previous methods that often introduce multiple assumptions and lead to complex solutions, we propose a simple, efficient and robust framework named Sample Selection and Relabelling(SSR), that with a minimal number of hyperparameters achieves SOTA results in various conditions. At the heart of our method is a sample selection and relabelling mechanism based on a non-parametric KNN classifier~(NPK) $g_q$ and a parametric model classifier~(PMC) $g_p$, respectively, to select the clean samples and gradually relabel the noisy samples. Without bells and whistles, such as model co-training, self-supervised pre-training and semi-supervised learning, and with robustness concerning the settings of its few hyper-parameters, our method significantly surpasses previous methods on both CIFAR10/CIFAR100 with synthetic noise and real-world noisy datasets such as WebVision, Clothing1M and ANIMAL-10N. Code is available at https://github.com/MrChenFeng/SSR_BMVC2022.",
+    "authors": [
+     "Chen Feng",
+     "Georgios Tzimiropoulos",
+     "Ioannis Patras"
+    ],
+    "url": "http://arxiv.org/abs/2111.11288v2",
+    "arxiv": "2111.11288v2"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2506.14844v2",
+    "doi": null,
+    "title": "Improving Prostate Gland Segmentation Using Transformer based Architectures",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Inter reader variability and cross site domain shift challenge the automatic segmentation of prostate anatomy using T2 weighted MRI images. This study investigates whether transformer models can retain precision amid such heterogeneity. We compare the performance of UNETR and SwinUNETR in prostate gland segmentation against our previous 3D UNet model [1], based on 546 MRI (T2weighted) volumes annotated by two independent experts. Three training strategies were analyzed: single cohort dataset, 5 fold cross validated mixed cohort, and gland size based dataset. Hyperparameters were tuned by Optuna. The test set, from an independent population of readers, served as the evaluation endpoint (Dice Similarity Coefficient). In single reader training, SwinUNETR achieved an average dice score of 0.816 for Reader#1 and 0.860 for Reader#2, while UNETR scored 0.8 and 0.833 for Readers #1 and #2, respectively, compared to the baseline UNets 0.825 for Reader #1 and 0.851 for Reader #2. SwinUNETR had an average dice score of 0.8583 for Reader#1 and 0.867 for Reader#2 in cross-validated mixed training. For the gland size-based dataset, SwinUNETR achieved an average dice score of 0.902 for Reader#1 subset and 0.894 for Reader#2, using the five-fold mixed training strategy (Reader#1, n=53; Reader#2, n=87) at larger gland size-based subsets, where UNETR performed poorly. Our findings demonstrate that global and shifted-window self-attention effectively reduces label noise and class imbalance sensitivity, resulting in improvements in the Dice score over CNNs by up to five points while maintaining computational efficiency. This contributes to the high robustness of SwinUNETR for clinical deployment.",
+    "authors": [
+     "Shatha Abudalou",
+     "Jung Choi",
+     "Yasin Yilmaz",
+     "Yoganand Balagurunathan"
+    ],
+    "url": "http://arxiv.org/abs/2506.14844v2",
+    "arxiv": "2506.14844v2"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2508.06346v1",
+   "doi": null,
+   "title": "Introducing Fractional Classification Loss for Robust Learning with Noisy Labels",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Robust loss functions are crucial for training deep neural networks in the presence of label noise, yet existing approaches require extensive, dataset-specific hyperparameter tuning. In this work, we introduce Fractional Classification Loss (FCL), an adaptive robust loss that automatically calibrates its robustness to label noise during training. Built within the active-passive loss framework, FCL employs the fractional derivative of the Cross-Entropy (CE) loss as its active component and the Mean Absolute Error (MAE) as its passive loss component. With this formulation, we demonstrate that the fractional derivative order $μ$ spans a family of loss functions that interpolate between MAE-like robustness and CE-like fast convergence. Furthermore, we integrate $μ$ into the gradient-based optimization as a learnable parameter and automatically adjust it to optimize the trade-off between robustness and convergence speed. We reveal that FCL's unique property establishes a critical trade-off that enables the stable learning of $μ$: lower log penalties on difficult or mislabeled examples improve robustness but impose higher penalties on easy or clean data, reducing model confidence in them. Consequently, FCL can dynamically reshape its loss landscape to achieve effective classification performance under label noise. Extensive experiments on benchmark datasets show that FCL achieves state-of-the-art results without the need for manual hyperparameter tuning.",
+   "authors": [
+    "Mert Can Kurucu",
+    "Tufan Kumbasar",
+    "İbrahim Eksin",
+    "Müjde Güzelkaya"
+   ],
+   "url": "http://arxiv.org/abs/2508.06346v1",
+   "arxiv": "2508.06346v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2304.02849v2",
+   "doi": null,
+   "title": "Logistic-Normal Likelihoods for Heteroscedastic Label Noise",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "A natural way of estimating heteroscedastic label noise in regression is to model the observed (potentially noisy) target as a sample from a normal distribution, whose parameters can be learned by minimizing the negative log-likelihood. This formulation has desirable loss attenuation properties, as it reduces the contribution of high-error examples. Intuitively, this behavior can improve robustness against label noise by reducing overfitting. We propose an extension of this simple and probabilistic approach to classification that has the same desirable loss attenuation properties. Furthermore, we discuss and address some practical challenges of this extension. We evaluate the effectiveness of the method by measuring its robustness against label noise in classification. We perform enlightening experiments exploring the inner workings of the method, including sensitivity to hyperparameters, ablation studies, and other insightful analyses.",
+   "authors": [
+    "Erik Englesson",
+    "Amir Mehrpanah",
+    "Hossein Azizpour"
+   ],
+   "url": "http://arxiv.org/abs/2304.02849v2",
+   "arxiv": "2304.02849v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2605.00591v2",
+   "doi": null,
+   "title": "Intrinsic Gradient Suppression for Label-Noise Prompt Tuning in Vision-Language Models",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Contrastive vision-language models like CLIP exhibit remarkable zero-shot generalization. However, prompt tuning remains highly sensitive to label noise, as mislabeled samples generate disproportionately large gradients that can overwhelm pre-trained priors. We argue that because CLIP already provides a near-optimal initialization, adaptation should be inherently conservative, particularly against the extreme gradient updates common in noisy settings. To this end, we propose Double-Softmax Prompt Tuning (DSPT), a hyperparameter-free method for intrinsic gradient suppression. By applying a sequential probabilistic normalization, DSPT induces a self-adaptive saturation zone that suppresses gradients from high-error noisy samples while maintaining informative updates. We also provide both theoretical analysis and empirical evidence about how this mechanism achieves adaptive suppression. This design transforms ``gradient vanishing'', traditionally a training bottleneck, into a principled noise-filtering shield for label-noise prompt tuning. Extensive experiments confirm that this simple, drop-in design achieves state-of-the-art robustness across various noisy benchmarks, outperforming methods with complex architectures and handcrafted hyperparameters.",
+   "authors": [
+    "Jiayu Li",
+    "Jiaxin Qi",
+    "Sheng Zhou",
+    "Jiaqiang Huang",
+    "Xiansheng Hua"
+   ],
+   "url": "http://arxiv.org/abs/2605.00591v2",
+   "arxiv": "2605.00591v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2012.04462v2",
+   "doi": null,
+   "title": "Multi-Objective Interpolation Training for Robustness to Label Noise",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Deep neural networks trained with standard cross-entropy loss memorize noisy labels, which degrades their performance. Most research to mitigate this memorization proposes new robust classification loss functions. Conversely, we propose a Multi-Objective Interpolation Training (MOIT) approach that jointly exploits contrastive learning and classification to mutually help each other and boost performance against label noise. We show that standard supervised contrastive learning degrades in the presence of label noise and propose an interpolation training strategy to mitigate this behavior. We further propose a novel label noise detection method that exploits the robust feature representations learned via contrastive learning to estimate per-sample soft-labels whose disagreements with the original labels accurately identify noisy samples. This detection allows treating noisy samples as unlabeled and training a classifier in a semi-supervised manner to prevent noise memorization and improve representation learning. We further propose MOIT+, a refinement of MOIT by fine-tuning on detected clean samples. Hyperparameter and ablation studies verify the key components of our method. Experiments on synthetic and real-world noise benchmarks demonstrate that MOIT/MOIT+ achieves state-of-the-art results. Code is available at https://git.io/JI40X.",
+   "authors": [
+    "Diego Ortego",
+    "Eric Arazo",
+    "Paul Albert",
+    "Noel E. O'Connor",
+    "Kevin McGuinness"
+   ],
+   "url": "http://arxiv.org/abs/2012.04462v2",
+   "arxiv": "2012.04462v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2508.01239v1",
+   "doi": null,
+   "title": "OCSplats: Observation Completeness Quantification and Label Noise Separation in 3DGS",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "3D Gaussian Splatting (3DGS) has become one of the most promising 3D reconstruction technologies. However, label noise in real-world scenarios-such as moving objects, non-Lambertian surfaces, and shadows-often leads to reconstruction errors. Existing 3DGS-Bsed anti-noise reconstruction methods either fail to separate noise effectively or require scene-specific fine-tuning of hyperparameters, making them difficult to apply in practice. This paper re-examines the problem of anti-noise reconstruction from the perspective of epistemic uncertainty, proposing a novel framework, OCSplats. By combining key technologies such as hybrid noise assessment and observation-based cognitive correction, the accuracy of noise classification in areas with cognitive differences has been significantly improved. Moreover, to address the issue of varying noise proportions in different scenarios, we have designed a label noise classification pipeline based on dynamic anchor points. This pipeline enables OCSplats to be applied simultaneously to scenarios with vastly different noise proportions without adjusting parameters. Extensive experiments demonstrate that OCSplats always achieve leading reconstruction performance and precise label noise classification in scenes of different complexity levels.",
+   "authors": [
+    "Han Ling",
+    "Xian Xu",
+    "Yinghui Sun",
+    "Quansen Sun"
+   ],
+   "url": "http://arxiv.org/abs/2508.01239v1",
+   "arxiv": "2508.01239v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2203.14542v4",
+   "doi": null,
+   "title": "UNICON: Combating Label Noise Through Uniform Selection and Contrastive Learning",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Supervised deep learning methods require a large repository of annotated data; hence, label noise is inevitable. Training with such noisy data negatively impacts the generalization performance of deep neural networks. To combat label noise, recent state-of-the-art methods employ some sort of sample selection mechanism to select a possibly clean subset of data. Next, an off-the-shelf semi-supervised learning method is used for training where rejected samples are treated as unlabeled data. Our comprehensive analysis shows that current selection methods disproportionately select samples from easy (fast learnable) classes while rejecting those from relatively harder ones. This creates class imbalance in the selected clean set and in turn, deteriorates performance under high label noise. In this work, we propose UNICON, a simple yet effective sample selection method which is robust to high label noise. To address the disproportionate selection of easy and hard samples, we introduce a Jensen-Shannon divergence based uniform selection mechanism which does not require any probabilistic modeling and hyperparameter tuning. We complement our selection method with contrastive learning to further combat the memorization of noisy labels. Extensive experimentation on multiple benchmark datasets demonstrates the effectiveness of UNICON; we obtain an 11.4% improvement over the current state-of-the-art on CIFAR100 dataset with a 90% noise rate. Our code is publicly available",
+   "authors": [
+    "Nazmul Karim",
+    "Mamshad Nayeem Rizve",
+    "Nazanin Rahnavard",
+    "Ajmal Mian",
+    "Mubarak Shah"
+   ],
+   "url": "http://arxiv.org/abs/2203.14542v4",
+   "arxiv": "2203.14542v4"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2411.05939v1",
+   "doi": null,
+   "title": "GCI-ViTAL: Gradual Confidence Improvement with Vision Transformers for Active Learning on Label Noise",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Active learning aims to train accurate classifiers while minimizing labeling costs by strategically selecting informative samples for annotation. This study focuses on image classification tasks, comparing AL methods on CIFAR10, CIFAR100, Food101, and the Chest X-ray datasets under varying label noise rates. We investigate the impact of model architecture by comparing Convolutional Neural Networks (CNNs) and Vision Transformer (ViT)-based models. Additionally, we propose a novel deep active learning algorithm, GCI-ViTAL, designed to be robust to label noise. GCI-ViTAL utilizes prediction entropy and the Frobenius norm of last-layer attention vectors compared to class-centric clean set attention vectors. Our method identifies samples that are both uncertain and semantically divergent from typical images in their assigned class. This allows GCI-ViTAL to select informative data points even in the presence of label noise while flagging potentially mislabeled candidates. Label smoothing is applied to train a model that is not overly confident about potentially noisy labels. We evaluate GCI-ViTAL under varying levels of symmetric label noise and compare it to five other AL strategies. Our results demonstrate that using ViTs leads to significant performance improvements over CNNs across all AL strategies, particularly in noisy label settings. We also find that using the semantic information of images as label grounding helps in training a more robust model under label noise. Notably, we do not perform extensive hyperparameter tuning, providing an out-of-the-box comparison that addresses the common challenge practitioners face in selecting models and active learning strategies without an exhaustive literature review on training and fine-tuning vision models on real-world application data.",
+   "authors": [
+    "Moseli Mots'oehli",
+    "kyungim Baek"
+   ],
+   "url": "http://arxiv.org/abs/2411.05939v1",
+   "arxiv": "2411.05939v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2002.06541v1",
+   "doi": null,
+   "title": "Learning Not to Learn in the Presence of Noisy Labels",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Learning in the presence of label noise is a challenging yet important task: it is crucial to design models that are robust in the presence of mislabeled datasets. In this paper, we discover that a new class of loss functions called the gambler's loss provides strong robustness to label noise across various levels of corruption. We show that training with this loss function encourages the model to \"abstain\" from learning on the data points with noisy labels, resulting in a simple and effective method to improve robustness and generalization. In addition, we propose two practical extensions of the method: 1) an analytical early stopping criterion to approximately stop training before the memorization of noisy labels, as well as 2) a heuristic for setting hyperparameters which do not require knowledge of the noise corruption rate. We demonstrate the effectiveness of our method by achieving strong results across three image and text classification tasks as compared to existing baselines.",
+   "authors": [
+    "Liu Ziyin",
+    "Blair Chen",
+    "Ru Wang",
+    "Paul Pu Liang",
+    "Ruslan Salakhutdinov",
+    "Louis-Philippe Morency",
+    "Masahito Ueda"
+   ],
+   "url": "http://arxiv.org/abs/2002.06541v1",
+   "arxiv": "2002.06541v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2106.15292v3",
+   "doi": null,
+   "title": "Adaptive Sample Selection for Robust Learning under Label Noise",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Deep Neural Networks (DNNs) have been shown to be susceptible to memorization or overfitting in the presence of noisily-labelled data. For the problem of robust learning under such noisy data, several algorithms have been proposed. A prominent class of algorithms rely on sample selection strategies wherein, essentially, a fraction of samples with loss values below a certain threshold are selected for training. These algorithms are sensitive to such thresholds, and it is difficult to fix or learn these thresholds. Often, these algorithms also require information such as label noise rates which are typically unavailable in practice. In this paper, we propose an adaptive sample selection strategy that relies only on batch statistics of a given mini-batch to provide robustness against label noise. The algorithm does not have any additional hyperparameters for sample selection, does not need any information on noise rates and does not need access to separate data with clean labels. We empirically demonstrate the effectiveness of our algorithm on benchmark datasets.",
+   "authors": [
+    "Deep Patel",
+    "P. S. Sastry"
+   ],
+   "url": "http://arxiv.org/abs/2106.15292v3",
+   "arxiv": "2106.15292v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2504.11966v2",
+   "doi": null,
+   "title": "Exploring Video-Based Driver Activity Recognition under Noisy Labels",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "As an open research topic in the field of deep learning, learning with noisy labels has attracted much attention and grown rapidly over the past ten years. Learning with label noise is crucial for driver distraction behavior recognition, as real-world video data often contains mislabeled samples, impacting model reliability and performance. However, label noise learning is barely explored in the driver activity recognition field. In this paper, we propose the first label noise learning approach for the driver activity recognition task. Based on the cluster assumption, we initially enable the model to learn clustering-friendly low-dimensional representations from given videos and assign the resultant embeddings into clusters. We subsequently perform co-refinement within each cluster to smooth the classifier outputs. Furthermore, we propose a flexible sample selection strategy that combines two selection criteria without relying on any hyperparameters to filter clean samples from the training dataset. We also incorporate a self-adaptive parameter into the sample selection process to enforce balancing across classes. A comprehensive variety of experiments on the public Drive&amp;Act dataset for all granularity levels demonstrates the superior performance of our method in comparison with other label-denoising methods derived from the image classification field. The source code is available at https://github.com/ilonafan/DAR-noisy-labels.",
+   "authors": [
+    "Linjuan Fan",
+    "Di Wen",
+    "Kunyu Peng",
+    "Kailun Yang",
+    "Jiaming Zhang",
+    "Ruiping Liu",
+    "Yufan Chen",
+    "Junwei Zheng"
+   ],
+   "url": "http://arxiv.org/abs/2504.11966v2",
+   "arxiv": "2504.11966v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2609.22053v1",
+   "doi": null,
+   "title": "Particle Competition and Cooperation for Robust Graph Convolutional Network Learning Under Label Noise",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Graph Convolutional Networks (GCNs) are highly sensitive to label noise, since corrupted supervision can propagate through the graph and degrade learned node representations. This work proposes PCC+GCN, a hybrid framework that uses Particle Competition and Cooperation (PCC) as a graph-based label-refinement stage before GCN training. PCC identifies suspicious labeled nodes through particle domination dynamics and determines whether their labels should be preserved, removed, or reassigned before GCN training. The framework also allows the graph used by PCC to be augmented with feature-based $k$-nearest-neighbor edges, while the GCN itself is trained on the original graph structure and node features. The proposed method was evaluated on ten graph datasets from the NoisyGL benchmark under conventional Uniform, Pair, and Random label noise, as well as under instance-dependent label noise. A detailed hyperparameter analysis was also conducted on Cora, CiteSeer, and PubMed. Under conventional noise, PCC+GCN achieved the highest overall average accuracy and the best average rank among the evaluated methods, with an average gain of $1.67$ percentage points over the baseline GCN across the clean setting and all noisy scenarios. Under instance-dependent noise, PCC+GCN remained competitive with the best-performing robust methods while requiring substantially lower execution time, being the fastest robust method on eight of the ten datasets. The results indicate that PCC-based label refinement provides an effective and computationally efficient preprocessing strategy for improving GCN robustness under noisy supervision.",
+   "authors": [
+    "Fabricio Breve"
+   ],
+   "url": "http://arxiv.org/abs/2609.22053v1",
+   "arxiv": "2609.22053v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1809.05934v2",
+   "doi": null,
+   "title": "Maximum-Entropy Fine-Grained Classification",
+   "year": "2018",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Fine-Grained Visual Classification (FGVC) is an important computer vision problem that involves small diversity within the different classes, and often requires expert annotators to collect data. Utilizing this notion of small visual diversity, we revisit Maximum-Entropy learning in the context of fine-grained classification, and provide a training routine that maximizes the entropy of the output probability distribution for training convolutional neural networks on FGVC tasks. We provide a theoretical as well as empirical justification of our approach, and achieve state-of-the-art performance across a variety of classification tasks in FGVC, that can potentially be extended to any fine-tuning task. Our method is robust to different hyperparameter values, amount of training data and amount of training label noise and can hence be a valuable tool in many similar problems.",
+   "authors": [
+    "Abhimanyu Dubey",
+    "Otkrist Gupta",
+    "Ramesh Raskar",
+    "Nikhil Naik"
+   ],
+   "url": "http://arxiv.org/abs/1809.05934v2",
+   "arxiv": "1809.05934v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2512.13237v1",
+   "doi": null,
+   "title": "Learning to Retrieve with Weakened Labels: Robust Training under Label Noise",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Neural Encoders are frequently used in the NLP domain to perform dense retrieval tasks, for instance, to generate the candidate documents for a given query in question-answering tasks. However, sparse annotation and label noise in the training data make it challenging to train or fine-tune such retrieval models. Although existing works have attempted to mitigate these problems by incorporating modified loss functions or data cleaning, these approaches either require some hyperparameters to tune during training or add substantial complexity to the training setup. In this work, we consider a label weakening approach to generate robust retrieval models in the presence of label noise. Instead of enforcing a single, potentially erroneous label for each query document pair, we allow for a set of plausible labels derived from both the observed supervision and the model's confidence scores. We perform an extensive evaluation considering two retrieval models, one re-ranking model, considering four diverse ranking datasets. To this end, we also consider a realistic noisy setting by using a semantic-aware noise generation technique to generate different ratios of noise. Our initial results show that label weakening can improve the performance of the retrieval tasks in comparison to 10 different state-of-the-art loss functions.",
+   "authors": [
+    "Arnab Sharma"
+   ],
+   "url": "http://arxiv.org/abs/2512.13237v1",
+   "arxiv": "2512.13237v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2210.16400v2",
+   "doi": null,
+   "title": "Flatter, faster: scaling momentum for optimal speedup of SGD",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Commonly used optimization algorithms often show a trade-off between good generalization and fast training times. For instance, stochastic gradient descent (SGD) tends to have good generalization; however, adaptive gradient methods have superior training times. Momentum can help accelerate training with SGD, but so far there has been no principled way to select the momentum hyperparameter. Here we study training dynamics arising from the interplay between SGD with label noise and momentum in the training of overparametrized neural networks. We find that scaling the momentum hyperparameter $1-β$ with the learning rate to the power of $2/3$ maximally accelerates training, without sacrificing generalization. To analytically derive this result we develop an architecture-independent framework, where the main assumption is the existence of a degenerate manifold of global minimizers, as is natural in overparametrized models. Training dynamics display the emergence of two characteristic timescales that are well-separated for generic values of the hyperparameters. The maximum acceleration of training is reached when these two timescales meet, which in turn determines the scaling limit we propose. We confirm our scaling rule for synthetic regression problems (matrix sensing and teacher-student paradigm) and classification for realistic datasets (ResNet-18 on CIFAR10, 6-layer MLP on FashionMNIST), suggesting the robustness of our scaling rule to variations in architectures and datasets.",
+   "authors": [
+    "Aditya Cowsik",
+    "Tankut Can",
+    "Paolo Glorioso"
+   ],
+   "url": "http://arxiv.org/abs/2210.16400v2",
+   "arxiv": "2210.16400v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/1803.09050v3",
+   "doi": null,
+   "title": "Learning to Reweight Examples for Robust Deep Learning",
+   "year": "2018",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Deep neural networks have been shown to be very powerful modeling tools for many supervised learning tasks involving complex input patterns. However, they can also easily overfit to training set biases and label noises. In addition to various regularizers, example reweighting algorithms are popular solutions to these problems, but they require careful tuning of additional hyperparameters, such as example mining schedules and regularization hyperparameters. In contrast to past reweighting methods, which typically consist of functions of the cost value of each example, in this work we propose a novel meta-learning algorithm that learns to assign weights to training examples based on their gradient directions. To determine the example weights, our method performs a meta gradient descent step on the current mini-batch example weights (which are initialized from zero) to minimize the loss on a clean unbiased validation set. Our proposed method can be easily implemented on any type of deep network, does not require any additional hyperparameter tuning, and achieves impressive performance on class imbalance and corrupted label problems where only a small amount of clean validation data is available.",
+   "authors": [
+    "Mengye Ren",
+    "Wenyuan Zeng",
+    "Bin Yang",
+    "Raquel Urtasun"
+   ],
+   "url": "http://arxiv.org/abs/1803.09050v3",
+   "arxiv": "1803.09050v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2607.15566v2",
+   "doi": null,
+   "title": "Efficient Physiological Prior-Driven Label Refinement for Cross-Subject EEG Emotion Recognition",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Electroencephalography (EEG)-based emotion recognition captures affective neural signals with high temporal precision, but cross-subject variability and label noise remain critical challenges to its practical healthcare deployment. Existing label-denoising methods lack physiological grounding, while physiology-informed approaches rely on hand-crafted hyperparameters. To bridge these two paradigms, we propose PhyDA, a plug-and-play, tuning-free framework that unifies neurophysiological priors with data-driven label refinement. PhyDA comprises two modules. Since cross-subject variability renders global thresholds suboptimal, the Physiological Noise Quantifier (PhyNQ) exploits a spectral slope} to produce a subject-specific noise score, providing a neurophysiologically interpretable quality assessment {that naturally adapts to each individual. The Data-Adaptive Label Refiner (DALR) directly adopts this noise score as the contamination ratio to drive a label refinement pipeline that requires no additional neural network training, thereby directly mitigating the impact of inter-subject label noise. Extensive experiments on three public datasets (DEAP, SEED, SEED-IV) across seven backbone architectures under strict leave-one-subject-out cross-validation demonstrate that PhyDA consistently and significantly outperforms both general and EEG-tailored label-denoising baselines, achieving average accuracy gains of 2.76%, 2.66%, and 3.32%, respectively. Visualization further confirms its neurophysiological interpretability and practical robustness.",
+   "authors": [
+    "Hongyu Zhu",
+    "Lin Chen",
+    "Yuming Fu",
+    "Sheng Huang",
+    "Luwen Huangfu",
+    "Mounim A. El-Yacoubi",
+    "Mingsheng Shang",
+    "Dajun Zeng"
+   ],
+   "url": "http://arxiv.org/abs/2607.15566v2",
+   "arxiv": "2607.15566v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2103.05863v2",
+   "doi": null,
+   "title": "AutoDO: Robust AutoAugment for Biased Data with Label Noise via Scalable Probabilistic Implicit Differentiation",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "AutoAugment has sparked an interest in automated augmentation methods for deep learning models. These methods estimate image transformation policies for train data that improve generalization to test data. While recent papers evolved in the direction of decreasing policy search complexity, we show that those methods are not robust when applied to biased and noisy data. To overcome these limitations, we reformulate AutoAugment as a generalized automated dataset optimization (AutoDO) task that minimizes the distribution shift between test data and distorted train dataset. In our AutoDO model, we explicitly estimate a set of per-point hyperparameters to flexibly change distribution of train data. In particular, we include hyperparameters for augmentation, loss weights, and soft-labels that are jointly estimated using implicit differentiation. We develop a theoretical probabilistic interpretation of this framework using Fisher information and show that its complexity scales linearly with the dataset size. Our experiments on SVHN, CIFAR-10/100, and ImageNet classification show up to 9.3% improvement for biased datasets with label noise compared to prior methods and, importantly, up to 36.6% gain for underrepresented SVHN classes.",
+   "authors": [
+    "Denis Gudovskiy",
+    "Luca Rigazio",
+    "Shun Ishizaka",
+    "Kazuki Kozuka",
+    "Sotaro Tsukizawa"
+   ],
+   "url": "http://arxiv.org/abs/2103.05863v2",
+   "arxiv": "2103.05863v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2010.12648v1",
+   "doi": null,
+   "title": "An Investigation of how Label Smoothing Affects Generalization",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "It has been hypothesized that label smoothing can reduce overfitting and improve generalization, and current empirical evidence seems to corroborate these effects. However, there is a lack of mathematical understanding of when and why such empirical improvements occur. In this paper, as a step towards understanding why label smoothing is effective, we propose a theoretical framework to show how label smoothing provides in controlling the generalization loss. In particular, we show that this benefit can be precisely formulated and identified in the label noise setting, where the training is partially mislabeled. Our theory also predicts the existence of an optimal label smoothing point, a single value for the label smoothing hyperparameter that minimizes generalization loss. Extensive experiments are done to confirm the predictions of our theory. We believe that our findings will help both theoreticians and practitioners understand label smoothing, and better apply them to real-world datasets.",
+   "authors": [
+    "Blair Chen",
+    "Liu Ziyin",
+    "Zihao Wang",
+    "Paul Pu Liang"
+   ],
+   "url": "http://arxiv.org/abs/2010.12648v1",
+   "arxiv": "2010.12648v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2012.04193v1",
+   "doi": null,
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng-Ann Heng"
+   ],
+   "url": "http://arxiv.org/abs/2012.04193v1",
+   "arxiv": "2012.04193v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2401.14343v1",
+   "doi": null,
+   "title": "Class-attribute Priors: Adapting Optimization to Heterogeneity and Fairness Objective",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Modern classification problems exhibit heterogeneities across individual classes: Each class may have unique attributes, such as sample size, label quality, or predictability (easy vs difficult), and variable importance at test-time. Without care, these heterogeneities impede the learning process, most notably, when optimizing fairness objectives. Confirming this, under a gaussian mixture setting, we show that the optimal SVM classifier for balanced accuracy needs to be adaptive to the class attributes. This motivates us to propose CAP: An effective and general method that generates a class-specific learning strategy (e.g. hyperparameter) based on the attributes of that class. This way, optimization process better adapts to heterogeneities. CAP leads to substantial improvements over the naive approach of assigning separate hyperparameters to each class. We instantiate CAP for loss function design and post-hoc logit adjustment, with emphasis on label-imbalanced problems. We show that CAP is competitive with prior art and its flexibility unlocks clear benefits for fairness objectives beyond balanced accuracy. Finally, we evaluate CAP on problems with label noise as well as weighted test objectives to showcase how CAP can jointly adapt to different heterogeneities.",
+   "authors": [
+    "Xuechen Zhang",
+    "Mingchen Li",
+    "Jiasi Chen",
+    "Christos Thrampoulidis",
+    "Samet Oymak"
+   ],
+   "url": "http://arxiv.org/abs/2401.14343v1",
+   "arxiv": "2401.14343v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2302.09114v1",
+   "doi": null,
+   "title": "Smoothly Giving up: Robustness for Simple Models",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "There is a growing need for models that are interpretable and have reduced energy and computational cost (e.g., in health care analytics and federated learning). Examples of algorithms to train such models include logistic regression and boosting. However, one challenge facing these algorithms is that they provably suffer from label noise; this has been attributed to the joint interaction between oft-used convex loss functions and simpler hypothesis classes, resulting in too much emphasis being placed on outliers. In this work, we use the margin-based $α$-loss, which continuously tunes between canonical convex and quasi-convex losses, to robustly train simple models. We show that the $α$ hyperparameter smoothly introduces non-convexity and offers the benefit of \"giving up\" on noisy training examples. We also provide results on the Long-Servedio dataset for boosting and a COVID-19 survey dataset for logistic regression, highlighting the efficacy of our approach across multiple relevant domains.",
+   "authors": [
+    "Tyler Sypherd",
+    "Nathan Stromberg",
+    "Richard Nock",
+    "Visar Berisha",
+    "Lalitha Sankar"
+   ],
+   "url": "http://arxiv.org/abs/2302.09114v1",
+   "arxiv": "2302.09114v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2509.21748v1",
+   "doi": null,
+   "title": "SubZeroCore: A Submodular Approach with Zero Training for Coreset Selection",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "The goal of coreset selection is to identify representative subsets of datasets for efficient model training. Yet, existing approaches paradoxically require expensive training-based signals, e.g., gradients, decision boundary estimates or forgetting counts, computed over the entire dataset prior to pruning, which undermines their very purpose by requiring training on samples they aim to avoid. We introduce SubZeroCore, a novel, training-free coreset selection method that integrates submodular coverage and density into a single, unified objective. To achieve this, we introduce a sampling strategy based on a closed-form solution to optimally balance these objectives, guided by a single hyperparameter that explicitly controls the desired coverage for local density measures. Despite no training, extensive evaluations show that SubZeroCore matches training-based baselines and significantly outperforms them at high pruning rates, while dramatically reducing computational overhead. SubZeroCore also demonstrates superior robustness to label noise, highlighting its practical effectiveness and scalability for real-world scenarios.",
+   "authors": [
+    "Brian B. Moser",
+    "Tobias C. Nauen",
+    "Arundhati S. Shanbhag",
+    "Federico Raue",
+    "Stanislav Frolov",
+    "Joachim Folz",
+    "Andreas Dengel"
+   ],
+   "url": "http://arxiv.org/abs/2509.21748v1",
+   "arxiv": "2509.21748v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2509.11163v1",
+   "doi": null,
+   "title": "GK-SMOTE: A Hyperparameter-free Noise-Resilient Gaussian KDE-Based Oversampling Approach",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Imbalanced classification is a significant challenge in machine learning, especially in critical applications like medical diagnosis, fraud detection, and cybersecurity. Traditional oversampling techniques, such as SMOTE, often fail to handle label noise and complex data distributions, leading to reduced classification accuracy. In this paper, we propose GK-SMOTE, a hyperparameter-free, noise-resilient extension of SMOTE, built on Gaussian Kernel Density Estimation (KDE). GK-SMOTE enhances class separability by generating synthetic samples in high-density minority regions, while effectively avoiding noisy or ambiguous areas. This self-adaptive approach uses Gaussian KDE to differentiate between safe and noisy regions, ensuring more accurate sample generation without requiring extensive parameter tuning. Our extensive experiments on diverse binary classification datasets demonstrate that GK-SMOTE outperforms existing state-of-the-art oversampling techniques across key evaluation metrics, including MCC, Balanced Accuracy, and AUPRC. The proposed method offers a robust, efficient solution for imbalanced classification tasks, especially in noisy data environments, making it an attractive choice for real-world applications.",
+   "authors": [
+    "Mahabubur Rahman Miraj",
+    "Hongyu Huang",
+    "Ting Yang",
+    "Jinxue Zhao",
+    "Nankun Mu",
+    "Xinyu Lei"
+   ],
+   "url": "http://arxiv.org/abs/2509.11163v1",
+   "arxiv": "2509.11163v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2605.05908v1",
+   "doi": null,
+   "title": "Architecture-agnostic Lipschitz-constant Bayesian header and its application to resolve semantically proximal classification errors with vision transformers",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Label noise remains a critical bottleneck for the generalization of supervised deep learning models, particularly when errors are structured rather than random. Standard robust training methods often fail in the presence of such semantically proximal classification errors. This work presents an architecture-agnostic Lipschitz-constant Bayesian header that can be integrated into feature extractors such as vision transformers, yielding the bi-Lipschitz-constrained Bayesian Vision Transformer (LipB-ViT). In contrast to conventional Bayesian layers, our approach enforces spectral normalization on both the mean and log-variance of the variational weights, which promotes calibrated predictive uncertainty and mitigates noise amplification. We further propose a novel metric to jointly capture uncertainty and confidence across misclassification rates, as well as an adaptive arithmetic-mean fusion scheme that combines feature-space proximity with predictive uncertainty to detect corrupted labels outperforming the state of the art k-nearest neighbor based identification methods by more than 7% reaching a recall of more than 0.93 at 15% semantically misclassified labels. Although computational costs increase due to Monte Carlo sampling, the method offers plug-and-play compatibility with pre-trained backbones and consistent hyperparameters across domains, suggesting strong utility for high-stakes applications with variable annotation reliability. The stabilized confidence estimates serve as the foundation for an analysis pipeline that jointly assesses dataset quality and label noise, yielding a second novel metric for their combined quantification. Lastly, we systematically evaluate LipB-ViT under both structured (adversarial) and unstructured noise at inference time, demonstrating its robustness in realistic high-noise and attack scenarios. We compare its performance against baseline methods.",
+   "authors": [
+    "Frederik Schäfer",
+    "Luis Mandl",
+    "Lars Kälber",
+    "Tim Ricken"
+   ],
+   "url": "http://arxiv.org/abs/2605.05908v1",
+   "arxiv": "2605.05908v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2206.10011v2",
+   "doi": null,
+   "title": "When Does Re-initialization Work?",
+   "year": "2022",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Re-initializing a neural network during training has been observed to improve generalization in recent works. Yet it is neither widely adopted in deep learning practice nor is it often used in state-of-the-art training protocols. This raises the question of when re-initialization works, and whether it should be used together with regularization techniques such as data augmentation, weight decay and learning rate schedules. In this work, we conduct an extensive empirical comparison of standard training with a selection of re-initialization methods to answer this question, training over 15,000 models on a variety of image classification benchmarks. We first establish that such methods are consistently beneficial for generalization in the absence of any other regularization. However, when deployed alongside other carefully tuned regularization techniques, re-initialization methods offer little to no added benefit for generalization, although optimal generalization performance becomes less sensitive to the choice of learning rate and weight decay hyperparameters. To investigate the impact of re-initialization methods on noisy data, we also consider learning under label noise. Surprisingly, in this case, re-initialization significantly improves upon standard training, even in the presence of other carefully tuned regularization techniques.",
+   "authors": [
+    "Sheheryar Zaidi",
+    "Tudor Berariu",
+    "Hyunjik Kim",
+    "Jörg Bornschein",
+    "Claudia Clopath",
+    "Yee Whye Teh",
+    "Razvan Pascanu"
+   ],
+   "url": "http://arxiv.org/abs/2206.10011v2",
+   "arxiv": "2206.10011v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2105.08919v1",
+   "doi": null,
+   "title": "Comparing Kullback-Leibler Divergence and Mean Squared Error Loss in Knowledge Distillation",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Knowledge distillation (KD), transferring knowledge from a cumbersome teacher model to a lightweight student model, has been investigated to design efficient neural architectures. Generally, the objective function of KD is the Kullback-Leibler (KL) divergence loss between the softened probability distributions of the teacher model and the student model with the temperature scaling hyperparameter tau. Despite its widespread use, few studies have discussed the influence of such softening on generalization. Here, we theoretically show that the KL divergence loss focuses on the logit matching when tau increases and the label matching when tau goes to 0 and empirically show that the logit matching is positively correlated to performance improvement in general. From this observation, we consider an intuitive KD loss function, the mean squared error (MSE) between the logit vectors, so that the student model can directly learn the logit of the teacher model. The MSE loss outperforms the KL divergence loss, explained by the difference in the penultimate layer representations between the two losses. Furthermore, we show that sequential distillation can improve performance and that KD, particularly when using the KL divergence loss with small tau, mitigates the label noise. The code to reproduce the experiments is publicly available online at https://github.com/jhoon-oh/kd_data/.",
+   "authors": [
+    "Taehyeon Kim",
+    "Jaehoon Oh",
+    "NakYil Kim",
+    "Sangwook Cho",
+    "Se-Young Yun"
+   ],
+   "url": "http://arxiv.org/abs/2105.08919v1",
+   "arxiv": "2105.08919v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2610.04507v1",
+   "doi": null,
+   "title": "LoRA's Second Descent Extends Beyond Parameter Parity",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Double descent has sparked considerable interest, with recent work relating it to the data, the model and the learning configuration. Practical fine-tuning commonly involves training a small adapter on top of frozen pretrained weights, as in low-rank adaptation (LoRA). The adapter's rank is the hyperparameter that sets its capacity, yet how this rank relates to double descent has not been well explored. We quantify this relation under label noise on four vision backbones and a 7B language model with a module-matched rank sweep (MMRS), which extends past full rank and compares every rank with dense fine-tuning of the same modules, paired by seed. On DeiT-Tiny, risk is lowest at rank one and rises sharply as the adapter becomes able to fit the noisy labels, forming an interpolation cliff. Past the peak, risk falls again, but every tested post-peak rank that still saves parameters remains above dense risk. Rank-one LoRA outperforms dense fine-tuning on three of the four vision backbones, consistent with strong regularization at small rank. LoRA thus exhibits a second descent, but matches dense risk only after losing its parameter advantage, first on DeiT-Tiny at four times dense's projection weights. Code is available at https://anonymous.4open.science/r/lora-second-descent-C7B5.",
+   "authors": [
+    "Yueran Ma"
+   ],
+   "url": "http://arxiv.org/abs/2610.04507v1",
+   "arxiv": "2610.04507v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2603.27885v1",
+   "doi": null,
+   "title": "Spectral Signatures of Data Quality: Eigenvalue Tail Index as a Diagnostic for Label Noise in Neural Networks",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "We investigate whether spectral properties of neural network weight matrices can predict test accuracy. Under controlled label noise variation, the tail index alpha of the eigenvalue distribution at the network's bottleneck layer predicts test accuracy with leave-one-out R^2 = 0.984 (21 noise levels, 3 seeds per level), far exceeding all baselines: the best conventional metric (Frobenius norm of the optimal layer) achieves LOO R^2 = 0.149. This relationship holds across three architectures (MLP, CNN, ResNet-18) and two datasets (MNIST, CIFAR-10). However, under hyperparameter variation at fixed data quality (180 configurations varying width, depth, learning rate, and weight decay), all spectral and conventional measures are weak predictors (R^2 &lt; 0.25), with simple baselines (global L_2 norm, LOO R^2 = 0.219) slightly outperforming spectral measures (tail alpha, LOO R^2 = 0.167). We therefore frame the tail index as a data quality diagnostic: a powerful detector of label corruption and training set degradation, rather than a universal generalization predictor. A noise detector calibrated on synthetic noise successfully identifies real human annotation errors in CIFAR-10N (9% noise detected with 3% error). We identify the information-processing bottleneck layer as the locus of this signature and connect the observations to the BBP phase transition in spiked random matrix models. We also report a negative result: the level spacing ratio &lt;r&gt; is uninformative for weight matrices due to Wishart universality.",
+   "authors": [
+    "Matthew Loftus"
+   ],
+   "url": "http://arxiv.org/abs/2603.27885v1",
+   "arxiv": "2603.27885v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2306.05497v3",
+   "doi": null,
+   "title": "Enhancing Noise-Robust Losses for Large-Scale Noisy Data Learning",
+   "year": "2023",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Large annotated datasets inevitably contain noisy labels, which poses a major challenge for training deep neural networks as they easily memorize the labels. Noise-robust loss functions have emerged as a notable strategy to counteract this issue, but it remains challenging to create a robust loss function which is not susceptible to underfitting. Through a quantitative approach, this paper explores the limited overlap between the network output at initialization and regions of non-vanishing gradients of bounded loss functions in the initial learning phase. Using these insights, we address underfitting of several noise robust losses with a novel method denoted as logit bias, which adds a real number $ε$ to the logit at the position of the correct class. The logit bias enables these losses to achieve state-of-the-art results, even on datasets like WebVision, consisting of over a million images from 1000 classes. In addition, we demonstrate that our method can be used to determine optimal parameters for several loss functions -- without having to train networks. Remarkably, our method determines the hyperparameters based on the number of classes, resulting in loss functions which require zero dataset or noise-dependent parameters.",
+   "authors": [
+    "Max Staats",
+    "Matthias Thamm",
+    "Bernd Rosenow"
+   ],
+   "url": "http://arxiv.org/abs/2306.05497v3",
+   "arxiv": "2306.05497v3"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2409.14401v1",
+   "doi": null,
+   "title": "Investigating the Impact of Hard Samples on Accuracy Reveals In-class Data Imbalance",
+   "year": "2024",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "In the AutoML domain, test accuracy is heralded as the quintessential metric for evaluating model efficacy, underpinning a wide array of applications from neural architecture search to hyperparameter optimization. However, the reliability of test accuracy as the primary performance metric has been called into question, notably through research highlighting how label noise can obscure the true ranking of state-of-the-art models. We venture beyond, along another perspective where the existence of hard samples within datasets casts further doubt on the generalization capabilities inferred from test accuracy alone. Our investigation reveals that the distribution of hard samples between training and test sets affects the difficulty levels of those sets, thereby influencing the perceived generalization capability of models. We unveil two distinct generalization pathways-toward easy and hard samples-highlighting the complexity of achieving balanced model evaluation. Finally, we propose a benchmarking procedure for comparing hard sample identification methods, facilitating the advancement of more nuanced approaches in this area. Our primary goal is not to propose a definitive solution but to highlight the limitations of relying primarily on test accuracy as an evaluation metric, even when working with balanced datasets, by introducing the in-class data imbalance problem. By doing so, we aim to stimulate a critical discussion within the research community and open new avenues for research that consider a broader spectrum of model evaluation criteria. The anonymous code is available at https://github.com/PawPuk/CurvBIM blueunder the GPL-3.0 license.",
+   "authors": [
+    "Pawel Pukowski",
+    "Haiping Lu"
+   ],
+   "url": "http://arxiv.org/abs/2409.14401v1",
+   "arxiv": "2409.14401v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2107.02569v1",
+   "doi": null,
+   "title": "Self-training with noisy student model and semi-supervised loss function for dcase 2021 challenge task 4",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "This report proposes a polyphonic sound event detection (SED) method for the DCASE 2021 Challenge Task 4. The proposed SED model consists of two stages: a mean-teacher model for providing target labels regarding weakly labeled or unlabeled data and a self-training-based noisy student model for predicting strong labels for sound events. The mean-teacher model, which is based on the residual convolutional recurrent neural network (RCRNN) for the teacher and student model, is first trained using all the training data from a weakly labeled dataset, an unlabeled dataset, and a strongly labeled synthetic dataset. Then, the trained mean-teacher model predicts the strong label to each of the weakly labeled and unlabeled datasets, which is brought to the noisy student model in the second stage of the proposed SED model. Here, the structure of the noisy student model is identical to the RCRNN-based student model of the mean-teacher model in the first stage. Then, it is self-trained by adding feature noises, such as time-frequency shift, mixup, SpecAugment, and dropout-based model noise. In addition, a semi-supervised loss function is applied to train the noisy student model, which acts as label noise injection. The performance of the proposed SED model is evaluated on the validation set of the DCASE 2021 Challenge Task 4, and then, several ensemble models that combine five-fold validation models with different hyperparameters of the semi-supervised loss function are finally selected as our final models.",
+   "authors": [
+    "Nam Kyun Kim",
+    "Hong Kook Kim"
+   ],
+   "url": "http://arxiv.org/abs/2107.02569v1",
+   "arxiv": "2107.02569v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2012.10630v4",
+   "doi": null,
+   "title": "GLISTER: Generalization based Data Subset Selection for Efficient and Robust Learning",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Large scale machine learning and deep models are extremely data-hungry. Unfortunately, obtaining large amounts of labeled data is expensive, and training state-of-the-art models (with hyperparameter tuning) requires significant computing resources and time. Secondly, real-world data is noisy and imbalanced. As a result, several recent papers try to make the training process more efficient and robust. However, most existing work either focuses on robustness or efficiency, but not both. In this work, we introduce Glister, a GeneraLIzation based data Subset selecTion for Efficient and Robust learning framework. We formulate Glister as a mixed discrete-continuous bi-level optimization problem to select a subset of the training data, which maximizes the log-likelihood on a held-out validation set. Next, we propose an iterative online algorithm Glister-Online, which performs data selection iteratively along with the parameter updates and can be applied to any loss-based learning algorithm. We then show that for a rich class of loss functions including cross-entropy, hinge-loss, squared-loss, and logistic-loss, the inner discrete data selection is an instance of (weakly) submodular optimization, and we analyze conditions for which Glister-Online reduces the validation loss and converges. Finally, we propose Glister-Active, an extension to batch active learning, and we empirically demonstrate the performance of Glister on a wide range of tasks including, (a) data selection to reduce training time, (b) robust learning under label noise and imbalance settings, and (c) batch-active learning with several deep and shallow models. We show that our framework improves upon state of the art both in efficiency and accuracy (in cases (a) and (c)) and is more efficient compared to other state-of-the-art robust learning algorithms in case (b).",
+   "authors": [
+    "Krishnateja Killamsetty",
+    "Durga Sivasubramanian",
+    "Ganesh Ramakrishnan",
+    "Rishabh Iyer"
+   ],
+   "url": "http://arxiv.org/abs/2012.10630v4",
+   "arxiv": "2012.10630v4"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2001.03780v2",
+   "doi": null,
+   "title": "Intelligence, physics and information -- the tradeoff between accuracy and simplicity in machine learning",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "How can we enable machines to make sense of the world, and become better at learning? To approach this goal, I believe viewing intelligence in terms of many integral aspects, and also a universal two-term tradeoff between task performance and complexity, provides two feasible perspectives. In this thesis, I address several key questions in some aspects of intelligence, and study the phase transitions in the two-term tradeoff, using strategies and tools from physics and information. Firstly, how can we make the learning models more flexible and efficient, so that agents can learn quickly with fewer examples? Inspired by how physicists model the world, we introduce a paradigm and an AI Physicist agent for simultaneously learning many small specialized models (theories) and the domain they are accurate, which can then be simplified, unified and stored, facilitating few-shot learning in a continual way. Secondly, for representation learning, when can we learn a good representation, and how does learning depend on the structure of the dataset? We approach this question by studying phase transitions when tuning the tradeoff hyperparameter. In the information bottleneck, we theoretically show that these phase transitions are predictable and reveal structure in the relationships between the data, the model, the learned representation and the loss landscape. Thirdly, how can agents discover causality from observations? We address part of this question by introducing an algorithm that combines prediction and minimizing information from the input, for exploratory causal discovery from observational time series. Fourthly, to make models more robust to label noise, we introduce Rank Pruning, a robust algorithm for classification with noisy labels. I believe that building on the work of my thesis we will be one step closer to enable more intelligent machines that can make sense of the world.",
+   "authors": [
+    "Tailin Wu"
+   ],
+   "url": "http://arxiv.org/abs/2001.03780v2",
+   "arxiv": "2001.03780v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2111.11288v2",
+   "doi": "10.1109/TCSVT.2024.3426994",
+   "title": "SSR: An Efficient and Robust Framework for Learning with Unknown Label Noise",
+   "year": "2021",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Despite the large progress in supervised learning with neural networks, there are significant challenges in obtaining high-quality, large-scale and accurately labelled datasets. In such a context, how to learn in the presence of noisy labels has received more and more attention. As a relatively complex problem, in order to achieve good results, current approaches often integrate components from several fields, such as supervised learning, semi-supervised learning, transfer learning and resulting in complicated methods. Furthermore, they often make multiple assumptions about the type of noise of the data. This affects the model robustness and limits its performance under different noise conditions. In this paper, we consider a novel problem setting, Learning with Unknown Label Noise}(LULN), that is, learning when both the degree and the type of noise are unknown. Under this setting, unlike previous methods that often introduce multiple assumptions and lead to complex solutions, we propose a simple, efficient and robust framework named Sample Selection and Relabelling(SSR), that with a minimal number of hyperparameters achieves SOTA results in various conditions. At the heart of our method is a sample selection and relabelling mechanism based on a non-parametric KNN classifier~(NPK) $g_q$ and a parametric model classifier~(PMC) $g_p$, respectively, to select the clean samples and gradually relabel the noisy samples. Without bells and whistles, such as model co-training, self-supervised pre-training and semi-supervised learning, and with robustness concerning the settings of its few hyper-parameters, our method significantly surpasses previous methods on both CIFAR10/CIFAR100 with synthetic noise and real-world noisy datasets such as WebVision, Clothing1M and ANIMAL-10N. Code is available at https://github.com/MrChenFeng/SSR_BMVC2022.",
+   "authors": [
+    "Chen Feng",
+    "Georgios Tzimiropoulos",
+    "Ioannis Patras"
+   ],
+   "url": "http://arxiv.org/abs/2111.11288v2",
+   "arxiv": "2111.11288v2"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2506.14844v2",
+   "doi": null,
+   "title": "Improving Prostate Gland Segmentation Using Transformer based Architectures",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Inter reader variability and cross site domain shift challenge the automatic segmentation of prostate anatomy using T2 weighted MRI images. This study investigates whether transformer models can retain precision amid such heterogeneity. We compare the performance of UNETR and SwinUNETR in prostate gland segmentation against our previous 3D UNet model [1], based on 546 MRI (T2weighted) volumes annotated by two independent experts. Three training strategies were analyzed: single cohort dataset, 5 fold cross validated mixed cohort, and gland size based dataset. Hyperparameters were tuned by Optuna. The test set, from an independent population of readers, served as the evaluation endpoint (Dice Similarity Coefficient). In single reader training, SwinUNETR achieved an average dice score of 0.816 for Reader#1 and 0.860 for Reader#2, while UNETR scored 0.8 and 0.833 for Readers #1 and #2, respectively, compared to the baseline UNets 0.825 for Reader #1 and 0.851 for Reader #2. SwinUNETR had an average dice score of 0.8583 for Reader#1 and 0.867 for Reader#2 in cross-validated mixed training. For the gland size-based dataset, SwinUNETR achieved an average dice score of 0.902 for Reader#1 subset and 0.894 for Reader#2, using the five-fold mixed training strategy (Reader#1, n=53; Reader#2, n=87) at larger gland size-based subsets, where UNETR performed poorly. Our findings demonstrate that global and shifted-window self-attention effectively reduces label noise and class imbalance sensitivity, resulting in improvements in the Dice score over CNNs by up to five points while maintaining computational efficiency. This contributes to the high robustness of SwinUNETR for clinical deployment.",
+   "authors": [
+    "Shatha Abudalou",
+    "Jung Choi",
+    "Yasin Yilmaz",
+    "Yoganand Balagurunathan"
+   ],
+   "url": "http://arxiv.org/abs/2506.14844v2",
+   "arxiv": "2506.14844v2"
+  }
+ ]
+}

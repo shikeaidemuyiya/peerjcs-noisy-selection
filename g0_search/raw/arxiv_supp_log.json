@@ -1,0 +1,72 @@
+[
+ {
+  "qid": "A1",
+  "source": "arXiv",
+  "query": "abs:\"label noise\" AND abs:\"model selection\"",
+  "n_items": 5,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22label+noise%22+AND+abs%3A%22model+selection%22&start=0&max_results=60&sortBy=relevance"
+ },
+ {
+  "qid": "A2",
+  "source": "arXiv",
+  "query": "abs:\"noisy validation\" OR abs:\"corrupted validation\" OR abs:\"noisy validation labels\"",
+  "n_items": 7,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22noisy+validation%22+OR+abs%3A%22corrupted+validation%22+OR+abs%3A%22noisy+validation+labels%22&start=0&max_results=60&sortBy=relevance"
+ },
+ {
+  "qid": "A3",
+  "source": "arXiv",
+  "query": "abs:\"label noise\" AND abs:\"early stopping\"",
+  "n_items": 23,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22label+noise%22+AND+abs%3A%22early+stopping%22&start=0&max_results=60&sortBy=relevance"
+ },
+ {
+  "qid": "A4",
+  "source": "arXiv",
+  "query": "abs:\"confident learning\"",
+  "n_items": 54,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22confident+learning%22&start=0&max_results=60&sortBy=relevance"
+ },
+ {
+  "qid": "A5",
+  "source": "arXiv",
+  "query": "abs:\"label noise\" AND abs:\"hyperparameter\"",
+  "n_items": 35,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22label+noise%22+AND+abs%3A%22hyperparameter%22&start=0&max_results=60&sortBy=relevance"
+ },
+ {
+  "qid": "A6",
+  "source": "arXiv",
+  "query": "abs:\"label noise\" AND abs:\"tabular\"",
+  "n_items": 19,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22label+noise%22+AND+abs%3A%22tabular%22&start=0&max_results=60&sortBy=relevance"
+ },
+ {
+  "qid": "A7",
+  "source": "arXiv",
+  "query": "abs:\"transition matrix\" AND abs:\"noisy labels\"",
+  "n_items": 37,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22transition+matrix%22+AND+abs%3A%22noisy+labels%22&start=0&max_results=60&sortBy=relevance"
+ },
+ {
+  "qid": "A8",
+  "source": "arXiv",
+  "query": "abs:\"noisy labels\" AND abs:\"validation set\"",
+  "n_items": 19,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22noisy+labels%22+AND+abs%3A%22validation+set%22&start=0&max_results=60&sortBy=relevance"
+ },
+ {
+  "qid": "A9",
+  "source": "arXiv",
+  "query": "abs:\"label noise\" AND abs:\"model selection\" AND abs:\"validation\"",
+  "n_items": 2,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22label+noise%22+AND+abs%3A%22model+selection%22+AND+abs%3A%22validation%22&start=0&max_results=60&sortBy=relevance"
+ },
+ {
+  "qid": "A10",
+  "source": "arXiv",
+  "query": "abs:\"noisy labels\" AND abs:\"cross-validation\"",
+  "n_items": 14,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22noisy+labels%22+AND+abs%3A%22cross-validation%22&start=0&max_results=60&sortBy=relevance"
+ }
+]

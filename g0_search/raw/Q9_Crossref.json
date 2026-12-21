@@ -1,0 +1,1189 @@
+{
+ "query": "T-revision anchor points label noise transition matrix",
+ "meta": {
+  "url": "https://api.crossref.org/works?query.bibliographic=T-revision+anchor+points+label+noise+transition+matrix&rows=40&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cis-referenced-by-count%2Cabstract%2Cauthor",
+  "count": 1655489,
+  "items": [
+   {
+    "source": "Crossref",
+    "id": "10.1109/tai.2026.3699280/mm1",
+    "doi": "https://doi.org/10.1109/tai.2026.3699280/mm1",
+    "title": "Fast Clustering via Anchor Label Alignment and Transition Probabilities_supp1-3699280.pdf",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Jingwei Chen"
+    ],
+    "url": "https://doi.org/10.1109/tai.2026.3699280/mm1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52202/068431-1756",
+    "doi": "https://doi.org/10.52202/068431-1756",
+    "title": "Estimating Noise Transition Matrix with Label Correlations for Noisy Multi-Label Learning",
+    "year": 2022,
+    "venue": "Advances in Neural Information Processing Systems 35",
+    "cited_by": 11,
+    "abstract": "",
+    "authors": [
+     "Shikun Li",
+     "Xiaobo Xia",
+     "Hansong Zhang",
+     "Yibing Zhan",
+     "Shiming Ge",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.52202/068431-1756"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.neunet.2025.107464",
+    "doi": "https://doi.org/10.1016/j.neunet.2025.107464",
+    "title": "Adaptive estimation of instance-dependent noise transition matrix for learning with instance-dependent label noise",
+    "year": 2025,
+    "venue": "Neural Networks",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Yuan Wang",
+     "Huaxin Pang",
+     "Ying Qin",
+     "Shikui Wei",
+     "Yao Zhao"
+    ],
+    "url": "https://doi.org/10.1016/j.neunet.2025.107464"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.5244/c.34.161",
+    "doi": "https://doi.org/10.5244/c.34.161",
+    "title": "Reducing Label Noise in Anchor-Free Object Detection",
+    "year": 2020,
+    "venue": "Proceedings of the British Machine Vision Conference 2020",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Nermin Samet",
+     "Samet Hicsonmez",
+     "Emre Akbas"
+    ],
+    "url": "https://doi.org/10.5244/c.34.161"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/springerreference_61711",
+    "doi": "https://doi.org/10.1007/springerreference_61711",
+    "title": "Anchor Points",
+    "year": null,
+    "venue": "SpringerReference",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1007/springerreference_61711"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/cvpr52688.2022.01613",
+    "doi": "https://doi.org/10.1109/cvpr52688.2022.01613",
+    "title": "Instance-Dependent Label-Noise Learning with Manifold-Regularized Transition Matrix Estimation",
+    "year": 2022,
+    "venue": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "cited_by": 71,
+    "abstract": "",
+    "authors": [
+     "De Cheng",
+     "Tongliang Liu",
+     "Yixiong Ning",
+     "Nannan Wang",
+     "Bo Han",
+     "Gang Niu",
+     "Xinbo Gao",
+     "Masashi Sugiyama"
+    ],
+    "url": "https://doi.org/10.1109/cvpr52688.2022.01613"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5237992",
+    "doi": "https://doi.org/10.2139/ssrn.5237992",
+    "title": "A Noise-Resilient Auto-Labeling Framework with Transition Matrix",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Wonhee Lee",
+     "Youngbum Hur"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5237992"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1609/aaai.v39i17.34014",
+    "doi": "https://doi.org/10.1609/aaai.v39i17.34014",
+    "title": "Learning Causal Transition Matrix for Instance-dependent Label Noise",
+    "year": 2025,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 2,
+    "abstract": "Noisy labels are both inevitable and problematic in machine learning methods, as they negatively impact models' generalization ability by causing overfitting. In the context of learning with noise, the transition matrix plays a crucial role in the design of statistically consistent algorithms. However, the transition matrix is often considered unidentifiable. One strand of methods typically addresses this problem by assuming that the transition matrix is instance-independent; that is, the probability of mislabeling a particular instance is not influenced by its characteristics or attributes. This assumption is clearly invalid in complex real-world scenarios. To better understand the transition relationship and relax this assumption, we propose to study the data generation process of noisy labels from a causal perspective. We discover that an unobservable latent variable can affect either the instance itself, the label annotation procedure, or both, which complicates the identification of the transition matrix. To address various scenarios, we have unified these observations within a new causal graph. In this graph, the input instance is divided into a noise-resistant component and a noise-sensitive component based on whether they are affected by the latent variable. These two components contribute to identifying the “causal\ntransition matrix”, which approximates the true transition matrix with theoretical guarantee. In line with this, we have designed a novel training framework that explicitly models this causal relationship and, as a result, achieves a more accurate model for inferring the clean label.",
+    "authors": [
+     "Jiahui Li",
+     "Tai-Wei Chang",
+     "Kun Kuang",
+     "Ximing Li",
+     "Long Chen",
+     "Jun Zhou"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v39i17.34014"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7554/elife.23625.032",
+    "doi": "https://doi.org/10.7554/elife.23625.032",
+    "title": "Video 7. Stromule retraction to actin anchor points.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7554/elife.23625.032"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.32469/10355/10280",
+    "doi": "https://doi.org/10.32469/10355/10280",
+    "title": "A transition matrix for two bases of the integral cohomology of the Hilbert scheme of points in the projective plane",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Ryan Murphy"
+    ],
+    "url": "https://doi.org/10.32469/10355/10280"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/978-3-319-17885-1_100061",
+    "doi": "https://doi.org/10.1007/978-3-319-17885-1_100061",
+    "title": "Anchor Points",
+    "year": 2017,
+    "venue": "Encyclopedia of GIS",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1007/978-3-319-17885-1_100061"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1108/s2059-65612019006",
+    "doi": "https://doi.org/10.1108/s2059-65612019006",
+    "title": "STEM-professional Women’s Range of Anchor Points",
+    "year": 2019,
+    "venue": "Stem-Professional Women’s Exclusion in the Canadian Space Industry",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Stefanie Ruel"
+    ],
+    "url": "https://doi.org/10.1108/s2059-65612019006"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj.18107/fig-3",
+    "doi": "https://doi.org/10.7717/peerj.18107/fig-3",
+    "title": "Figure 3: Splenius capitis, upper trapezius, and sternocleidomastoid muscle surface anchor points.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj.18107/fig-3"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.5040/9781718218680.ch-006",
+    "doi": "https://doi.org/10.5040/9781718218680.ch-006",
+    "title": "Alignment, Anchor Points, and Releases",
+    "year": 2015,
+    "venue": "Archery Fundamentals",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.5040/9781718218680.ch-006"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1111/coa.12651",
+    "doi": "https://doi.org/10.1111/coa.12651",
+    "title": "Further observations on the anchor point methodology: is it reasonable to use 1 and 8 <scp>kH</scp>z anchor points in the medico‐legal diagnosis and estimation of noise‐induced hearing loss",
+    "year": 2016,
+    "venue": "Clinical Otolaryngology",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "S. Ali",
+     "M. Morgan",
+     "U.I. Ali"
+    ],
+    "url": "https://doi.org/10.1111/coa.12651"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tai.2026.3699280",
+    "doi": "https://doi.org/10.1109/tai.2026.3699280",
+    "title": "Fast Clustering via Anchor Label Alignment and Transition Probabilities",
+    "year": 2026,
+    "venue": "IEEE Transactions on Artificial Intelligence",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Jingwei Chen",
+     "Jingqing Cheng",
+     "Shiyu Xie",
+     "Jia Zhao",
+     "Feiping Nie"
+    ],
+    "url": "https://doi.org/10.1109/tai.2026.3699280"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tcsvt.2026.3754485/mm1",
+    "doi": "https://doi.org/10.1109/tcsvt.2026.3754485/mm1",
+    "title": "Tensor-Based Anchor-Label Balance Modeling for Multi-View Clustering_supp1-3754485.pdf",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Yiyan Zhou"
+    ],
+    "url": "https://doi.org/10.1109/tcsvt.2026.3754485/mm1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1145/3041021.3051148",
+    "doi": "https://doi.org/10.1145/3041021.3051148",
+    "title": "Local Low-Rank Matrix Approximation with Preference Selection of Anchor Points",
+    "year": 2017,
+    "venue": "Proceedings of the 26th International Conference on World Wide Web Companion - WWW '17 Companion",
+    "cited_by": 9,
+    "abstract": "",
+    "authors": [
+     "Menghao Zhang",
+     "Binbin Hu",
+     "Chuan Shi",
+     "Bai Wang"
+    ],
+    "url": "https://doi.org/10.1145/3041021.3051148"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/ojcoms.2026.3697126",
+    "doi": "https://doi.org/10.1109/ojcoms.2026.3697126",
+    "title": "Anchor-Free Collaborative Learning for Label Noise-Resilient RF Fingerprint Identification",
+    "year": 2026,
+    "venue": "IEEE Open Journal of the Communications Society",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Kefeng Song",
+     "Jianbing Li",
+     "Dongfang Zhou",
+     "Hailin Deng",
+     "Haitao Li"
+    ],
+    "url": "https://doi.org/10.1109/ojcoms.2026.3697126"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1215/9781478062172-003",
+    "doi": "https://doi.org/10.1215/9781478062172-003",
+    "title": "Anchor Points",
+    "year": 2026,
+    "venue": "Postcolonial Imperialism",
+    "cited_by": 0,
+    "abstract": "Threshold 2 considers the embodiments of postcolonial imperialism, with a particular focus on the colonizing power of the abject, rot, illness, death, and excrement in the lives of the powerful and subaltern alike. The chapter returns to the question of the origin of the creation of value. Drawing on Freud’s theorization of the symbolic link between money-gold and excrement, Tonda offers a proliferation of examples of the intensification of reflexivity and the collapsing of the anal symbolism of excrement and money with the oral one of language, as expressed both by the term “verbal diarrhea” and by hallucinatory film scenes of a billionaire consuming both excrement and money. Here he also theorizes the heterotopic power of the cinema screen to convey value’s perverse complicities with the dark powers of witchcraft and kinship.",
+    "authors": [],
+    "url": "https://doi.org/10.1215/9781478062172-003"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/access.2025.3626158",
+    "doi": "https://doi.org/10.1109/access.2025.3626158",
+    "title": "A Noise-Resilient Auto-Labeling Framework With Transition Matrix",
+    "year": 2025,
+    "venue": "IEEE Access",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Wonhee Lee",
+     "Youngbum Hur"
+    ],
+    "url": "https://doi.org/10.1109/access.2025.3626158"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2307/j.ctt1t893v3.7",
+    "doi": "https://doi.org/10.2307/j.ctt1t893v3.7",
+    "title": "Anchor points",
+    "year": null,
+    "venue": "Building the client's relational base",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.2307/j.ctt1t893v3.7"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1002/9780471650126.dob0031.pub2",
+    "doi": "https://doi.org/10.1002/9780471650126.dob0031.pub2",
+    "title": "Anchor Points",
+    "year": 2004,
+    "venue": "Dictionary of Bioinformatics and Computational Biology",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Roland Dunbrack"
+    ],
+    "url": "https://doi.org/10.1002/9780471650126.dob0031.pub2"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1021/acs.inorgchem.7b01138.s001",
+    "doi": "https://doi.org/10.1021/acs.inorgchem.7b01138.s001",
+    "title": "Transition Metal Functionalization of P4 Using a Diarylgermylene Anchor",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1021/acs.inorgchem.7b01138.s001"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1108/s2059-65612019008",
+    "doi": "https://doi.org/10.1108/s2059-65612019008",
+    "title": "Relationship between STEM-professional Women’s Anchor Points and Forms of Context, and Forms of Experiences",
+    "year": 2019,
+    "venue": "Stem-Professional Women’s Exclusion in the Canadian Space Industry",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Stefanie Ruel"
+    ],
+    "url": "https://doi.org/10.1108/s2059-65612019008"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/978-0-387-35973-1_55",
+    "doi": "https://doi.org/10.1007/978-0-387-35973-1_55",
+    "title": "Anchor Points",
+    "year": 2008,
+    "venue": "Encyclopedia of GIS",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Shashi Shekhar",
+     "Hui Xiong"
+    ],
+    "url": "https://doi.org/10.1007/978-0-387-35973-1_55"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52202/075280-0018",
+    "doi": "https://doi.org/10.52202/075280-0018",
+    "title": "Label Correction of Crowdsourced Noisy Annotations with an Instance-Dependent Noise Transition Model",
+    "year": 2023,
+    "venue": "Advances in Neural Information Processing Systems 36",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "Hui Guo",
+     "Boyu Wang",
+     "Grace Yi"
+    ],
+    "url": "https://doi.org/10.52202/075280-0018"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.56687/9781447314134-005",
+    "doi": "https://doi.org/10.56687/9781447314134-005",
+    "title": "2 Anchor points",
+    "year": 2013,
+    "venue": "Building the client's relational base",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.56687/9781447314134-005"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1080/00401706.2020.1870564",
+    "doi": "https://doi.org/10.1080/00401706.2020.1870564",
+    "title": "Individual Transition Label Noise Logistic Regression in Binary Classification for Incorrectly Labeled Data",
+    "year": 2021,
+    "venue": "Technometrics",
+    "cited_by": 4,
+    "abstract": "",
+    "authors": [
+     "Seokho Lee",
+     "Hyelim Jung"
+    ],
+    "url": "https://doi.org/10.1080/00401706.2020.1870564"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1515/9781478062172-004",
+    "doi": "https://doi.org/10.1515/9781478062172-004",
+    "title": "threshold 2. Anchor Points",
+    "year": 2026,
+    "venue": "Postcolonial Imperialism",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.1515/9781478062172-004"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.64898/2026.05.15.725497",
+    "doi": "https://doi.org/10.64898/2026.05.15.725497",
+    "title": "Label-free real-time imaging of mitochondrial matrix volume changes and permeability transition in living cells",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Abstract \n                 \n                  Along with the membrane potential and respiration, mitochondrial matrix volume is a critical parameter that determines mitochondrial function. Mitochondria undergo constant changes in matrix volume and cristae dynamics, and in processes that are critical for normal metabolic rates and pathophysiological responses. Changes in matrix volume cannot be easily measured by conventional fluorescence imaging techniques due to the size of the sub-organellar structures, which are below resolution. This challenge was successfully resolved in studies of isolated mitochondria with the use of scattered light. Here we use dark-field imaging, which relies on scattered light contrast, to measure matrix volume dynamics in living cells. We demonstrate that mitochondrial volume changes can be easily detected as changes in intensity of the scattered light following matrix volume modulation with K\n                   + \n                  ionophores or by onset of the permeability transition. Specifically, we found that stimulation of K\n                   + \n                  influx leads to increase of mitochondrial matrix volume while stimulation of K\n                   + \n                  efflux leads to matrix shrinkage, and that activation of the permeability transition leads to high-amplitude mitochondrial swelling in wild-type but not in cells lacking subunit c of ATP synthase. These results directly demonstrate the dynamic nature of mitochondrial matrix volume and its link to physiological and pathological ion transport.",
+    "authors": [
+     "Yaw Akosah",
+     "Ioannis Azoidis",
+     "Dane Jensen",
+     "Paolo Bernardi",
+     "Evgeny Pavlov"
+    ],
+    "url": "https://doi.org/10.64898/2026.05.15.725497"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.knosys.2024.111711",
+    "doi": "https://doi.org/10.1016/j.knosys.2024.111711",
+    "title": "Fair Transition Loss: From label noise robustness to bias mitigation",
+    "year": 2024,
+    "venue": "Knowledge-Based Systems",
+    "cited_by": 7,
+    "abstract": "",
+    "authors": [
+     "Ygor Canalli",
+     "Filipe Braida",
+     "Leandro Alvim",
+     "Geraldo Zimbrão"
+    ],
+    "url": "https://doi.org/10.1016/j.knosys.2024.111711"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1111/coa.12362",
+    "doi": "https://doi.org/10.1111/coa.12362",
+    "title": "Is it reasonable to use 1 and 8 kHz anchor points in the medico‐legal diagnosis and estimation of noise‐induced hearing loss?",
+    "year": 2015,
+    "venue": "Clinical Otolaryngology",
+    "cited_by": 12,
+    "abstract": "Background  In the United Kingdom, use of 1 and 8  kH z as anchor point frequencies has been recommended for the medico‐legal diagnosis and estimation of noise‐induced hearing loss. There appear to be four assumptions behind the use of 1 and 8  kH z anchor point approach: (i) The frequencies of 1 and 8  kH z are not damaged by noise; therefore, the measured hearing thresholds at the said frequencies solely reflect age‐related hearing loss, even in the noise‐exposed; (ii) The hearing thresholds at 1 and 8  kH z are a valid predictor of the likely age‐related hearing loss thresholds at the other frequencies; (iii) Age and noise damage are always completely additive; (iv) Individual's susceptibility to age and noise damage is not proportionate. Doubts have been expressed in the medical circles about the legitimacy and validity of their use as anchor points.    Objective of review  Is it reasonable to use 1 and 8  kH z anchor points in the medico‐legal diagnosis and estimation of noise‐induced hearing loss?    Type of review  Medico‐legal.    Search strategy  Literature search; Medline, Embase, Internet, and medico‐legal records.    Evaluation method  Equating and comparing the assumptions in the anchor point approach with the information in medical literature.    Results  Based upon the information in medical literature, technical reports, and professional statements, the assumptions behind the use of anchor point approach cannot be reliably substantiated.    Conclusions  ‘Carte Blanche’ use of 1 and 8  kH z anchor points is probably unreasonable and may well be unsafe in the medico‐legal diagnosis and estimation of noise‐induced hearing loss.",
+    "authors": [
+     "S. Ali",
+     "M. Morgan",
+     "U.I. Ali"
+    ],
+    "url": "https://doi.org/10.1111/coa.12362"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1111/coa.12625",
+    "doi": "https://doi.org/10.1111/coa.12625",
+    "title": "Re: Is it reasonable to use 1 and 8 <scp>kH</scp>z anchor points in the medico‐legal diagnosis and estimation of noise‐induced hearing loss?",
+    "year": 2016,
+    "venue": "Clinical Otolaryngology",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "M.F. Ramadan"
+    ],
+    "url": "https://doi.org/10.1111/coa.12625"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7554/elife.12248.030",
+    "doi": "https://doi.org/10.7554/elife.12248.030",
+    "title": "Figure 14—source code 1. The code to simulate the trajectories based on Equation 1 with normally distributed noise in bearing changes described in Section Multiple anchor points achieved sharp turns but also increased variability.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7554/elife.12248.030"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2307/jj.40363310.6",
+    "doi": "https://doi.org/10.2307/jj.40363310.6",
+    "title": "THRESHOLD 2",
+    "year": 2026,
+    "venue": "Postcolonial Imperialism",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.2307/jj.40363310.6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.4324/9780203784914-34",
+    "doi": "https://doi.org/10.4324/9780203784914-34",
+    "title": "Day 29: Revision: key points",
+    "year": 2014,
+    "venue": "Upgrade Your Italian",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.4324/9780203784914-34"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.5194/nhess-2017-123-rc1",
+    "doi": "https://doi.org/10.5194/nhess-2017-123-rc1",
+    "title": "revision of the paper. Scientifc issues and tecnical points.",
+    "year": 2017,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.5194/nhess-2017-123-rc1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21203/rs.3.rs-176698/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-176698/v1",
+    "title": "Label Noise Detection System Against Label Flipping Attack",
+    "year": 2021,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "Abstract \n         The label flipping attack is a special poisoning attack in the adversarial environment. By adding noise to the data, it destroys the learning process of the model and affects the decision-making performance of the model. Recent literature work uses semi-supervised learning techniques to defend against label flipping attacks. However, these methods require a clean dataset to achieve their goals. This study proposes a novel label noise processing framework to correct the labels of contaminated samples in the data preprocessing stage. Based on five real UCI datasets, we evaluated the effectiveness of the semi-supervised defensive label noise correction algorithm based on the AdaBoost algorithm(AdaSSL). With a noise ratio of 0~20%, we compared the classification performance of six classic machine learning algorithms (NB, LR, SVM, DT, KNN and MLP) under the AdaSSL defense algorithm. The results show that compared with the most advanced semi-supervised defense algorithms in the literature, our algorithm does not need to use an additional dataset. At a noise ratio of 10%, the AdaSSL algorithm is significantly better than state of the art label noise defense technology.",
+    "authors": [
+     "Ning Cheng",
+     "Hongpo Zhang",
+     "Zhanbo Li"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-176698/v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/icdmw69685.2025.00138",
+    "doi": "https://doi.org/10.1109/icdmw69685.2025.00138",
+    "title": "Anchor Label Guided Co-Clustering via Multi-Anchor Graphs Fusion",
+    "year": 2025,
+    "venue": "2025 IEEE International Conference on Data Mining Workshops (ICDMW)",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Guangyu Yang",
+     "Xuhong Dong",
+     "Rui Wang",
+     "Quanxue Gao",
+     "Yu Duan"
+    ],
+    "url": "https://doi.org/10.1109/icdmw69685.2025.00138"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "Crossref",
+   "id": "10.1109/tai.2026.3699280/mm1",
+   "doi": "https://doi.org/10.1109/tai.2026.3699280/mm1",
+   "title": "Fast Clustering via Anchor Label Alignment and Transition Probabilities_supp1-3699280.pdf",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Jingwei Chen"
+   ],
+   "url": "https://doi.org/10.1109/tai.2026.3699280/mm1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52202/068431-1756",
+   "doi": "https://doi.org/10.52202/068431-1756",
+   "title": "Estimating Noise Transition Matrix with Label Correlations for Noisy Multi-Label Learning",
+   "year": 2022,
+   "venue": "Advances in Neural Information Processing Systems 35",
+   "cited_by": 11,
+   "abstract": "",
+   "authors": [
+    "Shikun Li",
+    "Xiaobo Xia",
+    "Hansong Zhang",
+    "Yibing Zhan",
+    "Shiming Ge",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.52202/068431-1756"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.neunet.2025.107464",
+   "doi": "https://doi.org/10.1016/j.neunet.2025.107464",
+   "title": "Adaptive estimation of instance-dependent noise transition matrix for learning with instance-dependent label noise",
+   "year": 2025,
+   "venue": "Neural Networks",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Yuan Wang",
+    "Huaxin Pang",
+    "Ying Qin",
+    "Shikui Wei",
+    "Yao Zhao"
+   ],
+   "url": "https://doi.org/10.1016/j.neunet.2025.107464"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.5244/c.34.161",
+   "doi": "https://doi.org/10.5244/c.34.161",
+   "title": "Reducing Label Noise in Anchor-Free Object Detection",
+   "year": 2020,
+   "venue": "Proceedings of the British Machine Vision Conference 2020",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Nermin Samet",
+    "Samet Hicsonmez",
+    "Emre Akbas"
+   ],
+   "url": "https://doi.org/10.5244/c.34.161"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/springerreference_61711",
+   "doi": "https://doi.org/10.1007/springerreference_61711",
+   "title": "Anchor Points",
+   "year": null,
+   "venue": "SpringerReference",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1007/springerreference_61711"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/cvpr52688.2022.01613",
+   "doi": "https://doi.org/10.1109/cvpr52688.2022.01613",
+   "title": "Instance-Dependent Label-Noise Learning with Manifold-Regularized Transition Matrix Estimation",
+   "year": 2022,
+   "venue": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "cited_by": 71,
+   "abstract": "",
+   "authors": [
+    "De Cheng",
+    "Tongliang Liu",
+    "Yixiong Ning",
+    "Nannan Wang",
+    "Bo Han",
+    "Gang Niu",
+    "Xinbo Gao",
+    "Masashi Sugiyama"
+   ],
+   "url": "https://doi.org/10.1109/cvpr52688.2022.01613"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5237992",
+   "doi": "https://doi.org/10.2139/ssrn.5237992",
+   "title": "A Noise-Resilient Auto-Labeling Framework with Transition Matrix",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Wonhee Lee",
+    "Youngbum Hur"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5237992"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1609/aaai.v39i17.34014",
+   "doi": "https://doi.org/10.1609/aaai.v39i17.34014",
+   "title": "Learning Causal Transition Matrix for Instance-dependent Label Noise",
+   "year": 2025,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 2,
+   "abstract": "Noisy labels are both inevitable and problematic in machine learning methods, as they negatively impact models' generalization ability by causing overfitting. In the context of learning with noise, the transition matrix plays a crucial role in the design of statistically consistent algorithms. However, the transition matrix is often considered unidentifiable. One strand of methods typically addresses this problem by assuming that the transition matrix is instance-independent; that is, the probability of mislabeling a particular instance is not influenced by its characteristics or attributes. This assumption is clearly invalid in complex real-world scenarios. To better understand the transition relationship and relax this assumption, we propose to study the data generation process of noisy labels from a causal perspective. We discover that an unobservable latent variable can affect either the instance itself, the label annotation procedure, or both, which complicates the identification of the transition matrix. To address various scenarios, we have unified these observations within a new causal graph. In this graph, the input instance is divided into a noise-resistant component and a noise-sensitive component based on whether they are affected by the latent variable. These two components contribute to identifying the “causal\ntransition matrix”, which approximates the true transition matrix with theoretical guarantee. In line with this, we have designed a novel training framework that explicitly models this causal relationship and, as a result, achieves a more accurate model for inferring the clean label.",
+   "authors": [
+    "Jiahui Li",
+    "Tai-Wei Chang",
+    "Kun Kuang",
+    "Ximing Li",
+    "Long Chen",
+    "Jun Zhou"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v39i17.34014"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7554/elife.23625.032",
+   "doi": "https://doi.org/10.7554/elife.23625.032",
+   "title": "Video 7. Stromule retraction to actin anchor points.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7554/elife.23625.032"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.32469/10355/10280",
+   "doi": "https://doi.org/10.32469/10355/10280",
+   "title": "A transition matrix for two bases of the integral cohomology of the Hilbert scheme of points in the projective plane",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Ryan Murphy"
+   ],
+   "url": "https://doi.org/10.32469/10355/10280"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/978-3-319-17885-1_100061",
+   "doi": "https://doi.org/10.1007/978-3-319-17885-1_100061",
+   "title": "Anchor Points",
+   "year": 2017,
+   "venue": "Encyclopedia of GIS",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1007/978-3-319-17885-1_100061"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1108/s2059-65612019006",
+   "doi": "https://doi.org/10.1108/s2059-65612019006",
+   "title": "STEM-professional Women’s Range of Anchor Points",
+   "year": 2019,
+   "venue": "Stem-Professional Women’s Exclusion in the Canadian Space Industry",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Stefanie Ruel"
+   ],
+   "url": "https://doi.org/10.1108/s2059-65612019006"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj.18107/fig-3",
+   "doi": "https://doi.org/10.7717/peerj.18107/fig-3",
+   "title": "Figure 3: Splenius capitis, upper trapezius, and sternocleidomastoid muscle surface anchor points.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj.18107/fig-3"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.5040/9781718218680.ch-006",
+   "doi": "https://doi.org/10.5040/9781718218680.ch-006",
+   "title": "Alignment, Anchor Points, and Releases",
+   "year": 2015,
+   "venue": "Archery Fundamentals",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.5040/9781718218680.ch-006"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1111/coa.12651",
+   "doi": "https://doi.org/10.1111/coa.12651",
+   "title": "Further observations on the anchor point methodology: is it reasonable to use 1 and 8 <scp>kH</scp>z anchor points in the medico‐legal diagnosis and estimation of noise‐induced hearing loss",
+   "year": 2016,
+   "venue": "Clinical Otolaryngology",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "S. Ali",
+    "M. Morgan",
+    "U.I. Ali"
+   ],
+   "url": "https://doi.org/10.1111/coa.12651"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tai.2026.3699280",
+   "doi": "https://doi.org/10.1109/tai.2026.3699280",
+   "title": "Fast Clustering via Anchor Label Alignment and Transition Probabilities",
+   "year": 2026,
+   "venue": "IEEE Transactions on Artificial Intelligence",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Jingwei Chen",
+    "Jingqing Cheng",
+    "Shiyu Xie",
+    "Jia Zhao",
+    "Feiping Nie"
+   ],
+   "url": "https://doi.org/10.1109/tai.2026.3699280"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tcsvt.2026.3754485/mm1",
+   "doi": "https://doi.org/10.1109/tcsvt.2026.3754485/mm1",
+   "title": "Tensor-Based Anchor-Label Balance Modeling for Multi-View Clustering_supp1-3754485.pdf",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Yiyan Zhou"
+   ],
+   "url": "https://doi.org/10.1109/tcsvt.2026.3754485/mm1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1145/3041021.3051148",
+   "doi": "https://doi.org/10.1145/3041021.3051148",
+   "title": "Local Low-Rank Matrix Approximation with Preference Selection of Anchor Points",
+   "year": 2017,
+   "venue": "Proceedings of the 26th International Conference on World Wide Web Companion - WWW '17 Companion",
+   "cited_by": 9,
+   "abstract": "",
+   "authors": [
+    "Menghao Zhang",
+    "Binbin Hu",
+    "Chuan Shi",
+    "Bai Wang"
+   ],
+   "url": "https://doi.org/10.1145/3041021.3051148"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/ojcoms.2026.3697126",
+   "doi": "https://doi.org/10.1109/ojcoms.2026.3697126",
+   "title": "Anchor-Free Collaborative Learning for Label Noise-Resilient RF Fingerprint Identification",
+   "year": 2026,
+   "venue": "IEEE Open Journal of the Communications Society",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Kefeng Song",
+    "Jianbing Li",
+    "Dongfang Zhou",
+    "Hailin Deng",
+    "Haitao Li"
+   ],
+   "url": "https://doi.org/10.1109/ojcoms.2026.3697126"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1215/9781478062172-003",
+   "doi": "https://doi.org/10.1215/9781478062172-003",
+   "title": "Anchor Points",
+   "year": 2026,
+   "venue": "Postcolonial Imperialism",
+   "cited_by": 0,
+   "abstract": "Threshold 2 considers the embodiments of postcolonial imperialism, with a particular focus on the colonizing power of the abject, rot, illness, death, and excrement in the lives of the powerful and subaltern alike. The chapter returns to the question of the origin of the creation of value. Drawing on Freud’s theorization of the symbolic link between money-gold and excrement, Tonda offers a proliferation of examples of the intensification of reflexivity and the collapsing of the anal symbolism of excrement and money with the oral one of language, as expressed both by the term “verbal diarrhea” and by hallucinatory film scenes of a billionaire consuming both excrement and money. Here he also theorizes the heterotopic power of the cinema screen to convey value’s perverse complicities with the dark powers of witchcraft and kinship.",
+   "authors": [],
+   "url": "https://doi.org/10.1215/9781478062172-003"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/access.2025.3626158",
+   "doi": "https://doi.org/10.1109/access.2025.3626158",
+   "title": "A Noise-Resilient Auto-Labeling Framework With Transition Matrix",
+   "year": 2025,
+   "venue": "IEEE Access",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Wonhee Lee",
+    "Youngbum Hur"
+   ],
+   "url": "https://doi.org/10.1109/access.2025.3626158"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2307/j.ctt1t893v3.7",
+   "doi": "https://doi.org/10.2307/j.ctt1t893v3.7",
+   "title": "Anchor points",
+   "year": null,
+   "venue": "Building the client's relational base",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.2307/j.ctt1t893v3.7"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1002/9780471650126.dob0031.pub2",
+   "doi": "https://doi.org/10.1002/9780471650126.dob0031.pub2",
+   "title": "Anchor Points",
+   "year": 2004,
+   "venue": "Dictionary of Bioinformatics and Computational Biology",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Roland Dunbrack"
+   ],
+   "url": "https://doi.org/10.1002/9780471650126.dob0031.pub2"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1021/acs.inorgchem.7b01138.s001",
+   "doi": "https://doi.org/10.1021/acs.inorgchem.7b01138.s001",
+   "title": "Transition Metal Functionalization of P4 Using a Diarylgermylene Anchor",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1021/acs.inorgchem.7b01138.s001"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1108/s2059-65612019008",
+   "doi": "https://doi.org/10.1108/s2059-65612019008",
+   "title": "Relationship between STEM-professional Women’s Anchor Points and Forms of Context, and Forms of Experiences",
+   "year": 2019,
+   "venue": "Stem-Professional Women’s Exclusion in the Canadian Space Industry",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Stefanie Ruel"
+   ],
+   "url": "https://doi.org/10.1108/s2059-65612019008"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/978-0-387-35973-1_55",
+   "doi": "https://doi.org/10.1007/978-0-387-35973-1_55",
+   "title": "Anchor Points",
+   "year": 2008,
+   "venue": "Encyclopedia of GIS",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Shashi Shekhar",
+    "Hui Xiong"
+   ],
+   "url": "https://doi.org/10.1007/978-0-387-35973-1_55"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52202/075280-0018",
+   "doi": "https://doi.org/10.52202/075280-0018",
+   "title": "Label Correction of Crowdsourced Noisy Annotations with an Instance-Dependent Noise Transition Model",
+   "year": 2023,
+   "venue": "Advances in Neural Information Processing Systems 36",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "Hui Guo",
+    "Boyu Wang",
+    "Grace Yi"
+   ],
+   "url": "https://doi.org/10.52202/075280-0018"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.56687/9781447314134-005",
+   "doi": "https://doi.org/10.56687/9781447314134-005",
+   "title": "2 Anchor points",
+   "year": 2013,
+   "venue": "Building the client's relational base",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.56687/9781447314134-005"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1080/00401706.2020.1870564",
+   "doi": "https://doi.org/10.1080/00401706.2020.1870564",
+   "title": "Individual Transition Label Noise Logistic Regression in Binary Classification for Incorrectly Labeled Data",
+   "year": 2021,
+   "venue": "Technometrics",
+   "cited_by": 4,
+   "abstract": "",
+   "authors": [
+    "Seokho Lee",
+    "Hyelim Jung"
+   ],
+   "url": "https://doi.org/10.1080/00401706.2020.1870564"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1515/9781478062172-004",
+   "doi": "https://doi.org/10.1515/9781478062172-004",
+   "title": "threshold 2. Anchor Points",
+   "year": 2026,
+   "venue": "Postcolonial Imperialism",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.1515/9781478062172-004"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.64898/2026.05.15.725497",
+   "doi": "https://doi.org/10.64898/2026.05.15.725497",
+   "title": "Label-free real-time imaging of mitochondrial matrix volume changes and permeability transition in living cells",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Abstract \n                 \n                  Along with the membrane potential and respiration, mitochondrial matrix volume is a critical parameter that determines mitochondrial function. Mitochondria undergo constant changes in matrix volume and cristae dynamics, and in processes that are critical for normal metabolic rates and pathophysiological responses. Changes in matrix volume cannot be easily measured by conventional fluorescence imaging techniques due to the size of the sub-organellar structures, which are below resolution. This challenge was successfully resolved in studies of isolated mitochondria with the use of scattered light. Here we use dark-field imaging, which relies on scattered light contrast, to measure matrix volume dynamics in living cells. We demonstrate that mitochondrial volume changes can be easily detected as changes in intensity of the scattered light following matrix volume modulation with K\n                   + \n                  ionophores or by onset of the permeability transition. Specifically, we found that stimulation of K\n                   + \n                  influx leads to increase of mitochondrial matrix volume while stimulation of K\n                   + \n                  efflux leads to matrix shrinkage, and that activation of the permeability transition leads to high-amplitude mitochondrial swelling in wild-type but not in cells lacking subunit c of ATP synthase. These results directly demonstrate the dynamic nature of mitochondrial matrix volume and its link to physiological and pathological ion transport.",
+   "authors": [
+    "Yaw Akosah",
+    "Ioannis Azoidis",
+    "Dane Jensen",
+    "Paolo Bernardi",
+    "Evgeny Pavlov"
+   ],
+   "url": "https://doi.org/10.64898/2026.05.15.725497"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.knosys.2024.111711",
+   "doi": "https://doi.org/10.1016/j.knosys.2024.111711",
+   "title": "Fair Transition Loss: From label noise robustness to bias mitigation",
+   "year": 2024,
+   "venue": "Knowledge-Based Systems",
+   "cited_by": 7,
+   "abstract": "",
+   "authors": [
+    "Ygor Canalli",
+    "Filipe Braida",
+    "Leandro Alvim",
+    "Geraldo Zimbrão"
+   ],
+   "url": "https://doi.org/10.1016/j.knosys.2024.111711"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1111/coa.12362",
+   "doi": "https://doi.org/10.1111/coa.12362",
+   "title": "Is it reasonable to use 1 and 8 kHz anchor points in the medico‐legal diagnosis and estimation of noise‐induced hearing loss?",
+   "year": 2015,
+   "venue": "Clinical Otolaryngology",
+   "cited_by": 12,
+   "abstract": "Background  In the United Kingdom, use of 1 and 8  kH z as anchor point frequencies has been recommended for the medico‐legal diagnosis and estimation of noise‐induced hearing loss. There appear to be four assumptions behind the use of 1 and 8  kH z anchor point approach: (i) The frequencies of 1 and 8  kH z are not damaged by noise; therefore, the measured hearing thresholds at the said frequencies solely reflect age‐related hearing loss, even in the noise‐exposed; (ii) The hearing thresholds at 1 and 8  kH z are a valid predictor of the likely age‐related hearing loss thresholds at the other frequencies; (iii) Age and noise damage are always completely additive; (iv) Individual's susceptibility to age and noise damage is not proportionate. Doubts have been expressed in the medical circles about the legitimacy and validity of their use as anchor points.    Objective of review  Is it reasonable to use 1 and 8  kH z anchor points in the medico‐legal diagnosis and estimation of noise‐induced hearing loss?    Type of review  Medico‐legal.    Search strategy  Literature search; Medline, Embase, Internet, and medico‐legal records.    Evaluation method  Equating and comparing the assumptions in the anchor point approach with the information in medical literature.    Results  Based upon the information in medical literature, technical reports, and professional statements, the assumptions behind the use of anchor point approach cannot be reliably substantiated.    Conclusions  ‘Carte Blanche’ use of 1 and 8  kH z anchor points is probably unreasonable and may well be unsafe in the medico‐legal diagnosis and estimation of noise‐induced hearing loss.",
+   "authors": [
+    "S. Ali",
+    "M. Morgan",
+    "U.I. Ali"
+   ],
+   "url": "https://doi.org/10.1111/coa.12362"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1111/coa.12625",
+   "doi": "https://doi.org/10.1111/coa.12625",
+   "title": "Re: Is it reasonable to use 1 and 8 <scp>kH</scp>z anchor points in the medico‐legal diagnosis and estimation of noise‐induced hearing loss?",
+   "year": 2016,
+   "venue": "Clinical Otolaryngology",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "M.F. Ramadan"
+   ],
+   "url": "https://doi.org/10.1111/coa.12625"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7554/elife.12248.030",
+   "doi": "https://doi.org/10.7554/elife.12248.030",
+   "title": "Figure 14—source code 1. The code to simulate the trajectories based on Equation 1 with normally distributed noise in bearing changes described in Section Multiple anchor points achieved sharp turns but also increased variability.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7554/elife.12248.030"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2307/jj.40363310.6",
+   "doi": "https://doi.org/10.2307/jj.40363310.6",
+   "title": "THRESHOLD 2",
+   "year": 2026,
+   "venue": "Postcolonial Imperialism",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.2307/jj.40363310.6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.4324/9780203784914-34",
+   "doi": "https://doi.org/10.4324/9780203784914-34",
+   "title": "Day 29: Revision: key points",
+   "year": 2014,
+   "venue": "Upgrade Your Italian",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.4324/9780203784914-34"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.5194/nhess-2017-123-rc1",
+   "doi": "https://doi.org/10.5194/nhess-2017-123-rc1",
+   "title": "revision of the paper. Scientifc issues and tecnical points.",
+   "year": 2017,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.5194/nhess-2017-123-rc1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21203/rs.3.rs-176698/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-176698/v1",
+   "title": "Label Noise Detection System Against Label Flipping Attack",
+   "year": 2021,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "Abstract \n         The label flipping attack is a special poisoning attack in the adversarial environment. By adding noise to the data, it destroys the learning process of the model and affects the decision-making performance of the model. Recent literature work uses semi-supervised learning techniques to defend against label flipping attacks. However, these methods require a clean dataset to achieve their goals. This study proposes a novel label noise processing framework to correct the labels of contaminated samples in the data preprocessing stage. Based on five real UCI datasets, we evaluated the effectiveness of the semi-supervised defensive label noise correction algorithm based on the AdaBoost algorithm(AdaSSL). With a noise ratio of 0~20%, we compared the classification performance of six classic machine learning algorithms (NB, LR, SVM, DT, KNN and MLP) under the AdaSSL defense algorithm. The results show that compared with the most advanced semi-supervised defense algorithms in the literature, our algorithm does not need to use an additional dataset. At a noise ratio of 10%, the AdaSSL algorithm is significantly better than state of the art label noise defense technology.",
+   "authors": [
+    "Ning Cheng",
+    "Hongpo Zhang",
+    "Zhanbo Li"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-176698/v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/icdmw69685.2025.00138",
+   "doi": "https://doi.org/10.1109/icdmw69685.2025.00138",
+   "title": "Anchor Label Guided Co-Clustering via Multi-Anchor Graphs Fusion",
+   "year": 2025,
+   "venue": "2025 IEEE International Conference on Data Mining Workshops (ICDMW)",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Guangyu Yang",
+    "Xuhong Dong",
+    "Rui Wang",
+    "Quanxue Gao",
+    "Yu Duan"
+   ],
+   "url": "https://doi.org/10.1109/icdmw69685.2025.00138"
+  }
+ ]
+}

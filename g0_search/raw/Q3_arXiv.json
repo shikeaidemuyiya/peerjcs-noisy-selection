@@ -1,0 +1,161 @@
+{
+ "query": "label noise model selection early stopping validation",
+ "meta": {
+  "url": "https://export.arxiv.org/api/query?search_query=all%3Alabel+AND+all%3Anoise+AND+all%3Amodel+AND+all%3Aselection+AND+all%3Aearly+AND+all%3Astopping+AND+all%3Avalidation+AND+%28cat%3Acs.LG+OR+cat%3Astat.ML+OR+cat%3Acs.AI%29&start=0&max_results=50&sortBy=relevance",
+  "count": 4,
+  "items": [
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2502.07551v1",
+    "doi": null,
+    "title": "Early Stopping Against Label Noise Without Validation Data",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Early stopping methods in deep learning face the challenge of balancing the volume of training and validation data, especially in the presence of label noise. Concretely, sparing more data for validation from training data would limit the performance of the learned model, yet insufficient validation data could result in a sub-optimal selection of the desired model. In this paper, we propose a novel early stopping method called Label Wave, which does not require validation data for selecting the desired model in the presence of label noise. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model unduly fits mislabeled data. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model excessively fits mislabeled data. Through extensive experiments, we show both the effectiveness of the Label Wave method across various settings and its capability to enhance the performance of existing methods for learning with noisy labels.",
+    "authors": [
+     "Suqin Yuan",
+     "Lei Feng",
+     "Tongliang Liu"
+    ],
+    "url": "http://arxiv.org/abs/2502.07551v1",
+    "arxiv": "2502.07551v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2505.18909v1",
+    "doi": null,
+    "title": "On the Role of Label Noise in the Feature Learning Process",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Deep learning with noisy labels presents significant challenges. In this work, we theoretically characterize the role of label noise from a feature learning perspective. Specifically, we consider a signal-noise data distribution, where each sample comprises a label-dependent signal and label-independent noise, and rigorously analyze the training dynamics of a two-layer convolutional neural network under this data setup, along with the presence of label noise. Our analysis identifies two key stages. In Stage I, the model perfectly fits all the clean samples (i.e., samples without label noise) while ignoring the noisy ones (i.e., samples with noisy labels). During this stage, the model learns the signal from the clean samples, which generalizes well on unseen data. In Stage II, as the training loss converges, the gradient in the direction of noise surpasses that of the signal, leading to overfitting on noisy samples. Eventually, the model memorizes the noise present in the noisy samples and degrades its generalization ability. Furthermore, our analysis provides a theoretical basis for two widely used techniques for tackling label noise: early stopping and sample selection. Experiments on both synthetic and real-world setups validate our theory.",
+    "authors": [
+     "Andi Han",
+     "Wei Huang",
+     "Zhanpeng Zhou",
+     "Gang Niu",
+     "Wuyang Chen",
+     "Junchi Yan",
+     "Akiko Takeda",
+     "Taiji Suzuki"
+    ],
+    "url": "http://arxiv.org/abs/2505.18909v1",
+    "arxiv": "2505.18909v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2012.04193v1",
+    "doi": null,
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": "2020",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng-Ann Heng"
+    ],
+    "url": "http://arxiv.org/abs/2012.04193v1",
+    "arxiv": "2012.04193v1"
+   },
+   {
+    "source": "arXiv",
+    "id": "http://arxiv.org/abs/2602.14029v1",
+    "doi": null,
+    "title": "Why Self-Training Helps and Hurts: Denoising vs. Signal Forgetting",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "cited_by": null,
+    "abstract": "Iterative self-training (self-distillation) repeatedly refits a model on pseudo-labels generated by its own predictions. We study this procedure in overparameterized linear regression: an initial estimator is trained on noisy labels, and each subsequent iterate is trained on fresh covariates with noiseless pseudo-labels from the previous model. In the high-dimensional regime, we derive deterministic-equivalent recursions for the prediction risk and effective noise across iterations, and prove that the empirical quantities concentrate sharply around these limits. The recursion separates two competing forces: a systematic component that grows with iteration due to progressive signal forgetting, and a stochastic component that decays due to denoising via repeated data-dependent projections. Their interaction yields a $U$-shaped test-risk curve and an optimal early-stopping time. In spiked covariance models, iteration further acts as an iteration-dependent spectral filter that preserves strong eigendirections while suppressing weaker ones, inducing an implicit form of soft feature selection distinct from ridge regression. Finally, we propose an iterated generalized cross-validation criterion and prove its uniform consistency for estimating the risk along the self-training trajectory, enabling fully data-driven selection of the stopping time and regularization. Experiments on synthetic covariances validate the theory and illustrate the predicted denoising-forgetting trade-off.",
+    "authors": [
+     "Mingqi Wu",
+     "Archer Y. Yang",
+     "Qiang Sun"
+    ],
+    "url": "http://arxiv.org/abs/2602.14029v1",
+    "arxiv": "2602.14029v1"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2502.07551v1",
+   "doi": null,
+   "title": "Early Stopping Against Label Noise Without Validation Data",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Early stopping methods in deep learning face the challenge of balancing the volume of training and validation data, especially in the presence of label noise. Concretely, sparing more data for validation from training data would limit the performance of the learned model, yet insufficient validation data could result in a sub-optimal selection of the desired model. In this paper, we propose a novel early stopping method called Label Wave, which does not require validation data for selecting the desired model in the presence of label noise. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model unduly fits mislabeled data. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model excessively fits mislabeled data. Through extensive experiments, we show both the effectiveness of the Label Wave method across various settings and its capability to enhance the performance of existing methods for learning with noisy labels.",
+   "authors": [
+    "Suqin Yuan",
+    "Lei Feng",
+    "Tongliang Liu"
+   ],
+   "url": "http://arxiv.org/abs/2502.07551v1",
+   "arxiv": "2502.07551v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2505.18909v1",
+   "doi": null,
+   "title": "On the Role of Label Noise in the Feature Learning Process",
+   "year": "2025",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Deep learning with noisy labels presents significant challenges. In this work, we theoretically characterize the role of label noise from a feature learning perspective. Specifically, we consider a signal-noise data distribution, where each sample comprises a label-dependent signal and label-independent noise, and rigorously analyze the training dynamics of a two-layer convolutional neural network under this data setup, along with the presence of label noise. Our analysis identifies two key stages. In Stage I, the model perfectly fits all the clean samples (i.e., samples without label noise) while ignoring the noisy ones (i.e., samples with noisy labels). During this stage, the model learns the signal from the clean samples, which generalizes well on unseen data. In Stage II, as the training loss converges, the gradient in the direction of noise surpasses that of the signal, leading to overfitting on noisy samples. Eventually, the model memorizes the noise present in the noisy samples and degrades its generalization ability. Furthermore, our analysis provides a theoretical basis for two widely used techniques for tackling label noise: early stopping and sample selection. Experiments on both synthetic and real-world setups validate our theory.",
+   "authors": [
+    "Andi Han",
+    "Wei Huang",
+    "Zhanpeng Zhou",
+    "Gang Niu",
+    "Wuyang Chen",
+    "Junchi Yan",
+    "Akiko Takeda",
+    "Taiji Suzuki"
+   ],
+   "url": "http://arxiv.org/abs/2505.18909v1",
+   "arxiv": "2505.18909v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2012.04193v1",
+   "doi": null,
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": "2020",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng-Ann Heng"
+   ],
+   "url": "http://arxiv.org/abs/2012.04193v1",
+   "arxiv": "2012.04193v1"
+  },
+  {
+   "source": "arXiv",
+   "id": "http://arxiv.org/abs/2602.14029v1",
+   "doi": null,
+   "title": "Why Self-Training Helps and Hurts: Denoising vs. Signal Forgetting",
+   "year": "2026",
+   "venue": "arXiv preprint",
+   "cited_by": null,
+   "abstract": "Iterative self-training (self-distillation) repeatedly refits a model on pseudo-labels generated by its own predictions. We study this procedure in overparameterized linear regression: an initial estimator is trained on noisy labels, and each subsequent iterate is trained on fresh covariates with noiseless pseudo-labels from the previous model. In the high-dimensional regime, we derive deterministic-equivalent recursions for the prediction risk and effective noise across iterations, and prove that the empirical quantities concentrate sharply around these limits. The recursion separates two competing forces: a systematic component that grows with iteration due to progressive signal forgetting, and a stochastic component that decays due to denoising via repeated data-dependent projections. Their interaction yields a $U$-shaped test-risk curve and an optimal early-stopping time. In spiked covariance models, iteration further acts as an iteration-dependent spectral filter that preserves strong eigendirections while suppressing weaker ones, inducing an implicit form of soft feature selection distinct from ridge regression. Finally, we propose an iterated generalized cross-validation criterion and prove its uniform consistency for estimating the risk along the self-training trajectory, enabling fully data-driven selection of the stopping time and regularization. Experiments on synthetic covariances validate the theory and illustrate the predicted denoising-forgetting trade-off.",
+   "authors": [
+    "Mingqi Wu",
+    "Archer Y. Yang",
+    "Qiang Sun"
+   ],
+   "url": "http://arxiv.org/abs/2602.14029v1",
+   "arxiv": "2602.14029v1"
+  }
+ ]
+}

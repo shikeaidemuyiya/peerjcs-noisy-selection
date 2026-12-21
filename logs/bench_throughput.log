@@ -1,0 +1,47 @@
+﻿Worst-case synthetic: n=10000 d=60 K=5; timing 39 configs + ref ...
+  c00 HGB    3.28s
+  c01 HGB    7.83s
+  c02 HGB    5.24s
+  c03 HGB   22.88s
+  c04 HGB   11.26s
+  c05 HGB   36.07s
+  c06 HGB    4.09s
+  c07 HGB   12.34s
+  c08 HGB    6.17s
+  c09 HGB   24.80s
+  c10 HGB   13.98s
+  c11 HGB   25.33s
+  c12 XGB    1.60s
+  c13 XGB    9.64s
+  c14 XGB    7.29s
+  c15 XGB   18.47s
+  c16 XGB   15.68s
+  c17 XGB   39.44s
+  c18 RF    19.81s
+  c19 RF    82.01s
+  c20 RF    14.71s
+  c21 RF    66.86s
+  c22 RF    13.05s
+  c23 RF    40.95s
+  c24 RF    21.35s
+  c25 RF    55.83s
+  c26 kNN    0.02s
+  c27 kNN    0.02s
+  c28 kNN    0.01s
+  c29 kNN    0.01s
+  c30 kNN    0.02s
+  c31 LR     0.08s
+  c32 LR     0.08s
+  c33 LR     0.09s
+  c34 LR     0.09s
+  c35 MLP    5.81s
+  c36 MLP    6.15s
+  c37 MLP    7.86s
+  c38 MLP    7.95s
+  ref_hgb  23.40s
+L0: configs=39 fits/real=305   82.9 CPU-min/real ->  3315.8 CPU-h (8-core wall 414.5 h) within=False
+L1: configs=37 fits/real=291   81.0 CPU-min/real ->  3242.0 CPU-h (8-core wall 405.2 h) within=False
+L2: configs=33 fits/real=263   70.9 CPU-min/real ->  2837.7 CPU-h (8-core wall 354.7 h) within=False
+L3: configs=28 fits/real=228   49.7 CPU-min/real ->  1986.4 CPU-h (8-core wall 248.3 h) within=False
+L4: configs=24 fits/real=200   49.6 CPU-min/real ->  1985.5 CPU-h (8-core wall 248.2 h) within=False
+L_star = None | B_max = 48.0 CPU-h | peak mem MB = 0.0

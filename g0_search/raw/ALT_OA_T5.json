@@ -1,0 +1,457 @@
+{
+ "query": "\"noisy labels\" AND \"model selection\"",
+ "meta": {
+  "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22noisy+labels%22+AND+%22model+selection%22&per-page=100&mailto=peerjcs.audit%40example.org&sort=cited_by_count%3Adesc",
+  "count": 13,
+  "items": [
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3173733742",
+    "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+    "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 48,
+    "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+    "authors": [
+     "Pengfei Chen",
+     "Junjie Ye",
+     "Guangyong Chen",
+     "Jingwei Zhao",
+     "Pheng‐Ann Heng"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7133241783",
+    "doi": "https://doi.org/10.52202/075280-1435",
+    "title": "Foundation Model is Efficient Multimodal Multitask Model Selector",
+    "year": 2023,
+    "venue": "neural information processing systems",
+    "cited_by": 24,
+    "abstract": "This paper investigates an under-explored but important problem: given a collection of pre-trained neural networks, predicting their performance on each multi-modal task without fine-tuning them, such as image recognition, referring, captioning, visual question answering, and text question answering. A brute-force approach is to finetune all models on all target datasets, bringing high computational costs. Although recent-advanced approaches employed lightweight metrics to measure models' transferability,they often depend heavily on the prior knowledge of a single task, making them inapplicable in a multi-modal multi-task scenario. To tackle this issue, we propose an efficient multi-task model selector (EMMS), which employs large-scale foundation models to transform diverse label formats such as categories, texts, and bounding boxes of different downstream tasks into a unified noisy label embedding. EMMS can estimate a model's transferability through a simple weighted linear regression, which can be efficiently solved by an alternating minimization algorithm with a convergence guarantee. Extensive experiments on 5 downstream tasks with 24 datasets show that EMMS is fast, effective, and generic enough to assess the transferability of pre-trained models, making it the first model selection method in the multi-task scenario. For instance, compared with the state-of-the-art method LogME enhanced by our label embeddings, EMMS achieves 9.0\\%, 26.3\\%, 20.1\\%, 54.8\\%, 12.2\\% performance gain on image recognition, referring, captioning, visual question answering, and text question answering, while bringing 5.13x, 6.29x, 3.59x, 6.19x, and 5.66x speedup in wall-clock time, respectively. The code is available at https://github.com/OpenGVLab/Multitask-Model-Selector.",
+    "authors": [
+     "Fanqing Meng",
+     "Wenqi Shao",
+     "Zhanglin Peng",
+     "Chonghe Jiang",
+     "Kaipeng Zhang",
+     "Yu Qiao",
+     "Ping Luo"
+    ],
+    "url": "https://doi.org/10.52202/075280-1435"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4385767972",
+    "doi": "https://doi.org/10.24963/ijcai.2023/450",
+    "title": "CTW: Confident Time-Warping for Time-Series Label-Noise Learning",
+    "year": 2023,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "cited_by": 22,
+    "abstract": "Noisy labels seriously degrade the generalization ability of Deep Neural Networks (DNNs) in various classification tasks. Existing studies on label-noise learning mainly focus on computer vision, while time series also suffer from the same issue. Directly applying the methods from computer vision to time series may reduce the temporal dependency due to different data characteristics. How to make use of the properties of time series to enable DNNs to learn robust representations in the presence of noisy labels has not been fully explored. To this end, this paper proposes a method that expands the distribution of Confident instances by Time-Warping (CTW) to learn robust representations of time series. Specifically, since applying the augmentation method to all data may introduce extra mislabeled data, we select confident instances to implement Time-Warping. In addition, we normalize the distribution of the training loss of each class to eliminate the model's selection preference for instances of different classes, alleviating the class imbalance caused by sample selection. Extensive experimental results show that CTW achieves state-of-the-art performance on the UCR datasets when dealing with different types of noise. Besides, the t-SNE visualization of our method verifies that augmenting confident data improves the generalization ability. Our code is available at https://github.com/qianlima-lab/CTW.",
+    "authors": [
+     "Peitian Ma",
+     "Zhen Liu",
+     "Junhao Zheng",
+     "Linghao Wang",
+     "Qianli Ma"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2023/450"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3035081642",
+    "doi": "https://doi.org/10.1145/3397271.3401128",
+    "title": "Product Bundle Identification using Semi-Supervised Learning",
+    "year": 2020,
+    "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "cited_by": 19,
+    "abstract": "Many sellers on e-commerce platforms offer buyers product bundles, which package together two or more different items. The identification of such bundles is a necessary step to support a variety of related services, from recommendation to dynamic pricing. In this work, we present a comprehensive study of bundle identification on a large e-commerce website. Our analysis of bundle compared to non-bundle listed items reveals several key differentiating characteristics, spanning the listing's title, image, and attributes. Following, we experiment with a multi-modal classifier, which takes advantage of these characteristics as features. Our analysis also shows that a bundle indicator input by sellers tends to be highly noisy and carries only a weak signal. The bundle identification task therefore faces the challenge of having a small set of manually-labeled clean examples and a larger set of noisy-labeled examples, in conjunction with class imbalance due to the relative scarcity of bundles. Our experiments with basic supervised classifiers, using the manually-labeled and/or the noisy-labeled data for training, demonstrates only moderate performance. We therefore turn to a semisupervised approach and propose GREED, a self-training ensemblebased algorithm with a greedy model selection. Our evaluation over two different meta-categories shows a superior performance of semi-supervised approaches for the bundle identification task, with GREED outperforming several semi-supervised alternatives. The combination of textual, image, and some metadata features is shown to yield the best performance, reaching an AUC of 0.89 and 0.92 for the two meta-categories, respectively",
+    "authors": [
+     "Hen Tzaban",
+     "Ido Guy",
+     "Asnat Greenstein‐Messica",
+     "Arnon Dagan",
+     "Lior Rokach",
+     "Bracha Shapira"
+    ],
+    "url": "https://doi.org/10.1145/3397271.3401128"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4283399238",
+    "doi": "https://doi.org/10.1145/3512527.3531377",
+    "title": "Weakly-supervised Cerebrovascular Segmentation Network with Shape Prior and Model Indicator",
+    "year": 2022,
+    "venue": "International Conference on Multimedia Retrieval",
+    "cited_by": 18,
+    "abstract": "Labeling cerebral vessels requires domain knowledge in neurology and could be extremely laborious, and there is a scarcity of public annotated cerebrovascular datasets. Traditional machine learning or statistical models could yield decent results on thick vessels with high contrast while having poor performance on those regions of low contrast. In our work, we employ a statistic model as noisy labels and propose a Transformer-based architecture which utilizes Hessian shape prior as soft supervision. It enhances the learning ability of the network to tubular structures, so that the model can make more accurate predictions on refined cerebrovascular segmentation. Furthermore, to combat the overfitting towards noisy labels as model training, we introduce an effective label extension strategy that only calls for a few manual strokes on one sample. These supplementary labels are not used for supervision but only as an indicator to tell where the model keeps the most generalization capability, so as to further guide the model selection in validation. Our experiments are carried out on a public TOF-MRA dataset from MIDAS data platform, and the results demonstrate that our method shows superior performance on cerebrovascular segmentation which achieves Dice of 0.831±0.040 in the dataset.",
+    "authors": [
+     "Qian Wu",
+     "Yufei Chen",
+     "Ning Huang",
+     "Xiaodong Yue"
+    ],
+    "url": "https://doi.org/10.1145/3512527.3531377"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2742248641",
+    "doi": "https://doi.org/10.1016/j.eswa.2017.08.006",
+    "title": "A semi-supervised learning approach for model selection based on class-hypothesis testing",
+    "year": 2017,
+    "venue": "Expert Systems with Applications",
+    "cited_by": 13,
+    "abstract": "",
+    "authors": [
+     "J. M. Górriz",
+     "Javier Ramírez",
+     "John Suckling",
+     "Francisco J. Martínez-Murcia",
+     "Ignacio A. Illán",
+     "Fermín Segovia",
+     "Andrés Ortíz",
+     "Diego Salas-Gonzalez"
+    ],
+    "url": "https://doi.org/10.1016/j.eswa.2017.08.006"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W1577022386",
+    "doi": "https://doi.org/10.1002/sam.11206",
+    "title": "Learning with many experts: Model selection and sparsity",
+    "year": 2013,
+    "venue": "Statistical Analysis and Data Mining The ASA Data Science Journal",
+    "cited_by": 9,
+    "abstract": "Experts classifying data are often imprecise. Recently, several models have been proposed to train classifiers using the noisy labels generated by these experts. How to choose between these models? In such situations, the true labels are unavailable. Thus, one cannot perform model selection using the standard versions of methods such as empirical risk minimization and cross validation. In order to allow model selection, we present a surrogate loss and provide theoretical guarantees that assure its consistency. Next, we discuss how this loss can be used to tune a penalization which introduces sparsity in the parameters of a traditional class of models. Sparsity provides more parsimonious models and can avoid overfitting. Nevertheless, it has seldom been discussed in the context of noisy labels owing to the difficulty in model selection and, therefore, in choosing tuning parameters. We apply these techniques to several sets of simulated and real data. © 2013 Wiley Periodicals, Inc. Statistical Analysis and Data Mining, 2013",
+    "authors": [
+     "Rafael Izbicki",
+     "Rafael Bassi Stern"
+    ],
+    "url": "https://doi.org/10.1002/sam.11206"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4318147603",
+    "doi": "https://doi.org/10.1109/bigdata55660.2022.10020164",
+    "title": "Peaks Fusion assisted Early-stopping Strategy for Overhead Imagery Segmentation with Noisy Labels",
+    "year": 2022,
+    "venue": "IEEE International Conference on Big Data (BigData)",
+    "cited_by": 5,
+    "abstract": "Automatic label generation systems, which are capable to generate huge amounts of labels with limited human efforts, enjoy lots of potential in the deep learning era. These easy-to-come-by labels inevitably bear label noises due to a lack of human supervision and can bias model training to some inferior solutions. However, models can still learn some plausible features, before they start to overfit on noisy patterns. Inspired by this phenomenon, we propose a new Peaks fusion assisted EArly-Stopping (PEAS) approach for imagery segmentation with noisy labels, which is mainly composed of two parts. First, a fitting based early-stopping criterion is used to detect the turning phase from which models are about to mimic noise details. After that, a peaks fusion strategy is applied to select reliable models in the detection zone to generate final fusion results. Here, validation accuracies are utilized as indicators in model selection. The proposed method was evaluated on New York City dataset whose labels were automatically collected by a rule-based label generation system, thus noisy to some extent due to a lack of human supervision. The experimental results showed that the proposed PEAS method can achieve both promising statistical and visual results when trained with noisy labels.",
+    "authors": [
+     "Chenying Liu",
+     "Conrad M Albrecht",
+     "Yi Tong Wang",
+     "Xiao Xiang Zhu"
+    ],
+    "url": "https://doi.org/10.1109/bigdata55660.2022.10020164"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4411089383",
+    "doi": "https://doi.org/10.1016/j.patcog.2025.111887",
+    "title": "A multi-model dynamic filtering of label noise for regression",
+    "year": 2025,
+    "venue": "Pattern Recognition",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Gaoxia Jiang",
+     "Fan Lei",
+     "Wenjian Wang"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2025.111887"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7222492816",
+    "doi": "https://doi.org/10.25394/pgs.34548831",
+    "title": "ENSEMBLE KERNEL DISTANCE-WEIGHTED DISCRIMINATION AND SUPERVISED NONNEGATIVE MATRIX FACTORIZATION FOR CLASSIFICATION",
+    "year": 2026,
+    "venue": "Purdue",
+    "cited_by": 0,
+    "abstract": "This dissertation presents two independent research topics addressing kernel computation and supervised dimension reduction for non-negative data. The first topic is our ensemble kernel distance-weighted discrimination (DWD) classification method. Base learners fitted on mutually disjoint subsets provide average decision scores for selecting observations for a smaller final kernel DWD fit. Each binary classifier predicts using this reduced kernel expansion. In binary MNIST experiments with 30% retention, fitting is 5.97–26.59 times faster than full kernel DWD, with mean accuracy lower by 0.26–1.15 percentage points. With 32,768 training observations in the scaling study, mean fitting time and peak private memory decrease by 67.4% and 89.4% relative to full kernel DWD, with both methods attaining 97.54% mean accuracy. The smaller fits make larger training sets practical on the same hardware. For a theoretical variant with a regularized intercept, we establish full-data objective and score bounds and convergence to a unique selected-population target under stated conditions. With a Gaussian kernel in a reflection-symmetric model, we prove Bayes consistency for noiseless hyperplane labels and every fixed positive penalty. For noisy labels, consistency holds under an additional model-dependent condition. The second topic, supervised non-negative matrix factorization (Supervised NMF), uses training labels to select features before fitting a non-negative representation and a k-nearest neighbors (KNN) classifier. Across ten realizations of a conjunction model, it achieves 95.63% mean accuracy, the highest among seven pipelines. Gains over screening and supervised principal component analysis, each followed by KNN on the same selected features, demonstrate the representation’s predictive value. The simulation and CelebA application show improved classification and lower final fitting and prediction times than unscreened NMF. Our coefficient and risk bounds quantify the effects of basis and numerical errors and account for training-sample reuse and model selection. Under the stated assumptions of an exactly separable model, we establish Bayes consistency using the correct fixed rank, exact coefficient computation, and an explicit screening threshold requiring no supplied signal-strength bound. This result permits stochastic labels, nonlinear boundaries, and growing ambient dimension with a fixed number of non-negative coefficients.",
+    "authors": [
+     "Chang Cheng"
+    ],
+    "url": "https://doi.org/10.25394/pgs.34548831"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7168123872",
+    "doi": "https://doi.org/10.1109/tpami.2026.3712551",
+    "title": "Early Stopping Without Validation Data in Weakly Supervised Learning",
+    "year": 2026,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "cited_by": 0,
+    "abstract": "Early stopping is a fundamental technique for mitigating overfitting in machine learning and is especially critical in many weakly supervised learning scenarios. Conventional early stopping, however, needs a sufficiently sized and representative validation set. This creates a trade-off: dedicating more data for validation can diminish the training set and limit model performance, while an insufficient validation set may lead to sub-optimal model selection. This challenge is particularly serious in many weakly supervised learning scenarios where validation data may be entirely unavailable or unreliable. In this paper, we propose Label Wave, which does not require validation data for selecting the desired model across various weakly supervised learning paradigms, including learning with noisy labels (LNL), positive-unlabeled learning, and unlabeled-unlabeled learning. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model excessively fits misleading patterns. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model transitions from fitting reliable patterns to misleading ones. Extensive experiments further provide large-scale evaluation for LNL across diverse noise conditions, model families, optimizers, and data modalities. Label Wave selects near-oracle checkpoints (test-accuracy oracle gaps: 0.15-0.93 percentage points in controlled sweeps and 1.90 percentage points on 71 tabular tasks) and boosts 7 LNL methods by 1.98/2.86 percentage points over 10%/20% hold-out validation.",
+    "authors": [
+     "Suqin Yuan",
+     "Muyang Li",
+     "Lei Feng",
+     "Bo Han",
+     "Gang Niu",
+     "Masashi Sugiyama",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.1109/tpami.2026.3712551"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7163222522",
+    "doi": "https://doi.org/10.4233/uuid:0e62ef54-8c60-4714-93b8-85f9b58e5bb1",
+    "title": "Strive to Fail: Deep Learning-based Side-channel Analysis for Evaluators",
+    "year": 2026,
+    "venue": "Research Repository (Delft University of Technology)",
+    "cited_by": 0,
+    "abstract": "Digital devices are now deeply embedded in modern life. These devices process sensitive information, including personal data, financial records, and data related to critical infrastructure. Cryptography is therefore a fundamental component of digital security, providing confidentiality, integrity, authentication, key exchange, and digital signatures. Although cryptographic algorithms are designed to be mathematically secure, their physical implementations can introduce vulnerabilities. When cryptographic algorithms run on hardware, devices unintentionally leak information through side channels such as power consumption, electromagnetic radiation, and timing behavior. These leakages can be exploited through side-channel analysis to recover secret information, including cryptographic keys. Security evaluation laboratories assess the resistance of cryptographic implementations against such attacks. However, this process is costly and must strike a balance between thoroughness and practical limitations on time, budget, data, and computational resources. Deep learning-based side-channel analysis (DL-SCA) is attractive in this context because neural networks can learn leakage characteristics directly from traces, reducing the need for manual preprocessing and explicit statistical assumptions. At the same time, deep learning introduces new costs, caused by sensitivity to neural network hyperparameter selection, instability, and overfitting in its training process. The central problem addressed in this thesis is the tension between the benefits and costs of deep learning in side-channel evaluation. On the one hand, deep learning can reduce evaluation effort by relaxing assumptions about leakage models and reducing dependence on known data. On the other hand, it can make evaluation more expensive due to model selection, hyperparameter tuning, and the risk of overfitting. This thesis investigates how DL-SCA can be made more practical, reliable, and cost-effective for security evaluation workflows. To this end, the thesis studies several strategies for improving DL-SCA without relying on excessive hyperparameter tuning. It examines the impact of increasing the amount of training data, regularization techniques, and ensemble learning. These approaches aim to improve generalization, robustness, and attack stability under realistic evaluation constraints. The thesis also investigates two deep learning approaches that relax major assumptions in classical SCA: leakage model-flexible DL-SCA, which avoids relying on fixed leakage models such as Hamming weight or identity, and deep learning-based blind SCA, which reduces dependence on plaintext or ciphertext by learning from noisy labels.",
+    "authors": [
+     "Azade Rezaeezade"
+    ],
+    "url": "https://doi.org/10.4233/uuid:0e62ef54-8c60-4714-93b8-85f9b58e5bb1"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7236049460",
+    "doi": "https://doi.org/10.2139/ssrn.7700238",
+    "title": "When the best Model Stops Being the Best: Evaluating Machine Learning Model-selection Stability under Changing Data Conditions",
+    "year": 2026,
+    "venue": "SSRN Electronic Journal",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Sanaz Pahlavani"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7700238"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3173733742",
+   "doi": "https://doi.org/10.1609/aaai.v35i13.17364",
+   "title": "Robustness of Accuracy Metric and its Inspirations in Learning with Noisy Labels",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 48,
+   "abstract": "For multi-class classification under class-conditional label noise, we prove that the accuracy metric itself can be robust. We concretize this finding's inspiration in two essential aspects: training and validation, with which we address critical issues in learning with noisy labels. For training, we show that maximizing training accuracy on sufficiently many noisy samples yields an approximately optimal classifier. For validation, we prove that a noisy validation set is reliable, addressing the critical demand of model selection in scenarios like hyperparameter-tuning and early stopping. Previously, model selection using noisy validation samples has not been theoretically justified. We verify our theoretical results and additional claims with extensive experiments. We show characterizations of models trained with noisy labels, motivated by our theoretical results, and verify the utility of a noisy validation set by showing the impressive performance of a framework termed noisy best teacher and student (NTS). Our code is released.",
+   "authors": [
+    "Pengfei Chen",
+    "Junjie Ye",
+    "Guangyong Chen",
+    "Jingwei Zhao",
+    "Pheng‐Ann Heng"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i13.17364"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7133241783",
+   "doi": "https://doi.org/10.52202/075280-1435",
+   "title": "Foundation Model is Efficient Multimodal Multitask Model Selector",
+   "year": 2023,
+   "venue": "neural information processing systems",
+   "cited_by": 24,
+   "abstract": "This paper investigates an under-explored but important problem: given a collection of pre-trained neural networks, predicting their performance on each multi-modal task without fine-tuning them, such as image recognition, referring, captioning, visual question answering, and text question answering. A brute-force approach is to finetune all models on all target datasets, bringing high computational costs. Although recent-advanced approaches employed lightweight metrics to measure models' transferability,they often depend heavily on the prior knowledge of a single task, making them inapplicable in a multi-modal multi-task scenario. To tackle this issue, we propose an efficient multi-task model selector (EMMS), which employs large-scale foundation models to transform diverse label formats such as categories, texts, and bounding boxes of different downstream tasks into a unified noisy label embedding. EMMS can estimate a model's transferability through a simple weighted linear regression, which can be efficiently solved by an alternating minimization algorithm with a convergence guarantee. Extensive experiments on 5 downstream tasks with 24 datasets show that EMMS is fast, effective, and generic enough to assess the transferability of pre-trained models, making it the first model selection method in the multi-task scenario. For instance, compared with the state-of-the-art method LogME enhanced by our label embeddings, EMMS achieves 9.0\\%, 26.3\\%, 20.1\\%, 54.8\\%, 12.2\\% performance gain on image recognition, referring, captioning, visual question answering, and text question answering, while bringing 5.13x, 6.29x, 3.59x, 6.19x, and 5.66x speedup in wall-clock time, respectively. The code is available at https://github.com/OpenGVLab/Multitask-Model-Selector.",
+   "authors": [
+    "Fanqing Meng",
+    "Wenqi Shao",
+    "Zhanglin Peng",
+    "Chonghe Jiang",
+    "Kaipeng Zhang",
+    "Yu Qiao",
+    "Ping Luo"
+   ],
+   "url": "https://doi.org/10.52202/075280-1435"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4385767972",
+   "doi": "https://doi.org/10.24963/ijcai.2023/450",
+   "title": "CTW: Confident Time-Warping for Time-Series Label-Noise Learning",
+   "year": 2023,
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "cited_by": 22,
+   "abstract": "Noisy labels seriously degrade the generalization ability of Deep Neural Networks (DNNs) in various classification tasks. Existing studies on label-noise learning mainly focus on computer vision, while time series also suffer from the same issue. Directly applying the methods from computer vision to time series may reduce the temporal dependency due to different data characteristics. How to make use of the properties of time series to enable DNNs to learn robust representations in the presence of noisy labels has not been fully explored. To this end, this paper proposes a method that expands the distribution of Confident instances by Time-Warping (CTW) to learn robust representations of time series. Specifically, since applying the augmentation method to all data may introduce extra mislabeled data, we select confident instances to implement Time-Warping. In addition, we normalize the distribution of the training loss of each class to eliminate the model's selection preference for instances of different classes, alleviating the class imbalance caused by sample selection. Extensive experimental results show that CTW achieves state-of-the-art performance on the UCR datasets when dealing with different types of noise. Besides, the t-SNE visualization of our method verifies that augmenting confident data improves the generalization ability. Our code is available at https://github.com/qianlima-lab/CTW.",
+   "authors": [
+    "Peitian Ma",
+    "Zhen Liu",
+    "Junhao Zheng",
+    "Linghao Wang",
+    "Qianli Ma"
+   ],
+   "url": "https://doi.org/10.24963/ijcai.2023/450"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3035081642",
+   "doi": "https://doi.org/10.1145/3397271.3401128",
+   "title": "Product Bundle Identification using Semi-Supervised Learning",
+   "year": 2020,
+   "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+   "cited_by": 19,
+   "abstract": "Many sellers on e-commerce platforms offer buyers product bundles, which package together two or more different items. The identification of such bundles is a necessary step to support a variety of related services, from recommendation to dynamic pricing. In this work, we present a comprehensive study of bundle identification on a large e-commerce website. Our analysis of bundle compared to non-bundle listed items reveals several key differentiating characteristics, spanning the listing's title, image, and attributes. Following, we experiment with a multi-modal classifier, which takes advantage of these characteristics as features. Our analysis also shows that a bundle indicator input by sellers tends to be highly noisy and carries only a weak signal. The bundle identification task therefore faces the challenge of having a small set of manually-labeled clean examples and a larger set of noisy-labeled examples, in conjunction with class imbalance due to the relative scarcity of bundles. Our experiments with basic supervised classifiers, using the manually-labeled and/or the noisy-labeled data for training, demonstrates only moderate performance. We therefore turn to a semisupervised approach and propose GREED, a self-training ensemblebased algorithm with a greedy model selection. Our evaluation over two different meta-categories shows a superior performance of semi-supervised approaches for the bundle identification task, with GREED outperforming several semi-supervised alternatives. The combination of textual, image, and some metadata features is shown to yield the best performance, reaching an AUC of 0.89 and 0.92 for the two meta-categories, respectively",
+   "authors": [
+    "Hen Tzaban",
+    "Ido Guy",
+    "Asnat Greenstein‐Messica",
+    "Arnon Dagan",
+    "Lior Rokach",
+    "Bracha Shapira"
+   ],
+   "url": "https://doi.org/10.1145/3397271.3401128"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4283399238",
+   "doi": "https://doi.org/10.1145/3512527.3531377",
+   "title": "Weakly-supervised Cerebrovascular Segmentation Network with Shape Prior and Model Indicator",
+   "year": 2022,
+   "venue": "International Conference on Multimedia Retrieval",
+   "cited_by": 18,
+   "abstract": "Labeling cerebral vessels requires domain knowledge in neurology and could be extremely laborious, and there is a scarcity of public annotated cerebrovascular datasets. Traditional machine learning or statistical models could yield decent results on thick vessels with high contrast while having poor performance on those regions of low contrast. In our work, we employ a statistic model as noisy labels and propose a Transformer-based architecture which utilizes Hessian shape prior as soft supervision. It enhances the learning ability of the network to tubular structures, so that the model can make more accurate predictions on refined cerebrovascular segmentation. Furthermore, to combat the overfitting towards noisy labels as model training, we introduce an effective label extension strategy that only calls for a few manual strokes on one sample. These supplementary labels are not used for supervision but only as an indicator to tell where the model keeps the most generalization capability, so as to further guide the model selection in validation. Our experiments are carried out on a public TOF-MRA dataset from MIDAS data platform, and the results demonstrate that our method shows superior performance on cerebrovascular segmentation which achieves Dice of 0.831±0.040 in the dataset.",
+   "authors": [
+    "Qian Wu",
+    "Yufei Chen",
+    "Ning Huang",
+    "Xiaodong Yue"
+   ],
+   "url": "https://doi.org/10.1145/3512527.3531377"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2742248641",
+   "doi": "https://doi.org/10.1016/j.eswa.2017.08.006",
+   "title": "A semi-supervised learning approach for model selection based on class-hypothesis testing",
+   "year": 2017,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 13,
+   "abstract": "",
+   "authors": [
+    "J. M. Górriz",
+    "Javier Ramírez",
+    "John Suckling",
+    "Francisco J. Martínez-Murcia",
+    "Ignacio A. Illán",
+    "Fermín Segovia",
+    "Andrés Ortíz",
+    "Diego Salas-Gonzalez"
+   ],
+   "url": "https://doi.org/10.1016/j.eswa.2017.08.006"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W1577022386",
+   "doi": "https://doi.org/10.1002/sam.11206",
+   "title": "Learning with many experts: Model selection and sparsity",
+   "year": 2013,
+   "venue": "Statistical Analysis and Data Mining The ASA Data Science Journal",
+   "cited_by": 9,
+   "abstract": "Experts classifying data are often imprecise. Recently, several models have been proposed to train classifiers using the noisy labels generated by these experts. How to choose between these models? In such situations, the true labels are unavailable. Thus, one cannot perform model selection using the standard versions of methods such as empirical risk minimization and cross validation. In order to allow model selection, we present a surrogate loss and provide theoretical guarantees that assure its consistency. Next, we discuss how this loss can be used to tune a penalization which introduces sparsity in the parameters of a traditional class of models. Sparsity provides more parsimonious models and can avoid overfitting. Nevertheless, it has seldom been discussed in the context of noisy labels owing to the difficulty in model selection and, therefore, in choosing tuning parameters. We apply these techniques to several sets of simulated and real data. © 2013 Wiley Periodicals, Inc. Statistical Analysis and Data Mining, 2013",
+   "authors": [
+    "Rafael Izbicki",
+    "Rafael Bassi Stern"
+   ],
+   "url": "https://doi.org/10.1002/sam.11206"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4318147603",
+   "doi": "https://doi.org/10.1109/bigdata55660.2022.10020164",
+   "title": "Peaks Fusion assisted Early-stopping Strategy for Overhead Imagery Segmentation with Noisy Labels",
+   "year": 2022,
+   "venue": "IEEE International Conference on Big Data (BigData)",
+   "cited_by": 5,
+   "abstract": "Automatic label generation systems, which are capable to generate huge amounts of labels with limited human efforts, enjoy lots of potential in the deep learning era. These easy-to-come-by labels inevitably bear label noises due to a lack of human supervision and can bias model training to some inferior solutions. However, models can still learn some plausible features, before they start to overfit on noisy patterns. Inspired by this phenomenon, we propose a new Peaks fusion assisted EArly-Stopping (PEAS) approach for imagery segmentation with noisy labels, which is mainly composed of two parts. First, a fitting based early-stopping criterion is used to detect the turning phase from which models are about to mimic noise details. After that, a peaks fusion strategy is applied to select reliable models in the detection zone to generate final fusion results. Here, validation accuracies are utilized as indicators in model selection. The proposed method was evaluated on New York City dataset whose labels were automatically collected by a rule-based label generation system, thus noisy to some extent due to a lack of human supervision. The experimental results showed that the proposed PEAS method can achieve both promising statistical and visual results when trained with noisy labels.",
+   "authors": [
+    "Chenying Liu",
+    "Conrad M Albrecht",
+    "Yi Tong Wang",
+    "Xiao Xiang Zhu"
+   ],
+   "url": "https://doi.org/10.1109/bigdata55660.2022.10020164"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4411089383",
+   "doi": "https://doi.org/10.1016/j.patcog.2025.111887",
+   "title": "A multi-model dynamic filtering of label noise for regression",
+   "year": 2025,
+   "venue": "Pattern Recognition",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Gaoxia Jiang",
+    "Fan Lei",
+    "Wenjian Wang"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2025.111887"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7222492816",
+   "doi": "https://doi.org/10.25394/pgs.34548831",
+   "title": "ENSEMBLE KERNEL DISTANCE-WEIGHTED DISCRIMINATION AND SUPERVISED NONNEGATIVE MATRIX FACTORIZATION FOR CLASSIFICATION",
+   "year": 2026,
+   "venue": "Purdue",
+   "cited_by": 0,
+   "abstract": "This dissertation presents two independent research topics addressing kernel computation and supervised dimension reduction for non-negative data. The first topic is our ensemble kernel distance-weighted discrimination (DWD) classification method. Base learners fitted on mutually disjoint subsets provide average decision scores for selecting observations for a smaller final kernel DWD fit. Each binary classifier predicts using this reduced kernel expansion. In binary MNIST experiments with 30% retention, fitting is 5.97–26.59 times faster than full kernel DWD, with mean accuracy lower by 0.26–1.15 percentage points. With 32,768 training observations in the scaling study, mean fitting time and peak private memory decrease by 67.4% and 89.4% relative to full kernel DWD, with both methods attaining 97.54% mean accuracy. The smaller fits make larger training sets practical on the same hardware. For a theoretical variant with a regularized intercept, we establish full-data objective and score bounds and convergence to a unique selected-population target under stated conditions. With a Gaussian kernel in a reflection-symmetric model, we prove Bayes consistency for noiseless hyperplane labels and every fixed positive penalty. For noisy labels, consistency holds under an additional model-dependent condition. The second topic, supervised non-negative matrix factorization (Supervised NMF), uses training labels to select features before fitting a non-negative representation and a k-nearest neighbors (KNN) classifier. Across ten realizations of a conjunction model, it achieves 95.63% mean accuracy, the highest among seven pipelines. Gains over screening and supervised principal component analysis, each followed by KNN on the same selected features, demonstrate the representation’s predictive value. The simulation and CelebA application show improved classification and lower final fitting and prediction times than unscreened NMF. Our coefficient and risk bounds quantify the effects of basis and numerical errors and account for training-sample reuse and model selection. Under the stated assumptions of an exactly separable model, we establish Bayes consistency using the correct fixed rank, exact coefficient computation, and an explicit screening threshold requiring no supplied signal-strength bound. This result permits stochastic labels, nonlinear boundaries, and growing ambient dimension with a fixed number of non-negative coefficients.",
+   "authors": [
+    "Chang Cheng"
+   ],
+   "url": "https://doi.org/10.25394/pgs.34548831"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7168123872",
+   "doi": "https://doi.org/10.1109/tpami.2026.3712551",
+   "title": "Early Stopping Without Validation Data in Weakly Supervised Learning",
+   "year": 2026,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "cited_by": 0,
+   "abstract": "Early stopping is a fundamental technique for mitigating overfitting in machine learning and is especially critical in many weakly supervised learning scenarios. Conventional early stopping, however, needs a sufficiently sized and representative validation set. This creates a trade-off: dedicating more data for validation can diminish the training set and limit model performance, while an insufficient validation set may lead to sub-optimal model selection. This challenge is particularly serious in many weakly supervised learning scenarios where validation data may be entirely unavailable or unreliable. In this paper, we propose Label Wave, which does not require validation data for selecting the desired model across various weakly supervised learning paradigms, including learning with noisy labels (LNL), positive-unlabeled learning, and unlabeled-unlabeled learning. It works by tracking the changes in the model's predictions on the training set during the training process, aiming to halt training before the model excessively fits misleading patterns. This method is empirically supported by our observation that minimum fluctuations in predictions typically occur at the training epoch before the model transitions from fitting reliable patterns to misleading ones. Extensive experiments further provide large-scale evaluation for LNL across diverse noise conditions, model families, optimizers, and data modalities. Label Wave selects near-oracle checkpoints (test-accuracy oracle gaps: 0.15-0.93 percentage points in controlled sweeps and 1.90 percentage points on 71 tabular tasks) and boosts 7 LNL methods by 1.98/2.86 percentage points over 10%/20% hold-out validation.",
+   "authors": [
+    "Suqin Yuan",
+    "Muyang Li",
+    "Lei Feng",
+    "Bo Han",
+    "Gang Niu",
+    "Masashi Sugiyama",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.1109/tpami.2026.3712551"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7163222522",
+   "doi": "https://doi.org/10.4233/uuid:0e62ef54-8c60-4714-93b8-85f9b58e5bb1",
+   "title": "Strive to Fail: Deep Learning-based Side-channel Analysis for Evaluators",
+   "year": 2026,
+   "venue": "Research Repository (Delft University of Technology)",
+   "cited_by": 0,
+   "abstract": "Digital devices are now deeply embedded in modern life. These devices process sensitive information, including personal data, financial records, and data related to critical infrastructure. Cryptography is therefore a fundamental component of digital security, providing confidentiality, integrity, authentication, key exchange, and digital signatures. Although cryptographic algorithms are designed to be mathematically secure, their physical implementations can introduce vulnerabilities. When cryptographic algorithms run on hardware, devices unintentionally leak information through side channels such as power consumption, electromagnetic radiation, and timing behavior. These leakages can be exploited through side-channel analysis to recover secret information, including cryptographic keys. Security evaluation laboratories assess the resistance of cryptographic implementations against such attacks. However, this process is costly and must strike a balance between thoroughness and practical limitations on time, budget, data, and computational resources. Deep learning-based side-channel analysis (DL-SCA) is attractive in this context because neural networks can learn leakage characteristics directly from traces, reducing the need for manual preprocessing and explicit statistical assumptions. At the same time, deep learning introduces new costs, caused by sensitivity to neural network hyperparameter selection, instability, and overfitting in its training process. The central problem addressed in this thesis is the tension between the benefits and costs of deep learning in side-channel evaluation. On the one hand, deep learning can reduce evaluation effort by relaxing assumptions about leakage models and reducing dependence on known data. On the other hand, it can make evaluation more expensive due to model selection, hyperparameter tuning, and the risk of overfitting. This thesis investigates how DL-SCA can be made more practical, reliable, and cost-effective for security evaluation workflows. To this end, the thesis studies several strategies for improving DL-SCA without relying on excessive hyperparameter tuning. It examines the impact of increasing the amount of training data, regularization techniques, and ensemble learning. These approaches aim to improve generalization, robustness, and attack stability under realistic evaluation constraints. The thesis also investigates two deep learning approaches that relax major assumptions in classical SCA: leakage model-flexible DL-SCA, which avoids relying on fixed leakage models such as Hamming weight or identity, and deep learning-based blind SCA, which reduces dependence on plaintext or ciphertext by learning from noisy labels.",
+   "authors": [
+    "Azade Rezaeezade"
+   ],
+   "url": "https://doi.org/10.4233/uuid:0e62ef54-8c60-4714-93b8-85f9b58e5bb1"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7236049460",
+   "doi": "https://doi.org/10.2139/ssrn.7700238",
+   "title": "When the best Model Stops Being the Best: Evaluating Machine Learning Model-selection Stability under Changing Data Conditions",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Sanaz Pahlavani"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7700238"
+  }
+ ]
+}

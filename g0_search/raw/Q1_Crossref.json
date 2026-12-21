@@ -1,0 +1,1259 @@
+{
+ "query": "noisy validation model selection tabular label noise",
+ "meta": {
+  "url": "https://api.crossref.org/works?query.bibliographic=noisy+validation+model+selection+tabular+label+noise&rows=40&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Cis-referenced-by-count%2Cabstract%2Cauthor",
+  "count": 4427624,
+  "items": [
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.6788849",
+    "doi": "https://doi.org/10.2139/ssrn.6788849",
+    "title": "CPGN: Robust Semi-Supervised Multi-Label Learning for Sparse, Noisy Tabular Data",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Semi-supervised multi-label learning (SSMLL) remains highly challenging when applied to tabular data that is label-sparse, heavily noisy, and exhibits extreme class imbalance. To address these issues, we propose CPGN, a robust end-to-end framework that jointly leverages feature-space guidance and label-space correction to mitigate the effects of limited and corrupted supervision. CPGN consists of two complementary components: (1) a curriculum prototype manager that dynamically maintains and progressively refines positive and negative class prototypes in the feature space using both labeled and unlabeled samples under a curriculum learning strategy, thereby enhancing robustness to label noise; and (2) a graph neural network-based label correction module that refines model predictions by modeling semantic dependencies among labels. This module implicitly incorporates reliable label correlation structures inferred from high-confidence labeled instances, while suppressing statistically unreliable associations caused by extreme imbalance. By jointly exploiting feature consistency, prototype-guided representation learning, and structured label semantics, CPGN achieves robust learning under scarce and noisy supervision. Extensive experiments demonstrate that CPGN significantly outperforms state-of-the-art methods across multiple real-world semi-supervised multi-label tabular datasets characterized by sparsity, imbalance, and noise.",
+    "authors": [
+     "Yanhua Chen",
+     "Dazhi Wang",
+     "Min Huang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.6788849"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7272227",
+    "doi": "https://doi.org/10.2139/ssrn.7272227",
+    "title": "CPGN: Robust Semi-Supervised Multi-Label Learning for Sparse, Noisy Tabular Data",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Semi-supervised multi-label learning (SSMLL) remains highly challenging when applied to tabular data that is label-sparse, heavily noisy, and exhibits extreme class imbalance. To address these issues, we propose Confidence-filtered Prototype Graph Network (CPGN), a robust end-to-end framework that jointly leverages feature-space guidance and label-space correction. CPGN consists of two complementary components: (1) a prototype manager that dynamically maintains paired positive and negative class prototypes using momentum-based updates with confidence screening, enhancing robustness to label noise and sparsity; and (2) a group-wise GNN-based label correction module that constructs a normalized Label Semantic Association Matrix (LSAM) from co-occurrence statistics, partitions labels into positively correlated groups, and performs message passing within each group to refine predictions while suppressing spurious correlations. An EM-style optimization loop alternates between generating dual-channel pseudo-labels and jointly updating the feature encoder, prototypes, and LSAM statistics. Experiments across six real-world benchmarks show that CPGN achieves competitive overall performance against mainstream state-of-the-art approaches across diverse label ratios and noise configurations, while ablation and statistical analyses validate the individual efficacy of each embedded module.",
+    "authors": [
+     "Yanhua Chen",
+     "Dazhi Wang",
+     "Min Huang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7272227"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/ijcnn69854.2026.11728890",
+    "doi": "https://doi.org/10.1109/ijcnn69854.2026.11728890",
+    "title": "Learning from Noisy Label Proportions via Dynamic Noise-Aware Instance Selection",
+    "year": 2026,
+    "venue": "2026 International Joint Conference on Neural Networks (IJCNN)",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Peimin Ning",
+     "Jing Chai",
+     "Gang Hu",
+     "Shunfang Wang"
+    ],
+    "url": "https://doi.org/10.1109/ijcnn69854.2026.11728890"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7733459",
+    "doi": "https://doi.org/10.2139/ssrn.7733459",
+    "title": "Quantum Noise-Model Selection Using Random and Mirror Validation Circuits",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Validation can guide a choice among quantum noise models only when its observations distinguish the candidates. For Clifford circuits with Pauli noise, backward propagation identifies probes whose probabilities are exactly one-half for every candidate. We examine this structural blindness and its consequences for attenuation correction in a simulation with six devices, two noise classes, and two training budgets. Recording one marginal per depth-24 random circuit leaves three of six validation sets blind; in a six-qubit sweep at that depth, 54.6% of sets are blind. Recording complete computational-basis outcomes on those circuit designs exposes informative parities and removes blindness in the six sets. It does not ensure agreement with the target task. For one low-budget Pauli-Lindblad fit, the informative random rule selects the best correction for mirror targets in 44.6% of acquisitions at 1,024 shots and 21.9% at 8,192 shots. Its exact limit favors the other candidate in 286 of 400 redrawn validation sets. A second fit disagrees in 15 of 400 sets; the other ten cases agree throughout the redraws. Mirror validation scored by total variation (TV) selects the lowest-risk candidate in at least 97.1% of acquisitions at 1,024 shots, but the lowest-risk candidate changes in two cases when target depth doubles. Full-distribution plug-in TV also exhibits a finite-shot ranking reversal that empiricalbootstrap correction only partly resolves. These results separate structural sensitivity, finite-shot selection, and agreement with target correction risk, conditional on the evaluated fits and targets.",
+    "authors": [
+     "Kevin Walczak"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7733459"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.7345744",
+    "doi": "https://doi.org/10.2139/ssrn.7345744",
+    "title": "Robust Scientific AI Agents Under Noisy, Data-Scarce Conditions: Adaptive Model Selection, Uncertainty-Aware Reasoning, and Noise-Robust Surrogate Learning",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Scientific AI systems are increasingly expected to reason over scarce observations, noisy measurements, unstable simulators, and heterogeneous model families. Existing work usually treats these difficulties separately: robust surrogate models address noisy regression, routing systems select among language models, and control-theoretic allocation methods adapt traffic under non-stationary workloads. This paper argues that noisy, data-scarce scientific workflows require an integrated agent architecture rather than a single fixed predictor. We introduce Robust Scientific AI Agents (RSA-Agents), a framework that represents scientific problem solving as a closed-loop decision process over candidate surrogate models, symbolic tools, validation signals, uncertainty estimates, and execution constraints. The agent maintains a portfolio of candidate scientific models, estimates their task-conditioned reliability from limited evidence, and allocates future calls through a validation-weighted selection rule with persistent exploration. Noise-robust models such as ER-KAN provide the agent with a safer surrogate option when clean-data accuracy is misleading, while adaptive routing and feedback-control principles prevent static model commitments under regime change. In a synthetic pilot benchmark spanning eight analytic functions, three data budgets, and three noise levels, a validation-weighted RSA-Agent reduces mean squared error by 7.7% relative to the best static surrogate overall and by 27.7% in the high-noise setting, while underperforming on clean regimes. These results support the central thesis: robust scientific AI should be evaluated as an adaptive agentic system under uncertainty, not only as a collection of isolated predictors.",
+    "authors": [
+     "Harshil Lodhiya"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7345744"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.36227/techrxiv.21129859",
+    "doi": "https://doi.org/10.36227/techrxiv.21129859",
+    "title": "Beyond Instance-Dependent Noise: Generalizing Noisy Label Modeling to Multiple Labeler Dependence",
+    "year": 2022,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "&lt;p&gt;Most studies on learning from noisy labels rely on unrealistic models of i.i.d. label noise, such as class-conditional transition matrices. More recent work on instance-dependent noise models are more realistic; however, these models assume a single generative process for label noise across the entire dataset, which does not accurately capture the real-world labeling dynamics observed in modern dataset collection. We propose a new model of label noise, which we call \"labeler-dependent noise (LDN).\" LDN extends and generalizes instance-dependent noise to multiple labelers, based on the observation that modern datasets are typically constructed via distributed data gathering and labeling methods. Furthermore, inspired by recent research in social learning theory, we introduce a modular learning framework under our proposed labeler-dependent noise model called \"labeler-aware learning\", in which each labeler is estimated and compared against the others during the learning process. Our experimental results demonstrate how previous state-of-the-art approaches for learning from noisy labels are unable to handle the general model of label noise, while our labeler-aware learning framework remains robust even when large fractions of labelers are spammers.&lt;/p&gt;",
+    "authors": [
+     "Glenn Dawson",
+     "Robi Polikar"
+    ],
+    "url": "https://doi.org/10.36227/techrxiv.21129859"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.36227/techrxiv.21129859.v1",
+    "doi": "https://doi.org/10.36227/techrxiv.21129859.v1",
+    "title": "Beyond Instance-Dependent Noise: Generalizing Noisy Label Modeling to Multiple Labeler Dependence",
+    "year": 2022,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Most studies on learning from noisy labels rely on unrealistic models of\ni.i.d. label noise, such as class-conditional transition matrices. More\nrecent work on instance-dependent noise models are more realistic;\nhowever, these models assume a single generative process for label noise\nacross the entire dataset, which does not accurately capture the\nreal-world labeling dynamics observed in modern dataset collection. We\npropose a new model of label noise, which we call “labeler-dependent\nnoise (LDN).” LDN extends and generalizes instance-dependent noise to\nmultiple labelers, based on the observation that modern datasets are\ntypically constructed via distributed data gathering and labeling\nmethods. Furthermore, inspired by recent research in social learning\ntheory, we introduce a modular learning framework under our proposed\nlabeler-dependent noise model called “labeler-aware learning”, in\nwhich each labeler is estimated and compared against the others during\nthe learning process. Our experimental results demonstrate how previous\nstate-of-the-art approaches for learning from noisy labels are unable to\nhandle the general model of label noise, while our labeler-aware\nlearning framework remains robust even when large fractions of labelers\nare spammers.",
+    "authors": [
+     "Glenn Dawson",
+     "Robi Polikar"
+    ],
+    "url": "https://doi.org/10.36227/techrxiv.21129859.v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52202/075280-0018",
+    "doi": "https://doi.org/10.52202/075280-0018",
+    "title": "Label Correction of Crowdsourced Noisy Annotations with an Instance-Dependent Noise Transition Model",
+    "year": 2023,
+    "venue": "Advances in Neural Information Processing Systems 36",
+    "cited_by": 3,
+    "abstract": "",
+    "authors": [
+     "Hui Guo",
+     "Boyu Wang",
+     "Grace Yi"
+    ],
+    "url": "https://doi.org/10.52202/075280-0018"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s10278-026-02205-6",
+    "doi": "https://doi.org/10.1007/s10278-026-02205-6",
+    "title": "Federated Medical Image Segmentation under Real-World Label Noise: A Benchmark Suite for Noisy Label Learning Method Selection",
+    "year": 2026,
+    "venue": "Journal of Imaging Informatics in Medicine",
+    "cited_by": 0,
+    "abstract": "Abstract \n                   \n                    While federated learning (FL) enables collaborative medical image segmentation without centralizing sensitive data, real-world deployment is frequently complicated by cross-site label imperfections such as contour disagreement, missing or additional structures, and confused labels. Federated noisy label learning (FNLL) aims to mitigate these effects, yet remains underused in practice as existing evidence is largely based on synthetic noise, simplified settings, and limited real-world noisy evaluation. We address this gap by introducing a benchmark suite that combines diverse real-world noisy datasets, deployment-relevant client-noise scenarios, and label-noise-targeted evaluation to support systematic FNLL assessment and informed method selection. The suite combines curated real-world noisy medical image segmentation datasets from diverse sources with a comprehensive federated segmentation framework including various client-noise scenarios and noise-targeted evaluation. To demonstrate its capabilities, we compare representative FNLL methods across approaches, including noise-aware aggregation, robust personalization, label correction, and sample selection. In-depth data analysis shows that real-world segmentation label noise occurs both in isolation and in combination of characterized noise types. The benchmark shows that\n                     FedSelect \n                    performs strongest within noise-targeted evaluation, underlines\n                     FedAvg \n                    as a competitive baseline, and provides a practically informed decision guide for FNLL method selection based on label-noise type, client-noise scenario, and technical-cost considerations. The presented suite provides a realistic and discriminative basis for FNLL evaluation in medical image segmentation and establishes a reusable foundation for fair benchmarking, dataset-specific label-noise characterization, and future method development under realistic federated settings. Code is available at\n                     https://github.com/MIC-DKFZ/FedSegNoiseBench \n                    .",
+    "authors": [
+     "Markus Bujotzek",
+     "Dimitrios Bounias",
+     "Stefan Denner",
+     "Ralf Floca",
+     "Maximilian Fischer",
+     "Peter Neher",
+     "Klaus Maier-Hein"
+    ],
+    "url": "https://doi.org/10.1007/s10278-026-02205-6"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5134752",
+    "doi": "https://doi.org/10.2139/ssrn.5134752",
+    "title": "Robust Noisy Label Learning Via Consistent Sparse Regularization and Joint Sample Selection",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Ruirui Li",
+     "Can Zhang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5134752"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.6446243",
+    "doi": "https://doi.org/10.2139/ssrn.6446243",
+    "title": "Divide, Select and Learn: Recent Trends in Sample Selection for Noisy Label Learning",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Deep learning has made remarkable progress in recent years, achieving outstanding performance across a wide range of domains. These advancements have been strongly supported by the emergence of large scale, well curated datasets, which have played a critical role in enabling such success. However, the process of collecting and cleaning data is both costly and labor intensive. To address this issue, alternative strategies such as crowd sourcing and web crawling have been adopted, but these approaches often introduce incorrect labels, ultimately degrading model performance. Since this issue is also critical in real world applications, a growing body of research has focused on developing models that are robust to label noise. Among these efforts, sample selection based methods, which focus on identifying and training with clean data, have recently emerged as a leading trend achieving state-ofthe-art performance in many benchmark tasks. Accordingly, this survey first provides an overview of the label noise problem, and then systematically reviews sample selection based methods by categorizing them into four methodological groups. In addition, we introduce complementary techniques that have been combined with sample selection to overcome its limitations and further improve performance. Finally, we summarize the experimental settings and results from major studies to provide a comprehensive understanding of the current landscape.",
+    "authors": [
+     "Hyojin Jung",
+     "Youngbum Hur"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.6446243"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/bracis.2018.00088",
+    "doi": "https://doi.org/10.1109/bracis.2018.00088",
+    "title": "Ensemble Methods for Label Noise Detection Under the Noisy at Random Model",
+    "year": 2018,
+    "venue": "2018 7th Brazilian Conference on Intelligent Systems (BRACIS)",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Kecia G. de Moura",
+     "Ricardo B.C. Prudencio",
+     "George D.C. Cavalcanti"
+    ],
+    "url": "https://doi.org/10.1109/bracis.2018.00088"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4835466",
+    "doi": "https://doi.org/10.2139/ssrn.4835466",
+    "title": "A Two-Stage Noisy Label Learning Framework with Uniform Consistency Selection and Robust Training",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4835466"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/app10228093",
+    "doi": "https://doi.org/10.3390/app10228093",
+    "title": "An Effective Multi-Label Feature Selection Model Towards Eliminating Noisy Features",
+    "year": 2020,
+    "venue": "Applied Sciences",
+    "cited_by": 2,
+    "abstract": "Feature selection has devoted a consistently great amount of effort to dimension reduction for various machine learning tasks. Existing feature selection models focus on selecting the most discriminative features for learning targets. However, this strategy is weak in handling two kinds of features, that is, the irrelevant and redundant ones, which are collectively referred to as noisy features. These features may hamper the construction of optimal low-dimensional subspaces and compromise the learning performance of downstream tasks. In this study, we propose a novel multi-label feature selection approach by embedding label correlations (dubbed ELC) to address these issues. Particularly, we extract label correlations for reliable label space structures and employ them to steer feature selection. In this way, label and feature spaces can be expected to be consistent and noisy features can be effectively eliminated. An extensive experimental evaluation on public benchmarks validated the superiority of ELC.",
+    "authors": [
+     "Jun Wang",
+     "Yuanyuan Xu",
+     "Hengpeng Xu",
+     "Zhe Sun",
+     "Zhenglu Yang",
+     "Jinmao Wei"
+    ],
+    "url": "https://doi.org/10.3390/app10228093"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.5125991",
+    "doi": "https://doi.org/10.2139/ssrn.5125991",
+    "title": "Ucrt: A Two-Stage Noisy Label Learning Framework with Uniform Consistency Selection and Robust Training",
+    "year": 2025,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Qian Zhang",
+     "Qiu Chen"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.5125991"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1609/aaai.v35i9.16938",
+    "doi": "https://doi.org/10.1609/aaai.v35i9.16938",
+    "title": "Analysing the Noise Model Error for Realistic Noisy Label Data",
+    "year": 2021,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "cited_by": 3,
+    "abstract": "Distant and weak supervision allow to obtain large amounts of labeled training data quickly and cheaply, but these automatic annotations tend to contain a high amount of errors. A popular technique to overcome the negative effects of these noisy labels is noise modelling where the underlying noise process is modelled. In this work, we study the quality of these estimated noise models from the theoretical side by deriving the expected error of the noise model. Apart from evaluating the theoretical results on commonly used synthetic noise, we also publish NoisyNER, a new noisy label dataset from the NLP domain that was obtained through a realistic distant supervision technique. It provides seven sets of labels with differing noise patterns to evaluate different noise levels on the same instances. Parallel, clean labels are available making it possible to study scenarios where a small amount of gold-standard data can be leveraged. Our theoretical results and the corresponding experiments give insights into the factors that influence the noise model estimation like the noise distribution and the sampling technique.",
+    "authors": [
+     "Michael A. Hedderich",
+     "Dawei Zhu",
+     "Dietrich Klakow"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v35i9.16938"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21203/rs.3.rs-10940907/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10940907/v1",
+    "title": "Measuring Model Durability under Progressive Tabular Distribution Shift:Absolute Performance, Operational Failure, and Label- Free Monitoring",
+    "year": 2026,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "Abstract \n                 Performance measured on a fixed test set gives little information about how long a classifier remains useful after deployment conditions change. We evaluated logistic regression, random forest, XGBoost, and a multilayer perceptron on eight public tabular datasets using five outer partitions, three blocked model/shift-path replications, eight progressive shift mechanisms, and eleven severity levels. The synthetic benchmark comprised 480 fitted predictors and 42,240 shifted evaluations; two Folktables tasks provided a descriptive natural geographic-shift assessment. Absolute area under the balanced-accuracy curve and eligibility-gated operational survival were primary endpoints, while relative retention was secondary. Clean balanced accuracy was positively associated with absolute durability after dataset-cluster adjustment (Spearman ρ = 0.822, 95% cluster-bootstrap interval 0.366–0.978; Holm-adjusted blocked-permutation p = 0.0004). Relative retention showed the opposite association (ρ=−0.680), demonstrating a normalization effect when weak clean baselines have little performance to lose. Random forest had the largest mean absolute area, but no pairwise model comparison survived multiplicity correction. In deployment-realistic monitoring without nominal severity, DoC had the lowest mean error when complete datasets were withheld, whereas the random-forest regressor had the lowest mean error when shift families were withheld. ATC-MaxConf and ATC-NegEntropy had the lowest observed error on the two evaluated ACS tasks; this two-task result is descriptive. These findings support reporting absolute performance, application-defined failure, relative degradation, uncertainty, and natural-domain evidence as distinct quantities.",
+    "authors": [
+     "Aras Masood Ismael"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-10940907/v1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2024.110791",
+    "doi": "https://doi.org/10.1016/j.patcog.2024.110791",
+    "title": "Partial label feature selection based on noisy manifold and label distribution",
+    "year": 2024,
+    "venue": "Pattern Recognition",
+    "cited_by": 20,
+    "abstract": "",
+    "authors": [
+     "Wenbin Qian",
+     "Jiale Liu",
+     "Wenji Yang",
+     "Jintao Huang",
+     "Weiping Ding"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2024.110791"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/icfhr.2012.233",
+    "doi": "https://doi.org/10.1109/icfhr.2012.233",
+    "title": "Model-Based Tabular Structure Detection and Recognition in Noisy Handwritten Documents",
+    "year": 2012,
+    "venue": "2012 International Conference on Frontiers in Handwriting Recognition",
+    "cited_by": 9,
+    "abstract": "",
+    "authors": [
+     "Jin Chen",
+     "Daniel Lopresti"
+    ],
+    "url": "https://doi.org/10.1109/icfhr.2012.233"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerj-cs.3165/fig-16",
+    "doi": "https://doi.org/10.7717/peerj-cs.3165/fig-16",
+    "title": "Figure 16: Comparison of evaluation metrics for standard FL and FedARCH under a simulation with 40% noisy clients at a low noise level: (A) Accuracy by class label, (B) Precision by class label, (C) Recall by class label, and (D) F1-score by class label.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerj-cs.3165/fig-16"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52202/068431-1756",
+    "doi": "https://doi.org/10.52202/068431-1756",
+    "title": "Estimating Noise Transition Matrix with Label Correlations for Noisy Multi-Label Learning",
+    "year": 2022,
+    "venue": "Advances in Neural Information Processing Systems 35",
+    "cited_by": 11,
+    "abstract": "",
+    "authors": [
+     "Shikun Li",
+     "Xiaobo Xia",
+     "Hansong Zhang",
+     "Yibing Zhan",
+     "Shiming Ge",
+     "Tongliang Liu"
+    ],
+    "url": "https://doi.org/10.52202/068431-1756"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1101/2023.10.17.23297136",
+    "doi": "https://doi.org/10.1101/2023.10.17.23297136",
+    "title": "Addressing Label Noise for Electronic Health Records: Insights from Computer Vision for Tabular Data",
+    "year": 2023,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "Abstract \n                 The analysis of extensive electronic health records (EHR) datasets often calls for automated solutions, with machine learning (ML) techniques, including deep learning (DL), taking a lead role. One common task involves categorizing EHR data into predefined groups. However, the vulnerability of EHRs to noise and errors stemming from data collection processes, as well as potential human labeling errors, poses a significant risk. This risk is particularly prominent during the training of DL models, where the possibility of overfitting to noisy labels can have serious repercussions in healthcare. Despite the well-documented existence of label noise in EHR data, few studies have tackled this challenge within the EHR domain. Our work addresses this gap by adapting computer vision (CV) algorithms to mitigate the impact of label noise in DL models trained on EHR data. Notably, it remains uncertain whether CV methods, when applied to the EHR domain, will prove effective, given the substantial divergence between the two domains. We present empirical evidence demonstrating that these methods, whether used individually or in combination, can substantially enhance model performance when applied to EHR data, especially in the presence of noisy/incorrect labels. We validate our methods and underscore their practical utility in real-world EHR data, specifically in the context of COVID-19 diagnosis. Our study highlights the effectiveness of CV methods in the EHR domain, making a valuable contribution to the advancement of healthcare analytics and research.",
+    "authors": [
+     "Jenny Yang",
+     "Hagen Triendl",
+     "Andrew A. S. Soltan",
+     "Mangal Prakash",
+     "David A. Clifton"
+    ],
+    "url": "https://doi.org/10.1101/2023.10.17.23297136"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.21437/interspeech.2006-643",
+    "doi": "https://doi.org/10.21437/interspeech.2006-643",
+    "title": "Noisy speech recognition based on selection of multiple noise suppression methods using noise GMMs",
+    "year": 2006,
+    "venue": "Interspeech 2006",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Norihide Kitaoka",
+     "Souta Hamaguchi",
+     "Seiichi Nakagawa"
+    ],
+    "url": "https://doi.org/10.21437/interspeech.2006-643"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/bioengineering12070743",
+    "doi": "https://doi.org/10.3390/bioengineering12070743",
+    "title": "Dual-Stage Clean-Sample Selection for Incremental Noisy Label Learning",
+    "year": 2025,
+    "venue": "Bioengineering",
+    "cited_by": 1,
+    "abstract": "Class-incremental learning (CIL) in deep neural networks is affected by catastrophic forgetting (CF), where acquiring knowledge of new classes leads to the significant degradation of previously learned representations. This challenge is particularly severe in medical image analysis, where costly, expertise-dependent annotations frequently contain pervasive and hard-to-detect noisy labels that substantially compromise model performance. While existing approaches have predominantly addressed CF and noisy labels as separate problems, their combined effects remain largely unexplored. To address this critical gap, this paper presents a dual-stage clean-sample selection method for Incremental Noisy Label Learning (DSCNL). Our approach comprises two key components: (1) a dual-stage clean-sample selection module that identifies and leverages high-confidence samples to guide the learning of reliable representations while mitigating noise propagation during training, and (2) an experience soft-replay strategy for memory rehearsal to improve the model’s robustness and generalization in the presence of historical noisy labels. This integrated framework effectively suppresses the adverse influence of noisy labels while simultaneously alleviating catastrophic forgetting. Extensive evaluations on public medical image datasets demonstrate that DSCNL consistently outperforms state-of-the-art CIL methods across diverse classification tasks. The proposed method boosts the average accuracy by 55% and 31% compared with baseline methods on datasets with different noise levels, and achieves an average noise reduction rate of 73% under original noise conditions, highlighting its effectiveness and applicability in real-world medical imaging scenarios.",
+    "authors": [
+     "Jianyang Li",
+     "Xin Ma",
+     "Yonghong Shi"
+    ],
+    "url": "https://doi.org/10.3390/bioengineering12070743"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/s10994-024-06629-5",
+    "doi": "https://doi.org/10.1007/s10994-024-06629-5",
+    "title": "An empirical study on impact of label noise on synthetic tabular data generation",
+    "year": 2025,
+    "venue": "Machine Learning",
+    "cited_by": 5,
+    "abstract": "Abstract \n           Synthetic data has been actively used for various machine learning-based tasks due to its benefits such as massive reproducibility and privacy enhancement compared to using the original data. The quality of the generated synthetic dataset crucially depends on the quality of the original data, and the latter is often corrupted by label noise. While there have been studies on feature noise, how label noise affects synthetic data generation is under-explored. In this paper, we evaluate the impact of the noisy label on synthetic data generation with a focus on tabular data. One challenge is how to evaluate the quality of synthetic data under label noise. To this end, we design comprehensive experiments to measure the impact of label noise on synthetic data generation in different aspects: synthetic data quality, data utility, and convergence for training synthesizers and machine learning models for downstream tasks. The empirical results cover wide aspects of synthetic data generation under label noise and they show quality and utility degrades with higher noise levels while there is no significant effect on the synthesizer convergence observed.",
+    "authors": [
+     "Jeonghoon Kim",
+     "Chao Huang",
+     "Xin Liu"
+    ],
+    "url": "https://doi.org/10.1007/s10994-024-06629-5"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.2139/ssrn.4676432",
+    "doi": "https://doi.org/10.2139/ssrn.4676432",
+    "title": "Combating Label Noise by Uncertainty-Aware Neighborhood Sample Selection",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Yiliang Zhang",
+     "Yang Lu",
+     "Hanzi Wang"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4676432"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1117/12.609586",
+    "doi": "https://doi.org/10.1117/12.609586",
+    "title": "Statistical model for noisy data selection",
+    "year": 2005,
+    "venue": "SPIE Proceedings",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Wieslaw Kicinski"
+    ],
+    "url": "https://doi.org/10.1117/12.609586"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/wacv48630.2021.00320",
+    "doi": "https://doi.org/10.1109/wacv48630.2021.00320",
+    "title": "Noisy Concurrent Training for Efficient Learning under Label Noise",
+    "year": 2021,
+    "venue": "2021 IEEE Winter Conference on Applications of Computer Vision (WACV)",
+    "cited_by": 20,
+    "abstract": "",
+    "authors": [
+     "Fahad Sarfraz",
+     "Elahe Arani",
+     "Bahram Zonooz"
+    ],
+    "url": "https://doi.org/10.1109/wacv48630.2021.00320"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/ijcnn69854.2026.11729529",
+    "doi": "https://doi.org/10.1109/ijcnn69854.2026.11729529",
+    "title": "Noise-Robust Cross-Modal retrieval via Noisy Label Re-Matching and Pseudo-Classification",
+    "year": 2026,
+    "venue": "2026 International Joint Conference on Neural Networks (IJCNN)",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Yukai Wang",
+     "Mingyong Li"
+    ],
+    "url": "https://doi.org/10.1109/ijcnn69854.2026.11729529"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1007/978-3-031-17027-0_8",
+    "doi": "https://doi.org/10.1007/978-3-031-17027-0_8",
+    "title": "Noisy Label Classification Using Label Noise Selection with Test-Time Augmentation Cross-Entropy and NoiseMix Learning",
+    "year": 2022,
+    "venue": "Lecture Notes in Computer Science",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Hansang Lee",
+     "Haeil Lee",
+     "Helen Hong",
+     "Junmo Kim"
+    ],
+    "url": "https://doi.org/10.1007/978-3-031-17027-0_8"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/math14244544",
+    "doi": "https://doi.org/10.3390/math14244544",
+    "title": "Synthetic Stress Tests for Tabular Model Selection: Benefits and Limits",
+    "year": 2026,
+    "venue": "Mathematics",
+    "cited_by": 0,
+    "abstract": "Synthetic stress tests change data to help choose prediction models for tabular tasks, but their value in naturally different populations remains uncertain. We evaluate an additive procedure that starts with each model’s validation error and adds estimated effects of missing values, noise, and changes in class proportions. It selects the model with the lowest average predicted error across combinations it does not test directly. On 15 datasets selected without considering model performance, it reduced mean error on artificially changed evaluation data by 0.856 percentage points versus selection using unmodified validation data (95% confidence interval [0.386, 1.367]). However, observed mean recall across classes was lower. An advantage over always choosing categorical boosting (CatBoost) was not established. After examining these results, we tested the target combinations directly on validation data and selected the model with the lowest average measured error. This produced lower observed error than additive selection on separate, artificially changed evaluation data. Selection using unmodified validation data yielded lower income-prediction error across states in the United States than additive selection. For hospital readmission, it nearly matched the lowest observed error. The lowest-error classifiers missed every recorded 30-day readmission. Improvements under artificial changes alone do not establish better model choices for naturally different populations.",
+    "authors": [
+     "Ahmad J. Tayeb"
+    ],
+    "url": "https://doi.org/10.3390/math14244544"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tnnls.2026.3704362/mm1",
+    "doi": "https://doi.org/10.1109/tnnls.2026.3704362/mm1",
+    "title": "Granular Ball-Based Noise-Resistant Fuzzy Multineighborhood Feature Selection via Label Enhancement and Feature Graph_supp1-3704362.docx",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Weiping Ding"
+    ],
+    "url": "https://doi.org/10.1109/tnnls.2026.3704362/mm1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/taslp.2024.3407527",
+    "doi": "https://doi.org/10.1109/taslp.2024.3407527",
+    "title": "Improving Speaker Verification With Noise-Aware Label Ensembling and Sample Selection: Learning and Correcting Noisy Speaker Labels",
+    "year": 2024,
+    "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+    "cited_by": 11,
+    "abstract": "",
+    "authors": [
+     "Zhihua Fang",
+     "Liang He",
+     "Lin Li",
+     "Ying Hu"
+    ],
+    "url": "https://doi.org/10.1109/taslp.2024.3407527"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.3390/electronics15173987",
+    "doi": "https://doi.org/10.3390/electronics15173987",
+    "title": "Learning from a Noisy PLC-to-Database Monitoring Pipeline: A Controlled Study of Label-Noise Robustness Using a Physically Derived Noise-Rate Predictor",
+    "year": 2026,
+    "venue": "Electronics",
+    "cited_by": 2,
+    "abstract": "Industrial monitoring pipelines that log programmable logic controller (PLC) states to a database for machine learning inherit the noise introduced by the sampling process itself, yet noisy-label learning research is almost always evaluated against synthetically corrupted labels rather than real sampling noise. This study evaluates a physically derived noise-rate predictor, Pedge, by training decision tree and logistic regression classifiers on real, non-synthetic noisy labels from a Festo Modular Production System–Process Automation (MPS PA) industrial automation testbed—a four-station laboratory production line used for Industry 4.0 research and teaching—and assessing them against independently logged true PLC states across four stations. A controlled temporal-subsampling experiment, which varies the effective observation interval while holding the classification task fixed, shows that F1 score (the harmonic mean of precision and recall, used here in place of raw accuracy because of class imbalance in the target signals) against ground truth declines substantially for one process (0.951 to a sweep minimum of 0.679, 0.723 at the highest sampling condition tested), replicated across two target signals and both classifiers, while two other processes remain robust (F1 at or above 0.94), consistent with strong correlated features (correlations at or above 0.98), and one target signal shows no learnable baseline (F1 at or below 0.652) regardless of noise. These results indicate that a physically derived sampling-risk index can help anticipate machine learning sensitivity in industrial automation, but only when the target task is both learnable and lacks a redundant shortcut feature.",
+    "authors": [
+     "Ayah Hijazi",
+     "Mátyás Andó",
+     "Zoltán Pödör"
+    ],
+    "url": "https://doi.org/10.3390/electronics15173987"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/j.patcog.2025.111681",
+    "doi": "https://doi.org/10.1016/j.patcog.2025.111681",
+    "title": "Sample selection for noisy partial label learning with interactive contrastive learning",
+    "year": 2025,
+    "venue": "Pattern Recognition",
+    "cited_by": 5,
+    "abstract": "",
+    "authors": [
+     "Xiaotong Yu",
+     "Shiding Sun",
+     "Yingjie Tian"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2025.111681"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1109/tetci.2023.3306232/mm1",
+    "doi": "https://doi.org/10.1109/tetci.2023.3306232/mm1",
+    "title": "A Robust Multilabel Method Integrating Rule-Based Transparent Model, Soft Label Correlation Learning and Label Noise Resistance_supp1-3306232.pdf",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Zhaohong Deng"
+    ],
+    "url": "https://doi.org/10.1109/tetci.2023.3306232/mm1"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.52202/085713-3178",
+    "doi": "https://doi.org/10.52202/085713-3178",
+    "title": "Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings",
+    "year": 2025,
+    "venue": "Advances in Neural Information Processing Systems 38",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Erel Naor",
+     "Ofir Lindenbaum"
+    ],
+    "url": "https://doi.org/10.52202/085713-3178"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1016/b978-0-44-315441-6.00013-7",
+    "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7",
+    "title": "Noisy-label learning techniques",
+    "year": 2024,
+    "venue": "Machine Learning with Noisy Labels",
+    "cited_by": 1,
+    "abstract": "",
+    "authors": [
+     "Gustavo Carneiro"
+    ],
+    "url": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.1101/2024.10.03.616508",
+    "doi": "https://doi.org/10.1101/2024.10.03.616508",
+    "title": "Data-driven model discovery and model selection for noisy biological systems",
+    "year": 2024,
+    "venue": "",
+    "cited_by": 1,
+    "abstract": "Abstract \n                 Biological systems exhibit complex dynamics that differential equations can often adeptly represent. Ordinary differential equation models are widespread; until recently their construction has required extensive prior knowledge of the system. Machine learning methods offer alternative means of model construction: differential equation models can be learnt from data via model discovery using sparse identification of nonlinear dynamics (SINDy). However, SINDy struggles with realistic levels of biological noise and does not incorporate prior knowledge of the system. We propose a data-driven framework for model discovery and model selection using hybrid dynamical systems: partial models containing missing terms. Neural networks are used to approximate the unknown dynamics of a system, enabling the denoising the data while simultaneously learning the latent dynamics. Simulations from the fitted neural network are then used to infer models using SINDy. We show, via model selection, that model discovery in SINDy with hybrid dynamical systems outperforms alternative approaches. We find it possible to infer models correctly up to high levels of biological noise of different types. We demonstrate the potential to learn models from sparse, noisy data in application to a canonical cell state transition using data derived from single-cell transcriptomics. Overall, this approach provides a practical framework for model discovery in biology in cases where data are noisy and sparse, of particular utility when the underlying biological mechanisms are partially but incompletely known.",
+    "authors": [
+     "Xiaojun Wu",
+     "MeiLu McDermott",
+     "Adam L. MacLean"
+    ],
+    "url": "https://doi.org/10.1101/2024.10.03.616508"
+   },
+   {
+    "source": "Crossref",
+    "id": "10.7717/peerjcs.2221/table-2",
+    "doi": "https://doi.org/10.7717/peerjcs.2221/table-2",
+    "title": "Table 2: Model selection cross-validation accuracy metrics.",
+    "year": null,
+    "venue": "",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [],
+    "url": "https://doi.org/10.7717/peerjcs.2221/table-2"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.6788849",
+   "doi": "https://doi.org/10.2139/ssrn.6788849",
+   "title": "CPGN: Robust Semi-Supervised Multi-Label Learning for Sparse, Noisy Tabular Data",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Semi-supervised multi-label learning (SSMLL) remains highly challenging when applied to tabular data that is label-sparse, heavily noisy, and exhibits extreme class imbalance. To address these issues, we propose CPGN, a robust end-to-end framework that jointly leverages feature-space guidance and label-space correction to mitigate the effects of limited and corrupted supervision. CPGN consists of two complementary components: (1) a curriculum prototype manager that dynamically maintains and progressively refines positive and negative class prototypes in the feature space using both labeled and unlabeled samples under a curriculum learning strategy, thereby enhancing robustness to label noise; and (2) a graph neural network-based label correction module that refines model predictions by modeling semantic dependencies among labels. This module implicitly incorporates reliable label correlation structures inferred from high-confidence labeled instances, while suppressing statistically unreliable associations caused by extreme imbalance. By jointly exploiting feature consistency, prototype-guided representation learning, and structured label semantics, CPGN achieves robust learning under scarce and noisy supervision. Extensive experiments demonstrate that CPGN significantly outperforms state-of-the-art methods across multiple real-world semi-supervised multi-label tabular datasets characterized by sparsity, imbalance, and noise.",
+   "authors": [
+    "Yanhua Chen",
+    "Dazhi Wang",
+    "Min Huang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.6788849"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7272227",
+   "doi": "https://doi.org/10.2139/ssrn.7272227",
+   "title": "CPGN: Robust Semi-Supervised Multi-Label Learning for Sparse, Noisy Tabular Data",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Semi-supervised multi-label learning (SSMLL) remains highly challenging when applied to tabular data that is label-sparse, heavily noisy, and exhibits extreme class imbalance. To address these issues, we propose Confidence-filtered Prototype Graph Network (CPGN), a robust end-to-end framework that jointly leverages feature-space guidance and label-space correction. CPGN consists of two complementary components: (1) a prototype manager that dynamically maintains paired positive and negative class prototypes using momentum-based updates with confidence screening, enhancing robustness to label noise and sparsity; and (2) a group-wise GNN-based label correction module that constructs a normalized Label Semantic Association Matrix (LSAM) from co-occurrence statistics, partitions labels into positively correlated groups, and performs message passing within each group to refine predictions while suppressing spurious correlations. An EM-style optimization loop alternates between generating dual-channel pseudo-labels and jointly updating the feature encoder, prototypes, and LSAM statistics. Experiments across six real-world benchmarks show that CPGN achieves competitive overall performance against mainstream state-of-the-art approaches across diverse label ratios and noise configurations, while ablation and statistical analyses validate the individual efficacy of each embedded module.",
+   "authors": [
+    "Yanhua Chen",
+    "Dazhi Wang",
+    "Min Huang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7272227"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/ijcnn69854.2026.11728890",
+   "doi": "https://doi.org/10.1109/ijcnn69854.2026.11728890",
+   "title": "Learning from Noisy Label Proportions via Dynamic Noise-Aware Instance Selection",
+   "year": 2026,
+   "venue": "2026 International Joint Conference on Neural Networks (IJCNN)",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Peimin Ning",
+    "Jing Chai",
+    "Gang Hu",
+    "Shunfang Wang"
+   ],
+   "url": "https://doi.org/10.1109/ijcnn69854.2026.11728890"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7733459",
+   "doi": "https://doi.org/10.2139/ssrn.7733459",
+   "title": "Quantum Noise-Model Selection Using Random and Mirror Validation Circuits",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Validation can guide a choice among quantum noise models only when its observations distinguish the candidates. For Clifford circuits with Pauli noise, backward propagation identifies probes whose probabilities are exactly one-half for every candidate. We examine this structural blindness and its consequences for attenuation correction in a simulation with six devices, two noise classes, and two training budgets. Recording one marginal per depth-24 random circuit leaves three of six validation sets blind; in a six-qubit sweep at that depth, 54.6% of sets are blind. Recording complete computational-basis outcomes on those circuit designs exposes informative parities and removes blindness in the six sets. It does not ensure agreement with the target task. For one low-budget Pauli-Lindblad fit, the informative random rule selects the best correction for mirror targets in 44.6% of acquisitions at 1,024 shots and 21.9% at 8,192 shots. Its exact limit favors the other candidate in 286 of 400 redrawn validation sets. A second fit disagrees in 15 of 400 sets; the other ten cases agree throughout the redraws. Mirror validation scored by total variation (TV) selects the lowest-risk candidate in at least 97.1% of acquisitions at 1,024 shots, but the lowest-risk candidate changes in two cases when target depth doubles. Full-distribution plug-in TV also exhibits a finite-shot ranking reversal that empiricalbootstrap correction only partly resolves. These results separate structural sensitivity, finite-shot selection, and agreement with target correction risk, conditional on the evaluated fits and targets.",
+   "authors": [
+    "Kevin Walczak"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7733459"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.7345744",
+   "doi": "https://doi.org/10.2139/ssrn.7345744",
+   "title": "Robust Scientific AI Agents Under Noisy, Data-Scarce Conditions: Adaptive Model Selection, Uncertainty-Aware Reasoning, and Noise-Robust Surrogate Learning",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Scientific AI systems are increasingly expected to reason over scarce observations, noisy measurements, unstable simulators, and heterogeneous model families. Existing work usually treats these difficulties separately: robust surrogate models address noisy regression, routing systems select among language models, and control-theoretic allocation methods adapt traffic under non-stationary workloads. This paper argues that noisy, data-scarce scientific workflows require an integrated agent architecture rather than a single fixed predictor. We introduce Robust Scientific AI Agents (RSA-Agents), a framework that represents scientific problem solving as a closed-loop decision process over candidate surrogate models, symbolic tools, validation signals, uncertainty estimates, and execution constraints. The agent maintains a portfolio of candidate scientific models, estimates their task-conditioned reliability from limited evidence, and allocates future calls through a validation-weighted selection rule with persistent exploration. Noise-robust models such as ER-KAN provide the agent with a safer surrogate option when clean-data accuracy is misleading, while adaptive routing and feedback-control principles prevent static model commitments under regime change. In a synthetic pilot benchmark spanning eight analytic functions, three data budgets, and three noise levels, a validation-weighted RSA-Agent reduces mean squared error by 7.7% relative to the best static surrogate overall and by 27.7% in the high-noise setting, while underperforming on clean regimes. These results support the central thesis: robust scientific AI should be evaluated as an adaptive agentic system under uncertainty, not only as a collection of isolated predictors.",
+   "authors": [
+    "Harshil Lodhiya"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.7345744"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.36227/techrxiv.21129859",
+   "doi": "https://doi.org/10.36227/techrxiv.21129859",
+   "title": "Beyond Instance-Dependent Noise: Generalizing Noisy Label Modeling to Multiple Labeler Dependence",
+   "year": 2022,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "&lt;p&gt;Most studies on learning from noisy labels rely on unrealistic models of i.i.d. label noise, such as class-conditional transition matrices. More recent work on instance-dependent noise models are more realistic; however, these models assume a single generative process for label noise across the entire dataset, which does not accurately capture the real-world labeling dynamics observed in modern dataset collection. We propose a new model of label noise, which we call \"labeler-dependent noise (LDN).\" LDN extends and generalizes instance-dependent noise to multiple labelers, based on the observation that modern datasets are typically constructed via distributed data gathering and labeling methods. Furthermore, inspired by recent research in social learning theory, we introduce a modular learning framework under our proposed labeler-dependent noise model called \"labeler-aware learning\", in which each labeler is estimated and compared against the others during the learning process. Our experimental results demonstrate how previous state-of-the-art approaches for learning from noisy labels are unable to handle the general model of label noise, while our labeler-aware learning framework remains robust even when large fractions of labelers are spammers.&lt;/p&gt;",
+   "authors": [
+    "Glenn Dawson",
+    "Robi Polikar"
+   ],
+   "url": "https://doi.org/10.36227/techrxiv.21129859"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.36227/techrxiv.21129859.v1",
+   "doi": "https://doi.org/10.36227/techrxiv.21129859.v1",
+   "title": "Beyond Instance-Dependent Noise: Generalizing Noisy Label Modeling to Multiple Labeler Dependence",
+   "year": 2022,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Most studies on learning from noisy labels rely on unrealistic models of\ni.i.d. label noise, such as class-conditional transition matrices. More\nrecent work on instance-dependent noise models are more realistic;\nhowever, these models assume a single generative process for label noise\nacross the entire dataset, which does not accurately capture the\nreal-world labeling dynamics observed in modern dataset collection. We\npropose a new model of label noise, which we call “labeler-dependent\nnoise (LDN).” LDN extends and generalizes instance-dependent noise to\nmultiple labelers, based on the observation that modern datasets are\ntypically constructed via distributed data gathering and labeling\nmethods. Furthermore, inspired by recent research in social learning\ntheory, we introduce a modular learning framework under our proposed\nlabeler-dependent noise model called “labeler-aware learning”, in\nwhich each labeler is estimated and compared against the others during\nthe learning process. Our experimental results demonstrate how previous\nstate-of-the-art approaches for learning from noisy labels are unable to\nhandle the general model of label noise, while our labeler-aware\nlearning framework remains robust even when large fractions of labelers\nare spammers.",
+   "authors": [
+    "Glenn Dawson",
+    "Robi Polikar"
+   ],
+   "url": "https://doi.org/10.36227/techrxiv.21129859.v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52202/075280-0018",
+   "doi": "https://doi.org/10.52202/075280-0018",
+   "title": "Label Correction of Crowdsourced Noisy Annotations with an Instance-Dependent Noise Transition Model",
+   "year": 2023,
+   "venue": "Advances in Neural Information Processing Systems 36",
+   "cited_by": 3,
+   "abstract": "",
+   "authors": [
+    "Hui Guo",
+    "Boyu Wang",
+    "Grace Yi"
+   ],
+   "url": "https://doi.org/10.52202/075280-0018"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s10278-026-02205-6",
+   "doi": "https://doi.org/10.1007/s10278-026-02205-6",
+   "title": "Federated Medical Image Segmentation under Real-World Label Noise: A Benchmark Suite for Noisy Label Learning Method Selection",
+   "year": 2026,
+   "venue": "Journal of Imaging Informatics in Medicine",
+   "cited_by": 0,
+   "abstract": "Abstract \n                   \n                    While federated learning (FL) enables collaborative medical image segmentation without centralizing sensitive data, real-world deployment is frequently complicated by cross-site label imperfections such as contour disagreement, missing or additional structures, and confused labels. Federated noisy label learning (FNLL) aims to mitigate these effects, yet remains underused in practice as existing evidence is largely based on synthetic noise, simplified settings, and limited real-world noisy evaluation. We address this gap by introducing a benchmark suite that combines diverse real-world noisy datasets, deployment-relevant client-noise scenarios, and label-noise-targeted evaluation to support systematic FNLL assessment and informed method selection. The suite combines curated real-world noisy medical image segmentation datasets from diverse sources with a comprehensive federated segmentation framework including various client-noise scenarios and noise-targeted evaluation. To demonstrate its capabilities, we compare representative FNLL methods across approaches, including noise-aware aggregation, robust personalization, label correction, and sample selection. In-depth data analysis shows that real-world segmentation label noise occurs both in isolation and in combination of characterized noise types. The benchmark shows that\n                     FedSelect \n                    performs strongest within noise-targeted evaluation, underlines\n                     FedAvg \n                    as a competitive baseline, and provides a practically informed decision guide for FNLL method selection based on label-noise type, client-noise scenario, and technical-cost considerations. The presented suite provides a realistic and discriminative basis for FNLL evaluation in medical image segmentation and establishes a reusable foundation for fair benchmarking, dataset-specific label-noise characterization, and future method development under realistic federated settings. Code is available at\n                     https://github.com/MIC-DKFZ/FedSegNoiseBench \n                    .",
+   "authors": [
+    "Markus Bujotzek",
+    "Dimitrios Bounias",
+    "Stefan Denner",
+    "Ralf Floca",
+    "Maximilian Fischer",
+    "Peter Neher",
+    "Klaus Maier-Hein"
+   ],
+   "url": "https://doi.org/10.1007/s10278-026-02205-6"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5134752",
+   "doi": "https://doi.org/10.2139/ssrn.5134752",
+   "title": "Robust Noisy Label Learning Via Consistent Sparse Regularization and Joint Sample Selection",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Ruirui Li",
+    "Can Zhang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5134752"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.6446243",
+   "doi": "https://doi.org/10.2139/ssrn.6446243",
+   "title": "Divide, Select and Learn: Recent Trends in Sample Selection for Noisy Label Learning",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Deep learning has made remarkable progress in recent years, achieving outstanding performance across a wide range of domains. These advancements have been strongly supported by the emergence of large scale, well curated datasets, which have played a critical role in enabling such success. However, the process of collecting and cleaning data is both costly and labor intensive. To address this issue, alternative strategies such as crowd sourcing and web crawling have been adopted, but these approaches often introduce incorrect labels, ultimately degrading model performance. Since this issue is also critical in real world applications, a growing body of research has focused on developing models that are robust to label noise. Among these efforts, sample selection based methods, which focus on identifying and training with clean data, have recently emerged as a leading trend achieving state-ofthe-art performance in many benchmark tasks. Accordingly, this survey first provides an overview of the label noise problem, and then systematically reviews sample selection based methods by categorizing them into four methodological groups. In addition, we introduce complementary techniques that have been combined with sample selection to overcome its limitations and further improve performance. Finally, we summarize the experimental settings and results from major studies to provide a comprehensive understanding of the current landscape.",
+   "authors": [
+    "Hyojin Jung",
+    "Youngbum Hur"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.6446243"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/bracis.2018.00088",
+   "doi": "https://doi.org/10.1109/bracis.2018.00088",
+   "title": "Ensemble Methods for Label Noise Detection Under the Noisy at Random Model",
+   "year": 2018,
+   "venue": "2018 7th Brazilian Conference on Intelligent Systems (BRACIS)",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Kecia G. de Moura",
+    "Ricardo B.C. Prudencio",
+    "George D.C. Cavalcanti"
+   ],
+   "url": "https://doi.org/10.1109/bracis.2018.00088"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4835466",
+   "doi": "https://doi.org/10.2139/ssrn.4835466",
+   "title": "A Two-Stage Noisy Label Learning Framework with Uniform Consistency Selection and Robust Training",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4835466"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/app10228093",
+   "doi": "https://doi.org/10.3390/app10228093",
+   "title": "An Effective Multi-Label Feature Selection Model Towards Eliminating Noisy Features",
+   "year": 2020,
+   "venue": "Applied Sciences",
+   "cited_by": 2,
+   "abstract": "Feature selection has devoted a consistently great amount of effort to dimension reduction for various machine learning tasks. Existing feature selection models focus on selecting the most discriminative features for learning targets. However, this strategy is weak in handling two kinds of features, that is, the irrelevant and redundant ones, which are collectively referred to as noisy features. These features may hamper the construction of optimal low-dimensional subspaces and compromise the learning performance of downstream tasks. In this study, we propose a novel multi-label feature selection approach by embedding label correlations (dubbed ELC) to address these issues. Particularly, we extract label correlations for reliable label space structures and employ them to steer feature selection. In this way, label and feature spaces can be expected to be consistent and noisy features can be effectively eliminated. An extensive experimental evaluation on public benchmarks validated the superiority of ELC.",
+   "authors": [
+    "Jun Wang",
+    "Yuanyuan Xu",
+    "Hengpeng Xu",
+    "Zhe Sun",
+    "Zhenglu Yang",
+    "Jinmao Wei"
+   ],
+   "url": "https://doi.org/10.3390/app10228093"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.5125991",
+   "doi": "https://doi.org/10.2139/ssrn.5125991",
+   "title": "Ucrt: A Two-Stage Noisy Label Learning Framework with Uniform Consistency Selection and Robust Training",
+   "year": 2025,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Qian Zhang",
+    "Qiu Chen"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.5125991"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1609/aaai.v35i9.16938",
+   "doi": "https://doi.org/10.1609/aaai.v35i9.16938",
+   "title": "Analysing the Noise Model Error for Realistic Noisy Label Data",
+   "year": 2021,
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "cited_by": 3,
+   "abstract": "Distant and weak supervision allow to obtain large amounts of labeled training data quickly and cheaply, but these automatic annotations tend to contain a high amount of errors. A popular technique to overcome the negative effects of these noisy labels is noise modelling where the underlying noise process is modelled. In this work, we study the quality of these estimated noise models from the theoretical side by deriving the expected error of the noise model. Apart from evaluating the theoretical results on commonly used synthetic noise, we also publish NoisyNER, a new noisy label dataset from the NLP domain that was obtained through a realistic distant supervision technique. It provides seven sets of labels with differing noise patterns to evaluate different noise levels on the same instances. Parallel, clean labels are available making it possible to study scenarios where a small amount of gold-standard data can be leveraged. Our theoretical results and the corresponding experiments give insights into the factors that influence the noise model estimation like the noise distribution and the sampling technique.",
+   "authors": [
+    "Michael A. Hedderich",
+    "Dawei Zhu",
+    "Dietrich Klakow"
+   ],
+   "url": "https://doi.org/10.1609/aaai.v35i9.16938"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21203/rs.3.rs-10940907/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-10940907/v1",
+   "title": "Measuring Model Durability under Progressive Tabular Distribution Shift:Absolute Performance, Operational Failure, and Label- Free Monitoring",
+   "year": 2026,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "Abstract \n                 Performance measured on a fixed test set gives little information about how long a classifier remains useful after deployment conditions change. We evaluated logistic regression, random forest, XGBoost, and a multilayer perceptron on eight public tabular datasets using five outer partitions, three blocked model/shift-path replications, eight progressive shift mechanisms, and eleven severity levels. The synthetic benchmark comprised 480 fitted predictors and 42,240 shifted evaluations; two Folktables tasks provided a descriptive natural geographic-shift assessment. Absolute area under the balanced-accuracy curve and eligibility-gated operational survival were primary endpoints, while relative retention was secondary. Clean balanced accuracy was positively associated with absolute durability after dataset-cluster adjustment (Spearman ρ = 0.822, 95% cluster-bootstrap interval 0.366–0.978; Holm-adjusted blocked-permutation p = 0.0004). Relative retention showed the opposite association (ρ=−0.680), demonstrating a normalization effect when weak clean baselines have little performance to lose. Random forest had the largest mean absolute area, but no pairwise model comparison survived multiplicity correction. In deployment-realistic monitoring without nominal severity, DoC had the lowest mean error when complete datasets were withheld, whereas the random-forest regressor had the lowest mean error when shift families were withheld. ATC-MaxConf and ATC-NegEntropy had the lowest observed error on the two evaluated ACS tasks; this two-task result is descriptive. These findings support reporting absolute performance, application-defined failure, relative degradation, uncertainty, and natural-domain evidence as distinct quantities.",
+   "authors": [
+    "Aras Masood Ismael"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-10940907/v1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2024.110791",
+   "doi": "https://doi.org/10.1016/j.patcog.2024.110791",
+   "title": "Partial label feature selection based on noisy manifold and label distribution",
+   "year": 2024,
+   "venue": "Pattern Recognition",
+   "cited_by": 20,
+   "abstract": "",
+   "authors": [
+    "Wenbin Qian",
+    "Jiale Liu",
+    "Wenji Yang",
+    "Jintao Huang",
+    "Weiping Ding"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2024.110791"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/icfhr.2012.233",
+   "doi": "https://doi.org/10.1109/icfhr.2012.233",
+   "title": "Model-Based Tabular Structure Detection and Recognition in Noisy Handwritten Documents",
+   "year": 2012,
+   "venue": "2012 International Conference on Frontiers in Handwriting Recognition",
+   "cited_by": 9,
+   "abstract": "",
+   "authors": [
+    "Jin Chen",
+    "Daniel Lopresti"
+   ],
+   "url": "https://doi.org/10.1109/icfhr.2012.233"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerj-cs.3165/fig-16",
+   "doi": "https://doi.org/10.7717/peerj-cs.3165/fig-16",
+   "title": "Figure 16: Comparison of evaluation metrics for standard FL and FedARCH under a simulation with 40% noisy clients at a low noise level: (A) Accuracy by class label, (B) Precision by class label, (C) Recall by class label, and (D) F1-score by class label.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerj-cs.3165/fig-16"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52202/068431-1756",
+   "doi": "https://doi.org/10.52202/068431-1756",
+   "title": "Estimating Noise Transition Matrix with Label Correlations for Noisy Multi-Label Learning",
+   "year": 2022,
+   "venue": "Advances in Neural Information Processing Systems 35",
+   "cited_by": 11,
+   "abstract": "",
+   "authors": [
+    "Shikun Li",
+    "Xiaobo Xia",
+    "Hansong Zhang",
+    "Yibing Zhan",
+    "Shiming Ge",
+    "Tongliang Liu"
+   ],
+   "url": "https://doi.org/10.52202/068431-1756"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1101/2023.10.17.23297136",
+   "doi": "https://doi.org/10.1101/2023.10.17.23297136",
+   "title": "Addressing Label Noise for Electronic Health Records: Insights from Computer Vision for Tabular Data",
+   "year": 2023,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "Abstract \n                 The analysis of extensive electronic health records (EHR) datasets often calls for automated solutions, with machine learning (ML) techniques, including deep learning (DL), taking a lead role. One common task involves categorizing EHR data into predefined groups. However, the vulnerability of EHRs to noise and errors stemming from data collection processes, as well as potential human labeling errors, poses a significant risk. This risk is particularly prominent during the training of DL models, where the possibility of overfitting to noisy labels can have serious repercussions in healthcare. Despite the well-documented existence of label noise in EHR data, few studies have tackled this challenge within the EHR domain. Our work addresses this gap by adapting computer vision (CV) algorithms to mitigate the impact of label noise in DL models trained on EHR data. Notably, it remains uncertain whether CV methods, when applied to the EHR domain, will prove effective, given the substantial divergence between the two domains. We present empirical evidence demonstrating that these methods, whether used individually or in combination, can substantially enhance model performance when applied to EHR data, especially in the presence of noisy/incorrect labels. We validate our methods and underscore their practical utility in real-world EHR data, specifically in the context of COVID-19 diagnosis. Our study highlights the effectiveness of CV methods in the EHR domain, making a valuable contribution to the advancement of healthcare analytics and research.",
+   "authors": [
+    "Jenny Yang",
+    "Hagen Triendl",
+    "Andrew A. S. Soltan",
+    "Mangal Prakash",
+    "David A. Clifton"
+   ],
+   "url": "https://doi.org/10.1101/2023.10.17.23297136"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.21437/interspeech.2006-643",
+   "doi": "https://doi.org/10.21437/interspeech.2006-643",
+   "title": "Noisy speech recognition based on selection of multiple noise suppression methods using noise GMMs",
+   "year": 2006,
+   "venue": "Interspeech 2006",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Norihide Kitaoka",
+    "Souta Hamaguchi",
+    "Seiichi Nakagawa"
+   ],
+   "url": "https://doi.org/10.21437/interspeech.2006-643"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/bioengineering12070743",
+   "doi": "https://doi.org/10.3390/bioengineering12070743",
+   "title": "Dual-Stage Clean-Sample Selection for Incremental Noisy Label Learning",
+   "year": 2025,
+   "venue": "Bioengineering",
+   "cited_by": 1,
+   "abstract": "Class-incremental learning (CIL) in deep neural networks is affected by catastrophic forgetting (CF), where acquiring knowledge of new classes leads to the significant degradation of previously learned representations. This challenge is particularly severe in medical image analysis, where costly, expertise-dependent annotations frequently contain pervasive and hard-to-detect noisy labels that substantially compromise model performance. While existing approaches have predominantly addressed CF and noisy labels as separate problems, their combined effects remain largely unexplored. To address this critical gap, this paper presents a dual-stage clean-sample selection method for Incremental Noisy Label Learning (DSCNL). Our approach comprises two key components: (1) a dual-stage clean-sample selection module that identifies and leverages high-confidence samples to guide the learning of reliable representations while mitigating noise propagation during training, and (2) an experience soft-replay strategy for memory rehearsal to improve the model’s robustness and generalization in the presence of historical noisy labels. This integrated framework effectively suppresses the adverse influence of noisy labels while simultaneously alleviating catastrophic forgetting. Extensive evaluations on public medical image datasets demonstrate that DSCNL consistently outperforms state-of-the-art CIL methods across diverse classification tasks. The proposed method boosts the average accuracy by 55% and 31% compared with baseline methods on datasets with different noise levels, and achieves an average noise reduction rate of 73% under original noise conditions, highlighting its effectiveness and applicability in real-world medical imaging scenarios.",
+   "authors": [
+    "Jianyang Li",
+    "Xin Ma",
+    "Yonghong Shi"
+   ],
+   "url": "https://doi.org/10.3390/bioengineering12070743"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s10994-024-06629-5",
+   "doi": "https://doi.org/10.1007/s10994-024-06629-5",
+   "title": "An empirical study on impact of label noise on synthetic tabular data generation",
+   "year": 2025,
+   "venue": "Machine Learning",
+   "cited_by": 5,
+   "abstract": "Abstract \n           Synthetic data has been actively used for various machine learning-based tasks due to its benefits such as massive reproducibility and privacy enhancement compared to using the original data. The quality of the generated synthetic dataset crucially depends on the quality of the original data, and the latter is often corrupted by label noise. While there have been studies on feature noise, how label noise affects synthetic data generation is under-explored. In this paper, we evaluate the impact of the noisy label on synthetic data generation with a focus on tabular data. One challenge is how to evaluate the quality of synthetic data under label noise. To this end, we design comprehensive experiments to measure the impact of label noise on synthetic data generation in different aspects: synthetic data quality, data utility, and convergence for training synthesizers and machine learning models for downstream tasks. The empirical results cover wide aspects of synthetic data generation under label noise and they show quality and utility degrades with higher noise levels while there is no significant effect on the synthesizer convergence observed.",
+   "authors": [
+    "Jeonghoon Kim",
+    "Chao Huang",
+    "Xin Liu"
+   ],
+   "url": "https://doi.org/10.1007/s10994-024-06629-5"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.2139/ssrn.4676432",
+   "doi": "https://doi.org/10.2139/ssrn.4676432",
+   "title": "Combating Label Noise by Uncertainty-Aware Neighborhood Sample Selection",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Yiliang Zhang",
+    "Yang Lu",
+    "Hanzi Wang"
+   ],
+   "url": "https://doi.org/10.2139/ssrn.4676432"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1117/12.609586",
+   "doi": "https://doi.org/10.1117/12.609586",
+   "title": "Statistical model for noisy data selection",
+   "year": 2005,
+   "venue": "SPIE Proceedings",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Wieslaw Kicinski"
+   ],
+   "url": "https://doi.org/10.1117/12.609586"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/wacv48630.2021.00320",
+   "doi": "https://doi.org/10.1109/wacv48630.2021.00320",
+   "title": "Noisy Concurrent Training for Efficient Learning under Label Noise",
+   "year": 2021,
+   "venue": "2021 IEEE Winter Conference on Applications of Computer Vision (WACV)",
+   "cited_by": 20,
+   "abstract": "",
+   "authors": [
+    "Fahad Sarfraz",
+    "Elahe Arani",
+    "Bahram Zonooz"
+   ],
+   "url": "https://doi.org/10.1109/wacv48630.2021.00320"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/ijcnn69854.2026.11729529",
+   "doi": "https://doi.org/10.1109/ijcnn69854.2026.11729529",
+   "title": "Noise-Robust Cross-Modal retrieval via Noisy Label Re-Matching and Pseudo-Classification",
+   "year": 2026,
+   "venue": "2026 International Joint Conference on Neural Networks (IJCNN)",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Yukai Wang",
+    "Mingyong Li"
+   ],
+   "url": "https://doi.org/10.1109/ijcnn69854.2026.11729529"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/978-3-031-17027-0_8",
+   "doi": "https://doi.org/10.1007/978-3-031-17027-0_8",
+   "title": "Noisy Label Classification Using Label Noise Selection with Test-Time Augmentation Cross-Entropy and NoiseMix Learning",
+   "year": 2022,
+   "venue": "Lecture Notes in Computer Science",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Hansang Lee",
+    "Haeil Lee",
+    "Helen Hong",
+    "Junmo Kim"
+   ],
+   "url": "https://doi.org/10.1007/978-3-031-17027-0_8"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/math14244544",
+   "doi": "https://doi.org/10.3390/math14244544",
+   "title": "Synthetic Stress Tests for Tabular Model Selection: Benefits and Limits",
+   "year": 2026,
+   "venue": "Mathematics",
+   "cited_by": 0,
+   "abstract": "Synthetic stress tests change data to help choose prediction models for tabular tasks, but their value in naturally different populations remains uncertain. We evaluate an additive procedure that starts with each model’s validation error and adds estimated effects of missing values, noise, and changes in class proportions. It selects the model with the lowest average predicted error across combinations it does not test directly. On 15 datasets selected without considering model performance, it reduced mean error on artificially changed evaluation data by 0.856 percentage points versus selection using unmodified validation data (95% confidence interval [0.386, 1.367]). However, observed mean recall across classes was lower. An advantage over always choosing categorical boosting (CatBoost) was not established. After examining these results, we tested the target combinations directly on validation data and selected the model with the lowest average measured error. This produced lower observed error than additive selection on separate, artificially changed evaluation data. Selection using unmodified validation data yielded lower income-prediction error across states in the United States than additive selection. For hospital readmission, it nearly matched the lowest observed error. The lowest-error classifiers missed every recorded 30-day readmission. Improvements under artificial changes alone do not establish better model choices for naturally different populations.",
+   "authors": [
+    "Ahmad J. Tayeb"
+   ],
+   "url": "https://doi.org/10.3390/math14244544"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tnnls.2026.3704362/mm1",
+   "doi": "https://doi.org/10.1109/tnnls.2026.3704362/mm1",
+   "title": "Granular Ball-Based Noise-Resistant Fuzzy Multineighborhood Feature Selection via Label Enhancement and Feature Graph_supp1-3704362.docx",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Weiping Ding"
+   ],
+   "url": "https://doi.org/10.1109/tnnls.2026.3704362/mm1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/taslp.2024.3407527",
+   "doi": "https://doi.org/10.1109/taslp.2024.3407527",
+   "title": "Improving Speaker Verification With Noise-Aware Label Ensembling and Sample Selection: Learning and Correcting Noisy Speaker Labels",
+   "year": 2024,
+   "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+   "cited_by": 11,
+   "abstract": "",
+   "authors": [
+    "Zhihua Fang",
+    "Liang He",
+    "Lin Li",
+    "Ying Hu"
+   ],
+   "url": "https://doi.org/10.1109/taslp.2024.3407527"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/electronics15173987",
+   "doi": "https://doi.org/10.3390/electronics15173987",
+   "title": "Learning from a Noisy PLC-to-Database Monitoring Pipeline: A Controlled Study of Label-Noise Robustness Using a Physically Derived Noise-Rate Predictor",
+   "year": 2026,
+   "venue": "Electronics",
+   "cited_by": 2,
+   "abstract": "Industrial monitoring pipelines that log programmable logic controller (PLC) states to a database for machine learning inherit the noise introduced by the sampling process itself, yet noisy-label learning research is almost always evaluated against synthetically corrupted labels rather than real sampling noise. This study evaluates a physically derived noise-rate predictor, Pedge, by training decision tree and logistic regression classifiers on real, non-synthetic noisy labels from a Festo Modular Production System–Process Automation (MPS PA) industrial automation testbed—a four-station laboratory production line used for Industry 4.0 research and teaching—and assessing them against independently logged true PLC states across four stations. A controlled temporal-subsampling experiment, which varies the effective observation interval while holding the classification task fixed, shows that F1 score (the harmonic mean of precision and recall, used here in place of raw accuracy because of class imbalance in the target signals) against ground truth declines substantially for one process (0.951 to a sweep minimum of 0.679, 0.723 at the highest sampling condition tested), replicated across two target signals and both classifiers, while two other processes remain robust (F1 at or above 0.94), consistent with strong correlated features (correlations at or above 0.98), and one target signal shows no learnable baseline (F1 at or below 0.652) regardless of noise. These results indicate that a physically derived sampling-risk index can help anticipate machine learning sensitivity in industrial automation, but only when the target task is both learnable and lacks a redundant shortcut feature.",
+   "authors": [
+    "Ayah Hijazi",
+    "Mátyás Andó",
+    "Zoltán Pödör"
+   ],
+   "url": "https://doi.org/10.3390/electronics15173987"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.patcog.2025.111681",
+   "doi": "https://doi.org/10.1016/j.patcog.2025.111681",
+   "title": "Sample selection for noisy partial label learning with interactive contrastive learning",
+   "year": 2025,
+   "venue": "Pattern Recognition",
+   "cited_by": 5,
+   "abstract": "",
+   "authors": [
+    "Xiaotong Yu",
+    "Shiding Sun",
+    "Yingjie Tian"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2025.111681"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/tetci.2023.3306232/mm1",
+   "doi": "https://doi.org/10.1109/tetci.2023.3306232/mm1",
+   "title": "A Robust Multilabel Method Integrating Rule-Based Transparent Model, Soft Label Correlation Learning and Label Noise Resistance_supp1-3306232.pdf",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Zhaohong Deng"
+   ],
+   "url": "https://doi.org/10.1109/tetci.2023.3306232/mm1"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.52202/085713-3178",
+   "doi": "https://doi.org/10.52202/085713-3178",
+   "title": "Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings",
+   "year": 2025,
+   "venue": "Advances in Neural Information Processing Systems 38",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Erel Naor",
+    "Ofir Lindenbaum"
+   ],
+   "url": "https://doi.org/10.52202/085713-3178"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/b978-0-44-315441-6.00013-7",
+   "doi": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7",
+   "title": "Noisy-label learning techniques",
+   "year": 2024,
+   "venue": "Machine Learning with Noisy Labels",
+   "cited_by": 1,
+   "abstract": "",
+   "authors": [
+    "Gustavo Carneiro"
+   ],
+   "url": "https://doi.org/10.1016/b978-0-44-315441-6.00013-7"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1101/2024.10.03.616508",
+   "doi": "https://doi.org/10.1101/2024.10.03.616508",
+   "title": "Data-driven model discovery and model selection for noisy biological systems",
+   "year": 2024,
+   "venue": "",
+   "cited_by": 1,
+   "abstract": "Abstract \n                 Biological systems exhibit complex dynamics that differential equations can often adeptly represent. Ordinary differential equation models are widespread; until recently their construction has required extensive prior knowledge of the system. Machine learning methods offer alternative means of model construction: differential equation models can be learnt from data via model discovery using sparse identification of nonlinear dynamics (SINDy). However, SINDy struggles with realistic levels of biological noise and does not incorporate prior knowledge of the system. We propose a data-driven framework for model discovery and model selection using hybrid dynamical systems: partial models containing missing terms. Neural networks are used to approximate the unknown dynamics of a system, enabling the denoising the data while simultaneously learning the latent dynamics. Simulations from the fitted neural network are then used to infer models using SINDy. We show, via model selection, that model discovery in SINDy with hybrid dynamical systems outperforms alternative approaches. We find it possible to infer models correctly up to high levels of biological noise of different types. We demonstrate the potential to learn models from sparse, noisy data in application to a canonical cell state transition using data derived from single-cell transcriptomics. Overall, this approach provides a practical framework for model discovery in biology in cases where data are noisy and sparse, of particular utility when the underlying biological mechanisms are partially but incompletely known.",
+   "authors": [
+    "Xiaojun Wu",
+    "MeiLu McDermott",
+    "Adam L. MacLean"
+   ],
+   "url": "https://doi.org/10.1101/2024.10.03.616508"
+  },
+  {
+   "source": "Crossref",
+   "id": "10.7717/peerjcs.2221/table-2",
+   "doi": "https://doi.org/10.7717/peerjcs.2221/table-2",
+   "title": "Table 2: Model selection cross-validation accuracy metrics.",
+   "year": null,
+   "venue": "",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [],
+   "url": "https://doi.org/10.7717/peerjcs.2221/table-2"
+  }
+ ]
+}

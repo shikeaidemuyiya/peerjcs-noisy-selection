@@ -1,0 +1,9 @@
+{
+ "query": "\"validation label noise\" OR \"noisy validation labels\"",
+ "meta": {
+  "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22validation+label+noise%22+OR+%22noisy+validation+labels%22&per-page=100&mailto=peerjcs.audit%40example.org&sort=cited_by_count%3Adesc",
+  "count": 0,
+  "items": []
+ },
+ "items": []
+}

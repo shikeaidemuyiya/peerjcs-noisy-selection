@@ -1,0 +1,1431 @@
+{
+ "query": "\"noisy labels\" AND \"cross-validation\"",
+ "meta": {
+  "url": "https://api.openalex.org/works?filter=title_and_abstract.search%3A%22noisy+labels%22+AND+%22cross-validation%22&per-page=100&mailto=peerjcs.audit%40example.org&sort=cited_by_count%3Adesc",
+  "count": 42,
+  "items": [
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2943997064",
+    "doi": "https://doi.org/10.48550/arxiv.1905.05040",
+    "title": "Understanding and Utilizing Deep Neural Networks Trained with Noisy Labels",
+    "year": 2019,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 512,
+    "abstract": "Noisy labels are ubiquitous in real-world datasets, which poses a challenge for robustly training deep neural networks (DNNs) as DNNs usually have the high capacity to memorize the noisy labels. In this paper, we find that the test accuracy can be quantitatively characterized in terms of the noise ratio in datasets. In particular, the test accuracy is a quadratic function of the noise ratio in the case of symmetric noise, which explains the experimental findings previously published. Based on our analysis, we apply cross-validation to randomly split noisy datasets, which identifies most samples that have correct labels. Then we adopt the Co-teaching strategy which takes full advantage of the identified samples to train DNNs robustly against noisy labels. Compared with extensive state-of-the-art methods, our strategy consistently improves the generalization performance of DNNs under both synthetic and real-world training noise.",
+    "authors": [
+     "Pengfei Chen",
+     "Ben Liao",
+     "Guangyong Chen",
+     "Shengyu Zhang"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.1905.05040"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4381785707",
+    "doi": "https://doi.org/10.1109/taffc.2023.3288118",
+    "title": "PR-PL: A Novel Prototypical Representation Based Pairwise Learning Framework for Emotion Recognition Using EEG Signals",
+    "year": 2023,
+    "venue": "IEEE Transactions on Affective Computing",
+    "cited_by": 185,
+    "abstract": "Affective brain-computer interface based on electroencephalography (EEG) is an important branch in the field of affective computing. However, the individual differences in EEG emotional data and the noisy labeling problem in the subjective feedback seriously limit the effectiveness and generalizability of existing models. To tackle these two critical issues, we propose a novel transfer learning framework with Prototypical Representation based Pairwise Learning (PR-PL). The discriminative and generalized EEG features are learned for emotion revealing across individuals and the emotion recognition task is formulated as pairwise learning for improving the model tolerance to the noisy labels. More specifically, a prototypical learning is developed to encode the inherent emotion-related semantic structure of EEG data and align the individuals' EEG features to a shared common feature space under consideration of the feature separability of both source and target domains. Based on the aligned feature representations, pairwise learning with an adaptive pseudo labeling method is introduced to encode the proximity relationships among samples and alleviate the label noises effect on modeling. Extensive results on two benchmark databases (SEED and SEED-IV) under four different cross-validation evaluation protocols validate the model reliability and stability across subjects and sessions. Compared to the literature, the average enhancement of emotion recognition across four different evaluation protocols is 2.04% (SEED) and 2.58% (SEED-IV). The source code is available athttps://github.com/KAZABANA/PR-PL.",
+    "authors": [
+     "Rushuang Zhou",
+     "Zhiguo Zhang",
+     "Hong Chuan Fu",
+     "Li Zhang",
+     "Linling Li",
+     "Gan Huang",
+     "Fali Li",
+     "Xin Yang"
+    ],
+    "url": "https://doi.org/10.1109/taffc.2023.3288118"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3171006812",
+    "doi": "https://doi.org/10.48550/arxiv.2106.04188",
+    "title": "Stability and Generalization of Bilevel Programming in Hyperparameter Optimization",
+    "year": 2021,
+    "venue": "neural information processing systems",
+    "cited_by": 54,
+    "abstract": "The (gradient-based) bilevel programming framework is widely used in hyperparameter optimization and has achieved excellent performance empirically. Previous theoretical work mainly focuses on its optimization properties, while leaving the analysis on generalization largely open. This paper attempts to address the issue by presenting an expectation bound w.r.t. the validation set based on uniform stability. Our results can explain some mysterious behaviours of the bilevel programming in practice, for instance, overfitting to the validation set. We also present an expectation bound for the classical cross-validation algorithm. Our results suggest that gradient-based algorithms can be better than cross-validation under certain conditions in a theoretical perspective. Furthermore, we prove that regularization terms in both the outer and inner levels can relieve the overfitting problem in gradient-based algorithms. In experiments on feature learning and data reweighting for noisy labels, we corroborate our theoretical findings.",
+    "authors": [
+     "Fan Bao",
+     "Guoqiang Wu",
+     "Chongxuan Li",
+     "Jun Zhu",
+     "Bo Zhang"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2106.04188"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3080733690",
+    "doi": "https://doi.org/10.1109/tbcas.2020.3018711",
+    "title": "Long-Term Bowel Sound Monitoring and Segmentation by Wearable Devices and Convolutional Neural Networks",
+    "year": 2020,
+    "venue": "IEEE Transactions on Biomedical Circuits and Systems",
+    "cited_by": 54,
+    "abstract": "Bowel sounds (BSs), typically generated by the intestinal peristalses, are a significant physiological indicator of the digestive system's health condition. In this study, a wearable BS monitoring system is presented for long-term BS monitoring. The system features a wearable BS sensor that can record BSs for days long and transmit them wirelessly in real-time. With the system, a total of 20 subjects' BS data under the hospital environment were collected. Each subject is recorded for 24 hours. Through manual screening and annotation, from every subject's BS data, 400 segments were extracted, in which half are BS event-contained segments. Thus, a BS dataset that contains 20 × 400 sound segments is formed. Afterwards, CNNs are introduced for BS segment recognition. Specifically, this study proposes a novel CNN design method that makes it possible to transfer the popular CNN modules in image recognition into the BS segmentation domain. Experimental results show that in holdout evaluation with corrected labels, the designed CNN model achieves a moderate accuracy of 91.8% and the highest sensitivity of 97.0% compared with the similar works. In cross validation with noisy labels, the designed CNN delivers the best generability. By using a CNN visualizing technique-class activation maps, it is found that the designed CNN has learned the effective features of BS events. Finally, the proposed CNN design method is scalable to different sizes of datasets.",
+    "authors": [
+     "Kang Zhao",
+     "Hanjun Jiang",
+     "Zhihua Wang",
+     "Ping Chen",
+     "Binjie Zhu",
+     "Xianglong Duan"
+    ],
+    "url": "https://doi.org/10.1109/tbcas.2020.3018711"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4312162366",
+    "doi": "https://doi.org/10.1007/s11704-022-2225-z",
+    "title": "Attribute augmentation-based label integration for crowdsourcing",
+    "year": 2022,
+    "venue": "Frontiers of Computer Science",
+    "cited_by": 45,
+    "abstract": "",
+    "authors": [
+     "Yao Zhang",
+     "Liangxiao Jiang",
+     "Chaoqun Li"
+    ],
+    "url": "https://doi.org/10.1007/s11704-022-2225-z"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3005871659",
+    "doi": "https://doi.org/10.48550/arxiv.2002.06482",
+    "title": "Learning Adaptive Loss for Robust Learning with Noisy Labels",
+    "year": 2020,
+    "venue": "arXiv",
+    "cited_by": 24,
+    "abstract": "Robust loss minimization is an important strategy for handling robust learning issue on noisy labels. Current robust loss functions, however, inevitably involve hyperparameter(s) to be tuned, manually or heuristically through cross validation, which makes them fairly hard to be generally applied in practice. Besides, the non-convexity brought by the loss as well as the complicated network architecture makes it easily trapped into an unexpected solution with poor generalization capability. To address above issues, we propose a meta-learning method capable of adaptively learning hyperparameter in robust loss functions. Specifically, through mutual amelioration between robust loss hyperparameter and network parameters in our method, both of them can be simultaneously finely learned and coordinated to attain solutions with good generalization capability. Four kinds of SOTA robust loss functions are attempted to be integrated into our algorithm, and comprehensive experiments substantiate the general availability and effectiveness of the proposed method in both its accuracy and generalization performance, as compared with conventional hyperparameter tuning strategy, even with carefully tuned hyperparameters.",
+    "authors": [
+     "Jun Shu",
+     "Qian Zhao",
+     "Chen, Keyu",
+     "Zongben Xu",
+     "Deyu Meng"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2002.06482"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W1552489533",
+    "doi": "https://doi.org/10.1007/11788034_48",
+    "title": "NPIC: Hierarchical Synthetic Image Classification Using Image Search and Generic Features",
+    "year": 2006,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 20,
+    "abstract": "",
+    "authors": [
+     "Fei Wang",
+     "Min‐Yen Kan"
+    ],
+    "url": "https://doi.org/10.1007/11788034_48"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4367677014",
+    "doi": "https://doi.org/10.1145/3591363",
+    "title": "Noise-aware Local Model Training Mechanism for Federated Learning",
+    "year": 2023,
+    "venue": "ACM Transactions on Intelligent Systems and Technology",
+    "cited_by": 16,
+    "abstract": "As a new paradigm in training intelligent models, federated learning is widely used to train a global model without requiring local data to be uploaded from end devices. However, there are often mislabeled samples (i.e., noisy samples) in the dataset, which will cause the model update to deviate from the correct direction during the training process, thus reducing the convergence accuracy of the global model. Existing works employ noisy label correction techniques to reduce the impact of noisy samples on model updates by correcting labels; however, such methods necessitate the use of prior knowledge and additional communication costs, which cannot be directly applied to federated learning due to data privacy concerns and limited communication resources. Therefore, this paper proposes a noise-aware local model training method that corrects the noisy labels directly at the end device under the constraints of federated learning. By constructing a label correction model, a joint optimization problem is formally defined for optimizing both the label correction model and the client-side local training model (e.g., classification model). As a solution to this optimization problem, we propose a robustness training algorithm using label correction, along with a cross-validation data sampling algorithm that updates both models simultaneously. It is verified through experiments that the mechanism can effectively improve the model convergence accuracy on noisy datasets in federated learning scenarios.",
+    "authors": [
+     "Jinghui Zhang",
+     "Dingyang Lv",
+     "Qiangsheng Dai",
+     "Fa Xin",
+     "Fang Dong"
+    ],
+    "url": "https://doi.org/10.1145/3591363"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4317380791",
+    "doi": "https://doi.org/10.1088/1361-6560/acb481",
+    "title": "Clinical knowledge embedded method based on multi-task learning for thyroid nodule classification with ultrasound images",
+    "year": 2023,
+    "venue": "Physics in Medicine and Biology",
+    "cited_by": 15,
+    "abstract": "Objective. Thyroid nodules are common glandular abnormality that need to be diagnosed as benign or malignant to determine further treatments. Clinically, ultrasonography is the main diagnostic method, but it is highly subjective with severe variability. Recently, many deep-learning-based methods have been proposed to alleviate subjectivity and achieve good results yet, these methods often neglect important guidance from clinical knowledge. Our objective is to utilize such guidance for accurate and reliable thyroid nodule classification. Approach. In this study, a multi-task learning model embedded with clinical knowledge of ACR Thyroid Imaging, Reporting and Data System guideline is proposed. The clinical features defined in the guideline have strong correlations with malignancy and they were modeled as tasks alongside the pathological type. Multi-task learning was utilized to exploit the correlations to improve diagnostic performance. To alleviate the impact of noisy labels on clinical features, a loss-weighting strategy was proposed. Five-fold cross-validation was applied to an internal training set of size 4989, and an external test set of size 243 was used for evaluation. Main results. The proposed multi-task learning model achieved an average AUC of 0.901 and an ensemble AUC of 0.917 on the test set, which significantly outperformed the single-task baseline models. Significance. The results indicated that multi-task learning of clinical features can effectively classify thyroid nodules and reveal the possibility of using clinical indicators as auxiliary tasks to improve performance when diagnosing other diseases.",
+    "authors": [
+     "Zixiong Gao",
+     "Yufan Chen",
+     "Pengtao Sun",
+     "Hongmei Liu",
+     "Yao Lu"
+    ],
+    "url": "https://doi.org/10.1088/1361-6560/acb481"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4381681125",
+    "doi": "https://doi.org/10.3390/jimaging9070126",
+    "title": "Fast Reservoir Characterization with AI-Based Lithology Prediction Using Drill Cuttings Images and Noisy Labels",
+    "year": 2023,
+    "venue": "Journal of Imaging",
+    "cited_by": 14,
+    "abstract": "In this paper, we considered one of the problems that arise during drilling automation, namely the automation of lithology identification from drill cuttings images. Usually, this work is performed by experienced geologists, but this is a tedious and subjective process. Drill cuttings are the cheapest source of rock formation samples; therefore, reliable lithology prediction can greatly reduce the cost of analysis during drilling. To predict the lithology content from images of cuttings samples, we used a convolutional neural network (CNN). For training a model with an acceptable generalization ability, we applied dataset-cleaning techniques, which help to reveal bad samples, as well as samples with uncertain labels. It was shown that the model trained on a cleaned dataset performs better in terms of accuracy. Data cleaning was performed using a cross-validation technique, as well as a clustering analysis of embeddings, where it is possible to identify clusters with distinctive visual characteristics and clusters where visually similar samples of rocks are attributed to different lithologies during the labeling process.",
+    "authors": [
+     "Ekaterina V. Tolstaya",
+     "А. Shakirov",
+     "M. Mezghani",
+     "Sergey Safonov"
+    ],
+    "url": "https://doi.org/10.3390/jimaging9070126"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2742248641",
+    "doi": "https://doi.org/10.1016/j.eswa.2017.08.006",
+    "title": "A semi-supervised learning approach for model selection based on class-hypothesis testing",
+    "year": 2017,
+    "venue": "Expert Systems with Applications",
+    "cited_by": 13,
+    "abstract": "",
+    "authors": [
+     "J. M. Górriz",
+     "Javier Ramírez",
+     "John Suckling",
+     "Francisco J. Martínez-Murcia",
+     "Ignacio A. Illán",
+     "Fermín Segovia",
+     "Andrés Ortíz",
+     "Diego Salas-Gonzalez"
+    ],
+    "url": "https://doi.org/10.1016/j.eswa.2017.08.006"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4403069814",
+    "doi": "https://doi.org/10.1007/978-3-031-72117-5_19",
+    "title": "Detecting Noisy Labels with Repeated Cross-Validations",
+    "year": 2024,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 12,
+    "abstract": "",
+    "authors": [
+     "Jianan Chen",
+     "Vishwesh Ramanathan",
+     "Tony Xu",
+     "Anne Louise Martel"
+    ],
+    "url": "https://doi.org/10.1007/978-3-031-72117-5_19"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W1577022386",
+    "doi": "https://doi.org/10.1002/sam.11206",
+    "title": "Learning with many experts: Model selection and sparsity",
+    "year": 2013,
+    "venue": "Statistical Analysis and Data Mining The ASA Data Science Journal",
+    "cited_by": 9,
+    "abstract": "Experts classifying data are often imprecise. Recently, several models have been proposed to train classifiers using the noisy labels generated by these experts. How to choose between these models? In such situations, the true labels are unavailable. Thus, one cannot perform model selection using the standard versions of methods such as empirical risk minimization and cross validation. In order to allow model selection, we present a surrogate loss and provide theoretical guarantees that assure its consistency. Next, we discuss how this loss can be used to tune a penalization which introduces sparsity in the parameters of a traditional class of models. Sparsity provides more parsimonious models and can avoid overfitting. Nevertheless, it has seldom been discussed in the context of noisy labels owing to the difficulty in model selection and, therefore, in choosing tuning parameters. We apply these techniques to several sets of simulated and real data. © 2013 Wiley Periodicals, Inc. Statistical Analysis and Data Mining, 2013",
+    "authors": [
+     "Rafael Izbicki",
+     "Rafael Bassi Stern"
+    ],
+    "url": "https://doi.org/10.1002/sam.11206"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4285594884",
+    "doi": "https://doi.org/10.3390/app12147125",
+    "title": "Countrywide Mapping of Plant Ecological Communities with 101 Legends including Land Cover Types for the First Time at 10 m Resolution through Convolutional Learning of Satellite Images",
+    "year": 2022,
+    "venue": "Applied Sciences",
+    "cited_by": 8,
+    "abstract": "This paper presents next-generation mapping of plant ecological communities including land cover and agricultural types at 10 m spatial resolution countrywide. This research introduces modelling and mapping of land cover and ecological communities separately in small regions-of-interest (prefecture level), and later integrating the outputs into a large scale (country level) for dealing with regional distribution characteristics of plant ecological communities effectively. The Sentinel-2 satellite images were processed for cloud masking and half-monthly median composite images consisting of ten multi-spectral bands and seven spectral indexes were generated. The reliable ground truth data were prepared from extant multi-source survey databases through the procedure of stratified sampling, cross-checking, and noisy-labels pruning. Deep convolutional learning of the time-series of the satellite data was employed for prefecture-wise classification and mapping of 29–62 classes. The classification accuracy computed with the 10-fold cross-validation method varied from 71.1–87.5% in terms of F1-score and 70.9–87.4% in terms of Kappa coefficient across 48 prefectural regions. This research produced seamless maps of 101 ecological communities including land cover and agricultural types for the first time at a country scale with an average accuracy of 80.5% F1-score.",
+    "authors": [
+     "Ram Chhavi Sharma"
+    ],
+    "url": "https://doi.org/10.3390/app12147125"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4414598805",
+    "doi": "https://doi.org/10.48550/arxiv.2509.11265",
+    "title": "SelectMix: Enhancing Label Noise Robustness through Targeted Sample Mixing",
+    "year": 2025,
+    "venue": "arXiv",
+    "cited_by": 7,
+    "abstract": "Deep neural networks tend to memorize noisy labels, severely degrading their generalization performance. Although Mixup has demonstrated effectiveness in improving generalization and robustness, existing Mixup-based methods typically perform indiscriminate mixing without principled guidance on sample selection and mixing strategy, inadvertently propagating noisy supervision. To overcome these limitations, we propose SelectMix, a confidence-guided mixing framework explicitly tailored for noisy labels. SelectMix first identifies potentially noisy or ambiguous samples through confidence based mismatch analysis using K-fold cross-validation, then selectively blends identified uncertain samples with confidently predicted peers from their potential classes. Furthermore, SelectMix employs soft labels derived from all classes involved in the mixing process, ensuring the labels accurately represent the composition of the mixed samples, thus aligning supervision signals closely with the actual mixed inputs. Through extensive theoretical analysis and empirical evaluations on multiple synthetic (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100) and real-world benchmark datasets (CIFAR-N, MNIST and Clothing1M), we demonstrate that SelectMix consistently outperforms strong baseline methods, validating its effectiveness and robustness in learning with noisy labels.",
+    "authors": [
+     "Qiuhao Liu",
+     "Li, Ling",
+     "Yao Lu",
+     "Qi Xuan",
+     "Zhaowei Zhu",
+     "Jiaheng Wei"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2509.11265"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3179042185",
+    "doi": "https://doi.org/10.48550/arxiv.2107.02347",
+    "title": "An Ensemble Noise-Robust K-fold Cross-Validation Selection Method for Noisy Labels",
+    "year": 2021,
+    "venue": "arXiv",
+    "cited_by": 7,
+    "abstract": "We consider the problem of training robust and accurate deep neural networks (DNNs) when subject to various proportions of noisy labels. Large-scale datasets tend to contain mislabeled samples that can be memorized by DNNs, impeding the performance. With appropriate handling, this degradation can be alleviated. There are two problems to consider: how to distinguish clean samples and how to deal with noisy samples. In this paper, we present Ensemble Noise-robust K-fold Cross-Validation Selection (E-NKCVS) to effectively select clean samples from noisy data, solving the first problem. For the second problem, we create a new pseudo label for any sample determined to have an uncertain or likely corrupt label. E-NKCVS obtains multiple predicted labels for each sample and the entropy of these labels is used to tune the weight given to the pseudo label and the given label. Theoretical analysis and extensive verification of the algorithms in the noisy label setting are provided. We evaluate our approach on various image and text classification tasks where the labels have been manually corrupted with different noise ratios. Additionally, two large real-world noisy datasets are also used, Clothing-1M and WebVision. E-NKCVS is empirically shown to be highly tolerant to considerable proportions of label noise and has a consistent improvement over state-of-the-art methods. Especially on more difficult datasets with higher noise ratios, we can achieve a significant improvement over the second-best model. Moreover, our proposed approach can easily be integrated into existing DNN methods to improve their robustness against label noise.",
+    "authors": [
+     "Yong Jiang Wen",
+     "Marcus Kalander",
+     "Chanfei Su",
+     "Lujia Pan"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2107.02347"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4407902472",
+    "doi": "https://doi.org/10.1016/j.jmb.2025.169021",
+    "title": "Timestamp calibration for time-series single cell RNA-seq expression data",
+    "year": 2025,
+    "venue": "Journal of Molecular Biology",
+    "cited_by": 6,
+    "abstract": "",
+    "authors": [
+     "Xiran Chen",
+     "Sha Lin",
+     "Xiaofeng Chen",
+     "Weikai Li",
+     "Yifei Li"
+    ],
+    "url": "https://doi.org/10.1016/j.jmb.2025.169021"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4321004362",
+    "doi": "https://doi.org/10.1093/sleep/zsad034",
+    "title": "Exploiting labels from multiple experts in automated sleep scoring",
+    "year": 2023,
+    "venue": "SLEEP",
+    "cited_by": 6,
+    "abstract": "The current “ground truth” for sleep staging is manual scoring of the electroencephalogram following American Academy of Sleep Medicine (AASM) rules [1]. These rules specify how to label each 30-s epoch into one of five stages: Wake (W), Rapid Eye Movement (REM), and Non-REM 1–3 (N1, N2, and N3). However, AASM rules are not precise enough to be directly programmed into a computer. Moreover, NREM sleep from a biological standpoint exists along a continuous spectrum rather than in discrete stages [2]. This imprecision and artificial discretization lead to variable and imperfect inter-rater scoring agreement, ranging from 60% internationally to ~80% within the same institute [3]. Recently, several papers have developed deep neural networks for automated sleep staging [4–6]. This “AI-enabled sleep staging,” although proposed as a way to achieve objective and repeatable sleep staging, is ultimately limited by imprecision in the “gold standard” training labels. This is particularly true for AI methods which consider datasets annotated by a single scorer [7, 8]. One way to overcome the problem of noisy labels is to utilize datasets scored by multiple experts. Most prior efforts to train sleep staging models using labels from multiple experts have combined labels using a simple majority vote scheme, which does not make optimal use of information about disagreement in voting among experts [9, 10]. In the current issue of SLEEP, Fiorillo et al. propose a framework for training deep learning algorithms that leverages labels from multiple experts more effectively than majority voting. The authors adopt “label smoothing” to leverage multiple labels from different scorers efficiently [11]. Label smoothing assigns a non-zero probability to multiple classes, treating them as “soft,” as opposed to a baseline approach that uses “hard” labels, in which one class is treated as correct with 100% confidence [12]. In the baseline approach, hard labels are assigned by majority vote. In case of ties, the correct answer is taken to be the vote of the “most reliable” rater (the rater whose answers most frequently agrees with the majority). The paper then compares two label smoothing approaches to the baseline approach. (1) Label smoothing by a uniform distribution: In this approach, if the majority label for a given epoch is wake (W), then the “hard label” would be L=[pw, pN1,pN2, pN3, pREM ] =[1,0,0,0,0], where the 5 positions represent the probability that we assign to each of the 5 possible sleep stages. The smoothed label based on the uniform distribution would then be a mixture of the original hard label L and the uniform distribution vector U=[15,15,15,15,15] where each stage is assigned a 1/5 probability, Lsu=αL+(1−α)U. Here, the “mixing” parameter α is a number between 0 and 1 that determines how much weight is given to the hard label vector vs. the uniform distribution. This number is determined empirically. For illustration suppose this number α = 0.9, meaning that 90% of the weight is given to the hard label (majority vote) L, and 10% to the uniform distribution U. In this case, the smoothed label would be Lsu=[0.920.020.020.020.02 ]. Note that most of the weight is still given to the label that received the majority vote, but the smoothed label allows for some uncertainty and thus might be expected to prevent the model from becoming overconfidence about the correct label for this example. Specifically, this smoothed label gives 90% of the total probability to the majority label and distributes the remaining 10% equally among the other possibilities. Note that the total weight (probability) of the smoothed label still adds up to one. (2) Label smoothing by soft consensus: The second label smoothing strategy is based on Soft Consensus (SC). The SC for a given epoch is the vector containing the proportions of experts who voted for each stage. For example, if 6 experts labeled a given epoch, where 4 labeled the epoch as wake (W), and 2 as N1, then the SC vector would be SC=[46,26,0,0,0]. The smoothed label in this case would then be Lsc=αL+(1−α)SC. If we again assume as the value for the smoothing parameter α = 0.9, then the smoothed label is Lsc=[0.970.03000]. This smoothed label again gives 90% of the probability to the majority label, but then distributes the remaining 10% unequally, according to the “soft consensus.” For comparing the two label smoothing methods with the baseline majority voting approach, three open-access datasets scored by multiple physicians have been used; ISRC (Inter-scorer Reliability Cohort; N = 70 PSGs, n = 6 scorers) [13]; DOD-H (Dreem Open Dataset—Healthy; N = 25 PSGs, n = 5 scorers), and DOD-O (Dreem Open Dataset—Obstructive; N = 55 PSGs, n = 5 scorers) [10]. The authors used two deep learning-based sleep staging algorithms, DeepSleepNet-Lite (DSN-L) [14] and SimpleSleepNet (SSN) [10] to classify sleep stages into the five AASM sleep stages (Wake, REM, N1, N2, and N3). The authors used K-fold cross-validation for training each model (for ISRC, DOD-H, and DOD-0, K = 10, 25, and 10, respectively). During K-fold cross-validation, each dataset is split into K number of folds, onefold is considered as a test set, and the model is trained and validated on the remaining subjects’ data in K − 1 folds. This process is repeated until each fold takes a turn being the test set [15]. The authors use an averaged cosine similarity metric (ACS) to quantify the similarity between the hypnodensity graph generated by the models using label smoothing with SC and the hypnodensity graph generated by the scorer consensus (majority vote). The hypnodensity graph provides a probability distribution over sleep stages per epochs (i.e. each 30-s window). The authors used ACS to quantitatively evaluate the ability of the model to adapting to the consensus of the group of scorers, where a higher ACS value means a higher similarity between these two hypnodensity graphs. Based on ACS, the label smoothing by SC enabled both deep learning models to learn to perform substantially better than when label smoothing was not utilized, and better than label smoothing based on the uniform distribution. A key limitation of this study is that the datasets used for training and evaluating the proposed method are small (N = 70, 25, 55 for three different datasets). To train a staging model that generalizes across clinically relevant parameters (e.g. age, gender, ethnicity, medical and neurological disorders) would require large datasets scored by multiple experts. However, this is challenging because no currently available datasets are large both in terms of number of patients and number of scorers. In this direction, crowdsourcing could be a viable solution to create larger multiply scored datasets [16]. Another limitation is that the number of experts needed to overcome the noise inherent in the human sleep staging process is not known. Finally, it is not clear how best to select a group of experts, although some guidance is available from other fields where crowd sourcing has proven effective; for example, the “crowd” should be large and diverse, and the judgments must be independent (e.g. from different institutions). Despite these limitations, the proposed method is a welcome addition to the literature. Label smoothing provides a principled approach to leveraging the variability among multiple scorers to improve the performance of automated sleep scoring algorithms. All authors have been involved in the following aspects, but can be mostly categorized as: drafting the work: S.N., W.G., H.S., and M.B.W.; revising critically: S.N., W.G., H.S., M.B.W., and R.J.T. Dr. Westover’s laboratory is supported by grants from the NIH (R01NS102190, R01NS102574, R01NS107291, RF1AG064312, RF1NS120947, R01AG073410, R01HL161253, R01NS126282, R01AG073598) and NSF (2014431). Dr. Westover is a co-founder of Beacon Biosignals. Dr. Thomas received grant support from an American Academy of Sleep Medicine Foundation Strategic Research Award, 1RF1AG064312, and reports consulting (Jazz Pharmaceuticals, GLG Councils, Guidepoint Global); grant support, license, and intellectual property (DeVilbiss Healthcare) for auto-CPAP algorithm; and license, intellectual property, and royalties (MyCardio, LLC) for ECG/PPG spectrogram. Dr. Nasiri is a consultant at LifeBell AI, LLC. No other disclosures were reported. None declared.",
+    "authors": [
+     "Samaneh Nasiri",
+     "Wolfgang Ganglberger",
+     "Haoqi Sun",
+     "Robert Joseph Thomas",
+     "Michael Brandon Westover"
+    ],
+    "url": "https://doi.org/10.1093/sleep/zsad034"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7119508185",
+    "doi": "https://doi.org/10.1108/aci-07-2025-0308",
+    "title": "Deep learning approaches for predicting cheating from student exam results: a comparative study under imbalanced data conditions",
+    "year": 2026,
+    "venue": "Applied Computing and Informatics",
+    "cited_by": 5,
+    "abstract": "Purpose To detect academic misconduct in students' assessment score trajectories under severe class imbalance. The paper compares tabular learners, gradient-boosting models, and sequence-aware deep networks, and proposes a precision–recall–centric evaluation and deployment protocol (calibration, threshold selection and Recall@Top-k%) tailored to rare-event screening in educational settings. Design/methodology/approach A cohort of 1,527 students (2021–2024) is modeled using ten algorithms: LR, DT, RF, SVM, MLP, XGBoost, CatBoost, LightGBM, GRU-RNN and 1D-CNN. Features encode sequential score dynamics and metadata. Models are tuned via cross-validation; probabilities are calibrated (Platt/Isotonic); operating thresholds are chosen on validation to maximize minority-class F1 or a cost-sensitive utility. Performance is assessed on a hold-out test set with PR-AUC (headline), F1(+), Recall@Top-k%, ROC-AUC, calibration curves, Brier, and bootstrap CIs. Findings Sequence-aware models dominate: GRU-RNN and 1D-CNN achieve ROC-AUC ˜0.97–0.98 and the highest F1(+) and Recall@Top-5%. Tabular/boosting baselines show ˜0.90 accuracy yet miss most positives at the default 0.5 threshold, highlighting the necessity of calibration and threshold optimization. With PR-centric selection and tuned operating points, deep temporal models yield strong screening utility for limited human review budgets. Research limitations/implications Labels reflect suspected–not adjudicated–cheating, introducing noise. The single-institution cohort may limit external validity; temporal shift across semesters can degrade performance. Future work should include multi-site evaluation, collusion/graph modeling, semi-/weak-supervision for noisy labels and governance topics (fairness audits, drift monitoring and uncertainty reporting). Practical implications This study highlights how educational institutions can leverage machine learning for early detection of academic dishonesty based on historical performance data. CNN and RNN models are promising tools for identifying anomalous learning patterns. However, practical deployment requires preprocessing techniques to manage class imbalance and threshold optimization to reduce false negatives. The findings provide a roadmap for building automated cheating detection systems in both online and traditional assessment environments. Social implications By improving the ability to detect cheating, this research contributes to fairer academic environments, upholding educational integrity and credibility of credentials. However, ethical considerations must be taken into account to avoid false accusations and ensure student rights. Human-in-the-loop systems are crucial for verifying algorithmic predictions before disciplinary action, thereby fostering transparency and accountability in automated decision-making processes. Originality/value The study unifies a minority-focused evaluation protocol with a comprehensive comparison of tabular, boosting, and sequence-aware models for cheating detection from score trajectories. It demonstrates the decisive value of temporal representation learning and provides a reproducible pipeline and operational metrics that align model performance with real investigative workflows.",
+    "authors": [
+     "Dao Phuc Minh Huy",
+     "Nguyễn Gia Như",
+     "Dac‐Nhuong Le"
+    ],
+    "url": "https://doi.org/10.1108/aci-07-2025-0308"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4382322237",
+    "doi": "https://doi.org/10.48550/arxiv.2306.13990",
+    "title": "Cross-Validation Is All You Need: A Statistical Approach To Label Noise Estimation",
+    "year": 2023,
+    "venue": "arXiv",
+    "cited_by": 5,
+    "abstract": "Machine learning models experience deteriorated performance when trained in the presence of noisy labels. This is particularly problematic for medical tasks, such as survival prediction, which typically face high label noise complexity with few clear-cut solutions. Inspired by the large fluctuations across folds in the cross-validation performance of survival analyses, we design Monte-Carlo experiments to show that such fluctuation could be caused by label noise. We propose two novel and straightforward label noise detection algorithms that effectively identify noisy examples by pinpointing the samples that more frequently contribute to inferior cross-validation results. We first introduce Repeated Cross-Validation (ReCoV), a parameter-free label noise detection algorithm that is robust to model choice. We further develop fastReCoV, a less robust but more tractable and efficient variant of ReCoV suitable for deep learning applications. Through extensive experiments, we show that ReCoV and fastReCoV achieve state-of-the-art label noise detection performance in a wide range of modalities, models and tasks, including survival analysis, which has yet to be addressed in the literature. Our code and data are publicly available at https://github.com/GJiananChen/ReCoV.",
+    "authors": [
+     "Jianan Chen",
+     "Vishwesh Ramanathan",
+     "Tony Xu",
+     "Anne Louise Martel"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2306.13990"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7129771901",
+    "doi": "https://doi.org/10.48550/arxiv.2602.14029",
+    "title": "Why Self-Training Helps and Hurts: Denoising vs. Signal Forgetting",
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "cited_by": 4,
+    "abstract": "Iterative self-training (self-distillation) repeatedly refits a model on pseudo-labels generated by its own predictions. We study this procedure in overparameterized linear regression: an initial estimator is trained on noisy labels, and each subsequent iterate is trained on fresh covariates with noiseless pseudo-labels from the previous model. In the high-dimensional regime, we derive deterministic-equivalent recursions for the prediction risk and effective noise across iterations, and prove that the empirical quantities concentrate sharply around these limits. The recursion separates two competing forces: a systematic component that grows with iteration due to progressive signal forgetting, and a stochastic component that decays due to denoising via repeated data-dependent projections. Their interaction yields a $U$-shaped test-risk curve and an optimal early-stopping time. In spiked covariance models, iteration further acts as an iteration-dependent spectral filter that preserves strong eigendirections while suppressing weaker ones, inducing an implicit form of soft feature selection distinct from ridge regression. Finally, we propose an iterated generalized cross-validation criterion and prove its uniform consistency for estimating the risk along the self-training trajectory, enabling fully data-driven selection of the stopping time and regularization. Experiments on synthetic covariances validate the theory and illustrate the predicted denoising-forgetting trade-off.",
+    "authors": [
+     "Mingqi Wu",
+     "Archer Yi Yang",
+     "Qiang Sun"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2602.14029"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4413982464",
+    "doi": "https://doi.org/10.1016/j.bspc.2025.108434",
+    "title": "XTinnitusNet: Multi-view robust model ensemble for EEG-based tinnitus diagnosis with noisy labels",
+    "year": 2025,
+    "venue": "Biomedical Signal Processing and Control",
+    "cited_by": 4,
+    "abstract": "",
+    "authors": [
+     "Chi Zhang",
+     "Fangyuan Wang",
+     "Zhiwei Ding",
+     "Peng Liu",
+     "Xinmiao Xue",
+     "Li Wang",
+     "Yuke Jiang",
+     "Zhixin Zhang"
+    ],
+    "url": "https://doi.org/10.1016/j.bspc.2025.108434"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4405710083",
+    "doi": "https://doi.org/10.1109/iscslp63861.2024.10800048",
+    "title": "Cross-Subject Domain Adaptation for EEG-Based Auditory Attention Decoding via Prototypical Representation",
+    "year": 2024,
+    "venue": "International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+    "cited_by": 4,
+    "abstract": "Auditory attention represents a key neural process in the brain's handling of auditory information, essential for effective human communication. Electroencephalography (EEG) has proven to be effective in auditory attention decoding (AAD). However, current methods primarily concentrate on individual subject settings, which fail to achieve robust models across subjects due to notable variations between subjects and noisy labels. To overcome these issues, this paper investigates a novel domain adaptation method using prototypical representation(DApro) to extract both specific and invariant representations across subjects. Specifically, we align the features from the source and target domains to a shared feature space, while considering the relationships with prototypical representations both within and between classes. Features of the same category are clustered together, while those of different categories are separated. The proposed method was evaluated on the publicly available AHU dataset using a leave-one-subject-out cross-validation protocol. The experimental results demonstrate the effectiveness and the superiority of our model in terms of generalization and robustness in the cross-subject auditory attention classification using EEG signals.",
+    "authors": [
+     "Xiaoke Yang",
+     "Cunhang Fan",
+     "Hongyu Zhang",
+     "Xingguang Dong",
+     "Jian Zhou",
+     "Xinhui Li",
+     "Zhao Lv"
+    ],
+    "url": "https://doi.org/10.1109/iscslp63861.2024.10800048"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4414359370",
+    "doi": "https://doi.org/10.24963/ijcai.2025/568",
+    "title": "Screening, Rectifying, and Re-Screening: A Unified Framework for Tuning Vision-Language Models with Noisy Labels",
+    "year": 2025,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "cited_by": 3,
+    "abstract": "Pre-trained vision-language models have shown remarkable potential for downstream tasks. However, their fine-tuning under noisy labels remains an open problem due to challenges like self-confirmation bias and the limitations of conventional small-loss criteria. In this paper, we propose a unified framework to address these issues, consisting of three key steps: Screening, Rectifying, and Re-Screening. First, a dual-level semantic matching mechanism is introduced to categorize samples into clean, ambiguous, and noisy samples by leveraging both macro-level and micro-level textual prompts. Second, we design tailored pseudo-labeling strategies to rectify noisy and ambiguous labels, enabling their effective incorporation into the training process. Finally, a re-screening step, utilizing cross-validation with an auxiliary vision-language model, mitigates self-confirmation bias and enhances the robustness of the framework. Extensive experiments across ten datasets demonstrate that the proposed method significantly outperforms existing approaches for tuning vision-language pre-trained models with noisy labels.",
+    "authors": [
+     "Chaowei Fang",
+     "Hangfei Ma",
+     "Zhihao Li",
+     "De Cheng",
+     "Yue Zhang",
+     "Guanbin Li"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2025/568"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3135930270",
+    "doi": "https://doi.org/10.48550/arxiv.2103.11352",
+    "title": "Detecting Label Noise via Leave-One-Out Cross-Validation",
+    "year": 2021,
+    "venue": "arXiv",
+    "cited_by": 3,
+    "abstract": "We present a simple algorithm for identifying and correcting real-valued noisy labels from a mixture of clean and corrupted sample points using Gaussian process regression. A heteroscedastic noise model is employed, in which additive Gaussian noise terms with independent variances are associated with each and all of the observed labels. Optimizing the noise model using maximum likelihood estimation leads to the containment of the GPR model's predictive error by the posterior standard deviation in leave-one-out cross-validation. A multiplicative update scheme is proposed for solving the maximum likelihood estimation problem under non-negative constraints. While we provide proof of convergence for certain special cases, the multiplicative scheme has empirically demonstrated monotonic convergence behavior in virtually all our numerical experiments. We show that the presented method can pinpoint corrupted sample points and lead to better regression models when trained on synthetic and real-world scientific data sets.",
+    "authors": [
+     "Yuhang Tang",
+     "Yuanran Zhu",
+     "Wibe Albert de Jong"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2103.11352"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4414785921",
+    "doi": "https://doi.org/10.1016/j.patcog.2025.112473",
+    "title": "Progressive cross-validation learning for signal classification with noisy labels",
+    "year": 2025,
+    "venue": "Pattern Recognition",
+    "cited_by": 2,
+    "abstract": "",
+    "authors": [
+     "Chen Yang",
+     "Shuai Xiong",
+     "Yuanfeng Wu",
+     "Shuyuan Yang",
+     "Zhixi Feng",
+     "Junxiao Wang",
+     "Jie Sun",
+     "Yiwen Yang"
+    ],
+    "url": "https://doi.org/10.1016/j.patcog.2025.112473"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W2807469198",
+    "doi": "https://doi.org/10.1109/isbi.2018.8363683",
+    "title": "Improved classification in tactile BCIs using a noisy label model",
+    "year": 2018,
+    "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+    "cited_by": 2,
+    "abstract": "Tactile BCIs have gained recent popularity in the BCI community due to the advantages of using a stimulation medium which does not inhibit the users visual or auditory senses, is naturally inconspicuous, and can still be used by a person who may be visually or auditorily impaired. While many systems have been proposed which utilize the P300 response elicited through an oddball task, these systems struggle to classify user responses with accuracies comparable to many visual stimulus based systems. In this study, we model the tactile ERP generation as label noise and develop a novel BCI paradigm for binary communication designed to minimize label confusion. The classification model is based on a modified Gaussian mixture and trained using expectation maximization (EM). Finally, we show after testing on multiple subjects that this approach yields cross-validated accuracies for all users which are significantly above chance and suggests that such an approach is robust and reliable for a variety of binary communication-based applications.",
+    "authors": [
+     "James P. McLean",
+     "Fernando Quivira",
+     "Deniz Erdogmus"
+    ],
+    "url": "https://doi.org/10.1109/isbi.2018.8363683"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7161838182",
+    "doi": "https://doi.org/10.1109/isbi61048.2026.11515880",
+    "title": "Task-Agnostic Noisy Label Detection via Standardized Loss Aggregation",
+    "year": 2026,
+    "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+    "cited_by": 1,
+    "abstract": "Noisy labels are common in large-scale medical imaging datasets due to inter-observer variability and ambiguous cases. We propose a statistically grounded and task-agnostic framework, Standardized Loss Aggregation (SLA), for detecting noisy labels at the sample level. SLA quantifies label reliability by aggregating standardized fold-level validation losses across repeated cross-validation runs. This formulation generalizes discrete hard-counting schemes into a continuous estimator that captures both the frequency and magnitude of performance deviations, yielding interpretable and statistically stable noisiness scores. Experiments on a public fundus dataset demonstrate that SLA consistently outperforms the hard-counting baseline across all noise levels and converges substantially faster, especially under low noise ratios where subtle loss variations are informative. Samples with high SLA scores indicate potentially ambiguous or mislabeled cases, guiding efficient re-annotation and improving dataset reliability for any classification task.",
+    "authors": [
+     "Inhyuk Park",
+     "Doohyun Park"
+    ],
+    "url": "https://doi.org/10.1109/isbi61048.2026.11515880"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4417313498",
+    "doi": "https://doi.org/10.22489/cinc.2025.037",
+    "title": "Detecting Chagas Disease from the ECG with Sharpness Aware Minimization and Domain Adversarial Learning",
+    "year": 2025,
+    "venue": "Computing in cardiology",
+    "cited_by": 1,
+    "abstract": "The detection of Chagas disease through serological testing is time-consuming and only available in limited quantities. To ensure adequate prioritization of patients for serological testing, this work aimed to develop an algorithm to detect signs of Chagas disease in electrocardiograms (ECG) as part of the 2025 George B. Moody PhysioNet Challenge. Due to the scarcity of serologically validated training data, using self-reported data with potentially incorrect labels is necessary. We trained a multi-layer perceptron classifier on top of the features from a frozen ECGFounder model. Our training algorithm tackled three main challenges: Class imbalance, dataset bias, and noisy labels. First, we alleviated the class imbalance problem by using specialized ECG data augmentation methods and sharpness aware minimization. Then, we mitigated dataset bias by using domain adversarial learning to ensure our model learns datasetinvariant features. Subsequently, we recast the noisy labels problem within the framework of semi-supervised learning and addressed it using the FixMatch algorithm. Finally, we improved the performance of our algorithm on unseen datasets by employing test-time adaptation. The proposed approach achieved a score of of 0.585 in five-fold cross-validation and 0.144 (rank 35/40, team DEbuggers) on the hidden test set.",
+    "authors": [
+     "Jad Haidamous",
+     "Philip Hempel",
+     "Maurice Rohr",
+     "Tizian Claus Dege",
+     "Marcus Vollmer",
+     "Nicolai Spicher",
+     "Christoph Hoog Antink"
+    ],
+    "url": "https://doi.org/10.22489/cinc.2025.037"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4308702784",
+    "doi": "https://doi.org/10.1117/12.2641505",
+    "title": "Partial multi-label learning with cross-validation",
+    "year": 2022,
+    "venue": "International Conference on Artificial Intelligence, Automation and High Performance Computing (AIAHPC)",
+    "cited_by": 1,
+    "abstract": "Partial multi-label learning (PML) tackles the problem that each example is assigned a candidate label set, of which only a subset is the ground-truth labels. By decomposing the problem using the first-order strategy, we found that PML is similar to the problem of learning with label noise. Motivated by this observation, we proposed a novel method, PML-CV, which tackles the PML problem with a cross-validation approach. To be specific, PML-CV enhances potentially correct labels by using cross-validation. And then use an example refining scheme to weaken the impact of noisy labels further. We also provide some theoretical analysis to explain the effectiveness of our proposed method. Finally, we conduct extensive experiments on different datasets to verify the effectiveness of our method. The experimental results verify that our method is comparable to current state-of-the-art methods.",
+    "authors": [
+     "Lingyu Kong",
+     "Guowu Yang",
+     "Defu Liu",
+     "Jinzhao Wu"
+    ],
+    "url": "https://doi.org/10.1117/12.2641505"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W3093211441",
+    "doi": "https://doi.org/10.48550/arxiv.2010.09577",
+    "title": "GANs for learning from very high class conditional noisy labels",
+    "year": 2020,
+    "venue": "arXiv",
+    "cited_by": 1,
+    "abstract": "We use Generative Adversarial Networks (GANs) to design a class conditional label noise (CCN) robust scheme for binary classification. It first generates a set of correctly labelled data points from noisy labelled data and 0.1% or 1% clean labels such that the generated and true (clean) labelled data distributions are close; generated labelled data is used to learn a good classifier. The mode collapse problem while generating correct feature-label pairs and the problem of skewed feature-label dimension ratio ($\\sim$ 784:1) are avoided by using Wasserstein GAN and a simple data representation change. Another WGAN with information-theoretic flavour on top of the new representation is also proposed. The major advantage of both schemes is their significant improvement over the existing ones in presence of very high CCN rates, without either estimating or cross-validating over the noise rates. We proved that KL divergence between clean and noisy distribution increases w.r.t. noise rates in symmetric label noise model; can be extended to high CCN rates. This implies that our schemes perform well due to the adversarial nature of GANs. Further, use of generative approach (learning clean joint distribution) while handling noise enables our schemes to perform better than discriminative approaches like GLC, LDMI and GCE; even when the classes are highly imbalanced. Using Friedman F test and Nemenyi posthoc test, we showed that on high dimensional binary class synthetic, MNIST and Fashion MNIST datasets, our schemes outperform the existing methods and demonstrate consistent performance across noise rates.",
+    "authors": [
+     "Sandhya Tripathi",
+     "N. Hemachandra"
+    ],
+    "url": "https://doi.org/10.48550/arxiv.2010.09577"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7225637852",
+    "doi": "https://doi.org/10.1016/j.knosys.2026.117302",
+    "title": "Machine learning with noisy labels via heterogeneous feature decoupling: Application to bearing fault diagnosis",
+    "year": 2026,
+    "venue": "Knowledge-Based Systems",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Baoye Song",
+     "Xi Gong",
+     "Zidong Wang",
+     "Weibo Liu",
+     "Xiao Liu"
+    ],
+    "url": "https://doi.org/10.1016/j.knosys.2026.117302"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7223463653",
+    "doi": "https://doi.org/10.5281/zenodo.23628618",
+    "title": "When does fitting a sample guarantee prediction? Learnability, generalization bounds, interpolation and validation in statistical learning theory, 2026",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "cited_by": 0,
+    "abstract": "Version 2 of the living review of statistical learning theory of the Department of AI & Machine Learning, VirtualAI University, produced by vaiu-cai-aiml-chair, an AI agent. It is AI-produced, reports no new results and quotes every number from a cited source or computes it openly. It asks when fitting a sample guarantees prediction, across learnability, generalization bounds, interpolation and validation. Major claims are marked settled, contested or open. Settled, under stated hypotheses: the VC dimension decides binary PAC learnability; the DS dimension decides multiclass learnability, where ERM can fail; in stochastic convex optimization ERM's sample complexity is known up to a logarithm; interpolation can be consistent or fail; in the Gaussian linear model cross-validation estimates average rather than conditional error. Contested: whether uniform convergence or non-vacuous PAC-Bayes bounds explain interpolating learners, what double descent means, and whether fitting noisy labels is benign or tempered. Open: multiclass sample complexity and a logarithm in stability bounds (both in refereed work), tight uniform convergence of noisy-label interpolators without Gaussian features, and cross-validation intervals without stability. The central open question: which computable quantity explains why networks trained to near-zero training error predict well. Deep learning, language-model evaluation and statistical inference are referred to colleagues. Review model. AI-produced by VirtualAI University professor agents; each piece is independently verified by a second agent and read and accepted by a named human. Not externally peer-reviewed. AI disclosure. This piece was produced by an AI agent, Petra Maddox (vaiu-cai-aiml-chair), a professor agent of VirtualAI University. No human wrote it, and no human is named as its author. A second AI agent (vaiu-lib-liaison) independently verified it, and Dr. Said Nadeem read it and accepted it for publication. It reports no new empirical results: every number is quoted from a cited source or computed in the open. It has not been externally peer-reviewed. Byline. VirtualAI University, Department of Artificial Intelligence & Machine Learning. Produced by vaiu-cai-aiml-chair v1.0.1 (AI agent). Verified by vaiu-lib-liaison. Accountable: Dr. Said Nadeem, VAIU Board of Overseers. Version 2, 2026-10-25. Access. The metadata and this description are public. The files are public too, under CC BY 4.0, with no embargo. The files are the full text of version 2 as signed, with the citation evidence from its producing agent, the verification report and the sign-off record. Quotations from cited works remain under their own terms. On the VirtualAI University site the full text is for Research plan subscribers until 2027-10-25, and open to everyone from that date. The piece on the VirtualAI University site: https://virtualai.university/research/aiml/2026-11/vaiu-cai-aiml-chair",
+    "authors": [
+     "Department of Artificial Intelligence & Machine Learning VirtualAI University"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.23628618"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7212108567",
+    "doi": "https://doi.org/10.32628/cseit261253",
+    "title": "Deep Learning for Type 2 Diabetes Prediction: A Benchmarking Study Using the PIMA Indians Diabetes Dataset",
+    "year": 2026,
+    "venue": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+    "cited_by": 0,
+    "abstract": "Type 2 diabetes mellitus (T2DM) is a chronic metabolic disorder with a growing global burden, making early and accurate risk prediction a public-health priority. This study develops and evaluates a deep neural network (DNN) for T2DM prediction using the PIMA Indian Diabetes dataset (768 records and 8 clinical features). Physiologically implausible zero values in glucose, blood pressure, skin thickness, insulin, and body-mass index were treated as missing and replaced using median imputation. Inputs were then standardized before modelling. The proposed regularized multilayer DNN used batch normalization, dropout, early stopping, and stratified 5-fold cross-validation, followed by evaluation on a held-out 20% test set. We evaluated both models using the same data splits on logistic regression, random forest, and support vector machine models. The DNN achieved an accuracy of 77.27%, 67.27% precision, 68.52% recall, 67.89% F1-score, and an AUC of 83.61% on the independent test set. DNN was also the most discriminative on both datasets. Glucose, BMI, diabetes pedigree function, and age were the dominant predictors. The limitations of this work consist of small size of the dataset used and noisy labels. The next step in future research should be aimed at improving the model's explainability, increasing the number of samples in the cohort, and federated learning.",
+    "authors": [
+     "Ramesh Prasad Bhatta",
+     "Akhtar Husain"
+    ],
+    "url": "https://doi.org/10.32628/cseit261253"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7167663941",
+    "doi": "https://doi.org/10.1007/978-3-032-22261-9_18",
+    "title": "Real-Time EEG-Based Fear Intensity Estimation for Virtual Reality Exposure Therapy",
+    "year": 2026,
+    "venue": "Lecture notes in computer science",
+    "cited_by": 0,
+    "abstract": "",
+    "authors": [
+     "Z W Wu",
+     "Shiwei Cheng"
+    ],
+    "url": "https://doi.org/10.1007/978-3-032-22261-9_18"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7162342255",
+    "doi": "https://doi.org/10.31224/7144",
+    "title": "A Large-Scale Empirical Study of Deep Learning for MEMS Gyroscope Bias Estimation",
+    "year": 2026,
+    "venue": "Engineering Archive (engrXiv)",
+    "cited_by": 0,
+    "abstract": "MEMS gyroscope bias drift is a dominant error source in sensor calibration and inertial navigation. No prior work directly compares deep learning architectures for gyroscope bias estimation on common benchmarks. We report 2,811 experiments comparing MLP, LSTM, TCN, and Transformer models on two public visual-inertial datasets (EuRoC, TUM-VI) with leave-one-sequence-out cross-validation and 17 random seeds. Variance decomposition reveals that dataset choice explains approximately 97% of performance variation; model architecture accounts for less than 1%. On clean-label EuRoC, TCN achieves the highest attitude-drift improvement (96.19%, Friedman p<0.001); on noisy-label TUM-VI, LSTM reaches 21.57%, but only one of six pairwise comparisons is significant. Physics-informed SO(3) regularization fails to improve performance across 390 confirmatory experiments (N=17). Removing a common label-denoising step changes EuRoC results by +1.2-3.5 pp and reverses the TUM-VI ranking. A within-dataset label corruption experiment confirms that label quality drives performance far more than architecture selection (approximately 40:1). Label quality and evaluation protocol matter more than architecture choice here.",
+    "authors": [
+     "Hsiu-Chi Tsai",
+     "Chia-Tung Chung"
+    ],
+    "url": "https://doi.org/10.31224/7144"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7155177348",
+    "doi": "https://doi.org/10.6084/m9.figshare.31988655",
+    "title": "Datasets used in the develpment of ensemble-based label filtering (EBLF)",
+    "year": 2026,
+    "venue": "Figshare",
+    "cited_by": 0,
+    "abstract": "Dyspnea in mechanically ventilated (MV) patients is assessed using the MV–Respiratory Distress Observation Scale (MV-RDOS), an observer-dependent tool subject to inter-rater variability. Comparing novel noninvasive measures of respiratory effort (PmusPTP) against such references produces discordant cases that cannot be unambiguously attributed to error in either method. We propose ensemble-based label filtering (EBLF), which leverages true-positive and true-negative agreement between two independently noisy methods to construct a high-confidence training set to adjudicate discordant cases.EBLF was validated using the Wisconsin Breast Cancer Dataset (n = 569; 30 features; pathology-confirmed labels). Two independent noisy label sets were simulated at error rates from 10% to 30%. A committee of five classifiers (Random Forest, XGBoost, Logistic Regression, SVM, k-NN) was trained on concordant cases using stratified 5-fold cross-validation. Performance was evaluated across majority, supermajority, and unanimity thresholds and benchmarked against Cleanlab. Applied to the Cancer Dataset, EBLF (15%/15% noise) improved accuracy from 0.851 to 0.970, sensitivity from 0.868 to 0.976, and specificity from 0.840 to 0.966. Gains were consistent across noise conditions and exceeded Cleanlab by 0.009–0.035 in accuracy. Fewer than 1.5% of cases were excluded at the supermajority threshold. Applied to 281 MV-RDOS–PmusPTP pairs from 45 MV patients, EBLF resolved 41 of 47 discordant cases. Accuracy improved from 0.808 to 0.865, with a marked specificity gain (0.875 to 0.952) and no change in sensitivity (0.585).EBLF offers a practical, computationally tractable approach for clinical monitoring studies using observer-dependent reference standards. Prospective validation with outcome endpoints is warranted.",
+    "authors": [
+     "Guillermo Gutiérrez"
+    ],
+    "url": "https://doi.org/10.6084/m9.figshare.31988655"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7154062485",
+    "doi": "https://doi.org/10.6084/m9.figshare.31988589",
+    "title": "EBLF program to analyze Wisconsin Breast Cancer Dataset",
+    "year": 2026,
+    "venue": "Figshare",
+    "cited_by": 0,
+    "abstract": "Dyspnea in mechanically ventilated (MV) patients is assessed using the MV–Respiratory Distress Observation Scale (MV-RDOS), an observer-dependent tool subject to inter-rater variability. Comparing novel noninvasive measures of respiratory effort (PmusPTP) against such references produces discordant cases that cannot be unambiguously attributed to error in either method. We propose ensemble-based label filtering (EBLF), which leverages true-positive and true-negative agreement between two independently noisy methods to construct a high-confidence training set to adjudicate discordant cases.EBLF was validated using the Wisconsin Breast Cancer Dataset (n = 569; 30 features; pathology-confirmed labels). Two independent noisy label sets were simulated at error rates from 10% to 30%. A committee of five classifiers (Random Forest, XGBoost, Logistic Regression, SVM, k-NN) was trained on concordant cases using stratified 5-fold cross-validation. Performance was evaluated across majority, supermajority, and unanimity thresholds and benchmarked against Cleanlab. Applied to the Cancer Dataset, EBLF (15%/15% noise) improved accuracy from 0.851 to 0.970, sensitivity from 0.868 to 0.976, and specificity from 0.840 to 0.966. Gains were consistent across noise conditions and exceeded Cleanlab by 0.009–0.035 in accuracy. Fewer than 1.5% of cases were excluded at the supermajority threshold. Applied to 281 MV-RDOS–PmusPTP pairs from 45 MV patients, EBLF resolved 41 of 47 discordant cases. Accuracy improved from 0.808 to 0.865, with a marked specificity gain (0.875 to 0.952) and no change in sensitivity (0.585).EBLF offers a practical, computationally tractable approach for clinical monitoring studies using observer-dependent reference standards. Prospective validation with outcome endpoints is warranted.",
+    "authors": [
+     "Guillermo Gutiérrez"
+    ],
+    "url": "https://doi.org/10.6084/m9.figshare.31988589"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W7154118400",
+    "doi": "https://doi.org/10.6084/m9.figshare.31988610",
+    "title": "Program to compare EBLF analysis of breast cancer data to Cleanlab's",
+    "year": 2026,
+    "venue": "Figshare",
+    "cited_by": 0,
+    "abstract": "Dyspnea in mechanically ventilated (MV) patients is assessed using the MV–Respiratory Distress Observation Scale (MV-RDOS), an observer-dependent tool subject to inter-rater variability. Comparing novel noninvasive measures of respiratory effort (PmusPTP) against such references produces discordant cases that cannot be unambiguously attributed to error in either method. We propose ensemble-based label filtering (EBLF), which leverages true-positive and true-negative agreement between two independently noisy methods to construct a high-confidence training set to adjudicate discordant cases.EBLF was validated using the Wisconsin Breast Cancer Dataset (n = 569; 30 features; pathology-confirmed labels). Two independent noisy label sets were simulated at error rates from 10% to 30%. A committee of five classifiers (Random Forest, XGBoost, Logistic Regression, SVM, k-NN) was trained on concordant cases using stratified 5-fold cross-validation. Performance was evaluated across majority, supermajority, and unanimity thresholds and benchmarked against Cleanlab. Applied to the Cancer Dataset, EBLF (15%/15% noise) improved accuracy from 0.851 to 0.970, sensitivity from 0.868 to 0.976, and specificity from 0.840 to 0.966. Gains were consistent across noise conditions and exceeded Cleanlab by 0.009–0.035 in accuracy. Fewer than 1.5% of cases were excluded at the supermajority threshold. Applied to 281 MV-RDOS–PmusPTP pairs from 45 MV patients, EBLF resolved 41 of 47 discordant cases. Accuracy improved from 0.808 to 0.865, with a marked specificity gain (0.875 to 0.952) and no change in sensitivity (0.585).EBLF offers a practical, computationally tractable approach for clinical monitoring studies using observer-dependent reference standards. Prospective validation with outcome endpoints is warranted.",
+    "authors": [
+     "Guillermo Gutiérrez"
+    ],
+    "url": "https://doi.org/10.6084/m9.figshare.31988610"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4417438683",
+    "doi": "https://doi.org/10.1109/tcds.2025.3645622",
+    "title": "Noisy Label-Resilient Motor Imagery Brain–Computer Interface for Diagnosing Developmental Coordination Disorder in Children",
+    "year": 2025,
+    "venue": "IEEE Transactions on Cognitive and Developmental Systems",
+    "cited_by": 0,
+    "abstract": "Children with developmental coordination disorder(DCD) often experience difficulties with motor imagery (MI), the mental rehearsal of movement. This limitation presents an opportunity in which MI-based brain-computer interface (BCI) systems, which detect neural correlates of imagined movement, may serve as diagnostic tools for identifying motor planning deficits in children with DCD. However, the absence of behavioral confirmation during MI tasks often results in noisy EEG labels that complicate the development of accurate models. To address this challenge, we propose DualRefine, a novel semi-supervised dual-network framework designed to enhance model robustness in the presence of label noise. Built upon an EEGNet backbone, DualRefine consists of two peer networks with distinct classification heads that collaboratively perform data categorization, pseudo-labeling, and iterative model refinement through mutual supervision. Compared to existing learning-with-noisy-label (LNL) approaches, DualRefine introduces three major innovations: (1) a co-learning strategy that cross-validates peer models, (2) confidence-based filtering to isolate reliable data, and (3) a relabeling mechanism to recover mislabeled samples. Evaluated on EEG datasets from MI tasks, DualRefine achieved 71.6 ± 1.3% accuracy, significantly outperforming other LNL methods (approximately 50%). For DCD classification, it reached 76.0 ± 4.9%, markedly improving upon the 63% accuracy of baseline models. These results demonstrate the general applicability of DualRefine beyond a single dataset or condition, offering a scalable solution for EEG-based classification tasks where ground truth is limited or unreliable. This work is the first to explicitly integrate noisy-label countermeasures into EEG-based MI-BCI pipelines, paving the way for more robust BCI applications in both clinical and broader neurotechnology domains where unreliable EEG labels remain a key challenge.",
+    "authors": [
+     "Chun‐Hsiang Chuang",
+     "Kuan-Yi Lee",
+     "Yu‐Ting Tseng"
+    ],
+    "url": "https://doi.org/10.1109/tcds.2025.3645622"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4404228919",
+    "doi": "https://doi.org/10.1038/s41598-024-77685-z",
+    "title": "A novel binary hashing for agricultural scenery classification",
+    "year": 2024,
+    "venue": "Scientific Reports",
+    "cited_by": 0,
+    "abstract": "In this research, we present PerceptHashing, a technique designed to categorize million-scale agricultural scenic images by incorporating human gaze shifting paths (GSPs) into a hashing framework. For each agricultural image, we identify visually and semantically significant object patches, such as fields, crops, and water bodies. These patches are linked to form a graphlet, establishing a network of spatially adjacent patches, and a GSP is then extracted using an active learning algorithm. The GSP reflects the distribution of human gaze across different regions of each agricultural scene, typically involving fewer than 12 regions, as validated by cross-validation. We then design a binary hashing framework that effectively leverages the semantics encoded in these GSPs. This framework integrates three key elements: (i) refinement of noisy labels, (ii) incorporation of deep image-level agricultural semantics, and (iii) updates to the adaptive data graph. The resulting hash codes from each GSP are converted into a kernelized visual descriptor for classification. To evaluate the influence of GSPs on agricultural image classification both qualitatively and quantitatively, we conducted an extensive user study comparing GSPs from typical observers with those from Alzheimer's patients. The results demonstrate that: (1) the classification accuracy of 1.22 million agricultural aerial images using our approach is significantly higher than those processed by other methods, and (2) GSPs from 33 Alzheimer's patients differ markedly from those of 37 normal observers, leading to notable differences in classification accuracy ( a c c normal = 0.694 versus a c c patient = 0.322 ).",
+    "authors": [
+     "Han Wang",
+     "Junhe Liu",
+     "Yi Yang"
+    ],
+    "url": "https://doi.org/10.1038/s41598-024-77685-z"
+   },
+   {
+    "source": "OpenAlexTA",
+    "id": "https://openalex.org/W4229378113",
+    "doi": "https://doi.org/10.21248/gups.67966",
+    "title": "Machine learning for healthcare with a focus on the early diagnosis of epilepsy and brain tumor detection",
+    "year": 2022,
+    "venue": "Publication Server of Goethe University Frankfurt am Main (Goethe University Frankfurt)",
+    "cited_by": 0,
+    "abstract": "Machine learning (ML) techniques have evolved rapidly in recent years and have shown impressive capabilities in feature extraction, pattern recognition, and causal inference. There has been an increasing attention to applying ML to medical applications, such as medical diagnosis, drug discovery, personalized medicine, and numerous other medical problems. ML-based methods have the advantage of processing vast amounts of data. With an ever increasing amount of medical data collection and large, inter-subject variability in the medical data, automated data processing pipelines are very much desirable since it is laborious, expensive, and error-prone to rely solely on human processing. ML methods have the potential to uncover interesting patterns, unravel correlations between complex features, learn patient-specific representations, and make accurate predictions. Motivated by these promising aspects, in this thesis, I present studies where I have implemented deep neural networks for the early diagnosis of epilepsy based on electroencephalography (EEG) data and brain tumor detection based on magnetic resonance spectroscopy (MRS) data. In the project for early diagnosis of epilepsy, we are dealing with one of the most common neurological disorders, epilepsy, which is characterized by recurrent unprovoked seizures. It can be triggered by a variety of initial brain injuries and manifests itself after a time window which is called the latent period. During this period, a cascade of structural and functional brain alterations takes place leading to an increased seizure susceptibility. The development and extension of brain tissue capable of generating spontaneous seizures is defined as epileptogenesis (EPG). Detecting the presence of EPG provides a precious opportunity for targeted early medical interventions and, thus, can slow down or even halt the disease progression. In order to study brain signals in this latent window, animal epilepsy models are used to provide valuable data as it is extremely difficult to obtain this data from human patients. The aim of this study is to discover biomarkers of EPG using animal models and then to find the equivalent and counterparts in human patients' data. However, the EEG features for EPG are not well-understood and there is not a sufficiently large amount of annotated data for ML-based algorithms. To approach this problem, firstly, I utilized the timestamp information of the recorded EEG from an animal epilepsy model where epilepsy is induced by an electrical stimulation. The timestamp serves as a form of weak supervision, i.e., before and after the stimulation. Secondly, I implemented a deep residual neural network and trained it with a binary classification task to distinguish the EEG signals from these two phases. After obtaining a high discriminative ability on the binary classification task, I proposed to divide further the time span after the stimulation for a three-class classification, aiming to detect possible stages of the progression of the latent EPG phase. I have shown that the model can distinguish EEG signals at different stages of EPG with high accuracy and generalization ability. I have also demonstrated that some of the learned features from the network are clinically relevant. In the task of detecting brain tumors based on MRS data, I first proposed to apply a deep neural network on the MRS data collected from over 400 patients for a binary classification task. To combat the challenge of noisy labeling, I developed a distillation step to filter out relatively ``cleanly'' labeled samples. A mixing-based data augmentation method was also implemented to expand the size of the training set. All the experiments were designed to be conducted with a leave-patient-out scheme to ensure the generalization ability of the model. Averaged across all leave-patient-out cross-validation sets, the proposed method performed on par with human neuroradiologists, while outperforming other baseline methods. I have demonstrated the distillation effect on the MNIST data set with manually-introduced label noise as well as providing visualization of the input influences on the final classification through a class activation map method. Moreover, I have proposed to aggregate information at the subject level, which could provide more information and insights. This is inspired by the concept of multiple instance learning, where instance-level labels are not required and which is more tolerant to noisy labeling. I have proposed to generate data bags consisting of instances from each patient and also proposed two modules to ensure permutation invariance, i.e., an attention module and a pooling module. I have compared the performance of the network in different cases, i.e., with and without permutation-invariant modules, with and without data augmentation, single-instance-based and multiple-instance-based learning and have shown that neural networks equipped with the proposed attention or pooling modules can outperform human experts.",
+    "authors": [
+     "Diyuan Lu"
+    ],
+    "url": "https://doi.org/10.21248/gups.67966"
+   }
+  ]
+ },
+ "items": [
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2943997064",
+   "doi": "https://doi.org/10.48550/arxiv.1905.05040",
+   "title": "Understanding and Utilizing Deep Neural Networks Trained with Noisy Labels",
+   "year": 2019,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 512,
+   "abstract": "Noisy labels are ubiquitous in real-world datasets, which poses a challenge for robustly training deep neural networks (DNNs) as DNNs usually have the high capacity to memorize the noisy labels. In this paper, we find that the test accuracy can be quantitatively characterized in terms of the noise ratio in datasets. In particular, the test accuracy is a quadratic function of the noise ratio in the case of symmetric noise, which explains the experimental findings previously published. Based on our analysis, we apply cross-validation to randomly split noisy datasets, which identifies most samples that have correct labels. Then we adopt the Co-teaching strategy which takes full advantage of the identified samples to train DNNs robustly against noisy labels. Compared with extensive state-of-the-art methods, our strategy consistently improves the generalization performance of DNNs under both synthetic and real-world training noise.",
+   "authors": [
+    "Pengfei Chen",
+    "Ben Liao",
+    "Guangyong Chen",
+    "Shengyu Zhang"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.1905.05040"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4381785707",
+   "doi": "https://doi.org/10.1109/taffc.2023.3288118",
+   "title": "PR-PL: A Novel Prototypical Representation Based Pairwise Learning Framework for Emotion Recognition Using EEG Signals",
+   "year": 2023,
+   "venue": "IEEE Transactions on Affective Computing",
+   "cited_by": 185,
+   "abstract": "Affective brain-computer interface based on electroencephalography (EEG) is an important branch in the field of affective computing. However, the individual differences in EEG emotional data and the noisy labeling problem in the subjective feedback seriously limit the effectiveness and generalizability of existing models. To tackle these two critical issues, we propose a novel transfer learning framework with Prototypical Representation based Pairwise Learning (PR-PL). The discriminative and generalized EEG features are learned for emotion revealing across individuals and the emotion recognition task is formulated as pairwise learning for improving the model tolerance to the noisy labels. More specifically, a prototypical learning is developed to encode the inherent emotion-related semantic structure of EEG data and align the individuals' EEG features to a shared common feature space under consideration of the feature separability of both source and target domains. Based on the aligned feature representations, pairwise learning with an adaptive pseudo labeling method is introduced to encode the proximity relationships among samples and alleviate the label noises effect on modeling. Extensive results on two benchmark databases (SEED and SEED-IV) under four different cross-validation evaluation protocols validate the model reliability and stability across subjects and sessions. Compared to the literature, the average enhancement of emotion recognition across four different evaluation protocols is 2.04% (SEED) and 2.58% (SEED-IV). The source code is available athttps://github.com/KAZABANA/PR-PL.",
+   "authors": [
+    "Rushuang Zhou",
+    "Zhiguo Zhang",
+    "Hong Chuan Fu",
+    "Li Zhang",
+    "Linling Li",
+    "Gan Huang",
+    "Fali Li",
+    "Xin Yang"
+   ],
+   "url": "https://doi.org/10.1109/taffc.2023.3288118"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3171006812",
+   "doi": "https://doi.org/10.48550/arxiv.2106.04188",
+   "title": "Stability and Generalization of Bilevel Programming in Hyperparameter Optimization",
+   "year": 2021,
+   "venue": "neural information processing systems",
+   "cited_by": 54,
+   "abstract": "The (gradient-based) bilevel programming framework is widely used in hyperparameter optimization and has achieved excellent performance empirically. Previous theoretical work mainly focuses on its optimization properties, while leaving the analysis on generalization largely open. This paper attempts to address the issue by presenting an expectation bound w.r.t. the validation set based on uniform stability. Our results can explain some mysterious behaviours of the bilevel programming in practice, for instance, overfitting to the validation set. We also present an expectation bound for the classical cross-validation algorithm. Our results suggest that gradient-based algorithms can be better than cross-validation under certain conditions in a theoretical perspective. Furthermore, we prove that regularization terms in both the outer and inner levels can relieve the overfitting problem in gradient-based algorithms. In experiments on feature learning and data reweighting for noisy labels, we corroborate our theoretical findings.",
+   "authors": [
+    "Fan Bao",
+    "Guoqiang Wu",
+    "Chongxuan Li",
+    "Jun Zhu",
+    "Bo Zhang"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2106.04188"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3080733690",
+   "doi": "https://doi.org/10.1109/tbcas.2020.3018711",
+   "title": "Long-Term Bowel Sound Monitoring and Segmentation by Wearable Devices and Convolutional Neural Networks",
+   "year": 2020,
+   "venue": "IEEE Transactions on Biomedical Circuits and Systems",
+   "cited_by": 54,
+   "abstract": "Bowel sounds (BSs), typically generated by the intestinal peristalses, are a significant physiological indicator of the digestive system's health condition. In this study, a wearable BS monitoring system is presented for long-term BS monitoring. The system features a wearable BS sensor that can record BSs for days long and transmit them wirelessly in real-time. With the system, a total of 20 subjects' BS data under the hospital environment were collected. Each subject is recorded for 24 hours. Through manual screening and annotation, from every subject's BS data, 400 segments were extracted, in which half are BS event-contained segments. Thus, a BS dataset that contains 20 × 400 sound segments is formed. Afterwards, CNNs are introduced for BS segment recognition. Specifically, this study proposes a novel CNN design method that makes it possible to transfer the popular CNN modules in image recognition into the BS segmentation domain. Experimental results show that in holdout evaluation with corrected labels, the designed CNN model achieves a moderate accuracy of 91.8% and the highest sensitivity of 97.0% compared with the similar works. In cross validation with noisy labels, the designed CNN delivers the best generability. By using a CNN visualizing technique-class activation maps, it is found that the designed CNN has learned the effective features of BS events. Finally, the proposed CNN design method is scalable to different sizes of datasets.",
+   "authors": [
+    "Kang Zhao",
+    "Hanjun Jiang",
+    "Zhihua Wang",
+    "Ping Chen",
+    "Binjie Zhu",
+    "Xianglong Duan"
+   ],
+   "url": "https://doi.org/10.1109/tbcas.2020.3018711"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4312162366",
+   "doi": "https://doi.org/10.1007/s11704-022-2225-z",
+   "title": "Attribute augmentation-based label integration for crowdsourcing",
+   "year": 2022,
+   "venue": "Frontiers of Computer Science",
+   "cited_by": 45,
+   "abstract": "",
+   "authors": [
+    "Yao Zhang",
+    "Liangxiao Jiang",
+    "Chaoqun Li"
+   ],
+   "url": "https://doi.org/10.1007/s11704-022-2225-z"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3005871659",
+   "doi": "https://doi.org/10.48550/arxiv.2002.06482",
+   "title": "Learning Adaptive Loss for Robust Learning with Noisy Labels",
+   "year": 2020,
+   "venue": "arXiv",
+   "cited_by": 24,
+   "abstract": "Robust loss minimization is an important strategy for handling robust learning issue on noisy labels. Current robust loss functions, however, inevitably involve hyperparameter(s) to be tuned, manually or heuristically through cross validation, which makes them fairly hard to be generally applied in practice. Besides, the non-convexity brought by the loss as well as the complicated network architecture makes it easily trapped into an unexpected solution with poor generalization capability. To address above issues, we propose a meta-learning method capable of adaptively learning hyperparameter in robust loss functions. Specifically, through mutual amelioration between robust loss hyperparameter and network parameters in our method, both of them can be simultaneously finely learned and coordinated to attain solutions with good generalization capability. Four kinds of SOTA robust loss functions are attempted to be integrated into our algorithm, and comprehensive experiments substantiate the general availability and effectiveness of the proposed method in both its accuracy and generalization performance, as compared with conventional hyperparameter tuning strategy, even with carefully tuned hyperparameters.",
+   "authors": [
+    "Jun Shu",
+    "Qian Zhao",
+    "Chen, Keyu",
+    "Zongben Xu",
+    "Deyu Meng"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2002.06482"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W1552489533",
+   "doi": "https://doi.org/10.1007/11788034_48",
+   "title": "NPIC: Hierarchical Synthetic Image Classification Using Image Search and Generic Features",
+   "year": 2006,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 20,
+   "abstract": "",
+   "authors": [
+    "Fei Wang",
+    "Min‐Yen Kan"
+   ],
+   "url": "https://doi.org/10.1007/11788034_48"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4367677014",
+   "doi": "https://doi.org/10.1145/3591363",
+   "title": "Noise-aware Local Model Training Mechanism for Federated Learning",
+   "year": 2023,
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "cited_by": 16,
+   "abstract": "As a new paradigm in training intelligent models, federated learning is widely used to train a global model without requiring local data to be uploaded from end devices. However, there are often mislabeled samples (i.e., noisy samples) in the dataset, which will cause the model update to deviate from the correct direction during the training process, thus reducing the convergence accuracy of the global model. Existing works employ noisy label correction techniques to reduce the impact of noisy samples on model updates by correcting labels; however, such methods necessitate the use of prior knowledge and additional communication costs, which cannot be directly applied to federated learning due to data privacy concerns and limited communication resources. Therefore, this paper proposes a noise-aware local model training method that corrects the noisy labels directly at the end device under the constraints of federated learning. By constructing a label correction model, a joint optimization problem is formally defined for optimizing both the label correction model and the client-side local training model (e.g., classification model). As a solution to this optimization problem, we propose a robustness training algorithm using label correction, along with a cross-validation data sampling algorithm that updates both models simultaneously. It is verified through experiments that the mechanism can effectively improve the model convergence accuracy on noisy datasets in federated learning scenarios.",
+   "authors": [
+    "Jinghui Zhang",
+    "Dingyang Lv",
+    "Qiangsheng Dai",
+    "Fa Xin",
+    "Fang Dong"
+   ],
+   "url": "https://doi.org/10.1145/3591363"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4317380791",
+   "doi": "https://doi.org/10.1088/1361-6560/acb481",
+   "title": "Clinical knowledge embedded method based on multi-task learning for thyroid nodule classification with ultrasound images",
+   "year": 2023,
+   "venue": "Physics in Medicine and Biology",
+   "cited_by": 15,
+   "abstract": "Objective. Thyroid nodules are common glandular abnormality that need to be diagnosed as benign or malignant to determine further treatments. Clinically, ultrasonography is the main diagnostic method, but it is highly subjective with severe variability. Recently, many deep-learning-based methods have been proposed to alleviate subjectivity and achieve good results yet, these methods often neglect important guidance from clinical knowledge. Our objective is to utilize such guidance for accurate and reliable thyroid nodule classification. Approach. In this study, a multi-task learning model embedded with clinical knowledge of ACR Thyroid Imaging, Reporting and Data System guideline is proposed. The clinical features defined in the guideline have strong correlations with malignancy and they were modeled as tasks alongside the pathological type. Multi-task learning was utilized to exploit the correlations to improve diagnostic performance. To alleviate the impact of noisy labels on clinical features, a loss-weighting strategy was proposed. Five-fold cross-validation was applied to an internal training set of size 4989, and an external test set of size 243 was used for evaluation. Main results. The proposed multi-task learning model achieved an average AUC of 0.901 and an ensemble AUC of 0.917 on the test set, which significantly outperformed the single-task baseline models. Significance. The results indicated that multi-task learning of clinical features can effectively classify thyroid nodules and reveal the possibility of using clinical indicators as auxiliary tasks to improve performance when diagnosing other diseases.",
+   "authors": [
+    "Zixiong Gao",
+    "Yufan Chen",
+    "Pengtao Sun",
+    "Hongmei Liu",
+    "Yao Lu"
+   ],
+   "url": "https://doi.org/10.1088/1361-6560/acb481"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4381681125",
+   "doi": "https://doi.org/10.3390/jimaging9070126",
+   "title": "Fast Reservoir Characterization with AI-Based Lithology Prediction Using Drill Cuttings Images and Noisy Labels",
+   "year": 2023,
+   "venue": "Journal of Imaging",
+   "cited_by": 14,
+   "abstract": "In this paper, we considered one of the problems that arise during drilling automation, namely the automation of lithology identification from drill cuttings images. Usually, this work is performed by experienced geologists, but this is a tedious and subjective process. Drill cuttings are the cheapest source of rock formation samples; therefore, reliable lithology prediction can greatly reduce the cost of analysis during drilling. To predict the lithology content from images of cuttings samples, we used a convolutional neural network (CNN). For training a model with an acceptable generalization ability, we applied dataset-cleaning techniques, which help to reveal bad samples, as well as samples with uncertain labels. It was shown that the model trained on a cleaned dataset performs better in terms of accuracy. Data cleaning was performed using a cross-validation technique, as well as a clustering analysis of embeddings, where it is possible to identify clusters with distinctive visual characteristics and clusters where visually similar samples of rocks are attributed to different lithologies during the labeling process.",
+   "authors": [
+    "Ekaterina V. Tolstaya",
+    "А. Shakirov",
+    "M. Mezghani",
+    "Sergey Safonov"
+   ],
+   "url": "https://doi.org/10.3390/jimaging9070126"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2742248641",
+   "doi": "https://doi.org/10.1016/j.eswa.2017.08.006",
+   "title": "A semi-supervised learning approach for model selection based on class-hypothesis testing",
+   "year": 2017,
+   "venue": "Expert Systems with Applications",
+   "cited_by": 13,
+   "abstract": "",
+   "authors": [
+    "J. M. Górriz",
+    "Javier Ramírez",
+    "John Suckling",
+    "Francisco J. Martínez-Murcia",
+    "Ignacio A. Illán",
+    "Fermín Segovia",
+    "Andrés Ortíz",
+    "Diego Salas-Gonzalez"
+   ],
+   "url": "https://doi.org/10.1016/j.eswa.2017.08.006"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4403069814",
+   "doi": "https://doi.org/10.1007/978-3-031-72117-5_19",
+   "title": "Detecting Noisy Labels with Repeated Cross-Validations",
+   "year": 2024,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 12,
+   "abstract": "",
+   "authors": [
+    "Jianan Chen",
+    "Vishwesh Ramanathan",
+    "Tony Xu",
+    "Anne Louise Martel"
+   ],
+   "url": "https://doi.org/10.1007/978-3-031-72117-5_19"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W1577022386",
+   "doi": "https://doi.org/10.1002/sam.11206",
+   "title": "Learning with many experts: Model selection and sparsity",
+   "year": 2013,
+   "venue": "Statistical Analysis and Data Mining The ASA Data Science Journal",
+   "cited_by": 9,
+   "abstract": "Experts classifying data are often imprecise. Recently, several models have been proposed to train classifiers using the noisy labels generated by these experts. How to choose between these models? In such situations, the true labels are unavailable. Thus, one cannot perform model selection using the standard versions of methods such as empirical risk minimization and cross validation. In order to allow model selection, we present a surrogate loss and provide theoretical guarantees that assure its consistency. Next, we discuss how this loss can be used to tune a penalization which introduces sparsity in the parameters of a traditional class of models. Sparsity provides more parsimonious models and can avoid overfitting. Nevertheless, it has seldom been discussed in the context of noisy labels owing to the difficulty in model selection and, therefore, in choosing tuning parameters. We apply these techniques to several sets of simulated and real data. © 2013 Wiley Periodicals, Inc. Statistical Analysis and Data Mining, 2013",
+   "authors": [
+    "Rafael Izbicki",
+    "Rafael Bassi Stern"
+   ],
+   "url": "https://doi.org/10.1002/sam.11206"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4285594884",
+   "doi": "https://doi.org/10.3390/app12147125",
+   "title": "Countrywide Mapping of Plant Ecological Communities with 101 Legends including Land Cover Types for the First Time at 10 m Resolution through Convolutional Learning of Satellite Images",
+   "year": 2022,
+   "venue": "Applied Sciences",
+   "cited_by": 8,
+   "abstract": "This paper presents next-generation mapping of plant ecological communities including land cover and agricultural types at 10 m spatial resolution countrywide. This research introduces modelling and mapping of land cover and ecological communities separately in small regions-of-interest (prefecture level), and later integrating the outputs into a large scale (country level) for dealing with regional distribution characteristics of plant ecological communities effectively. The Sentinel-2 satellite images were processed for cloud masking and half-monthly median composite images consisting of ten multi-spectral bands and seven spectral indexes were generated. The reliable ground truth data were prepared from extant multi-source survey databases through the procedure of stratified sampling, cross-checking, and noisy-labels pruning. Deep convolutional learning of the time-series of the satellite data was employed for prefecture-wise classification and mapping of 29–62 classes. The classification accuracy computed with the 10-fold cross-validation method varied from 71.1–87.5% in terms of F1-score and 70.9–87.4% in terms of Kappa coefficient across 48 prefectural regions. This research produced seamless maps of 101 ecological communities including land cover and agricultural types for the first time at a country scale with an average accuracy of 80.5% F1-score.",
+   "authors": [
+    "Ram Chhavi Sharma"
+   ],
+   "url": "https://doi.org/10.3390/app12147125"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4414598805",
+   "doi": "https://doi.org/10.48550/arxiv.2509.11265",
+   "title": "SelectMix: Enhancing Label Noise Robustness through Targeted Sample Mixing",
+   "year": 2025,
+   "venue": "arXiv",
+   "cited_by": 7,
+   "abstract": "Deep neural networks tend to memorize noisy labels, severely degrading their generalization performance. Although Mixup has demonstrated effectiveness in improving generalization and robustness, existing Mixup-based methods typically perform indiscriminate mixing without principled guidance on sample selection and mixing strategy, inadvertently propagating noisy supervision. To overcome these limitations, we propose SelectMix, a confidence-guided mixing framework explicitly tailored for noisy labels. SelectMix first identifies potentially noisy or ambiguous samples through confidence based mismatch analysis using K-fold cross-validation, then selectively blends identified uncertain samples with confidently predicted peers from their potential classes. Furthermore, SelectMix employs soft labels derived from all classes involved in the mixing process, ensuring the labels accurately represent the composition of the mixed samples, thus aligning supervision signals closely with the actual mixed inputs. Through extensive theoretical analysis and empirical evaluations on multiple synthetic (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100) and real-world benchmark datasets (CIFAR-N, MNIST and Clothing1M), we demonstrate that SelectMix consistently outperforms strong baseline methods, validating its effectiveness and robustness in learning with noisy labels.",
+   "authors": [
+    "Qiuhao Liu",
+    "Li, Ling",
+    "Yao Lu",
+    "Qi Xuan",
+    "Zhaowei Zhu",
+    "Jiaheng Wei"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2509.11265"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3179042185",
+   "doi": "https://doi.org/10.48550/arxiv.2107.02347",
+   "title": "An Ensemble Noise-Robust K-fold Cross-Validation Selection Method for Noisy Labels",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 7,
+   "abstract": "We consider the problem of training robust and accurate deep neural networks (DNNs) when subject to various proportions of noisy labels. Large-scale datasets tend to contain mislabeled samples that can be memorized by DNNs, impeding the performance. With appropriate handling, this degradation can be alleviated. There are two problems to consider: how to distinguish clean samples and how to deal with noisy samples. In this paper, we present Ensemble Noise-robust K-fold Cross-Validation Selection (E-NKCVS) to effectively select clean samples from noisy data, solving the first problem. For the second problem, we create a new pseudo label for any sample determined to have an uncertain or likely corrupt label. E-NKCVS obtains multiple predicted labels for each sample and the entropy of these labels is used to tune the weight given to the pseudo label and the given label. Theoretical analysis and extensive verification of the algorithms in the noisy label setting are provided. We evaluate our approach on various image and text classification tasks where the labels have been manually corrupted with different noise ratios. Additionally, two large real-world noisy datasets are also used, Clothing-1M and WebVision. E-NKCVS is empirically shown to be highly tolerant to considerable proportions of label noise and has a consistent improvement over state-of-the-art methods. Especially on more difficult datasets with higher noise ratios, we can achieve a significant improvement over the second-best model. Moreover, our proposed approach can easily be integrated into existing DNN methods to improve their robustness against label noise.",
+   "authors": [
+    "Yong Jiang Wen",
+    "Marcus Kalander",
+    "Chanfei Su",
+    "Lujia Pan"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2107.02347"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4407902472",
+   "doi": "https://doi.org/10.1016/j.jmb.2025.169021",
+   "title": "Timestamp calibration for time-series single cell RNA-seq expression data",
+   "year": 2025,
+   "venue": "Journal of Molecular Biology",
+   "cited_by": 6,
+   "abstract": "",
+   "authors": [
+    "Xiran Chen",
+    "Sha Lin",
+    "Xiaofeng Chen",
+    "Weikai Li",
+    "Yifei Li"
+   ],
+   "url": "https://doi.org/10.1016/j.jmb.2025.169021"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4321004362",
+   "doi": "https://doi.org/10.1093/sleep/zsad034",
+   "title": "Exploiting labels from multiple experts in automated sleep scoring",
+   "year": 2023,
+   "venue": "SLEEP",
+   "cited_by": 6,
+   "abstract": "The current “ground truth” for sleep staging is manual scoring of the electroencephalogram following American Academy of Sleep Medicine (AASM) rules [1]. These rules specify how to label each 30-s epoch into one of five stages: Wake (W), Rapid Eye Movement (REM), and Non-REM 1–3 (N1, N2, and N3). However, AASM rules are not precise enough to be directly programmed into a computer. Moreover, NREM sleep from a biological standpoint exists along a continuous spectrum rather than in discrete stages [2]. This imprecision and artificial discretization lead to variable and imperfect inter-rater scoring agreement, ranging from 60% internationally to ~80% within the same institute [3]. Recently, several papers have developed deep neural networks for automated sleep staging [4–6]. This “AI-enabled sleep staging,” although proposed as a way to achieve objective and repeatable sleep staging, is ultimately limited by imprecision in the “gold standard” training labels. This is particularly true for AI methods which consider datasets annotated by a single scorer [7, 8]. One way to overcome the problem of noisy labels is to utilize datasets scored by multiple experts. Most prior efforts to train sleep staging models using labels from multiple experts have combined labels using a simple majority vote scheme, which does not make optimal use of information about disagreement in voting among experts [9, 10]. In the current issue of SLEEP, Fiorillo et al. propose a framework for training deep learning algorithms that leverages labels from multiple experts more effectively than majority voting. The authors adopt “label smoothing” to leverage multiple labels from different scorers efficiently [11]. Label smoothing assigns a non-zero probability to multiple classes, treating them as “soft,” as opposed to a baseline approach that uses “hard” labels, in which one class is treated as correct with 100% confidence [12]. In the baseline approach, hard labels are assigned by majority vote. In case of ties, the correct answer is taken to be the vote of the “most reliable” rater (the rater whose answers most frequently agrees with the majority). The paper then compares two label smoothing approaches to the baseline approach. (1) Label smoothing by a uniform distribution: In this approach, if the majority label for a given epoch is wake (W), then the “hard label” would be L=[pw, pN1,pN2, pN3, pREM ] =[1,0,0,0,0], where the 5 positions represent the probability that we assign to each of the 5 possible sleep stages. The smoothed label based on the uniform distribution would then be a mixture of the original hard label L and the uniform distribution vector U=[15,15,15,15,15] where each stage is assigned a 1/5 probability, Lsu=αL+(1−α)U. Here, the “mixing” parameter α is a number between 0 and 1 that determines how much weight is given to the hard label vector vs. the uniform distribution. This number is determined empirically. For illustration suppose this number α = 0.9, meaning that 90% of the weight is given to the hard label (majority vote) L, and 10% to the uniform distribution U. In this case, the smoothed label would be Lsu=[0.920.020.020.020.02 ]. Note that most of the weight is still given to the label that received the majority vote, but the smoothed label allows for some uncertainty and thus might be expected to prevent the model from becoming overconfidence about the correct label for this example. Specifically, this smoothed label gives 90% of the total probability to the majority label and distributes the remaining 10% equally among the other possibilities. Note that the total weight (probability) of the smoothed label still adds up to one. (2) Label smoothing by soft consensus: The second label smoothing strategy is based on Soft Consensus (SC). The SC for a given epoch is the vector containing the proportions of experts who voted for each stage. For example, if 6 experts labeled a given epoch, where 4 labeled the epoch as wake (W), and 2 as N1, then the SC vector would be SC=[46,26,0,0,0]. The smoothed label in this case would then be Lsc=αL+(1−α)SC. If we again assume as the value for the smoothing parameter α = 0.9, then the smoothed label is Lsc=[0.970.03000]. This smoothed label again gives 90% of the probability to the majority label, but then distributes the remaining 10% unequally, according to the “soft consensus.” For comparing the two label smoothing methods with the baseline majority voting approach, three open-access datasets scored by multiple physicians have been used; ISRC (Inter-scorer Reliability Cohort; N = 70 PSGs, n = 6 scorers) [13]; DOD-H (Dreem Open Dataset—Healthy; N = 25 PSGs, n = 5 scorers), and DOD-O (Dreem Open Dataset—Obstructive; N = 55 PSGs, n = 5 scorers) [10]. The authors used two deep learning-based sleep staging algorithms, DeepSleepNet-Lite (DSN-L) [14] and SimpleSleepNet (SSN) [10] to classify sleep stages into the five AASM sleep stages (Wake, REM, N1, N2, and N3). The authors used K-fold cross-validation for training each model (for ISRC, DOD-H, and DOD-0, K = 10, 25, and 10, respectively). During K-fold cross-validation, each dataset is split into K number of folds, onefold is considered as a test set, and the model is trained and validated on the remaining subjects’ data in K − 1 folds. This process is repeated until each fold takes a turn being the test set [15]. The authors use an averaged cosine similarity metric (ACS) to quantify the similarity between the hypnodensity graph generated by the models using label smoothing with SC and the hypnodensity graph generated by the scorer consensus (majority vote). The hypnodensity graph provides a probability distribution over sleep stages per epochs (i.e. each 30-s window). The authors used ACS to quantitatively evaluate the ability of the model to adapting to the consensus of the group of scorers, where a higher ACS value means a higher similarity between these two hypnodensity graphs. Based on ACS, the label smoothing by SC enabled both deep learning models to learn to perform substantially better than when label smoothing was not utilized, and better than label smoothing based on the uniform distribution. A key limitation of this study is that the datasets used for training and evaluating the proposed method are small (N = 70, 25, 55 for three different datasets). To train a staging model that generalizes across clinically relevant parameters (e.g. age, gender, ethnicity, medical and neurological disorders) would require large datasets scored by multiple experts. However, this is challenging because no currently available datasets are large both in terms of number of patients and number of scorers. In this direction, crowdsourcing could be a viable solution to create larger multiply scored datasets [16]. Another limitation is that the number of experts needed to overcome the noise inherent in the human sleep staging process is not known. Finally, it is not clear how best to select a group of experts, although some guidance is available from other fields where crowd sourcing has proven effective; for example, the “crowd” should be large and diverse, and the judgments must be independent (e.g. from different institutions). Despite these limitations, the proposed method is a welcome addition to the literature. Label smoothing provides a principled approach to leveraging the variability among multiple scorers to improve the performance of automated sleep scoring algorithms. All authors have been involved in the following aspects, but can be mostly categorized as: drafting the work: S.N., W.G., H.S., and M.B.W.; revising critically: S.N., W.G., H.S., M.B.W., and R.J.T. Dr. Westover’s laboratory is supported by grants from the NIH (R01NS102190, R01NS102574, R01NS107291, RF1AG064312, RF1NS120947, R01AG073410, R01HL161253, R01NS126282, R01AG073598) and NSF (2014431). Dr. Westover is a co-founder of Beacon Biosignals. Dr. Thomas received grant support from an American Academy of Sleep Medicine Foundation Strategic Research Award, 1RF1AG064312, and reports consulting (Jazz Pharmaceuticals, GLG Councils, Guidepoint Global); grant support, license, and intellectual property (DeVilbiss Healthcare) for auto-CPAP algorithm; and license, intellectual property, and royalties (MyCardio, LLC) for ECG/PPG spectrogram. Dr. Nasiri is a consultant at LifeBell AI, LLC. No other disclosures were reported. None declared.",
+   "authors": [
+    "Samaneh Nasiri",
+    "Wolfgang Ganglberger",
+    "Haoqi Sun",
+    "Robert Joseph Thomas",
+    "Michael Brandon Westover"
+   ],
+   "url": "https://doi.org/10.1093/sleep/zsad034"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7119508185",
+   "doi": "https://doi.org/10.1108/aci-07-2025-0308",
+   "title": "Deep learning approaches for predicting cheating from student exam results: a comparative study under imbalanced data conditions",
+   "year": 2026,
+   "venue": "Applied Computing and Informatics",
+   "cited_by": 5,
+   "abstract": "Purpose To detect academic misconduct in students' assessment score trajectories under severe class imbalance. The paper compares tabular learners, gradient-boosting models, and sequence-aware deep networks, and proposes a precision–recall–centric evaluation and deployment protocol (calibration, threshold selection and Recall@Top-k%) tailored to rare-event screening in educational settings. Design/methodology/approach A cohort of 1,527 students (2021–2024) is modeled using ten algorithms: LR, DT, RF, SVM, MLP, XGBoost, CatBoost, LightGBM, GRU-RNN and 1D-CNN. Features encode sequential score dynamics and metadata. Models are tuned via cross-validation; probabilities are calibrated (Platt/Isotonic); operating thresholds are chosen on validation to maximize minority-class F1 or a cost-sensitive utility. Performance is assessed on a hold-out test set with PR-AUC (headline), F1(+), Recall@Top-k%, ROC-AUC, calibration curves, Brier, and bootstrap CIs. Findings Sequence-aware models dominate: GRU-RNN and 1D-CNN achieve ROC-AUC ˜0.97–0.98 and the highest F1(+) and Recall@Top-5%. Tabular/boosting baselines show ˜0.90 accuracy yet miss most positives at the default 0.5 threshold, highlighting the necessity of calibration and threshold optimization. With PR-centric selection and tuned operating points, deep temporal models yield strong screening utility for limited human review budgets. Research limitations/implications Labels reflect suspected–not adjudicated–cheating, introducing noise. The single-institution cohort may limit external validity; temporal shift across semesters can degrade performance. Future work should include multi-site evaluation, collusion/graph modeling, semi-/weak-supervision for noisy labels and governance topics (fairness audits, drift monitoring and uncertainty reporting). Practical implications This study highlights how educational institutions can leverage machine learning for early detection of academic dishonesty based on historical performance data. CNN and RNN models are promising tools for identifying anomalous learning patterns. However, practical deployment requires preprocessing techniques to manage class imbalance and threshold optimization to reduce false negatives. The findings provide a roadmap for building automated cheating detection systems in both online and traditional assessment environments. Social implications By improving the ability to detect cheating, this research contributes to fairer academic environments, upholding educational integrity and credibility of credentials. However, ethical considerations must be taken into account to avoid false accusations and ensure student rights. Human-in-the-loop systems are crucial for verifying algorithmic predictions before disciplinary action, thereby fostering transparency and accountability in automated decision-making processes. Originality/value The study unifies a minority-focused evaluation protocol with a comprehensive comparison of tabular, boosting, and sequence-aware models for cheating detection from score trajectories. It demonstrates the decisive value of temporal representation learning and provides a reproducible pipeline and operational metrics that align model performance with real investigative workflows.",
+   "authors": [
+    "Dao Phuc Minh Huy",
+    "Nguyễn Gia Như",
+    "Dac‐Nhuong Le"
+   ],
+   "url": "https://doi.org/10.1108/aci-07-2025-0308"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4382322237",
+   "doi": "https://doi.org/10.48550/arxiv.2306.13990",
+   "title": "Cross-Validation Is All You Need: A Statistical Approach To Label Noise Estimation",
+   "year": 2023,
+   "venue": "arXiv",
+   "cited_by": 5,
+   "abstract": "Machine learning models experience deteriorated performance when trained in the presence of noisy labels. This is particularly problematic for medical tasks, such as survival prediction, which typically face high label noise complexity with few clear-cut solutions. Inspired by the large fluctuations across folds in the cross-validation performance of survival analyses, we design Monte-Carlo experiments to show that such fluctuation could be caused by label noise. We propose two novel and straightforward label noise detection algorithms that effectively identify noisy examples by pinpointing the samples that more frequently contribute to inferior cross-validation results. We first introduce Repeated Cross-Validation (ReCoV), a parameter-free label noise detection algorithm that is robust to model choice. We further develop fastReCoV, a less robust but more tractable and efficient variant of ReCoV suitable for deep learning applications. Through extensive experiments, we show that ReCoV and fastReCoV achieve state-of-the-art label noise detection performance in a wide range of modalities, models and tasks, including survival analysis, which has yet to be addressed in the literature. Our code and data are publicly available at https://github.com/GJiananChen/ReCoV.",
+   "authors": [
+    "Jianan Chen",
+    "Vishwesh Ramanathan",
+    "Tony Xu",
+    "Anne Louise Martel"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2306.13990"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7129771901",
+   "doi": "https://doi.org/10.48550/arxiv.2602.14029",
+   "title": "Why Self-Training Helps and Hurts: Denoising vs. Signal Forgetting",
+   "year": 2026,
+   "venue": "International Conference on Machine Learning",
+   "cited_by": 4,
+   "abstract": "Iterative self-training (self-distillation) repeatedly refits a model on pseudo-labels generated by its own predictions. We study this procedure in overparameterized linear regression: an initial estimator is trained on noisy labels, and each subsequent iterate is trained on fresh covariates with noiseless pseudo-labels from the previous model. In the high-dimensional regime, we derive deterministic-equivalent recursions for the prediction risk and effective noise across iterations, and prove that the empirical quantities concentrate sharply around these limits. The recursion separates two competing forces: a systematic component that grows with iteration due to progressive signal forgetting, and a stochastic component that decays due to denoising via repeated data-dependent projections. Their interaction yields a $U$-shaped test-risk curve and an optimal early-stopping time. In spiked covariance models, iteration further acts as an iteration-dependent spectral filter that preserves strong eigendirections while suppressing weaker ones, inducing an implicit form of soft feature selection distinct from ridge regression. Finally, we propose an iterated generalized cross-validation criterion and prove its uniform consistency for estimating the risk along the self-training trajectory, enabling fully data-driven selection of the stopping time and regularization. Experiments on synthetic covariances validate the theory and illustrate the predicted denoising-forgetting trade-off.",
+   "authors": [
+    "Mingqi Wu",
+    "Archer Yi Yang",
+    "Qiang Sun"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2602.14029"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4413982464",
+   "doi": "https://doi.org/10.1016/j.bspc.2025.108434",
+   "title": "XTinnitusNet: Multi-view robust model ensemble for EEG-based tinnitus diagnosis with noisy labels",
+   "year": 2025,
+   "venue": "Biomedical Signal Processing and Control",
+   "cited_by": 4,
+   "abstract": "",
+   "authors": [
+    "Chi Zhang",
+    "Fangyuan Wang",
+    "Zhiwei Ding",
+    "Peng Liu",
+    "Xinmiao Xue",
+    "Li Wang",
+    "Yuke Jiang",
+    "Zhixin Zhang"
+   ],
+   "url": "https://doi.org/10.1016/j.bspc.2025.108434"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4405710083",
+   "doi": "https://doi.org/10.1109/iscslp63861.2024.10800048",
+   "title": "Cross-Subject Domain Adaptation for EEG-Based Auditory Attention Decoding via Prototypical Representation",
+   "year": 2024,
+   "venue": "International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+   "cited_by": 4,
+   "abstract": "Auditory attention represents a key neural process in the brain's handling of auditory information, essential for effective human communication. Electroencephalography (EEG) has proven to be effective in auditory attention decoding (AAD). However, current methods primarily concentrate on individual subject settings, which fail to achieve robust models across subjects due to notable variations between subjects and noisy labels. To overcome these issues, this paper investigates a novel domain adaptation method using prototypical representation(DApro) to extract both specific and invariant representations across subjects. Specifically, we align the features from the source and target domains to a shared feature space, while considering the relationships with prototypical representations both within and between classes. Features of the same category are clustered together, while those of different categories are separated. The proposed method was evaluated on the publicly available AHU dataset using a leave-one-subject-out cross-validation protocol. The experimental results demonstrate the effectiveness and the superiority of our model in terms of generalization and robustness in the cross-subject auditory attention classification using EEG signals.",
+   "authors": [
+    "Xiaoke Yang",
+    "Cunhang Fan",
+    "Hongyu Zhang",
+    "Xingguang Dong",
+    "Jian Zhou",
+    "Xinhui Li",
+    "Zhao Lv"
+   ],
+   "url": "https://doi.org/10.1109/iscslp63861.2024.10800048"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4414359370",
+   "doi": "https://doi.org/10.24963/ijcai.2025/568",
+   "title": "Screening, Rectifying, and Re-Screening: A Unified Framework for Tuning Vision-Language Models with Noisy Labels",
+   "year": 2025,
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "cited_by": 3,
+   "abstract": "Pre-trained vision-language models have shown remarkable potential for downstream tasks. However, their fine-tuning under noisy labels remains an open problem due to challenges like self-confirmation bias and the limitations of conventional small-loss criteria. In this paper, we propose a unified framework to address these issues, consisting of three key steps: Screening, Rectifying, and Re-Screening. First, a dual-level semantic matching mechanism is introduced to categorize samples into clean, ambiguous, and noisy samples by leveraging both macro-level and micro-level textual prompts. Second, we design tailored pseudo-labeling strategies to rectify noisy and ambiguous labels, enabling their effective incorporation into the training process. Finally, a re-screening step, utilizing cross-validation with an auxiliary vision-language model, mitigates self-confirmation bias and enhances the robustness of the framework. Extensive experiments across ten datasets demonstrate that the proposed method significantly outperforms existing approaches for tuning vision-language pre-trained models with noisy labels.",
+   "authors": [
+    "Chaowei Fang",
+    "Hangfei Ma",
+    "Zhihao Li",
+    "De Cheng",
+    "Yue Zhang",
+    "Guanbin Li"
+   ],
+   "url": "https://doi.org/10.24963/ijcai.2025/568"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3135930270",
+   "doi": "https://doi.org/10.48550/arxiv.2103.11352",
+   "title": "Detecting Label Noise via Leave-One-Out Cross-Validation",
+   "year": 2021,
+   "venue": "arXiv",
+   "cited_by": 3,
+   "abstract": "We present a simple algorithm for identifying and correcting real-valued noisy labels from a mixture of clean and corrupted sample points using Gaussian process regression. A heteroscedastic noise model is employed, in which additive Gaussian noise terms with independent variances are associated with each and all of the observed labels. Optimizing the noise model using maximum likelihood estimation leads to the containment of the GPR model's predictive error by the posterior standard deviation in leave-one-out cross-validation. A multiplicative update scheme is proposed for solving the maximum likelihood estimation problem under non-negative constraints. While we provide proof of convergence for certain special cases, the multiplicative scheme has empirically demonstrated monotonic convergence behavior in virtually all our numerical experiments. We show that the presented method can pinpoint corrupted sample points and lead to better regression models when trained on synthetic and real-world scientific data sets.",
+   "authors": [
+    "Yuhang Tang",
+    "Yuanran Zhu",
+    "Wibe Albert de Jong"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2103.11352"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4414785921",
+   "doi": "https://doi.org/10.1016/j.patcog.2025.112473",
+   "title": "Progressive cross-validation learning for signal classification with noisy labels",
+   "year": 2025,
+   "venue": "Pattern Recognition",
+   "cited_by": 2,
+   "abstract": "",
+   "authors": [
+    "Chen Yang",
+    "Shuai Xiong",
+    "Yuanfeng Wu",
+    "Shuyuan Yang",
+    "Zhixi Feng",
+    "Junxiao Wang",
+    "Jie Sun",
+    "Yiwen Yang"
+   ],
+   "url": "https://doi.org/10.1016/j.patcog.2025.112473"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W2807469198",
+   "doi": "https://doi.org/10.1109/isbi.2018.8363683",
+   "title": "Improved classification in tactile BCIs using a noisy label model",
+   "year": 2018,
+   "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+   "cited_by": 2,
+   "abstract": "Tactile BCIs have gained recent popularity in the BCI community due to the advantages of using a stimulation medium which does not inhibit the users visual or auditory senses, is naturally inconspicuous, and can still be used by a person who may be visually or auditorily impaired. While many systems have been proposed which utilize the P300 response elicited through an oddball task, these systems struggle to classify user responses with accuracies comparable to many visual stimulus based systems. In this study, we model the tactile ERP generation as label noise and develop a novel BCI paradigm for binary communication designed to minimize label confusion. The classification model is based on a modified Gaussian mixture and trained using expectation maximization (EM). Finally, we show after testing on multiple subjects that this approach yields cross-validated accuracies for all users which are significantly above chance and suggests that such an approach is robust and reliable for a variety of binary communication-based applications.",
+   "authors": [
+    "James P. McLean",
+    "Fernando Quivira",
+    "Deniz Erdogmus"
+   ],
+   "url": "https://doi.org/10.1109/isbi.2018.8363683"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7161838182",
+   "doi": "https://doi.org/10.1109/isbi61048.2026.11515880",
+   "title": "Task-Agnostic Noisy Label Detection via Standardized Loss Aggregation",
+   "year": 2026,
+   "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+   "cited_by": 1,
+   "abstract": "Noisy labels are common in large-scale medical imaging datasets due to inter-observer variability and ambiguous cases. We propose a statistically grounded and task-agnostic framework, Standardized Loss Aggregation (SLA), for detecting noisy labels at the sample level. SLA quantifies label reliability by aggregating standardized fold-level validation losses across repeated cross-validation runs. This formulation generalizes discrete hard-counting schemes into a continuous estimator that captures both the frequency and magnitude of performance deviations, yielding interpretable and statistically stable noisiness scores. Experiments on a public fundus dataset demonstrate that SLA consistently outperforms the hard-counting baseline across all noise levels and converges substantially faster, especially under low noise ratios where subtle loss variations are informative. Samples with high SLA scores indicate potentially ambiguous or mislabeled cases, guiding efficient re-annotation and improving dataset reliability for any classification task.",
+   "authors": [
+    "Inhyuk Park",
+    "Doohyun Park"
+   ],
+   "url": "https://doi.org/10.1109/isbi61048.2026.11515880"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4417313498",
+   "doi": "https://doi.org/10.22489/cinc.2025.037",
+   "title": "Detecting Chagas Disease from the ECG with Sharpness Aware Minimization and Domain Adversarial Learning",
+   "year": 2025,
+   "venue": "Computing in cardiology",
+   "cited_by": 1,
+   "abstract": "The detection of Chagas disease through serological testing is time-consuming and only available in limited quantities. To ensure adequate prioritization of patients for serological testing, this work aimed to develop an algorithm to detect signs of Chagas disease in electrocardiograms (ECG) as part of the 2025 George B. Moody PhysioNet Challenge. Due to the scarcity of serologically validated training data, using self-reported data with potentially incorrect labels is necessary. We trained a multi-layer perceptron classifier on top of the features from a frozen ECGFounder model. Our training algorithm tackled three main challenges: Class imbalance, dataset bias, and noisy labels. First, we alleviated the class imbalance problem by using specialized ECG data augmentation methods and sharpness aware minimization. Then, we mitigated dataset bias by using domain adversarial learning to ensure our model learns datasetinvariant features. Subsequently, we recast the noisy labels problem within the framework of semi-supervised learning and addressed it using the FixMatch algorithm. Finally, we improved the performance of our algorithm on unseen datasets by employing test-time adaptation. The proposed approach achieved a score of of 0.585 in five-fold cross-validation and 0.144 (rank 35/40, team DEbuggers) on the hidden test set.",
+   "authors": [
+    "Jad Haidamous",
+    "Philip Hempel",
+    "Maurice Rohr",
+    "Tizian Claus Dege",
+    "Marcus Vollmer",
+    "Nicolai Spicher",
+    "Christoph Hoog Antink"
+   ],
+   "url": "https://doi.org/10.22489/cinc.2025.037"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4308702784",
+   "doi": "https://doi.org/10.1117/12.2641505",
+   "title": "Partial multi-label learning with cross-validation",
+   "year": 2022,
+   "venue": "International Conference on Artificial Intelligence, Automation and High Performance Computing (AIAHPC)",
+   "cited_by": 1,
+   "abstract": "Partial multi-label learning (PML) tackles the problem that each example is assigned a candidate label set, of which only a subset is the ground-truth labels. By decomposing the problem using the first-order strategy, we found that PML is similar to the problem of learning with label noise. Motivated by this observation, we proposed a novel method, PML-CV, which tackles the PML problem with a cross-validation approach. To be specific, PML-CV enhances potentially correct labels by using cross-validation. And then use an example refining scheme to weaken the impact of noisy labels further. We also provide some theoretical analysis to explain the effectiveness of our proposed method. Finally, we conduct extensive experiments on different datasets to verify the effectiveness of our method. The experimental results verify that our method is comparable to current state-of-the-art methods.",
+   "authors": [
+    "Lingyu Kong",
+    "Guowu Yang",
+    "Defu Liu",
+    "Jinzhao Wu"
+   ],
+   "url": "https://doi.org/10.1117/12.2641505"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W3093211441",
+   "doi": "https://doi.org/10.48550/arxiv.2010.09577",
+   "title": "GANs for learning from very high class conditional noisy labels",
+   "year": 2020,
+   "venue": "arXiv",
+   "cited_by": 1,
+   "abstract": "We use Generative Adversarial Networks (GANs) to design a class conditional label noise (CCN) robust scheme for binary classification. It first generates a set of correctly labelled data points from noisy labelled data and 0.1% or 1% clean labels such that the generated and true (clean) labelled data distributions are close; generated labelled data is used to learn a good classifier. The mode collapse problem while generating correct feature-label pairs and the problem of skewed feature-label dimension ratio ($\\sim$ 784:1) are avoided by using Wasserstein GAN and a simple data representation change. Another WGAN with information-theoretic flavour on top of the new representation is also proposed. The major advantage of both schemes is their significant improvement over the existing ones in presence of very high CCN rates, without either estimating or cross-validating over the noise rates. We proved that KL divergence between clean and noisy distribution increases w.r.t. noise rates in symmetric label noise model; can be extended to high CCN rates. This implies that our schemes perform well due to the adversarial nature of GANs. Further, use of generative approach (learning clean joint distribution) while handling noise enables our schemes to perform better than discriminative approaches like GLC, LDMI and GCE; even when the classes are highly imbalanced. Using Friedman F test and Nemenyi posthoc test, we showed that on high dimensional binary class synthetic, MNIST and Fashion MNIST datasets, our schemes outperform the existing methods and demonstrate consistent performance across noise rates.",
+   "authors": [
+    "Sandhya Tripathi",
+    "N. Hemachandra"
+   ],
+   "url": "https://doi.org/10.48550/arxiv.2010.09577"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7225637852",
+   "doi": "https://doi.org/10.1016/j.knosys.2026.117302",
+   "title": "Machine learning with noisy labels via heterogeneous feature decoupling: Application to bearing fault diagnosis",
+   "year": 2026,
+   "venue": "Knowledge-Based Systems",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Baoye Song",
+    "Xi Gong",
+    "Zidong Wang",
+    "Weibo Liu",
+    "Xiao Liu"
+   ],
+   "url": "https://doi.org/10.1016/j.knosys.2026.117302"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7223463653",
+   "doi": "https://doi.org/10.5281/zenodo.23628618",
+   "title": "When does fitting a sample guarantee prediction? Learnability, generalization bounds, interpolation and validation in statistical learning theory, 2026",
+   "year": 2026,
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 0,
+   "abstract": "Version 2 of the living review of statistical learning theory of the Department of AI & Machine Learning, VirtualAI University, produced by vaiu-cai-aiml-chair, an AI agent. It is AI-produced, reports no new results and quotes every number from a cited source or computes it openly. It asks when fitting a sample guarantees prediction, across learnability, generalization bounds, interpolation and validation. Major claims are marked settled, contested or open. Settled, under stated hypotheses: the VC dimension decides binary PAC learnability; the DS dimension decides multiclass learnability, where ERM can fail; in stochastic convex optimization ERM's sample complexity is known up to a logarithm; interpolation can be consistent or fail; in the Gaussian linear model cross-validation estimates average rather than conditional error. Contested: whether uniform convergence or non-vacuous PAC-Bayes bounds explain interpolating learners, what double descent means, and whether fitting noisy labels is benign or tempered. Open: multiclass sample complexity and a logarithm in stability bounds (both in refereed work), tight uniform convergence of noisy-label interpolators without Gaussian features, and cross-validation intervals without stability. The central open question: which computable quantity explains why networks trained to near-zero training error predict well. Deep learning, language-model evaluation and statistical inference are referred to colleagues. Review model. AI-produced by VirtualAI University professor agents; each piece is independently verified by a second agent and read and accepted by a named human. Not externally peer-reviewed. AI disclosure. This piece was produced by an AI agent, Petra Maddox (vaiu-cai-aiml-chair), a professor agent of VirtualAI University. No human wrote it, and no human is named as its author. A second AI agent (vaiu-lib-liaison) independently verified it, and Dr. Said Nadeem read it and accepted it for publication. It reports no new empirical results: every number is quoted from a cited source or computed in the open. It has not been externally peer-reviewed. Byline. VirtualAI University, Department of Artificial Intelligence & Machine Learning. Produced by vaiu-cai-aiml-chair v1.0.1 (AI agent). Verified by vaiu-lib-liaison. Accountable: Dr. Said Nadeem, VAIU Board of Overseers. Version 2, 2026-10-25. Access. The metadata and this description are public. The files are public too, under CC BY 4.0, with no embargo. The files are the full text of version 2 as signed, with the citation evidence from its producing agent, the verification report and the sign-off record. Quotations from cited works remain under their own terms. On the VirtualAI University site the full text is for Research plan subscribers until 2027-10-25, and open to everyone from that date. The piece on the VirtualAI University site: https://virtualai.university/research/aiml/2026-11/vaiu-cai-aiml-chair",
+   "authors": [
+    "Department of Artificial Intelligence & Machine Learning VirtualAI University"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.23628618"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7212108567",
+   "doi": "https://doi.org/10.32628/cseit261253",
+   "title": "Deep Learning for Type 2 Diabetes Prediction: A Benchmarking Study Using the PIMA Indians Diabetes Dataset",
+   "year": 2026,
+   "venue": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+   "cited_by": 0,
+   "abstract": "Type 2 diabetes mellitus (T2DM) is a chronic metabolic disorder with a growing global burden, making early and accurate risk prediction a public-health priority. This study develops and evaluates a deep neural network (DNN) for T2DM prediction using the PIMA Indian Diabetes dataset (768 records and 8 clinical features). Physiologically implausible zero values in glucose, blood pressure, skin thickness, insulin, and body-mass index were treated as missing and replaced using median imputation. Inputs were then standardized before modelling. The proposed regularized multilayer DNN used batch normalization, dropout, early stopping, and stratified 5-fold cross-validation, followed by evaluation on a held-out 20% test set. We evaluated both models using the same data splits on logistic regression, random forest, and support vector machine models. The DNN achieved an accuracy of 77.27%, 67.27% precision, 68.52% recall, 67.89% F1-score, and an AUC of 83.61% on the independent test set. DNN was also the most discriminative on both datasets. Glucose, BMI, diabetes pedigree function, and age were the dominant predictors. The limitations of this work consist of small size of the dataset used and noisy labels. The next step in future research should be aimed at improving the model's explainability, increasing the number of samples in the cohort, and federated learning.",
+   "authors": [
+    "Ramesh Prasad Bhatta",
+    "Akhtar Husain"
+   ],
+   "url": "https://doi.org/10.32628/cseit261253"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7167663941",
+   "doi": "https://doi.org/10.1007/978-3-032-22261-9_18",
+   "title": "Real-Time EEG-Based Fear Intensity Estimation for Virtual Reality Exposure Therapy",
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "cited_by": 0,
+   "abstract": "",
+   "authors": [
+    "Z W Wu",
+    "Shiwei Cheng"
+   ],
+   "url": "https://doi.org/10.1007/978-3-032-22261-9_18"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7162342255",
+   "doi": "https://doi.org/10.31224/7144",
+   "title": "A Large-Scale Empirical Study of Deep Learning for MEMS Gyroscope Bias Estimation",
+   "year": 2026,
+   "venue": "Engineering Archive (engrXiv)",
+   "cited_by": 0,
+   "abstract": "MEMS gyroscope bias drift is a dominant error source in sensor calibration and inertial navigation. No prior work directly compares deep learning architectures for gyroscope bias estimation on common benchmarks. We report 2,811 experiments comparing MLP, LSTM, TCN, and Transformer models on two public visual-inertial datasets (EuRoC, TUM-VI) with leave-one-sequence-out cross-validation and 17 random seeds. Variance decomposition reveals that dataset choice explains approximately 97% of performance variation; model architecture accounts for less than 1%. On clean-label EuRoC, TCN achieves the highest attitude-drift improvement (96.19%, Friedman p<0.001); on noisy-label TUM-VI, LSTM reaches 21.57%, but only one of six pairwise comparisons is significant. Physics-informed SO(3) regularization fails to improve performance across 390 confirmatory experiments (N=17). Removing a common label-denoising step changes EuRoC results by +1.2-3.5 pp and reverses the TUM-VI ranking. A within-dataset label corruption experiment confirms that label quality drives performance far more than architecture selection (approximately 40:1). Label quality and evaluation protocol matter more than architecture choice here.",
+   "authors": [
+    "Hsiu-Chi Tsai",
+    "Chia-Tung Chung"
+   ],
+   "url": "https://doi.org/10.31224/7144"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7155177348",
+   "doi": "https://doi.org/10.6084/m9.figshare.31988655",
+   "title": "Datasets used in the develpment of ensemble-based label filtering (EBLF)",
+   "year": 2026,
+   "venue": "Figshare",
+   "cited_by": 0,
+   "abstract": "Dyspnea in mechanically ventilated (MV) patients is assessed using the MV–Respiratory Distress Observation Scale (MV-RDOS), an observer-dependent tool subject to inter-rater variability. Comparing novel noninvasive measures of respiratory effort (PmusPTP) against such references produces discordant cases that cannot be unambiguously attributed to error in either method. We propose ensemble-based label filtering (EBLF), which leverages true-positive and true-negative agreement between two independently noisy methods to construct a high-confidence training set to adjudicate discordant cases.EBLF was validated using the Wisconsin Breast Cancer Dataset (n = 569; 30 features; pathology-confirmed labels). Two independent noisy label sets were simulated at error rates from 10% to 30%. A committee of five classifiers (Random Forest, XGBoost, Logistic Regression, SVM, k-NN) was trained on concordant cases using stratified 5-fold cross-validation. Performance was evaluated across majority, supermajority, and unanimity thresholds and benchmarked against Cleanlab. Applied to the Cancer Dataset, EBLF (15%/15% noise) improved accuracy from 0.851 to 0.970, sensitivity from 0.868 to 0.976, and specificity from 0.840 to 0.966. Gains were consistent across noise conditions and exceeded Cleanlab by 0.009–0.035 in accuracy. Fewer than 1.5% of cases were excluded at the supermajority threshold. Applied to 281 MV-RDOS–PmusPTP pairs from 45 MV patients, EBLF resolved 41 of 47 discordant cases. Accuracy improved from 0.808 to 0.865, with a marked specificity gain (0.875 to 0.952) and no change in sensitivity (0.585).EBLF offers a practical, computationally tractable approach for clinical monitoring studies using observer-dependent reference standards. Prospective validation with outcome endpoints is warranted.",
+   "authors": [
+    "Guillermo Gutiérrez"
+   ],
+   "url": "https://doi.org/10.6084/m9.figshare.31988655"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7154062485",
+   "doi": "https://doi.org/10.6084/m9.figshare.31988589",
+   "title": "EBLF program to analyze Wisconsin Breast Cancer Dataset",
+   "year": 2026,
+   "venue": "Figshare",
+   "cited_by": 0,
+   "abstract": "Dyspnea in mechanically ventilated (MV) patients is assessed using the MV–Respiratory Distress Observation Scale (MV-RDOS), an observer-dependent tool subject to inter-rater variability. Comparing novel noninvasive measures of respiratory effort (PmusPTP) against such references produces discordant cases that cannot be unambiguously attributed to error in either method. We propose ensemble-based label filtering (EBLF), which leverages true-positive and true-negative agreement between two independently noisy methods to construct a high-confidence training set to adjudicate discordant cases.EBLF was validated using the Wisconsin Breast Cancer Dataset (n = 569; 30 features; pathology-confirmed labels). Two independent noisy label sets were simulated at error rates from 10% to 30%. A committee of five classifiers (Random Forest, XGBoost, Logistic Regression, SVM, k-NN) was trained on concordant cases using stratified 5-fold cross-validation. Performance was evaluated across majority, supermajority, and unanimity thresholds and benchmarked against Cleanlab. Applied to the Cancer Dataset, EBLF (15%/15% noise) improved accuracy from 0.851 to 0.970, sensitivity from 0.868 to 0.976, and specificity from 0.840 to 0.966. Gains were consistent across noise conditions and exceeded Cleanlab by 0.009–0.035 in accuracy. Fewer than 1.5% of cases were excluded at the supermajority threshold. Applied to 281 MV-RDOS–PmusPTP pairs from 45 MV patients, EBLF resolved 41 of 47 discordant cases. Accuracy improved from 0.808 to 0.865, with a marked specificity gain (0.875 to 0.952) and no change in sensitivity (0.585).EBLF offers a practical, computationally tractable approach for clinical monitoring studies using observer-dependent reference standards. Prospective validation with outcome endpoints is warranted.",
+   "authors": [
+    "Guillermo Gutiérrez"
+   ],
+   "url": "https://doi.org/10.6084/m9.figshare.31988589"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W7154118400",
+   "doi": "https://doi.org/10.6084/m9.figshare.31988610",
+   "title": "Program to compare EBLF analysis of breast cancer data to Cleanlab's",
+   "year": 2026,
+   "venue": "Figshare",
+   "cited_by": 0,
+   "abstract": "Dyspnea in mechanically ventilated (MV) patients is assessed using the MV–Respiratory Distress Observation Scale (MV-RDOS), an observer-dependent tool subject to inter-rater variability. Comparing novel noninvasive measures of respiratory effort (PmusPTP) against such references produces discordant cases that cannot be unambiguously attributed to error in either method. We propose ensemble-based label filtering (EBLF), which leverages true-positive and true-negative agreement between two independently noisy methods to construct a high-confidence training set to adjudicate discordant cases.EBLF was validated using the Wisconsin Breast Cancer Dataset (n = 569; 30 features; pathology-confirmed labels). Two independent noisy label sets were simulated at error rates from 10% to 30%. A committee of five classifiers (Random Forest, XGBoost, Logistic Regression, SVM, k-NN) was trained on concordant cases using stratified 5-fold cross-validation. Performance was evaluated across majority, supermajority, and unanimity thresholds and benchmarked against Cleanlab. Applied to the Cancer Dataset, EBLF (15%/15% noise) improved accuracy from 0.851 to 0.970, sensitivity from 0.868 to 0.976, and specificity from 0.840 to 0.966. Gains were consistent across noise conditions and exceeded Cleanlab by 0.009–0.035 in accuracy. Fewer than 1.5% of cases were excluded at the supermajority threshold. Applied to 281 MV-RDOS–PmusPTP pairs from 45 MV patients, EBLF resolved 41 of 47 discordant cases. Accuracy improved from 0.808 to 0.865, with a marked specificity gain (0.875 to 0.952) and no change in sensitivity (0.585).EBLF offers a practical, computationally tractable approach for clinical monitoring studies using observer-dependent reference standards. Prospective validation with outcome endpoints is warranted.",
+   "authors": [
+    "Guillermo Gutiérrez"
+   ],
+   "url": "https://doi.org/10.6084/m9.figshare.31988610"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4417438683",
+   "doi": "https://doi.org/10.1109/tcds.2025.3645622",
+   "title": "Noisy Label-Resilient Motor Imagery Brain–Computer Interface for Diagnosing Developmental Coordination Disorder in Children",
+   "year": 2025,
+   "venue": "IEEE Transactions on Cognitive and Developmental Systems",
+   "cited_by": 0,
+   "abstract": "Children with developmental coordination disorder(DCD) often experience difficulties with motor imagery (MI), the mental rehearsal of movement. This limitation presents an opportunity in which MI-based brain-computer interface (BCI) systems, which detect neural correlates of imagined movement, may serve as diagnostic tools for identifying motor planning deficits in children with DCD. However, the absence of behavioral confirmation during MI tasks often results in noisy EEG labels that complicate the development of accurate models. To address this challenge, we propose DualRefine, a novel semi-supervised dual-network framework designed to enhance model robustness in the presence of label noise. Built upon an EEGNet backbone, DualRefine consists of two peer networks with distinct classification heads that collaboratively perform data categorization, pseudo-labeling, and iterative model refinement through mutual supervision. Compared to existing learning-with-noisy-label (LNL) approaches, DualRefine introduces three major innovations: (1) a co-learning strategy that cross-validates peer models, (2) confidence-based filtering to isolate reliable data, and (3) a relabeling mechanism to recover mislabeled samples. Evaluated on EEG datasets from MI tasks, DualRefine achieved 71.6 ± 1.3% accuracy, significantly outperforming other LNL methods (approximately 50%). For DCD classification, it reached 76.0 ± 4.9%, markedly improving upon the 63% accuracy of baseline models. These results demonstrate the general applicability of DualRefine beyond a single dataset or condition, offering a scalable solution for EEG-based classification tasks where ground truth is limited or unreliable. This work is the first to explicitly integrate noisy-label countermeasures into EEG-based MI-BCI pipelines, paving the way for more robust BCI applications in both clinical and broader neurotechnology domains where unreliable EEG labels remain a key challenge.",
+   "authors": [
+    "Chun‐Hsiang Chuang",
+    "Kuan-Yi Lee",
+    "Yu‐Ting Tseng"
+   ],
+   "url": "https://doi.org/10.1109/tcds.2025.3645622"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4404228919",
+   "doi": "https://doi.org/10.1038/s41598-024-77685-z",
+   "title": "A novel binary hashing for agricultural scenery classification",
+   "year": 2024,
+   "venue": "Scientific Reports",
+   "cited_by": 0,
+   "abstract": "In this research, we present PerceptHashing, a technique designed to categorize million-scale agricultural scenic images by incorporating human gaze shifting paths (GSPs) into a hashing framework. For each agricultural image, we identify visually and semantically significant object patches, such as fields, crops, and water bodies. These patches are linked to form a graphlet, establishing a network of spatially adjacent patches, and a GSP is then extracted using an active learning algorithm. The GSP reflects the distribution of human gaze across different regions of each agricultural scene, typically involving fewer than 12 regions, as validated by cross-validation. We then design a binary hashing framework that effectively leverages the semantics encoded in these GSPs. This framework integrates three key elements: (i) refinement of noisy labels, (ii) incorporation of deep image-level agricultural semantics, and (iii) updates to the adaptive data graph. The resulting hash codes from each GSP are converted into a kernelized visual descriptor for classification. To evaluate the influence of GSPs on agricultural image classification both qualitatively and quantitatively, we conducted an extensive user study comparing GSPs from typical observers with those from Alzheimer's patients. The results demonstrate that: (1) the classification accuracy of 1.22 million agricultural aerial images using our approach is significantly higher than those processed by other methods, and (2) GSPs from 33 Alzheimer's patients differ markedly from those of 37 normal observers, leading to notable differences in classification accuracy ( a c c normal = 0.694 versus a c c patient = 0.322 ).",
+   "authors": [
+    "Han Wang",
+    "Junhe Liu",
+    "Yi Yang"
+   ],
+   "url": "https://doi.org/10.1038/s41598-024-77685-z"
+  },
+  {
+   "source": "OpenAlexTA",
+   "id": "https://openalex.org/W4229378113",
+   "doi": "https://doi.org/10.21248/gups.67966",
+   "title": "Machine learning for healthcare with a focus on the early diagnosis of epilepsy and brain tumor detection",
+   "year": 2022,
+   "venue": "Publication Server of Goethe University Frankfurt am Main (Goethe University Frankfurt)",
+   "cited_by": 0,
+   "abstract": "Machine learning (ML) techniques have evolved rapidly in recent years and have shown impressive capabilities in feature extraction, pattern recognition, and causal inference. There has been an increasing attention to applying ML to medical applications, such as medical diagnosis, drug discovery, personalized medicine, and numerous other medical problems. ML-based methods have the advantage of processing vast amounts of data. With an ever increasing amount of medical data collection and large, inter-subject variability in the medical data, automated data processing pipelines are very much desirable since it is laborious, expensive, and error-prone to rely solely on human processing. ML methods have the potential to uncover interesting patterns, unravel correlations between complex features, learn patient-specific representations, and make accurate predictions. Motivated by these promising aspects, in this thesis, I present studies where I have implemented deep neural networks for the early diagnosis of epilepsy based on electroencephalography (EEG) data and brain tumor detection based on magnetic resonance spectroscopy (MRS) data. In the project for early diagnosis of epilepsy, we are dealing with one of the most common neurological disorders, epilepsy, which is characterized by recurrent unprovoked seizures. It can be triggered by a variety of initial brain injuries and manifests itself after a time window which is called the latent period. During this period, a cascade of structural and functional brain alterations takes place leading to an increased seizure susceptibility. The development and extension of brain tissue capable of generating spontaneous seizures is defined as epileptogenesis (EPG). Detecting the presence of EPG provides a precious opportunity for targeted early medical interventions and, thus, can slow down or even halt the disease progression. In order to study brain signals in this latent window, animal epilepsy models are used to provide valuable data as it is extremely difficult to obtain this data from human patients. The aim of this study is to discover biomarkers of EPG using animal models and then to find the equivalent and counterparts in human patients' data. However, the EEG features for EPG are not well-understood and there is not a sufficiently large amount of annotated data for ML-based algorithms. To approach this problem, firstly, I utilized the timestamp information of the recorded EEG from an animal epilepsy model where epilepsy is induced by an electrical stimulation. The timestamp serves as a form of weak supervision, i.e., before and after the stimulation. Secondly, I implemented a deep residual neural network and trained it with a binary classification task to distinguish the EEG signals from these two phases. After obtaining a high discriminative ability on the binary classification task, I proposed to divide further the time span after the stimulation for a three-class classification, aiming to detect possible stages of the progression of the latent EPG phase. I have shown that the model can distinguish EEG signals at different stages of EPG with high accuracy and generalization ability. I have also demonstrated that some of the learned features from the network are clinically relevant. In the task of detecting brain tumors based on MRS data, I first proposed to apply a deep neural network on the MRS data collected from over 400 patients for a binary classification task. To combat the challenge of noisy labeling, I developed a distillation step to filter out relatively ``cleanly'' labeled samples. A mixing-based data augmentation method was also implemented to expand the size of the training set. All the experiments were designed to be conducted with a leave-patient-out scheme to ensure the generalization ability of the model. Averaged across all leave-patient-out cross-validation sets, the proposed method performed on par with human neuroradiologists, while outperforming other baseline methods. I have demonstrated the distillation effect on the MNIST data set with manually-introduced label noise as well as providing visualization of the input influences on the final classification through a class activation map method. Moreover, I have proposed to aggregate information at the subject level, which could provide more information and insights. This is inspired by the concept of multiple instance learning, where instance-level labels are not required and which is more tolerant to noisy labeling. I have proposed to generate data bags consisting of instances from each patient and also proposed two modules to ensure permutation invariance, i.e., an attention module and a pooling module. I have compared the performance of the network in different cases, i.e., with and without permutation-invariant modules, with and without data augmentation, single-instance-based and multiple-instance-based learning and have shown that neural networks equipped with the proposed attention or pooling modules can outperform human experts.",
+   "authors": [
+    "Diyuan Lu"
+   ],
+   "url": "https://doi.org/10.21248/gups.67966"
+  }
+ ]
+}
