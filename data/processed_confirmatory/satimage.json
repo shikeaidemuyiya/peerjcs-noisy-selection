@@ -1,0 +1,21 @@
+{
+ "name": "satimage",
+ "openml_id": 182,
+ "kind": "multi",
+ "version": "1",
+ "target": "class",
+ "n": 6430,
+ "d_used": 36,
+ "K": 6,
+ "class_counts": {
+  "1.": 1531,
+  "2.": 703,
+  "3.": 1356,
+  "4.": 625,
+  "5.": 707,
+  "7.": 1508
+ },
+ "parquet_sha256": "ec067ed842eab703200e3531fb5a490c081e656c13837a7bfbfa828bc7e34e17",
+ "npz_sha256": "4c5dbf380fbc56f92800c9ed5cc9677e0e09f551b321099825e93940628745b4",
+ "arrays_sha256": "ed0ec20d5da9be74bbfdc6a539da413ca1b31e2b322a4163c76ea54364f5635d"
+}

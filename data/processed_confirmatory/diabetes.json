@@ -1,0 +1,17 @@
+{
+ "name": "diabetes",
+ "openml_id": 37,
+ "kind": "bin",
+ "version": "1",
+ "target": "class",
+ "n": 768,
+ "d_used": 8,
+ "K": 2,
+ "class_counts": {
+  "tested_negative": 500,
+  "tested_positive": 268
+ },
+ "parquet_sha256": "4afd14f6318d2954a00fbd58ebe8427b73aa6b7ef9a1aac1ec1b88372b4a5cef",
+ "npz_sha256": "68d6b52c7af861ebe0a1298e57708b9e457484468b21d6fd42e380758f914777",
+ "arrays_sha256": "121b9b12331b564ae51caf4d1fac9811bb2fed175167d6fdd8a78bbc7832123f"
+}

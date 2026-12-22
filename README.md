@@ -29,6 +29,19 @@ Set-Location D:\trae-workspace\projects\peerjcs-noisy-selection\code
 
 Every realization = 7*|C| + 32 fits (L0: 305). Seeds derive from `zlib.crc32` (`noise.py`), splits and noise realizations are frozen under `data/frozen/`.
 
+## Confirmatory run (post-IPA only)
+
+The 2,400 confirmatory realizations (20 frozen primary datasets x 12 scenarios x 10 seeds, L0 = 39 configurations, 305 fits each) are **not** run before In-Principle Acceptance. Preparation only:
+
+```powershell
+& $py prepare_confirmatory_processed.py   # 20 frozen datasets -> data/processed_confirmatory/*.npz (preprocessing only; assert n/d/K/class counts against G1 freeze)
+& $py run_confirmatory.py --list-only     # validate 2,400 unique tasks
+& $py run_confirmatory.py --self-test     # end-to-end dry run on tiny synthetic data (not confirmatory data)
+& $py run_confirmatory.py                 # after IPA: launch/resume; CPU monitor at 240/600 realizations, pause if projected > 750 CPU-h
+```
+
+Outputs: `checkpoints/confirmatory/*.json`, `results/confirmatory_realizations.jsonl`, `results/confirmatory_budget_monitor.json`, `results/confirmatory_status.json`, `logs/run_confirmatory.log`.
+
 ## Protocol
 
 - `protocol/Stage1_Protocol_EN_v4.md` — English Stage 1 Registered Report protocol (frozen 2026-12-21), including Appendix A dataset list and SHA256 hashes, Appendix B configuration pool, Appendix C EM/cleanlab details, Appendix D pilot diagnostics, Appendix E design-planner answers.

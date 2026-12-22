@@ -1,0 +1,25 @@
+{
+ "name": "yeast",
+ "openml_id": 181,
+ "kind": "multi",
+ "version": "1",
+ "target": "class_protein_localization",
+ "n": 1484,
+ "d_used": 8,
+ "K": 10,
+ "class_counts": {
+  "CYT": 463,
+  "ERL": 5,
+  "EXC": 35,
+  "ME1": 44,
+  "ME2": 51,
+  "ME3": 163,
+  "MIT": 244,
+  "NUC": 429,
+  "POX": 20,
+  "VAC": 30
+ },
+ "parquet_sha256": "60b85792a14915f53c2e059e90c14259b2fee2c509afaa04ed2d19e6d390a7fb",
+ "npz_sha256": "c70e019031a6f220ed648e747ec186da7e286f9d157468f1a7d5175be278d8b9",
+ "arrays_sha256": "fc17a1d1b5bc9d1f1d97f4f674e711eab882960b3c565ad956698508c1499356"
+}

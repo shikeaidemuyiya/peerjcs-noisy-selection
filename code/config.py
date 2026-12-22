@@ -141,8 +141,18 @@ PILOT_SCENARIOS = ["N0", "N1_0.2", "N2_0.2", "N3b_0.2"]
 PILOT_SEEDS = [0, 1]
 PILOT_ETA = {"N1_0.2": 0.2, "N2_0.2": 0.2, "N3b_0.2": 0.2}
 
-# Budget cap (decision record 19): can be overridden by env var
-B_MAX_CPU_H = float(os.environ.get("PEERJCS_B_MAX_CPU_H", "48"))
+# Confirmatory design (decision record 23 / protocol v4 section 3):
+# 20 frozen primary datasets x 12 scenarios x 10 seeds = 2400 realizations, L0 pool (39 configs).
+CONFIRMATORY_SCENARIOS = ["N0",
+                          "N1_0.1", "N1_0.2", "N1_0.3",
+                          "N2_0.1", "N2_0.2", "N2_0.3",
+                          "N3_0.1", "N3_0.2", "N3_0.3",
+                          "N3b_0.2", "N3b_0.3"]
+CONFIRMATORY_SEEDS = list(range(10))
+assert len(CONFIRMATORY_SCENARIOS) == 12
+
+# Budget cap (decision record 23, option A): can be overridden by env var
+B_MAX_CPU_H = float(os.environ.get("PEERJCS_B_MAX_CPU_H", "750"))
 N_TOTAL_REALIZATIONS = 20 * 12 * 10  # 2400 confirmatory realizations
 
 EPS_GRID = [0.005, 0.01, 0.02, 0.03]

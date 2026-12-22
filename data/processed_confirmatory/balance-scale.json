@@ -1,0 +1,18 @@
+{
+ "name": "balance-scale",
+ "openml_id": 11,
+ "kind": "multi",
+ "version": "1",
+ "target": "class",
+ "n": 625,
+ "d_used": 4,
+ "K": 3,
+ "class_counts": {
+  "B": 49,
+  "L": 288,
+  "R": 288
+ },
+ "parquet_sha256": "ff6000f4086ffc8540a891c2eecd5692080c85226e30f5aa6e54ed6d7905ea2c",
+ "npz_sha256": "4c3be1767f015331adc1c73b342592654c543fda685b4288255e8f694f28f6f0",
+ "arrays_sha256": "55d87c33e5e05a158299c01f7e48adb92ed530d6d36ca9d95521c20d2640e768"
+}

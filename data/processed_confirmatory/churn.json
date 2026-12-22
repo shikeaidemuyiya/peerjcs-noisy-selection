@@ -1,0 +1,17 @@
+{
+ "name": "churn",
+ "openml_id": 40701,
+ "kind": "bin",
+ "version": "1",
+ "target": "class",
+ "n": 5000,
+ "d_used": 33,
+ "K": 2,
+ "class_counts": {
+  "0": 4293,
+  "1": 707
+ },
+ "parquet_sha256": "88e0922fd98825cd4a1fc7acb8a9a7730d9b30aac7c6c3418f77b3c42cbfd89b",
+ "npz_sha256": "cb62098b59402cb88056e2062555edc57a18fb243e904e7c8bef1ef31b102599",
+ "arrays_sha256": "83e2d23494e88b6977395a31c671928f6346e130de3e1e173eb6357be6dc0801"
+}

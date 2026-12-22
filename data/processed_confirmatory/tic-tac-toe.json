@@ -1,0 +1,17 @@
+{
+ "name": "tic-tac-toe",
+ "openml_id": 50,
+ "kind": "bin",
+ "version": "1",
+ "target": "Class",
+ "n": 958,
+ "d_used": 27,
+ "K": 2,
+ "class_counts": {
+  "negative": 332,
+  "positive": 626
+ },
+ "parquet_sha256": "a9f22be92a8643e27a252d909f965a29e96b6cd3b364a202a9d7175c08fdb293",
+ "npz_sha256": "7927a9c66406063414f9753a4ef993bbe8285e510f7a1b0b7867cbb6bcfef0cc",
+ "arrays_sha256": "840c7c4e32cb242b0b25787d0918cb35858b42d6ca1d0cbf06c8d0dfdd8d35db"
+}

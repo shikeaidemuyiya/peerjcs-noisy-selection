@@ -26,7 +26,7 @@ from noise import realize_noise, _seed
 from sel_rules import (fit_T_em, fit_T_sym, corrected_risk, corrected_risk_crossfit,
                        corrected_risk_crossfit as _crc, corrected_losses, selection_scores, tau_b)
 
-PROC = os.path.join(ROOT, "data", "processed")
+PROC = os.environ.get("PEERJCS_PROC_DIR", os.path.join(ROOT, "data", "processed"))
 DEFAULT_LEVEL = 0
 
 
@@ -412,7 +412,7 @@ def run_realization(dataset, scenario, seed, level=DEFAULT_LEVEL, write=True):
         "splits_sizes": {k: int(len(v)) for k, v in sp.items()},
     }
     if write:
-        out_dir = os.path.join(CHECKPOINTS, "pilot")
+        out_dir = os.environ.get("PEERJCS_CHECKPOINT_DIR", os.path.join(CHECKPOINTS, "pilot"))
         os.makedirs(out_dir, exist_ok=True)
         fn = os.path.join(out_dir, f"{dataset}__{scenario}__seed{seed}.json")
         tmp = fn + ".tmp"

@@ -1,0 +1,17 @@
+{
+ "name": "qsar-biodeg",
+ "openml_id": 1494,
+ "kind": "bin",
+ "version": "1",
+ "target": "Class",
+ "n": 1055,
+ "d_used": 41,
+ "K": 2,
+ "class_counts": {
+  "1": 699,
+  "2": 356
+ },
+ "parquet_sha256": "f05e986f475346d3142dcac8a22ccbcf0c63666517e9f5ce7cded692ca2df7d3",
+ "npz_sha256": "779430d9ea1b3209079e6332460dc3d9d2f76e5cfa95ba4019745908e3ab4e88",
+ "arrays_sha256": "583b6eed30d7014c903a3f2fa9914552406566845038dbea9aa41baeedbd32c3"
+}

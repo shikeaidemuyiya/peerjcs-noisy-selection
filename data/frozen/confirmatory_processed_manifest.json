@@ -1,0 +1,387 @@
+{
+ "note": "processed confirmatory datasets (preprocessing only; no fitting, no noise)",
+ "n_datasets": 20,
+ "datasets": [
+  {
+   "name": "diabetes",
+   "openml_id": 37,
+   "kind": "bin",
+   "version": "1",
+   "target": "class",
+   "n": 768,
+   "d_used": 8,
+   "K": 2,
+   "class_counts": {
+    "tested_negative": 500,
+    "tested_positive": 268
+   },
+   "parquet_sha256": "4afd14f6318d2954a00fbd58ebe8427b73aa6b7ef9a1aac1ec1b88372b4a5cef",
+   "npz_sha256": "68d6b52c7af861ebe0a1298e57708b9e457484468b21d6fd42e380758f914777",
+   "arrays_sha256": "121b9b12331b564ae51caf4d1fac9811bb2fed175167d6fdd8a78bbc7832123f"
+  },
+  {
+   "name": "phoneme",
+   "openml_id": 1489,
+   "kind": "bin",
+   "version": "1",
+   "target": "Class",
+   "n": 5404,
+   "d_used": 5,
+   "K": 2,
+   "class_counts": {
+    "1": 3818,
+    "2": 1586
+   },
+   "parquet_sha256": "35ff4070f59b86a45fa21c6ce16a49ace015f8633cc36fc6b795a6b918bba55d",
+   "npz_sha256": "0c621f84b584b69f44ac9ef206c6b50a40c75ced419eec2fefe6c69a7805193c",
+   "arrays_sha256": "058e79a61c15f35535078d6938091ee60c4f1f6e44d14a76966c14b90f68bd13"
+  },
+  {
+   "name": "spambase",
+   "openml_id": 44,
+   "kind": "bin",
+   "version": "1",
+   "target": "class",
+   "n": 4601,
+   "d_used": 57,
+   "K": 2,
+   "class_counts": {
+    "0": 2788,
+    "1": 1813
+   },
+   "parquet_sha256": "29278bca8c20ebcef7ce5e7e52f56ad18c5753fe5ec8355e981071ba139bfa54",
+   "npz_sha256": "f0a54fd7d3817d59c40d24f3d4561b080d219a64225a852b1f5d30c53e056fb1",
+   "arrays_sha256": "f3cbfcf83a364b57d64bf7ecfbbb677a9b499e110a9f70425e1acdae985ea6eb"
+  },
+  {
+   "name": "wilt",
+   "openml_id": 40983,
+   "kind": "bin",
+   "version": "2",
+   "target": "class",
+   "n": 4839,
+   "d_used": 5,
+   "K": 2,
+   "class_counts": {
+    "1": 4578,
+    "2": 261
+   },
+   "parquet_sha256": "382052803b0b6c7746231791bea569ba841d4538735f97ac685d3f0dfd410a70",
+   "npz_sha256": "d949f0ffcbbcc2916533f3d5c70964c4fcf9778986d2530b92c5a859092d93ef",
+   "arrays_sha256": "a21c5fa147610bb622d1e77aefa15e364aa7433614548f6801bc2cbe1b8dffc5"
+  },
+  {
+   "name": "churn",
+   "openml_id": 40701,
+   "kind": "bin",
+   "version": "1",
+   "target": "class",
+   "n": 5000,
+   "d_used": 33,
+   "K": 2,
+   "class_counts": {
+    "0": 4293,
+    "1": 707
+   },
+   "parquet_sha256": "88e0922fd98825cd4a1fc7acb8a9a7730d9b30aac7c6c3418f77b3c42cbfd89b",
+   "npz_sha256": "cb62098b59402cb88056e2062555edc57a18fb243e904e7c8bef1ef31b102599",
+   "arrays_sha256": "83e2d23494e88b6977395a31c671928f6346e130de3e1e173eb6357be6dc0801"
+  },
+  {
+   "name": "qsar-biodeg",
+   "openml_id": 1494,
+   "kind": "bin",
+   "version": "1",
+   "target": "Class",
+   "n": 1055,
+   "d_used": 41,
+   "K": 2,
+   "class_counts": {
+    "1": 699,
+    "2": 356
+   },
+   "parquet_sha256": "f05e986f475346d3142dcac8a22ccbcf0c63666517e9f5ce7cded692ca2df7d3",
+   "npz_sha256": "779430d9ea1b3209079e6332460dc3d9d2f76e5cfa95ba4019745908e3ab4e88",
+   "arrays_sha256": "583b6eed30d7014c903a3f2fa9914552406566845038dbea9aa41baeedbd32c3"
+  },
+  {
+   "name": "banknote-authentication",
+   "openml_id": 1462,
+   "kind": "bin",
+   "version": "1",
+   "target": "Class",
+   "n": 1372,
+   "d_used": 4,
+   "K": 2,
+   "class_counts": {
+    "1": 762,
+    "2": 610
+   },
+   "parquet_sha256": "94ae64cb943d0bfe292167ce3dfb562f7c0dea707da055a904948d9cd1a2aa17",
+   "npz_sha256": "71f99068d88e31a53377a2a2016b8570d0ef9a9f25ece9c9573a22b8aff711d9",
+   "arrays_sha256": "602ebf61aa2fba67a0194ceaef615da561a59271ddf9304cc90c5d380aef12b7"
+  },
+  {
+   "name": "tic-tac-toe",
+   "openml_id": 50,
+   "kind": "bin",
+   "version": "1",
+   "target": "Class",
+   "n": 958,
+   "d_used": 27,
+   "K": 2,
+   "class_counts": {
+    "negative": 332,
+    "positive": 626
+   },
+   "parquet_sha256": "a9f22be92a8643e27a252d909f965a29e96b6cd3b364a202a9d7175c08fdb293",
+   "npz_sha256": "7927a9c66406063414f9753a4ef993bbe8285e510f7a1b0b7867cbb6bcfef0cc",
+   "arrays_sha256": "840c7c4e32cb242b0b25787d0918cb35858b42d6ca1d0cbf06c8d0dfdd8d35db"
+  },
+  {
+   "name": "steel-plates-fault",
+   "openml_id": 1504,
+   "kind": "bin",
+   "version": "1",
+   "target": "Class",
+   "n": 1941,
+   "d_used": 33,
+   "K": 2,
+   "class_counts": {
+    "1": 1268,
+    "2": 673
+   },
+   "parquet_sha256": "e38686fee6cb3d21d756dbd68353ea6b4df7eec8de26056186c6886d2fbb078c",
+   "npz_sha256": "257ca49619ba339a1b40b8a77e56b3a2b7ee175f7da201caa5789555caf45e7b",
+   "arrays_sha256": "f12640606fb2706b1793ee36d6af0ff407a5e9cd8b512034a152487a4b6643dd"
+  },
+  {
+   "name": "monks-problems-1",
+   "openml_id": 333,
+   "kind": "bin",
+   "version": "1",
+   "target": "class",
+   "n": 556,
+   "d_used": 17,
+   "K": 2,
+   "class_counts": {
+    "0": 278,
+    "1": 278
+   },
+   "parquet_sha256": "ff426d7c77270812f19bb4fbf3c6e4b40db1ceeffe1c59aecfd03d234364453b",
+   "npz_sha256": "ed243406c6ba27748e0e2166b14c80a1dd52edae28ce63195314e85aa5e89bf1",
+   "arrays_sha256": "3171f544d98a34d1a977ef26768465f6cf08a77c2b40b2c72631486c355061de"
+  },
+  {
+   "name": "vehicle",
+   "openml_id": 54,
+   "kind": "multi",
+   "version": "1",
+   "target": "Class",
+   "n": 846,
+   "d_used": 18,
+   "K": 4,
+   "class_counts": {
+    "bus": 218,
+    "opel": 212,
+    "saab": 217,
+    "van": 199
+   },
+   "parquet_sha256": "240c7d30b152b614a514e07303e86d502486230e69aef60efcf52d4fa9e4ed65",
+   "npz_sha256": "7627d2055e5b696bbd688ce8728d08d2f58af82cf26a7e52932a2607b31e7d22",
+   "arrays_sha256": "c3933a01539f5754b2b2a0a1aaab8c210c5b733934d6250164c7d993171c1e7b"
+  },
+  {
+   "name": "segment",
+   "openml_id": 36,
+   "kind": "multi",
+   "version": "1",
+   "target": "class",
+   "n": 2310,
+   "d_used": 19,
+   "K": 7,
+   "class_counts": {
+    "brickface": 330,
+    "cement": 330,
+    "foliage": 330,
+    "grass": 330,
+    "path": 330,
+    "sky": 330,
+    "window": 330
+   },
+   "parquet_sha256": "d409bae2f03ac890aacfae0d567ee0351fab37800bf199ddafd2adf1d9b931a5",
+   "npz_sha256": "75b639349b4c585013724b660084b5d72c9e173493b6603e8f8df9f95e65598d",
+   "arrays_sha256": "a41bd5f477ba059069f7c0178c3d69af8df0e3e28aefa21f9c18c10c8f5424f7"
+  },
+  {
+   "name": "satimage",
+   "openml_id": 182,
+   "kind": "multi",
+   "version": "1",
+   "target": "class",
+   "n": 6430,
+   "d_used": 36,
+   "K": 6,
+   "class_counts": {
+    "1.": 1531,
+    "2.": 703,
+    "3.": 1356,
+    "4.": 625,
+    "5.": 707,
+    "7.": 1508
+   },
+   "parquet_sha256": "ec067ed842eab703200e3531fb5a490c081e656c13837a7bfbfa828bc7e34e17",
+   "npz_sha256": "4c5dbf380fbc56f92800c9ed5cc9677e0e09f551b321099825e93940628745b4",
+   "arrays_sha256": "ed0ec20d5da9be74bbfdc6a539da413ca1b31e2b322a4163c76ea54364f5635d"
+  },
+  {
+   "name": "cmc",
+   "openml_id": 23,
+   "kind": "multi",
+   "version": "1",
+   "target": "Contraceptive_method_used",
+   "n": 1473,
+   "d_used": 24,
+   "K": 3,
+   "class_counts": {
+    "1": 629,
+    "2": 333,
+    "3": 511
+   },
+   "parquet_sha256": "e27aa2f656cddac85adabdc4d2d4398656b9d499b4efce447640b15549cd5640",
+   "npz_sha256": "54b12e4de8e4705b4fdba4191eddc9199763b744aa296b5f1a2554600c029275",
+   "arrays_sha256": "0303c2d6ca62daf42736ffa2ba2027f7421876b74172f987f2e1146b8188e6dd"
+  },
+  {
+   "name": "mfeat-morphological",
+   "openml_id": 18,
+   "kind": "multi",
+   "version": "1",
+   "target": "class",
+   "n": 2000,
+   "d_used": 6,
+   "K": 10,
+   "class_counts": {
+    "1": 200,
+    "10": 200,
+    "2": 200,
+    "3": 200,
+    "4": 200,
+    "5": 200,
+    "6": 200,
+    "7": 200,
+    "8": 200,
+    "9": 200
+   },
+   "parquet_sha256": "9b2383850f9b976dfd1db58a3bf469972c2955d035b9eeffb8388cfd10b4d578",
+   "npz_sha256": "edc66076a8a21f86fc90fce0e02f5d1a7537200db3d48c20b6cc3ea4fbbb9409",
+   "arrays_sha256": "c3d6c45095dcd199528f47f948affccc87fcc41577dcbc228f5b11425b6e545a"
+  },
+  {
+   "name": "car",
+   "openml_id": 21,
+   "kind": "multi",
+   "version": "1",
+   "target": "class",
+   "n": 1728,
+   "d_used": 21,
+   "K": 4,
+   "class_counts": {
+    "acc": 384,
+    "good": 69,
+    "unacc": 1210,
+    "vgood": 65
+   },
+   "parquet_sha256": "a32c63d1557ed7c4f373a5b7bd69cc609f88aa9e36f0240158526b41aff0970e",
+   "npz_sha256": "0638a32ddc7aa492350a7ff93fa30f0fda2b4af7fe253b4abd865eeb6d9e9c59",
+   "arrays_sha256": "9dd575953c7a75b1af4f88c62dfb7c1b0f9821ff94e9eb247f2b4cc83bd1e082"
+  },
+  {
+   "name": "balance-scale",
+   "openml_id": 11,
+   "kind": "multi",
+   "version": "1",
+   "target": "class",
+   "n": 625,
+   "d_used": 4,
+   "K": 3,
+   "class_counts": {
+    "B": 49,
+    "L": 288,
+    "R": 288
+   },
+   "parquet_sha256": "ff6000f4086ffc8540a891c2eecd5692080c85226e30f5aa6e54ed6d7905ea2c",
+   "npz_sha256": "4c3be1767f015331adc1c73b342592654c543fda685b4288255e8f694f28f6f0",
+   "arrays_sha256": "55d87c33e5e05a158299c01f7e48adb92ed530d6d36ca9d95521c20d2640e768"
+  },
+  {
+   "name": "yeast",
+   "openml_id": 181,
+   "kind": "multi",
+   "version": "1",
+   "target": "class_protein_localization",
+   "n": 1484,
+   "d_used": 8,
+   "K": 10,
+   "class_counts": {
+    "CYT": 463,
+    "ERL": 5,
+    "EXC": 35,
+    "ME1": 44,
+    "ME2": 51,
+    "ME3": 163,
+    "MIT": 244,
+    "NUC": 429,
+    "POX": 20,
+    "VAC": 30
+   },
+   "parquet_sha256": "60b85792a14915f53c2e059e90c14259b2fee2c509afaa04ed2d19e6d390a7fb",
+   "npz_sha256": "c70e019031a6f220ed648e747ec186da7e286f9d157468f1a7d5175be278d8b9",
+   "arrays_sha256": "fc17a1d1b5bc9d1f1d97f4f674e711eab882960b3c565ad956698508c1499356"
+  },
+  {
+   "name": "led7",
+   "openml_id": 40678,
+   "kind": "multi",
+   "version": "1",
+   "target": "class",
+   "n": 3200,
+   "d_used": 14,
+   "K": 10,
+   "class_counts": {
+    "0": 325,
+    "1": 333,
+    "2": 319,
+    "3": 270,
+    "4": 336,
+    "5": 335,
+    "6": 341,
+    "7": 304,
+    "8": 327,
+    "9": 310
+   },
+   "parquet_sha256": "9583a0eaaa254c6a5b55dcc095fb5b7e52b839d375016e3ee4d199122a1ab7f4",
+   "npz_sha256": "ab8d52ee5dc53da5c1439f23e3ee70895e7eac4560c69a35be6631f4e169ec87",
+   "arrays_sha256": "4b52776696f1061f19f2ef6c4c117606d4aa1d78e47d1e47be4038c4a02e9e51"
+  },
+  {
+   "name": "wall-robot-navigation",
+   "openml_id": 1497,
+   "kind": "multi",
+   "version": "1",
+   "target": "Class",
+   "n": 5456,
+   "d_used": 24,
+   "K": 4,
+   "class_counts": {
+    "1": 2205,
+    "2": 2097,
+    "3": 328,
+    "4": 826
+   },
+   "parquet_sha256": "5f112f30c4cd2fed607c0a0d2ea4bf985c3859a49456aca8f2deb9b86289bc08",
+   "npz_sha256": "be8fd3723caaea0071e2d650c5df7555a438c10aea33457fed94751b35e57fb0",
+   "arrays_sha256": "d5774eee2a7dca19852f350482fd6d556e15d8d5e43f1fbf388810738951805c"
+  }
+ ]
+}

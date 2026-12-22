@@ -1,0 +1,18 @@
+{
+ "name": "cmc",
+ "openml_id": 23,
+ "kind": "multi",
+ "version": "1",
+ "target": "Contraceptive_method_used",
+ "n": 1473,
+ "d_used": 24,
+ "K": 3,
+ "class_counts": {
+  "1": 629,
+  "2": 333,
+  "3": 511
+ },
+ "parquet_sha256": "e27aa2f656cddac85adabdc4d2d4398656b9d499b4efce447640b15549cd5640",
+ "npz_sha256": "54b12e4de8e4705b4fdba4191eddc9199763b744aa296b5f1a2554600c029275",
+ "arrays_sha256": "0303c2d6ca62daf42736ffa2ba2027f7421876b74172f987f2e1146b8188e6dd"
+}

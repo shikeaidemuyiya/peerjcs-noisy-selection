@@ -1,0 +1,17 @@
+{
+ "name": "steel-plates-fault",
+ "openml_id": 1504,
+ "kind": "bin",
+ "version": "1",
+ "target": "Class",
+ "n": 1941,
+ "d_used": 33,
+ "K": 2,
+ "class_counts": {
+  "1": 1268,
+  "2": 673
+ },
+ "parquet_sha256": "e38686fee6cb3d21d756dbd68353ea6b4df7eec8de26056186c6886d2fbb078c",
+ "npz_sha256": "257ca49619ba339a1b40b8a77e56b3a2b7ee175f7da201caa5789555caf45e7b",
+ "arrays_sha256": "f12640606fb2706b1793ee36d6af0ff407a5e9cd8b512034a152487a4b6643dd"
+}

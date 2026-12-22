@@ -1,0 +1,17 @@
+{
+ "name": "spambase",
+ "openml_id": 44,
+ "kind": "bin",
+ "version": "1",
+ "target": "class",
+ "n": 4601,
+ "d_used": 57,
+ "K": 2,
+ "class_counts": {
+  "0": 2788,
+  "1": 1813
+ },
+ "parquet_sha256": "29278bca8c20ebcef7ce5e7e52f56ad18c5753fe5ec8355e981071ba139bfa54",
+ "npz_sha256": "f0a54fd7d3817d59c40d24f3d4561b080d219a64225a852b1f5d30c53e056fb1",
+ "arrays_sha256": "f3cbfcf83a364b57d64bf7ecfbbb677a9b499e110a9f70425e1acdae985ea6eb"
+}

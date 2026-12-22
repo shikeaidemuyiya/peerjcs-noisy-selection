@@ -1,0 +1,17 @@
+{
+ "name": "phoneme",
+ "openml_id": 1489,
+ "kind": "bin",
+ "version": "1",
+ "target": "Class",
+ "n": 5404,
+ "d_used": 5,
+ "K": 2,
+ "class_counts": {
+  "1": 3818,
+  "2": 1586
+ },
+ "parquet_sha256": "35ff4070f59b86a45fa21c6ce16a49ace015f8633cc36fc6b795a6b918bba55d",
+ "npz_sha256": "0c621f84b584b69f44ac9ef206c6b50a40c75ced419eec2fefe6c69a7805193c",
+ "arrays_sha256": "058e79a61c15f35535078d6938091ee60c4f1f6e44d14a76966c14b90f68bd13"
+}

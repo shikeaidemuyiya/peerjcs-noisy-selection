@@ -1,0 +1,17 @@
+{
+ "name": "monks-problems-1",
+ "openml_id": 333,
+ "kind": "bin",
+ "version": "1",
+ "target": "class",
+ "n": 556,
+ "d_used": 17,
+ "K": 2,
+ "class_counts": {
+  "0": 278,
+  "1": 278
+ },
+ "parquet_sha256": "ff426d7c77270812f19bb4fbf3c6e4b40db1ceeffe1c59aecfd03d234364453b",
+ "npz_sha256": "ed243406c6ba27748e0e2166b14c80a1dd52edae28ce63195314e85aa5e89bf1",
+ "arrays_sha256": "3171f544d98a34d1a977ef26768465f6cf08a77c2b40b2c72631486c355061de"
+}

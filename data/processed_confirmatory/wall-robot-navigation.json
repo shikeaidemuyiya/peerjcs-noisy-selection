@@ -1,0 +1,19 @@
+{
+ "name": "wall-robot-navigation",
+ "openml_id": 1497,
+ "kind": "multi",
+ "version": "1",
+ "target": "Class",
+ "n": 5456,
+ "d_used": 24,
+ "K": 4,
+ "class_counts": {
+  "1": 2205,
+  "2": 2097,
+  "3": 328,
+  "4": 826
+ },
+ "parquet_sha256": "5f112f30c4cd2fed607c0a0d2ea4bf985c3859a49456aca8f2deb9b86289bc08",
+ "npz_sha256": "be8fd3723caaea0071e2d650c5df7555a438c10aea33457fed94751b35e57fb0",
+ "arrays_sha256": "d5774eee2a7dca19852f350482fd6d556e15d8d5e43f1fbf388810738951805c"
+}

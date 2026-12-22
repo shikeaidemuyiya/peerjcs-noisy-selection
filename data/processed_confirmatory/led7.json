@@ -1,0 +1,25 @@
+{
+ "name": "led7",
+ "openml_id": 40678,
+ "kind": "multi",
+ "version": "1",
+ "target": "class",
+ "n": 3200,
+ "d_used": 14,
+ "K": 10,
+ "class_counts": {
+  "0": 325,
+  "1": 333,
+  "2": 319,
+  "3": 270,
+  "4": 336,
+  "5": 335,
+  "6": 341,
+  "7": 304,
+  "8": 327,
+  "9": 310
+ },
+ "parquet_sha256": "9583a0eaaa254c6a5b55dcc095fb5b7e52b839d375016e3ee4d199122a1ab7f4",
+ "npz_sha256": "ab8d52ee5dc53da5c1439f23e3ee70895e7eac4560c69a35be6631f4e169ec87",
+ "arrays_sha256": "4b52776696f1061f19f2ef6c4c117606d4aa1d78e47d1e47be4038c4a02e9e51"
+}

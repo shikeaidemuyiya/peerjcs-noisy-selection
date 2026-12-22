@@ -1,0 +1,19 @@
+{
+ "name": "car",
+ "openml_id": 21,
+ "kind": "multi",
+ "version": "1",
+ "target": "class",
+ "n": 1728,
+ "d_used": 21,
+ "K": 4,
+ "class_counts": {
+  "acc": 384,
+  "good": 69,
+  "unacc": 1210,
+  "vgood": 65
+ },
+ "parquet_sha256": "a32c63d1557ed7c4f373a5b7bd69cc609f88aa9e36f0240158526b41aff0970e",
+ "npz_sha256": "0638a32ddc7aa492350a7ff93fa30f0fda2b4af7fe253b4abd865eeb6d9e9c59",
+ "arrays_sha256": "9dd575953c7a75b1af4f88c62dfb7c1b0f9821ff94e9eb247f2b4cc83bd1e082"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "wilt",
+ "openml_id": 40983,
+ "kind": "bin",
+ "version": "2",
+ "target": "class",
+ "n": 4839,
+ "d_used": 5,
+ "K": 2,
+ "class_counts": {
+  "1": 4578,
+  "2": 261
+ },
+ "parquet_sha256": "382052803b0b6c7746231791bea569ba841d4538735f97ac685d3f0dfd410a70",
+ "npz_sha256": "d949f0ffcbbcc2916533f3d5c70964c4fcf9778986d2530b92c5a859092d93ef",
+ "arrays_sha256": "a21c5fa147610bb622d1e77aefa15e364aa7433614548f6801bc2cbe1b8dffc5"
+}

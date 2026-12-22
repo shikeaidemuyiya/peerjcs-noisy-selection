@@ -1,0 +1,17 @@
+{
+ "name": "banknote-authentication",
+ "openml_id": 1462,
+ "kind": "bin",
+ "version": "1",
+ "target": "Class",
+ "n": 1372,
+ "d_used": 4,
+ "K": 2,
+ "class_counts": {
+  "1": 762,
+  "2": 610
+ },
+ "parquet_sha256": "94ae64cb943d0bfe292167ce3dfb562f7c0dea707da055a904948d9cd1a2aa17",
+ "npz_sha256": "71f99068d88e31a53377a2a2016b8570d0ef9a9f25ece9c9573a22b8aff711d9",
+ "arrays_sha256": "602ebf61aa2fba67a0194ceaef615da561a59271ddf9304cc90c5d380aef12b7"
+}

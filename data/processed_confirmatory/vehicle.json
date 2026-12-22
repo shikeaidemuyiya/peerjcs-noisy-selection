@@ -1,0 +1,19 @@
+{
+ "name": "vehicle",
+ "openml_id": 54,
+ "kind": "multi",
+ "version": "1",
+ "target": "Class",
+ "n": 846,
+ "d_used": 18,
+ "K": 4,
+ "class_counts": {
+  "bus": 218,
+  "opel": 212,
+  "saab": 217,
+  "van": 199
+ },
+ "parquet_sha256": "240c7d30b152b614a514e07303e86d502486230e69aef60efcf52d4fa9e4ed65",
+ "npz_sha256": "7627d2055e5b696bbd688ce8728d08d2f58af82cf26a7e52932a2607b31e7d22",
+ "arrays_sha256": "c3933a01539f5754b2b2a0a1aaab8c210c5b733934d6250164c7d993171c1e7b"
+}

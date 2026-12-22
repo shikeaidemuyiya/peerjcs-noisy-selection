@@ -1,0 +1,22 @@
+{
+ "name": "segment",
+ "openml_id": 36,
+ "kind": "multi",
+ "version": "1",
+ "target": "class",
+ "n": 2310,
+ "d_used": 19,
+ "K": 7,
+ "class_counts": {
+  "brickface": 330,
+  "cement": 330,
+  "foliage": 330,
+  "grass": 330,
+  "path": 330,
+  "sky": 330,
+  "window": 330
+ },
+ "parquet_sha256": "d409bae2f03ac890aacfae0d567ee0351fab37800bf199ddafd2adf1d9b931a5",
+ "npz_sha256": "75b639349b4c585013724b660084b5d72c9e173493b6603e8f8df9f95e65598d",
+ "arrays_sha256": "a41bd5f477ba059069f7c0178c3d69af8df0e3e28aefa21f9c18c10c8f5424f7"
+}

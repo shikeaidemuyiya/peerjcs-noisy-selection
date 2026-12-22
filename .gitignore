@@ -3,3 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
+checkpoints/_selftest/
+data/processed_selftest/
+logs/selftest_confirmatory.log
+results/selftest_*.json*
