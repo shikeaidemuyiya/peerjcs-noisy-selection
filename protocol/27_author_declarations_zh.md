@@ -7,14 +7,14 @@
 
 | # | 姓名（拼音/英文署名） | 邮箱 | 单位 | 角色 | ORCID |
 |---|---|---|---|---|---|
-| 1 | Peng Wei（魏鹏） | weipeng@hrbiit.edu.cn | Harbin Information Engineering University, Harbin 150025, China | **通讯作者** | 0009-0007-7094-6466 |
+| 1 | Peng Wei（魏鹏） | weipeng@hrbiit.edu.cn | Harbin Institute of Information Technology (HIIT), Harbin 150025, China | **通讯作者** | 0009-0007-7094-6466 |
 | 2 | Hao Jiang（姜浩） | jianghao@hrbiit.edu.cn | 同上 | 共同作者 | 未提供（投稿系统可留空） |
 | 3 | Jiaqi Li（李佳琪） | lijiaqihxc@163.com | 同上 | 共同作者 | 未提供 |
 | 4 | Yunjie Gao（高云杰） | hxcgaoyunjie@163.com | 同上 | 共同作者 | 未提供 |
 | 5 | Shiqi Huang（黄诗淇） | chuyunmu1124@163.com | 同上 | 共同作者 | 未提供 |
 | 6 | He Wang（王贺） | wh059872@163.com | 同上 | 共同作者 | 未提供 |
 
-> 注意：① 李佳琪邮箱已规范为 `lijiaqihxc@163.com`（去掉原文中间空格）；② 单位英文名按 `Harbin Information Engineering University` 写入，提交前请对照学校官方英文名确认（如学校官方用 `Harbin Institute of Information Technology` 等，请告知我替换）；③ 其余 5 位作者如要补 ORCID，发我即可加上；④ 成员身份/地址如需补充（如街道、邮编写法）也可后补。
+> 注意：① 李佳琪邮箱已规范为 `lijiaqihxc@163.com`（去掉原文中间空格）；② 单位英文名按用户确认的 **HIIT = Harbin Institute of Information Technology** 写入（Harbin 150025, China），已全局替换协议与填写表；③ 其余 5 位作者如要补 ORCID，发我即可加上；④ 成员身份/地址如需补充（如街道、邮编写法）也可后补。
 
 ## 2. 作者贡献（CRediT，已写入协议头部，顺序同上）
 

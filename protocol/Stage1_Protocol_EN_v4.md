@@ -6,7 +6,7 @@ This document is the English submission version of the frozen working protocol (
 
 **Authors:** Peng Wei^1\*, Hao Jiang^1, Jiaqi Li^1, Yunjie Gao^1, Shiqi Huang^1, He Wang^1
 
-^1 Harbin Information Engineering University, Harbin 150025, China
+^1 Harbin Institute of Information Technology (HIIT), Harbin 150025, China
 
 **Corresponding author:** Peng Wei, weipeng@hrbiit.edu.cn, ORCID iD: 0009-0007-7094-6466
 
