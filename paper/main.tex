@@ -284,19 +284,19 @@ All 19 confirmatory tests were computed on the 20 dataset-level paired values; T
 
 \begin{table}[!htbp]
 \centering
-\caption{Confirmatory tests (dataset-level pairs, $N=20$; Holm within each family at $\alpha=0.05$). Mean difference is condition A minus B; positive means higher regret/MisSel for A. Intervals are (a) BCa 95\% CIs from 10,000 resamples, except TOST rows, which show the (b) t-based 90\% CI (19 df); the proportion of datasets within the frozen equivalence margin was 0.85 for H1b\_P1 and H4a\_P1 and 0.55/0.50 for H1b\_P2/H4a\_P2. Sign counts are the number of datasets with positive/zero/negative paired differences. $p$ is the raw Wilcoxon or TOST $p$-value; $p_{\mathrm{wild}}$ is the wild cluster bootstrap sensitivity (dash for TOST rows). Symbols after test name: $^\ast$Holm-significant rejection; $^\dagger$TOST equivalence established; $^\ddagger$one-sided test in the direction S13b$<$S3 gave $p=1$ (opposite direction, descriptive degradation). Unmarked tests are not significant after Holm. Cliff's $\delta$ is descriptive, unpaired, and reported in the archive.}\label{tab:confirmatory}
+\caption{Confirmatory tests (dataset-level pairs, $N=20$; Holm within each family at $\alpha=0.05$). Mean difference is condition A minus B; positive means higher regret/MisSel for A. Intervals are (a) BCa 95\% CIs from 10,000 resamples, except TOST rows, which show the (b) t-based 90\% CI (19 df); the proportion of datasets within the frozen equivalence margin was 0.85 for H1b\_P1 and H4a\_P1 and 0.55/0.50 for H1b\_P2/H4a\_P2. Sign counts are the number of datasets with positive/zero/negative paired differences. $p$ is the raw Wilcoxon or TOST $p$-value; $p_{\mathrm{wild}}$ is the wild cluster bootstrap sensitivity (dash for TOST rows). Symbols after test name: $^{\mathrm{c}}$Holm-significant rejection; $^{\mathrm{d}}$TOST equivalence established; $^{\mathrm{e}}$one-sided test in the direction S13b$<$S3 gave $p=1$ (opposite direction, descriptive degradation). Unmarked tests are not significant after Holm. Cliff's $\delta$ is descriptive, unpaired, and reported in the archive.}\label{tab:confirmatory}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}L{1.22cm}L{1.80cm}L{1.15cm}L{2.70cm}L{1.02cm}L{1.20cm}L{0.90cm}L{1.10cm}@{}}
 \toprule
 Test & Contrast & Mean diff & CI$^{\mathrm{a}}$ & $+/0/-$ & $p$ & $p_{\mathrm{wild}}$ & $p_{\mathrm{Holm}}$ \\
 \midrule
-H1a\_P1$^\ast$ & S3 N2/N3$-$N0 & $+0.0200$ & $[0.0138,0.0321]$ & 20/0/0 & $4.4{\times}10^{-5}$ & 0.001 & $0.00027$\\
-H1a\_P2$^\ast$ & S3 N2/N3$-$N0 & $+0.3413$ & $[0.2463,0.4300]$ & 19/0/1 & $6.9{\times}10^{-5}$ & 0.001 & $0.00035$\\
-H1b\_P1$^\dagger$ & S3 N1$-$N0 (TOST) & $+0.0054$ & $[0.0023,0.0085]$ & 16/0/4 & $0.00762$ & -- & $0.0152$\\
+H1a\_P1$^{\mathrm{c}}$ & S3 N2/N3$-$N0 & $+0.0200$ & $[0.0138,0.0321]$ & 20/0/0 & $4.4{\times}10^{-5}$ & 0.001 & $0.00027$\\
+H1a\_P2$^{\mathrm{c}}$ & S3 N2/N3$-$N0 & $+0.3413$ & $[0.2463,0.4300]$ & 19/0/1 & $6.9{\times}10^{-5}$ & 0.001 & $0.00035$\\
+H1b\_P1$^{\mathrm{d}}$ & S3 N1$-$N0 (TOST) & $+0.0054$ & $[0.0023,0.0085]$ & 16/0/4 & $0.00762$ & -- & $0.0152$\\
 H1b\_P2 & S3 N1$-$N0 (TOST) & $+0.1150$ & $[0.0416,0.1884]$ & 14/2/4 & $0.4628$ & -- & $0.4628$\\
-H1c\_P1$^\ast$ & S3 N2/N3$-$N1 & $+0.0146$ & $[0.0079,0.0268]$ & 17/0/3 & $5.1{\times}10^{-4}$ & 0.001 & $0.0015$\\
-H1c\_P2$^\ast$ & S3 N2/N3$-$N1 & $+0.2263$ & $[0.1413,0.3075]$ & 16/1/3 & $2.9{\times}10^{-4}$ & 0.002 & $0.0012$\\
+H1c\_P1$^{\mathrm{c}}$ & S3 N2/N3$-$N1 & $+0.0146$ & $[0.0079,0.0268]$ & 17/0/3 & $5.1{\times}10^{-4}$ & 0.001 & $0.0015$\\
+H1c\_P2$^{\mathrm{c}}$ & S3 N2/N3$-$N1 & $+0.2263$ & $[0.1413,0.3075]$ & 16/1/3 & $2.9{\times}10^{-4}$ & 0.002 & $0.0012$\\
 H2\_P1 & S5$-$S3 interaction & $-0.0026$ & $[-0.0057,0.0008]$ & 7/0/13 & $0.0793$ & 0.142 & $0.238$\\
 H2\_P2 & S5$-$S3 interaction & $-0.0075$ & $[-0.1025,0.0625]$ & 11/2/7 & $0.913$ & 0.870 & $1.000$\\
 H2\_mech & interaction max prob & $+0.0017$ & $[-0.0074,0.0122]$ & 7/0/13 & $0.970$ & 0.774 & $1.000$\\
@@ -304,12 +304,12 @@ H3a\_P1 & S9$-$S3 & $+0.0006$ & $[-0.0004,0.0028]$ & 10/1/9 & $0.626$ & 0.768 & 
 H3a\_P2 & S9$-$S3 & $+0.0163$ & $[-0.0075,0.0425]$ & 9/6/5 & $0.878$ & 0.884 & $1.000$\\
 H3b\_P1 & S8$-$S3 & $-0.0041$ & $[-0.01749,0.00002]$ & 5/0/15 & $0.0126$ & 0.142 & $0.075$\\
 H3b\_P2 & S8$-$S3 & $-0.0413$ & $[-0.1361,-0.0075]$ & 4/8/8 & $0.0457$ & 0.072 & $0.229$\\
-H3d\_P1$^\ddagger$ & S13b$-$S3 & $+0.0411$ & $[0.0308,0.0554]$ & 20/0/0 & $1.000$ & 1.000 & $1.000$\\
-H3d\_P2$^\ddagger$ & S13b$-$S3 & $+0.3313$ & $[0.2700,0.3813]$ & 20/0/0 & $1.000$ & 1.000 & $1.000$\\
-H4a\_P1$^\dagger$ & S4$-$S3, N1 (TOST) & $+0.0032$ & $[0.0006,0.0058]$ & 16/0/4 & $1.7{\times}10^{-4}$ & -- & $0.00068$\\
+H3d\_P1$^{\mathrm{e}}$ & S13b$-$S3 & $+0.0411$ & $[0.0308,0.0554]$ & 20/0/0 & $1.000$ & 1.000 & $1.000$\\
+H3d\_P2$^{\mathrm{e}}$ & S13b$-$S3 & $+0.3313$ & $[0.2700,0.3813]$ & 20/0/0 & $1.000$ & 1.000 & $1.000$\\
+H4a\_P1$^{\mathrm{d}}$ & S4$-$S3, N1 (TOST) & $+0.0032$ & $[0.0006,0.0058]$ & 16/0/4 & $1.7{\times}10^{-4}$ & -- & $0.00068$\\
 H4a\_P2 & S4$-$S3, N1 (TOST) & $+0.0950$ & $[0.0400,0.1500]$ & 15/2/3 & $0.322$ & -- & $0.322$\\
-H4b\_P1$^\ast$ & S4$-$S3, N2/N3 & $+0.0037$ & $[0.0017,0.0061]$ & 16/0/4 & $0.00319$ & 0.003 & $0.0064$\\
-H4b\_P2$^\ast$ & S4$-$S3, N2/N3 & $+0.0713$ & $[0.0438,0.1025]$ & 17/1/2 & $7.1{\times}10^{-4}$ & 0.001 & $0.0021$\\
+H4b\_P1$^{\mathrm{c}}$ & S4$-$S3, N2/N3 & $+0.0037$ & $[0.0017,0.0061]$ & 16/0/4 & $0.00319$ & 0.003 & $0.0064$\\
+H4b\_P2$^{\mathrm{c}}$ & S4$-$S3, N2/N3 & $+0.0713$ & $[0.0438,0.1025]$ & 17/1/2 & $7.1{\times}10^{-4}$ & 0.001 & $0.0021$\\
 \bottomrule
 \end{tabular}
 
