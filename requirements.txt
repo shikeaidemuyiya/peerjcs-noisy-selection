@@ -1,4 +1,4 @@
-# Locked environment (G2 pilot, Python 3.12, Windows)
+# Locked environment (confirmatory analysis, Python 3.12.10, Windows)
 numpy==2.5.4
 pandas==3.1.1
 scipy==1.18.1
@@ -8,13 +8,13 @@ joblib==1.6.0
 statsmodels==0.15.0
 cleanlab==2.9.0
 openml==0.15.2
-pyarrow
-requests
+pyarrow==26.0.1
+requests==2.34.2
 liac-arff==2.5.0
 patsy==1.0.3
 xmltodict==1.1.1
 formulaic==1.2.2
 minio==7.2.20
-python-dateutil
+python-dateutil==4.0.0
 tqdm
 termcolor

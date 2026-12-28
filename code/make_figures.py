@@ -22,8 +22,8 @@ A = json.load(open(os.path.join(RESULTS, "confirmatory_analysis.json"), encoding
 S = json.load(open(os.path.join(RESULTS, "confirmatory_supportive.json"), encoding="utf-8"))
 
 plt.rcParams.update({
-    "font.family": "DejaVu Sans", "font.size": 8, "axes.titlesize": 8.3, "axes.labelsize": 7.8,
-    "legend.fontsize": 6.5, "xtick.labelsize": 6.5, "ytick.labelsize": 6.5, "axes.spines.top": False,
+    "font.family": "DejaVu Sans", "font.size": 9.0, "axes.titlesize": 9.2, "axes.labelsize": 8.8,
+    "legend.fontsize": 7.6, "xtick.labelsize": 7.8, "ytick.labelsize": 7.8, "axes.spines.top": False,
     "axes.spines.right": False, "figure.dpi": 150, "savefig.bbox": "tight",
     "pdf.fonttype": 42, "ps.fonttype": 42,
 })
@@ -86,10 +86,10 @@ def fig2_eta():
             xs = [0.1, 0.2, 0.3]
             ys = [table[f"{fam}_{x}"]["S3"] for x in xs]
             ax.plot(xs, ys, marker=mk, color=col, lw=1.6, ms=4.5, label=f"S3, {lab}")
-        # S12 (5% clean reference) route to show the crossover
-        ys12 = [table[f"{fam}_{x}"]["S12"] for x in [0.1, 0.2, 0.3]]
-        ax.plot([0.1, 0.2, 0.3], ys12, color="0.25", ls=":", lw=1.2, marker="D", ms=3.0,
-                mfc="white", label="S12 (5% clean ref.)")
+        # S12 under instance-dependent N3 only (explicitly labelled; N3 is the crossover regime)
+        ys12 = [table[f"N3_{x}"]["S12"] for x in [0.1, 0.2, 0.3]]
+        ax.plot([0.1, 0.2, 0.3], ys12, color="0.25", ls=":", lw=1.3, marker="D", ms=3.4,
+                mfc="white", mew=1.1, label="S12, N3 (5% clean ref.)")
         ax.set_xlabel("Nominal noise rate $\\eta$")
         ax.set_ylabel(ylab)
         ax.set_title(title, loc="left")
@@ -97,24 +97,31 @@ def fig2_eta():
         ax.set_xlim(0.07, 0.33)
         ax.spines["top"].set_visible(False)
         ax.spines["right"].set_visible(False)
-    axes[0].legend(loc="upper left", frameon=False, fontsize=6.0, handlelength=1.8)
+    axes[0].legend(loc="upper left", frameon=False, fontsize=7.0, handlelength=1.8)
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, "fig2_eta_curves.pdf"))
     plt.close(fig)
 
 
 def _heatmap(M, ax, cmap, norm, title, fmt):
-    im = ax.imshow(M, aspect="auto", cmap=cmap, norm=norm)
-    ax.set_yticks(range(len(SELS)))
-    ax.set_yticklabels(SELS, fontsize=6.3)
-    ax.set_xticks(range(len(SCEN)))
-    ax.set_xticklabels(SCEN_SHORT, fontsize=5.9)
+    # vector QuadMesh (no embedded raster image)
+    rows, cols = M.shape
+    xedges = np.arange(cols + 1) - 0.5
+    yedges = np.arange(rows + 1) - 0.5
+    im = ax.pcolormesh(xedges, yedges, M, cmap=cmap, norm=norm, shading="flat",
+                       edgecolors="none", antialiased=False)
+    ax.set_xlim(-0.5, cols - 0.5)
+    ax.set_ylim(rows - 0.5, -0.5)
+    ax.set_yticks(range(rows))
+    ax.set_yticklabels(SELS, fontsize=7.6)
+    ax.set_xticks(range(cols))
+    ax.set_xticklabels(SCEN_SHORT, fontsize=7.2)
     ax.axhline(2.5, color="white", lw=2)
     ax.axvline(0.5, color="white", lw=2)
     ax.axvline(3.5, color="white", lw=1)
     ax.axvline(6.5, color="white", lw=1)
     ax.axvline(9.5, color="white", lw=1)
-    ax.set_title(title, loc="left", fontsize=7.8)
+    ax.set_title(title, loc="left", fontsize=8.8)
     return im
 
 
@@ -128,11 +135,12 @@ def fig3_heatmap_delta():
             (axes[1], M2, "(b) MisSel difference vs S3 (blue = better, red = worse)", 0.35, "{:.2f}", "RdBu_r")):
         norm = TwoSlopeNorm(vmin=-lim, vcenter=0.0, vmax=lim)
         im = _heatmap(M, ax, cmap, norm, title, fmt)
-        cb = fig.colorbar(im, ax=ax, fraction=0.025, pad=0.015, extend="both")
-        cb.ax.tick_params(labelsize=6.3)
+        cb = fig.colorbar(im, ax=ax, fraction=0.025, pad=0.015, extend="both", drawedges=True)
+        cb.dividers.set_linewidth(0.0)
+        cb.ax.tick_params(labelsize=7.2)
     fig.text(0.5, 0.005, "Columns: N0; N1/N2/N3 at nominal $\\eta$ = 0.1/0.2/0.3; N3b at $\\eta$ = 0.2/0.3. "
-             "White lines separate N0 and noise-mechanism blocks.", ha="center", fontsize=5.9, color="0.3")
-    fig.tight_layout(rect=(0, 0.03, 1, 1))
+             "White lines separate N0 and noise-mechanism blocks.", ha="center", fontsize=7.0, color="0.3")
+    fig.tight_layout(rect=(0, 0.035, 1, 1))
     fig.savefig(os.path.join(FIG, "fig3_heatmap_delta.pdf"))
     plt.close(fig)
 
@@ -144,12 +152,13 @@ def fig3_heatmap_delta():
             (axes[0], M1a, "viridis_r", "(a) Mean clean-test regret (absolute)"),
             (axes[1], M2a, "magma_r", "(b) Mis-selection rate at $\\varepsilon^*=0.01$ (absolute)")):
         im = _heatmap(M, ax, cmap, None, title, "")
-        cb = fig.colorbar(im, ax=ax, fraction=0.025, pad=0.015)
-        cb.ax.tick_params(labelsize=6.3)
+        cb = fig.colorbar(im, ax=ax, fraction=0.025, pad=0.015, drawedges=True)
+        cb.dividers.set_linewidth(0.0)
+        cb.ax.tick_params(labelsize=7.2)
     fig.text(0.5, 0.005, "Columns as in Fig. 3. White lines separate N0 and noise-mechanism blocks.",
-             ha="center", fontsize=5.9, color="0.3")
-    fig.tight_layout(rect=(0, 0.03, 1, 1))
-    fig.savefig(os.path.join(FIG, "figA1_heatmap_absolute.pdf"))
+             ha="center", fontsize=7.0, color="0.3")
+    fig.tight_layout(rect=(0, 0.035, 1, 1))
+    fig.savefig(os.path.join(FIG, "figH1_heatmap_absolute.pdf"))
     plt.close(fig)
 
 
@@ -199,7 +208,7 @@ def fig4_twopart():
 
 def fig5_diagnostics():
     em = A["em"]
-    fig, axes = plt.subplots(2, 2, figsize=(5.4, 5.4))
+    fig, axes = plt.subplots(2, 2, figsize=(5.35, 5.55))
     SC_TICK = ["N0", "1.1", "1.2", "1.3", "2.1", "2.2", "2.3", "3.1", "3.2", "3.3", "b.2", "b.3"]
     scs = SCEN
     x = np.arange(len(scs))
@@ -211,37 +220,39 @@ def fig5_diagnostics():
         fam = "N0" if sc == "N0" else sc.split("_")[0]
         col = "0.55" if fam == "N0" else MECH_COL[fam]
         xt = em[sc]["eta_true"]; xh = em[sc]["eta_hat"]; xs = em[sc]["eta_sym"]
-        ax.plot(xt, xh, "o", color=col, ms=4.6, mec="white", mew=0.5)
-        ax.plot(xt, xs, "^", color=col, ms=4.2, mfc="white", mew=1.1)
+        ax.plot(xt, xh, "o", color=col, ms=4.8, mec="white", mew=0.5)
+        ax.plot(xt, xs, "^", color=col, ms=4.4, mfc="white", mew=1.1)
         if sc in ("N0", "N1_0.3", "N2_0.3", "N3_0.3", "N3b_0.3"):
             ax.annotate({"N0": "N0", "N1_0.3": "N1 .3", "N2_0.3": "N2 .3", "N3_0.3": "N3 .3", "N3b_0.3": "N3b .3"}[sc],
-                        (xt, xh), textcoords="offset points", xytext=(4, 3), fontsize=5.4, color=col)
+                        (xt, xh), textcoords="offset points", xytext=(4, 3), fontsize=7.0, color=col)
     ax.set_xlabel("Macro class flip rate of true $T$")
     ax.set_ylabel("Estimated macro flip rate")
     ax.set_xlim(0, 0.41); ax.set_ylim(0, 0.41)
     ax.set_title("(a) Transition-matrix noise scale", loc="left")
-    h = [Line2D([0], [0], marker="o", color=MECH_COL[k], lw=0, ms=4.5, label=k) for k in ("N1", "N2", "N3", "N3b")]
-    h += [Line2D([0], [0], marker="o", color="0.3", lw=0, ms=4.5, label="$\\hat\\eta$ (full $T$)"),
-          Line2D([0], [0], marker="^", color="0.3", mfc="white", lw=0, ms=4.5, label="$\\hat\\eta_{sym}$")]
-    ax.legend(handles=h, frameon=False, fontsize=5.2, loc="upper left", ncol=2, handletextpad=0.2, columnspacing=0.7)
+    h = [Line2D([0], [0], marker="o", color=MECH_COL[k], lw=0, ms=4.8, label=k) for k in ("N1", "N2", "N3", "N3b")]
+    h += [Line2D([0], [0], marker="o", color="0.3", lw=0, ms=4.8, label="$\\hat{\\eta}$ (full $T$)"),
+          Line2D([0], [0], marker="^", color="0.3", mfc="white", lw=0, ms=4.8, label="$\\eta_{\\mathrm{sym}}$")]
+    ax.legend(handles=h, frameon=False, fontsize=7.0, loc="upper left", ncol=2, handletextpad=0.25, columnspacing=0.8)
 
-    # (b) diag MAE and NegRate (S9, T-hat)
+    # (b) diag MAE and NegRate (S9, T-hat); legend outside the axes
     ax = axes[0, 1]
     ax.bar(x - 0.2, [em[s]["diag_mae"] for s in scs], width=0.38, color="#7570b3", label="diag. MAE")
     ax.bar(x + 0.2, [em[s]["neg_rate"] for s in scs], width=0.38, color="#d95f02", label="NegRate ($\\hat{T}$, S9)")
-    ax.set_xticks(x); ax.set_xticklabels(SC_TICK, fontsize=5.4, rotation=90)
-    ax.set_ylim(0, 1.0)
-    ax.set_title("(b) $\\hat{T}$ error and negative losses", loc="left")
-    ax.legend(frameon=False, fontsize=5.6, loc="lower left", ncol=2)
+    ax.set_xticks(x); ax.set_xticklabels(SC_TICK, fontsize=7.2, rotation=90)
+    ax.set_ylim(0, 1.02)
+    ax.set_title("(b) $\\hat{T}$ error and negative losses", loc="left", pad=21)
+    ax.legend(frameon=False, fontsize=7.2, loc="lower right", bbox_to_anchor=(1.0, 1.015), ncol=2,
+              handletextpad=0.3, columnspacing=0.8)
 
-    # (c) memoriser share
+    # (c) memoriser share; legend outside the axes
     ax = axes[1, 0]
     for sel, col, mk in (("S3", "#1b9e77", "o"), ("S5", "#d95f02", "s"), ("S9", "#7570b3", "^"), ("S13b", "#e7298a", "v")):
-        ax.plot(x, [A["memoriser_share"][s][sel] for s in scs], marker=mk, color=col, lw=1.2, ms=3.3, label=sel)
-    ax.set_xticks(x); ax.set_xticklabels(SC_TICK, fontsize=5.4, rotation=90)
-    ax.set_ylabel("Memoriser share"); ax.set_ylim(-0.02, 0.82)
-    ax.set_title("(c) Memoriser share of selections", loc="left")
-    ax.legend(frameon=False, fontsize=5.6, ncol=4, loc="upper left", handletextpad=0.25, columnspacing=0.6)
+        ax.plot(x, [A["memoriser_share"][s][sel] for s in scs], marker=mk, color=col, lw=1.2, ms=3.6, label=sel)
+    ax.set_xticks(x); ax.set_xticklabels(SC_TICK, fontsize=7.2, rotation=90)
+    ax.set_ylabel("Memoriser share"); ax.set_ylim(-0.02, 0.84)
+    ax.set_title("(c) Memoriser share of selections", loc="left", pad=19)
+    ax.legend(frameon=False, fontsize=7.2, ncol=4, loc="lower center", bbox_to_anchor=(0.5, 1.015),
+              handletextpad=0.3, columnspacing=0.8)
 
     # (d) family share at key scenarios
     ax = axes[1, 1]
@@ -260,12 +271,12 @@ def fig5_diagnostics():
         vals = np.array([d[f] for d in data])
         ax.bar(xb, vals, bottom=bot, color=cols[f], label=f, width=0.70)
         bot += vals
-    ax.set_xticks(xb); ax.set_xticklabels(labels, fontsize=5.3)
+    ax.set_xticks(xb); ax.set_xticklabels(labels, fontsize=7.0)
     ax.set_ylabel("Family share"); ax.set_ylim(0, 1.0)
     ax.set_title("(d) Selected family share", loc="left")
-    ax.legend(frameon=False, fontsize=5.2, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.20),
+    ax.legend(frameon=False, fontsize=7.0, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.20),
               handlelength=1.2, columnspacing=0.7, handletextpad=0.3)
-    fig.tight_layout(h_pad=1.4, w_pad=1.2)
+    fig.tight_layout(h_pad=1.8, w_pad=1.3)
     fig.savefig(os.path.join(FIG, "fig5_diagnostics.pdf"))
     plt.close(fig)
 

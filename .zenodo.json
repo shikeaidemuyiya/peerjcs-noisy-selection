@@ -1,8 +1,16 @@
 {
-  "title": "When Noisy Validation Misleads: A Pre-Registered Audit of Model Selection under Label Noise in Tabular Learning (Stage 1 Registered Report archive)",
-  "description": "Stage 1 Registered Report archive: protocol (v4, frozen 2026-12-21), analysis code (39-configuration pool, 13 selection rules, noise generators, calibration), frozen dataset identifiers and SHA256 hashes (20 confirmatory + 8 backups), and pilot calibration outputs (32 realisations, 9,760 fits).",
+  "title": "When Labels Are Noisy in Model Selection: A Pre-Specified Audit of Tabular Cross-Validation and Noise-Correction Rules",
+  "description": "Confirmatory archive for a pre-specified audit of tabular model selection under pooled training-validation label noise: protocol v4 (frozen 2026-12-21), analysis code (39-configuration pool, 15 selection rules, noise generators, calibration), frozen dataset identifiers and SHA-256 hashes (20 confirmatory datasets plus backups), SHA-256 manifest of the 200 frozen splits, full per-realization results (2,400 realizations, 732,000 fits), confirmatory and supportive analyses (19 hypothesis tests, supportive two-part and LMM outputs, exploratory mechanism summaries), and IJMLC manuscript source.",
   "upload_type": "software",
   "license": "MIT",
+  "creators": [
+    {"name": "Wei, Peng", "affiliation": "Harbin Institute of Information Technology (HIIT)"},
+    {"name": "Jiang, Hao", "affiliation": "Harbin Institute of Information Technology (HIIT)"},
+    {"name": "Li, Jiaqi", "affiliation": "Harbin Institute of Information Technology (HIIT)"},
+    {"name": "Gao, Yunjie", "affiliation": "Harbin Institute of Information Technology (HIIT)"},
+    {"name": "Huang, Shiqi", "affiliation": "Harbin Institute of Information Technology (HIIT)"},
+    {"name": "Wang, He", "affiliation": "Harbin Institute of Information Technology (HIIT)"}
+  ],
   "keywords": [
     "label noise",
     "model selection",
@@ -10,7 +18,6 @@
     "tabular learning",
     "noise transition matrix",
     "confident learning",
-    "registered report",
     "reproducibility"
   ],
   "related_identifiers": [

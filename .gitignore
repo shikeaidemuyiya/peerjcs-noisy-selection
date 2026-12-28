@@ -16,3 +16,6 @@ paper/bibtmp.log
 paper/pass*.log
 paper/contact_sheet.png
 paper/check_*.png
+paper/build_check*.txt
+paper/bib_check.txt
+paper_archive_unused/

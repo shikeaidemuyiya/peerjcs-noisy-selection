@@ -54,7 +54,8 @@
 \bedition{2}nd edn.
 \bpublisher{Springer},
 \blocation{New York}
-(\byear{2009})
+(\byear{2009}).
+\doiurl{10.1007/978-0-387-84858-7}
 \end{bbook}
 \endbibitem
 
@@ -83,6 +84,7 @@
 \bvolume{7},
 \bfpage{91}
 (\byear{2006})
+\doiurl{10.1186/1471-2105-7-91}
 \end{barticle}
 \endbibitem
 
@@ -108,6 +110,7 @@
 \bvolume{13}(\bissue{2}),
 \bfpage{1484}
 (\byear{2023})
+\doiurl{10.1002/widm.1484}
 \end{barticle}
 \endbibitem
 
@@ -121,6 +124,7 @@
 \bvolume{2}(\bissue{4}),
 \bfpage{343}--\blpage{370}
 (\byear{1988})
+\doiurl{10.1023/a:1022873112823}
 \end{barticle}
 \endbibitem
 
@@ -135,6 +139,7 @@
 \bvolume{25}(\bissue{5}),
 \bfpage{845}--\blpage{869}
 (\byear{2014})
+\doiurl{10.1109/TNNLS.2013.2292894}
 \end{barticle}
 \endbibitem
 
@@ -291,6 +296,7 @@ pp. \bfpage{1137}--\blpage{1143}
 \bvolume{10}(\bissue{7}),
 \bfpage{1895}--\blpage{1923}
 (\byear{1998})
+\doiurl{10.1162/089976698300017197}
 \end{barticle}
 \endbibitem
 
@@ -365,6 +371,7 @@ vol. \bseriesno{33}
 \bvolume{34}(\bissue{11}),
 \bfpage{8135}--\blpage{8153}
 (\byear{2023})
+\doiurl{10.1109/TNNLS.2022.3152527}
 \end{barticle}
 \endbibitem
 
@@ -378,6 +385,7 @@ vol. \bseriesno{33}
 \bvolume{38}(\bissue{3}),
 \bfpage{447}--\blpage{461}
 (\byear{2016})
+\doiurl{10.1109/TPAMI.2015.2456899}
 \end{barticle}
 \endbibitem
 
@@ -393,6 +401,7 @@ vol. \bseriesno{33}
 \bvolume{70},
 \bfpage{1373}--\blpage{1411}
 (\byear{2021})
+\doiurl{10.1613/jair.1.12125}
 \end{barticle}
 \endbibitem
 
@@ -449,6 +458,7 @@ In: \bbtitle{International Conference on Learning Representations (ICLR)}
 \bvolume{81},
 \bfpage{84}--\blpage{90}
 (\byear{2022})
+\doiurl{10.1016/j.inffus.2021.11.011}
 \end{barticle}
 \endbibitem
 
@@ -463,7 +473,8 @@ In: \bbtitle{International Conference on Learning Representations (ICLR)}
 In: \bbtitle{Advances in Neural Information Processing Systems: Datasets and
   Benchmarks Track},
 vol. \bseriesno{35}
-(\byear{2022})
+(\byear{2022}).
+\doiurl{10.52202/068431-0037}
 \end{bchapter}
 \endbibitem
 
@@ -476,6 +487,7 @@ vol. \bseriesno{35}
 \bvolume{45}(\bissue{1}),
 \bfpage{5}--\blpage{32}
 (\byear{2001})
+\doiurl{10.1023/A:1010933404324}
 \end{barticle}
 \endbibitem
 
@@ -508,6 +520,7 @@ pp. \bfpage{35}--\blpage{61}.
 \bvolume{115}(\bissue{11}),
 \bfpage{2600}--\blpage{2606}
 (\byear{2018})
+\doiurl{10.1073/pnas.1708274114}
 \end{barticle}
 \endbibitem
 
@@ -522,6 +535,7 @@ pp. \bfpage{35}--\blpage{61}.
 \bvolume{6}(\bissue{1}),
 \bfpage{29}--\blpage{42}
 (\byear{2022})
+\doiurl{10.1038/s41562-021-01193-7}
 \end{barticle}
 \endbibitem
 
@@ -534,6 +548,7 @@ pp. \bfpage{35}--\blpage{61}.
 \bvolume{82}(\bissue{397}),
 \bfpage{171}--\blpage{185}
 (\byear{1987})
+\doiurl{10.1080/01621459.1987.10478410}
 \end{barticle}
 \endbibitem
 
@@ -546,7 +561,8 @@ pp. \bfpage{35}--\blpage{61}.
 \bbtitle{An Introduction to the Bootstrap}.
 \bpublisher{Chapman \& Hall},
 \blocation{New York}
-(\byear{1993})
+(\byear{1993}).
+\doiurl{10.1007/978-1-4899-4541-9}
 \end{bbook}
 \endbibitem
 
@@ -559,6 +575,7 @@ pp. \bfpage{35}--\blpage{61}.
 \bvolume{114}(\bissue{3}),
 \bfpage{494}--\blpage{509}
 (\byear{1993})
+\doiurl{10.1037/0033-2909.114.3.494}
 \end{barticle}
 \endbibitem
 
@@ -585,6 +602,7 @@ pp. \bfpage{35}--\blpage{61}.
 \bvolume{1}(\bissue{2}),
 \bfpage{259}--\blpage{269}
 (\byear{2018})
+\doiurl{10.1177/2515245918770963}
 \end{barticle}
 \endbibitem
 
@@ -601,6 +619,7 @@ pp. \bfpage{35}--\blpage{61}.
 \bvolume{15}(\bissue{2}),
 \bfpage{49}--\blpage{60}
 (\byear{2014})
+\doiurl{10.1145/2641190.2641198}
 \end{barticle}
 \endbibitem
 
@@ -674,7 +693,8 @@ pp. \bfpage{1321}--\blpage{1330}
 In: \bbtitle{Proceedings of the 22nd ACM SIGKDD International Conference on
   Knowledge Discovery and Data Mining},
 pp. \bfpage{785}--\blpage{794}
-(\byear{2016})
+(\byear{2016}).
+\doiurl{10.1145/2939672.2939785}
 \end{bchapter}
 \endbibitem
 
