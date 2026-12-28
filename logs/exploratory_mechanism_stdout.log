@@ -1,0 +1,108 @@
+=== Scenario diagnostics (nominal eta, realised pooled flip rate, macro class flip rate, VIR median [IQR], retained) ===
+N0       nom=0.0 realised=0.0000 macro_true=0.000 hat=0.105 retroS13a=0.904 retroS13b=0.889 VIR med=1.24 [1.07,3.33] mean=253.0
+N1_0.1   nom=0.1 realised=0.0995 macro_true=0.099 hat=0.196 retroS13a=0.818 retroS13b=0.785 VIR med=1.65 [1.50,4.13] mean=5.4
+N1_0.2   nom=0.2 realised=0.1991 macro_true=0.199 hat=0.286 retroS13a=0.729 retroS13b=0.686 VIR med=3.21 [2.33,8.70] mean=5.6
+N1_0.3   nom=0.3 realised=0.3012 macro_true=0.300 hat=0.374 retroS13a=0.636 retroS13b=0.589 VIR med=7.52 [4.44,15.62] mean=13.4
+N2_0.1   nom=0.1 realised=0.0823 macro_true=0.074 hat=0.174 retroS13a=0.835 retroS13b=0.804 VIR med=1.50 [1.27,3.40] mean=5.5
+N2_0.2   nom=0.2 realised=0.1646 macro_true=0.149 hat=0.237 retroS13a=0.774 retroS13b=0.726 VIR med=1.97 [1.63,5.77] mean=4.6
+N2_0.3   nom=0.3 realised=0.2467 macro_true=0.225 hat=0.292 retroS13a=0.719 retroS13b=0.652 VIR med=3.22 [2.04,6.84] mean=5.0
+N3_0.1   nom=0.1 realised=0.0989 macro_true=0.143 hat=0.162 retroS13a=0.864 retroS13b=0.841 VIR med=1.44 [1.27,2.66] mean=3.9
+N3_0.2   nom=0.2 realised=0.1999 macro_true=0.264 hat=0.188 retroS13a=0.837 retroS13b=0.807 VIR med=1.75 [1.29,2.86] mean=3.1
+N3_0.3   nom=0.3 realised=0.2999 macro_true=0.374 hat=0.212 retroS13a=0.813 retroS13b=0.775 VIR med=2.03 [1.34,3.40] mean=2.9
+N3b_0.2  nom=0.2 realised=0.1995 macro_true=0.234 hat=0.221 retroS13a=0.797 retroS13b=0.755 VIR med=2.08 [1.63,3.27] mean=3.6
+N3b_0.3  nom=0.3 realised=0.2999 macro_true=0.330 hat=0.273 retroS13a=0.742 retroS13b=0.686 VIR med=3.14 [1.93,5.05] mean=4.5
+retained ranges: {'S13a': [0.6357831050223937, 0.9041382705750332], 'S13b': [0.5891592925505819, 0.8886155895534751]} S13b memoriser mean range: [0.41, 0.75]
+
+=== Switch-decision analysis (sel vs S3; changed = different selected configuration) ===
+S9_all       same=81.0% changed=456 (19.0%) diff mean=+0.0054 CI=[+0.0008,+0.0102] med=+0.0022 win=36.6% CIwin=[0.29,0.45]
+S10_all      same=95.0% changed=120 (5.0%) diff mean=-0.0007 CI=[-0.0066,+0.0055] med=+0.0000 win=43.3% CIwin=[0.32,0.52]
+S8_all       same=82.5% changed=421 (17.5%) diff mean=-0.0069 CI=[-0.0190,+0.0029] med=+0.0000 win=47.3% CIwin=[0.40,0.54]
+S5_all       same=24.1% changed=1821 (75.9%) diff mean=-0.0006 CI=[-0.0031,+0.0020] med=+0.0000 win=42.0% CIwin=[0.37,0.47]
+S8_N2high    same=82.5% changed=70 (17.5%) diff mean=-0.0099 CI=[-0.0153,-0.0056] med=-0.0051 win=70.0% CIwin=[0.62,0.80]
+S8_N3high    same=64.5% changed=142 (35.5%) diff mean=-0.0181 CI=[-0.0543,+0.0102] med=+0.0000 win=49.3% CIwin=[0.34,0.66]
+S5_N2high    same=23.5% changed=306 (76.5%) diff mean=-0.0002 CI=[-0.0038,+0.0039] med=+0.0000 win=40.2% CIwin=[0.31,0.50]
+S5_N3high    same=22.5% changed=310 (77.5%) diff mean=-0.0045 CI=[-0.0083,-0.0004] med=-0.0041 win=58.1% CIwin=[0.50,0.66]
+
+=== Exploratory mechanism layers (dataset-level mean diff vs S3, median, win share, bootstrap CI) ===
+S8  N2high_all   n=20 mean=-0.00173 CI=[-0.00269,-0.00090] median=-0.00081 win=80%
+S8  N2high_K2    n=10 mean=-0.00247 CI=[-0.00401,-0.00106] median=-0.00134 win=100%
+S8  N2high_Kge3  n=10 mean=-0.00098 CI=[-0.00178,-0.00030] median=-0.00053 win=60%
+S8  N3high_all   n=20 mean=-0.00644 CI=[-0.02176,+0.00335] median=+0.00007 win=45%
+S8  N3high_K2    n=10 mean=-0.01632 CI=[-0.04392,+0.00043] median=-0.00052 win=50%
+S8  N3high_Kge3  n=10 mean=+0.00345 CI=[-0.00035,+0.00935] median=+0.00109 win=40%
+S8  high_all     n=20 mean=-0.00408 CI=[-0.01168,+0.00087] median=-0.00090 win=75%
+S8  high_K2      n=10 mean=-0.00940 CI=[-0.02308,-0.00118] median=-0.00111 win=100%
+S8  high_Kge3    n=10 mean=+0.00124 CI=[-0.00070,+0.00423] median=-0.00002 win=50%
+S5  N2high_all   n=20 mean=-0.00013 CI=[-0.00293,+0.00292] median=-0.00069 win=55%
+S5  N2high_K2    n=10 mean=-0.00281 CI=[-0.00593,-0.00001] median=-0.00127 win=70%
+S5  N2high_Kge3  n=10 mean=+0.00255 CI=[-0.00166,+0.00716] median=+0.00346 win=40%
+S5  N3high_all   n=20 mean=-0.00346 CI=[-0.00636,-0.00027] median=-0.00362 win=85%
+S5  N3high_K2    n=10 mean=-0.00529 CI=[-0.00723,-0.00341] median=-0.00445 win=100%
+S5  N3high_Kge3  n=10 mean=-0.00163 CI=[-0.00699,+0.00391] median=-0.00315 win=70%
+S5  high_all     n=20 mean=-0.00179 CI=[-0.00386,+0.00075] median=-0.00193 win=70%
+S5  high_K2      n=10 mean=-0.00405 CI=[-0.00593,-0.00225] median=-0.00308 win=90%
+S5  high_Kge3    n=10 mean=+0.00046 CI=[-0.00287,+0.00469] median=-0.00051 win=50%
+S9  N2high_all   n=20 mean=-0.00033 CI=[-0.00113,+0.00045] median=+0.00000 win=40%
+S9  N2high_K2    n=10 mean=-0.00067 CI=[-0.00199,+0.00060] median=-0.00013 win=50%
+S9  N2high_Kge3  n=10 mean=-0.00000 CI=[-0.00088,+0.00081] median=+0.00000 win=30%
+S9  N3high_all   n=20 mean=+0.00157 CI=[-0.00028,+0.00434] median=+0.00013 win=40%
+S9  N3high_K2    n=10 mean=+0.00011 CI=[-0.00075,+0.00095] median=+0.00013 win=30%
+S9  N3high_Kge3  n=10 mean=+0.00303 CI=[-0.00050,+0.00825] median=+0.00020 win=50%
+S9  high_all     n=20 mean=+0.00062 CI=[-0.00055,+0.00214] median=+0.00022 win=45%
+S9  high_K2      n=10 mean=-0.00028 CI=[-0.00120,+0.00058] median=-0.00039 win=50%
+S9  high_Kge3    n=10 mean=+0.00151 CI=[-0.00055,+0.00422] median=+0.00054 win=40%
+S12 N2high_all   n=20 mean=+0.00933 CI=[+0.00680,+0.01223] median=+0.00721 win=0%
+S12 N2high_K2    n=10 mean=+0.00770 CI=[+0.00476,+0.01124] median=+0.00609 win=0%
+S12 N2high_Kge3  n=10 mean=+0.01097 CI=[+0.00720,+0.01546] median=+0.00898 win=0%
+S12 N3high_all   n=20 mean=-0.02219 CI=[-0.04243,-0.00620] median=-0.00901 win=75%
+S12 N3high_K2    n=10 mean=-0.04074 CI=[-0.07477,-0.01332] median=-0.01423 win=100%
+S12 N3high_Kge3  n=10 mean=-0.00365 CI=[-0.01455,+0.00597] median=-0.00093 win=50%
+S12 high_all     n=20 mean=-0.00643 CI=[-0.01701,+0.00222] median=+0.00026 win=50%
+S12 high_K2      n=10 mean=-0.01652 CI=[-0.03405,-0.00178] median=-0.00434 win=70%
+S12 high_Kge3    n=10 mean=+0.00366 CI=[-0.00270,+0.00941] median=+0.00516 win=30%
+
+=== H1 noise harm by K (S3 high-noise minus N0, dataset-level regret) ===
+high_all    all   n=20 mean=+0.02000 CI=[+0.01258,+0.02958] med=+0.01580
+high_all    K2    n=10 mean=+0.02895 CI=[+0.01601,+0.04462] med=+0.01723
+high_all    Kge3  n=10 mean=+0.01104 CI=[+0.00729,+0.01469] med=+0.01226
+N2high_all  all   n=20 mean=+0.00551 CI=[+0.00281,+0.00845] med=+0.00339
+N2high_all  K2    n=10 mean=+0.00607 CI=[+0.00177,+0.01141] med=+0.00238
+N2high_all  Kge3  n=10 mean=+0.00496 CI=[+0.00200,+0.00802] med=+0.00477
+N3high_all  all   n=20 mean=+0.03448 CI=[+0.01991,+0.05292] med=+0.02537
+N3high_all  K2    n=10 mean=+0.05183 CI=[+0.02634,+0.08329] med=+0.03268
+N3high_all  Kge3  n=10 mean=+0.01712 CI=[+0.00957,+0.02527] med=+0.01509
+
+=== S12 (5% clean reference) minus S3 by scenario (dataset-level paired; negative S12 better) ===
+N0       regret diff=+0.0077 CI=[+0.0049,+0.0107] win=10% | mis diff=+0.210 CI=[+0.125,+0.300] win=5%
+N1_0.1   regret diff=+0.0105 CI=[+0.0061,+0.0155] win=0% | mis diff=+0.250 CI=[+0.155,+0.350] win=0%
+N1_0.2   regret diff=+0.0100 CI=[+0.0061,+0.0142] win=0% | mis diff=+0.200 CI=[+0.110,+0.300] win=5%
+N1_0.3   regret diff=+0.0086 CI=[+0.0036,+0.0137] win=10% | mis diff=+0.195 CI=[+0.115,+0.280] win=5%
+N2_0.1   regret diff=+0.0082 CI=[+0.0055,+0.0111] win=5% | mis diff=+0.215 CI=[+0.120,+0.320] win=10%
+N2_0.2   regret diff=+0.0104 CI=[+0.0076,+0.0134] win=0% | mis diff=+0.205 CI=[+0.125,+0.285] win=5%
+N2_0.3   regret diff=+0.0083 CI=[+0.0049,+0.0123] win=10% | mis diff=+0.105 CI=[+0.030,+0.185] win=15%
+N3_0.1   regret diff=+0.0022 CI=[-0.0050,+0.0091] win=40% | mis diff=-0.005 CI=[-0.130,+0.110] win=35%
+N3_0.2   regret diff=-0.0134 CI=[-0.0297,-0.0006] win=70% | mis diff=-0.210 CI=[-0.385,-0.035] win=65%
+N3_0.3   regret diff=-0.0309 CI=[-0.0562,-0.0107] win=70% | mis diff=-0.200 CI=[-0.365,-0.045] win=55%
+N3b_0.2  regret diff=-0.0084 CI=[-0.0235,+0.0052] win=50% | mis diff=-0.180 CI=[-0.335,-0.035] win=65%
+N3b_0.3  regret diff=-0.0366 CI=[-0.0634,-0.0123] win=65% | mis diff=-0.230 CI=[-0.400,-0.070] win=65%
+
+=== E5/E6/E3 summaries (high N2/N3) ===
+S3   high-N2/N3 regret mean=0.02724 mis=0.566
+S9   high-N2/N3 regret mean=0.02786 mis=0.583
+S9b  high-N2/N3 regret mean=0.02774 mis=0.579
+S10  high-N2/N3 regret mean=0.02730 mis=0.570
+S13a high-N2/N3 regret mean=0.06152 mis=0.870
+S13b high-N2/N3 regret mean=0.06836 mis=0.897
+S13a-S13b: mean=-0.00685 CI=[-0.01594,-0.00040] med=-0.00429 win=75%
+S9-S13a: mean=-0.03366 CI=[-0.04161,-0.02565] med=-0.03148 win=95%
+S9-S13b: mean=-0.04050 CI=[-0.05263,-0.02966] med=-0.03390 win=100%
+n_pool low: n=7 S3 excess mean=+0.02557 CI=[+0.01311,+0.04463] med=+0.01611
+n_pool mid: n=7 S3 excess mean=+0.01004 CI=[+0.00575,+0.01430] med=+0.00925
+n_pool high: n=6 S3 excess mean=+0.02510 CI=[+0.01170,+0.04288] med=+0.01851
+
+=== Test-set discretisation (frozen splits, seed 0) ===
+n_test range 110-1286; one-sample error 0.08-0.91pp; 0.01*n_test 1.1-12.9 samples; # datasets with 1% within 1-5 samples: 13/20
+smallest n_test: monks-problems-1=110, balance-scale=126, diabetes=154, vehicle=168, tic-tac-toe=191
+
+E4b status: not computed in the frozen confirmatory pass (no LR/RF transition-matrix sensitivity stored); disclosed as not performed
+WROTE D:\trae-workspace\projects\peerjcs-noisy-selection\results\exploratory_mechanism.json D:\trae-workspace\projects\peerjcs-noisy-selection\results\exploratory_mechanism_summary.txt

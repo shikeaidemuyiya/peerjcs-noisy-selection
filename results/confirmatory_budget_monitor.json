@@ -1,0 +1,28 @@
+[
+ {
+  "node": 240,
+  "label": "10%",
+  "completed": 240,
+  "total": 2400,
+  "cum_cpu_h": 20.18312065972222,
+  "avg_cpu_h_per_realization": 0.08409633608217593,
+  "projected_total_cpu_h": 201.83120659722223,
+  "b_max_cpu_h": 750.0,
+  "elapsed_min": 270.9854092915853,
+  "time": "2026-12-23 12:37:43",
+  "within_budget": true
+ },
+ {
+  "node": 600,
+  "label": "25%",
+  "completed": 600,
+  "total": 2400,
+  "cum_cpu_h": 58.44736545138889,
+  "avg_cpu_h_per_realization": 0.09741227575231481,
+  "projected_total_cpu_h": 233.78946180555556,
+  "b_max_cpu_h": 750.0,
+  "elapsed_min": 726.8844167749087,
+  "time": "2026-12-23 20:13:37",
+  "within_budget": true
+ }
+]

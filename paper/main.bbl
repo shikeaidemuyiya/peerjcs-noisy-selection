@@ -1,0 +1,681 @@
+%% BioMed_Central_Bib_Style_v1.01
+
+\begin{thebibliography}{42}
+% BibTex style file: bmc-mathphys.bst (version 2.1), 2014-07-24
+\ifx \bisbn   \undefined \def \bisbn  #1{ISBN #1}\fi
+\ifx \binits  \undefined \def \binits#1{#1}\fi
+\ifx \bauthor  \undefined \def \bauthor#1{#1}\fi
+\ifx \batitle  \undefined \def \batitle#1{#1}\fi
+\ifx \bjtitle  \undefined \def \bjtitle#1{#1}\fi
+\ifx \bvolume  \undefined \def \bvolume#1{\textbf{#1}}\fi
+\ifx \byear  \undefined \def \byear#1{#1}\fi
+\ifx \bissue  \undefined \def \bissue#1{#1}\fi
+\ifx \bfpage  \undefined \def \bfpage#1{#1}\fi
+\ifx \blpage  \undefined \def \blpage #1{#1}\fi
+\ifx \burl  \undefined \def \burl#1{\textsf{#1}}\fi
+\ifx \doiurl  \undefined \def \doiurl#1{\url{https://doi.org/#1}}\fi
+\ifx \betal  \undefined \def \betal{\textit{et al.}}\fi
+\ifx \binstitute  \undefined \def \binstitute#1{#1}\fi
+\ifx \binstitutionaled  \undefined \def \binstitutionaled#1{#1}\fi
+\ifx \bctitle  \undefined \def \bctitle#1{#1}\fi
+\ifx \beditor  \undefined \def \beditor#1{#1}\fi
+\ifx \bpublisher  \undefined \def \bpublisher#1{#1}\fi
+\ifx \bbtitle  \undefined \def \bbtitle#1{#1}\fi
+\ifx \bedition  \undefined \def \bedition#1{#1}\fi
+\ifx \bseriesno  \undefined \def \bseriesno#1{#1}\fi
+\ifx \blocation  \undefined \def \blocation#1{#1}\fi
+\ifx \bsertitle  \undefined \def \bsertitle#1{#1}\fi
+\ifx \bsnm \undefined \def \bsnm#1{#1}\fi
+\ifx \bsuffix \undefined \def \bsuffix#1{#1}\fi
+\ifx \bparticle \undefined \def \bparticle#1{#1}\fi
+\ifx \barticle \undefined \def \barticle#1{#1}\fi
+\bibcommenthead
+\ifx \bconfdate \undefined \def \bconfdate #1{#1}\fi
+\ifx \botherref \undefined \def \botherref #1{#1}\fi
+\ifx \url \undefined \def \url#1{\textsf{#1}}\fi
+\ifx \bchapter \undefined \def \bchapter#1{#1}\fi
+\ifx \bbook \undefined \def \bbook#1{#1}\fi
+\ifx \bcomment \undefined \def \bcomment#1{#1}\fi
+\ifx \oauthor \undefined \def \oauthor#1{#1}\fi
+\ifx \citeauthoryear \undefined \def \citeauthoryear#1{#1}\fi
+\ifx \endbibitem  \undefined \def \endbibitem {}\fi
+\ifx \bconflocation  \undefined \def \bconflocation#1{#1}\fi
+\ifx \arxivurl  \undefined \def \arxivurl#1{\textsf{#1}}\fi
+\csname PreBibitemsHook\endcsname
+
+%%% 1
+\bibitem[\protect\citeauthoryear{Hastie et~al.}{2009}]{hastie2009elements}
+\begin{bbook}
+\bauthor{\bsnm{Hastie}, \binits{T.}},
+\bauthor{\bsnm{Tibshirani}, \binits{R.}},
+\bauthor{\bsnm{Friedman}, \binits{J.}}:
+\bbtitle{The Elements of Statistical Learning: Data Mining, Inference, and
+  Prediction},
+\bedition{2}nd edn.
+\bpublisher{Springer},
+\blocation{New York}
+(\byear{2009})
+\end{bbook}
+\endbibitem
+
+%%% 2
+\bibitem[\protect\citeauthoryear{Cawley and Talbot}{2010}]{cawley2010over}
+\begin{barticle}
+\bauthor{\bsnm{Cawley}, \binits{G.C.}},
+\bauthor{\bsnm{Talbot}, \binits{N.L.C.}}:
+\batitle{On over-fitting in model selection and subsequent selection bias in
+  performance evaluation}.
+\bjtitle{Journal of Machine Learning Research}
+\bvolume{11},
+\bfpage{2079}--\blpage{2107}
+(\byear{2010})
+\end{barticle}
+\endbibitem
+
+%%% 3
+\bibitem[\protect\citeauthoryear{Varma and Simon}{2006}]{varma2006bias}
+\begin{barticle}
+\bauthor{\bsnm{Varma}, \binits{S.}},
+\bauthor{\bsnm{Simon}, \binits{R.}}:
+\batitle{Bias in error estimation when using cross-validation for model
+  selection}.
+\bjtitle{BMC Bioinformatics}
+\bvolume{7},
+\bfpage{91}
+(\byear{2006})
+\end{barticle}
+\endbibitem
+
+%%% 4
+\bibitem[\protect\citeauthoryear{Bischl
+  et~al.}{2023}]{bischl2023hyperparameter}
+\begin{barticle}
+\bauthor{\bsnm{Bischl}, \binits{B.}},
+\bauthor{\bsnm{Binder}, \binits{M.}},
+\bauthor{\bsnm{Lang}, \binits{M.}},
+\bauthor{\bsnm{Pielok}, \binits{T.}},
+\bauthor{\bsnm{Richter}, \binits{J.}},
+\bauthor{\bsnm{Coors}, \binits{S.}},
+\bauthor{\bsnm{Thomas}, \binits{J.}},
+\bauthor{\bsnm{Ullmann}, \binits{T.}},
+\bauthor{\bsnm{Becker}, \binits{M.}},
+\bauthor{\bsnm{Boulesteix}, \binits{A.-L.}},
+\bauthor{\bsnm{Deng}, \binits{D.}},
+\bauthor{\bsnm{Lindauer}, \binits{M.}}:
+\batitle{Hyperparameter optimization: foundations, algorithms, best practices,
+  and open challenges}.
+\bjtitle{WIREs Data Mining and Knowledge Discovery}
+\bvolume{13}(\bissue{2}),
+\bfpage{1484}
+(\byear{2023})
+\end{barticle}
+\endbibitem
+
+%%% 5
+\bibitem[\protect\citeauthoryear{Angluin and Laird}{1988}]{angluin1988learning}
+\begin{barticle}
+\bauthor{\bsnm{Angluin}, \binits{D.}},
+\bauthor{\bsnm{Laird}, \binits{P.}}:
+\batitle{Learning from noisy examples}.
+\bjtitle{Machine Learning}
+\bvolume{2}(\bissue{4}),
+\bfpage{343}--\blpage{370}
+(\byear{1988})
+\end{barticle}
+\endbibitem
+
+%%% 6
+\bibitem[\protect\citeauthoryear{Fr{\'e}nay and
+  Verleysen}{2014}]{frenay2014classification}
+\begin{barticle}
+\bauthor{\bsnm{Fr{\'e}nay}, \binits{B.}},
+\bauthor{\bsnm{Verleysen}, \binits{M.}}:
+\batitle{Classification in the presence of label noise: a survey}.
+\bjtitle{IEEE Transactions on Neural Networks and Learning Systems}
+\bvolume{25}(\bissue{5}),
+\bfpage{845}--\blpage{869}
+(\byear{2014})
+\end{barticle}
+\endbibitem
+
+%%% 7
+\bibitem[\protect\citeauthoryear{Natarajan
+  et~al.}{2013}]{natarajan2013learning}
+\begin{bchapter}
+\bauthor{\bsnm{Natarajan}, \binits{N.}},
+\bauthor{\bsnm{Dhillon}, \binits{I.S.}},
+\bauthor{\bsnm{Ravikumar}, \binits{P.K.}},
+\bauthor{\bsnm{Tewari}, \binits{A.}}:
+\bctitle{Learning with noisy labels}.
+In: \bbtitle{Advances in Neural Information Processing Systems},
+vol. \bseriesno{26},
+pp. \bfpage{1196}--\blpage{1204}
+(\byear{2013})
+\end{bchapter}
+\endbibitem
+
+%%% 8
+\bibitem[\protect\citeauthoryear{Patrini et~al.}{2017}]{patrini2017making}
+\begin{bchapter}
+\bauthor{\bsnm{Patrini}, \binits{G.}},
+\bauthor{\bsnm{Rozza}, \binits{A.}},
+\bauthor{\bsnm{Krishna~Menon}, \binits{A.}},
+\bauthor{\bsnm{Nock}, \binits{R.}},
+\bauthor{\bsnm{Qu}, \binits{L.}}:
+\bctitle{Making deep neural networks robust to label noise: a loss correction
+  approach}.
+In: \bbtitle{Proceedings of the IEEE Conference on Computer Vision and Pattern
+  Recognition (CVPR)},
+pp. \bfpage{1944}--\blpage{1952}
+(\byear{2017})
+\end{bchapter}
+\endbibitem
+
+%%% 9
+\bibitem[\protect\citeauthoryear{Chen et~al.}{2021}]{chen2021robustness}
+\begin{bchapter}
+\bauthor{\bsnm{Chen}, \binits{P.}},
+\bauthor{\bsnm{Ye}, \binits{J.}},
+\bauthor{\bsnm{Chen}, \binits{G.}},
+\bauthor{\bsnm{Zhao}, \binits{J.}},
+\bauthor{\bsnm{Heng}, \binits{P.-A.}}:
+\bctitle{Robustness of accuracy metric and its inspirations in learning with
+  noisy labels}.
+In: \bbtitle{Proceedings of the AAAI Conference on Artificial Intelligence},
+vol. \bseriesno{35},
+pp. \bfpage{11451}--\blpage{11461}
+(\byear{2021}).
+\doiurl{10.1609/aaai.v35i13.17364}
+\end{bchapter}
+\endbibitem
+
+%%% 10
+\bibitem[\protect\citeauthoryear{Toner and Storkey}{2024}]{toner2024noisy}
+\begin{botherref}
+\oauthor{\bsnm{Toner}, \binits{W.}},
+\oauthor{\bsnm{Storkey}, \binits{A.}}:
+Noisy early stopping for noisy labels.
+arXiv preprint arXiv:2409.06830
+(2024)
+\end{botherref}
+\endbibitem
+
+%%% 11
+\bibitem[\protect\citeauthoryear{Herde et~al.}{2025}]{herde2025crowdhpo}
+\begin{botherref}
+\oauthor{\bsnm{Herde}, \binits{M.}},
+\oauthor{\bsnm{L{\"u}hrs}, \binits{L.}},
+\oauthor{\bsnm{Huseljic}, \binits{D.}},
+\oauthor{\bsnm{Sick}, \binits{B.}}:
+crowd-hpo: realistic hyperparameter optimization and benchmarking for learning
+  from crowds with noisy labels.
+arXiv preprint arXiv:2504.09085
+(2025)
+\end{botherref}
+\endbibitem
+
+%%% 12
+\bibitem[\protect\citeauthoryear{Wen et~al.}{2021}]{wen2021ensemble}
+\begin{botherref}
+\oauthor{\bsnm{Wen}, \binits{Y.}},
+\oauthor{\bsnm{Kalander}, \binits{M.}},
+\oauthor{\bsnm{Su}, \binits{C.}},
+\oauthor{\bsnm{Pan}, \binits{L.}}:
+An ensemble noise-robust k-fold cross-validation selection method for noisy
+  labels.
+arXiv preprint arXiv:2107.02347
+(2021)
+\end{botherref}
+\endbibitem
+
+%%% 13
+\bibitem[\protect\citeauthoryear{Yang et~al.}{2026}]{yang2026progressive}
+\begin{barticle}
+\bauthor{\bsnm{Yang}, \binits{C.}},
+\bauthor{\bsnm{Xiong}, \binits{S.}},
+\bauthor{\bsnm{Wu}, \binits{Y.}},
+\bauthor{\bsnm{Yang}, \binits{S.}},
+\bauthor{\bsnm{Feng}, \binits{Z.}},
+\bauthor{\bsnm{Wang}, \binits{J.}},
+\bauthor{\bsnm{Sun}, \binits{J.}},
+\bauthor{\bsnm{Yang}, \binits{Y.}}:
+\batitle{Progressive cross-validation learning for signal classification with
+  noisy labels}.
+\bjtitle{Pattern Recognition}
+\bvolume{172},
+\bfpage{112473}
+(\byear{2026})
+\doiurl{10.1016/j.patcog.2025.112473}
+\end{barticle}
+\endbibitem
+
+%%% 14
+\bibitem[\protect\citeauthoryear{Yuan et~al.}{2026}]{yuan2026early}
+\begin{barticle}
+\bauthor{\bsnm{Yuan}, \binits{S.}},
+\bauthor{\bsnm{Li}, \binits{M.}},
+\bauthor{\bsnm{Feng}, \binits{L.}},
+\bauthor{\bsnm{Han}, \binits{B.}},
+\bauthor{\bsnm{Niu}, \binits{G.}},
+\bauthor{\bsnm{Sugiyama}, \binits{M.}},
+\bauthor{\bsnm{Liu}, \binits{T.}}:
+\batitle{Early stopping without validation data in weakly supervised learning}.
+\bjtitle{IEEE Transactions on Pattern Analysis and Machine Intelligence}
+\bvolume{48}(\bissue{11}),
+\bfpage{14071}--\blpage{14086}
+(\byear{2026})
+\doiurl{10.1109/TPAMI.2026.3712551}
+\end{barticle}
+\endbibitem
+
+%%% 15
+\bibitem[\protect\citeauthoryear{Kohavi}{1995}]{kohavi1995study}
+\begin{bchapter}
+\bauthor{\bsnm{Kohavi}, \binits{R.}}:
+\bctitle{A study of cross-validation and bootstrap for accuracy estimation and
+  model selection}.
+In: \bbtitle{Proceedings of the International Joint Conference on Artificial
+  Intelligence (IJCAI)},
+pp. \bfpage{1137}--\blpage{1143}
+(\byear{1995})
+\end{bchapter}
+\endbibitem
+
+%%% 16
+\bibitem[\protect\citeauthoryear{Dietterich}{1998}]{dietterich1998approximate}
+\begin{barticle}
+\bauthor{\bsnm{Dietterich}, \binits{T.G.}}:
+\batitle{Approximate statistical tests for comparing supervised classification
+  learning algorithms}.
+\bjtitle{Neural Computation}
+\bvolume{10}(\bissue{7}),
+\bfpage{1895}--\blpage{1923}
+(\byear{1998})
+\end{barticle}
+\endbibitem
+
+%%% 17
+\bibitem[\protect\citeauthoryear{Dem{\v{s}}ar}{2006}]{demsar2006statistical}
+\begin{barticle}
+\bauthor{\bsnm{Dem{\v{s}}ar}, \binits{J.}}:
+\batitle{Statistical comparisons of classifiers over multiple data sets}.
+\bjtitle{Journal of Machine Learning Research}
+\bvolume{7},
+\bfpage{1}--\blpage{30}
+(\byear{2006})
+\end{barticle}
+\endbibitem
+
+%%% 18
+\bibitem[\protect\citeauthoryear{Han et~al.}{2018}]{han2018coteaching}
+\begin{bchapter}
+\bauthor{\bsnm{Han}, \binits{B.}},
+\bauthor{\bsnm{Yao}, \binits{Q.}},
+\bauthor{\bsnm{Yu}, \binits{X.}},
+\bauthor{\bsnm{Niu}, \binits{G.}},
+\bauthor{\bsnm{Xu}, \binits{M.}},
+\bauthor{\bsnm{Hu}, \binits{W.}},
+\bauthor{\bsnm{Tsang}, \binits{I.}},
+\bauthor{\bsnm{Sugiyama}, \binits{M.}}:
+\bctitle{Co-teaching: robust training of deep neural networks with extremely
+  noisy labels}.
+In: \bbtitle{Advances in Neural Information Processing Systems},
+vol. \bseriesno{31},
+pp. \bfpage{8527}--\blpage{8537}
+(\byear{2018})
+\end{bchapter}
+\endbibitem
+
+%%% 19
+\bibitem[\protect\citeauthoryear{Li et~al.}{2020}]{li2020dividemix}
+\begin{bchapter}
+\bauthor{\bsnm{Li}, \binits{J.}},
+\bauthor{\bsnm{Socher}, \binits{R.}},
+\bauthor{\bsnm{Hoi}, \binits{S.C.H.}}:
+\bctitle{Dividemix: learning with noisy labels as semi-supervised learning}.
+In: \bbtitle{International Conference on Learning Representations (ICLR)}
+(\byear{2020})
+\end{bchapter}
+\endbibitem
+
+%%% 20
+\bibitem[\protect\citeauthoryear{Liu et~al.}{2020}]{liu2020early}
+\begin{bchapter}
+\bauthor{\bsnm{Liu}, \binits{S.}},
+\bauthor{\bsnm{Niles-Weed}, \binits{J.}},
+\bauthor{\bsnm{Razavian}, \binits{N.}},
+\bauthor{\bsnm{Fernandez-Granda}, \binits{C.}}:
+\bctitle{Early-learning regularization prevents memorization of noisy labels}.
+In: \bbtitle{Advances in Neural Information Processing Systems},
+vol. \bseriesno{33}
+(\byear{2020})
+\end{bchapter}
+\endbibitem
+
+%%% 21
+\bibitem[\protect\citeauthoryear{Song et~al.}{2023}]{song2022learning}
+\begin{barticle}
+\bauthor{\bsnm{Song}, \binits{H.}},
+\bauthor{\bsnm{Kim}, \binits{M.}},
+\bauthor{\bsnm{Park}, \binits{D.}},
+\bauthor{\bsnm{Shin}, \binits{Y.}},
+\bauthor{\bsnm{Lee}, \binits{J.-G.}}:
+\batitle{Learning from noisy labels with deep neural networks: a survey}.
+\bjtitle{IEEE Transactions on Neural Networks and Learning Systems}
+\bvolume{34}(\bissue{11}),
+\bfpage{8135}--\blpage{8153}
+(\byear{2023})
+\end{barticle}
+\endbibitem
+
+%%% 22
+\bibitem[\protect\citeauthoryear{Liu and Tao}{2016}]{liu2015classification}
+\begin{barticle}
+\bauthor{\bsnm{Liu}, \binits{T.}},
+\bauthor{\bsnm{Tao}, \binits{D.}}:
+\batitle{Classification with noisy labels by importance reweighting}.
+\bjtitle{IEEE Transactions on Pattern Analysis and Machine Intelligence}
+\bvolume{38}(\bissue{3}),
+\bfpage{447}--\blpage{461}
+(\byear{2016})
+\end{barticle}
+\endbibitem
+
+%%% 23
+\bibitem[\protect\citeauthoryear{Northcutt
+  et~al.}{2021}]{northcutt2021confident}
+\begin{barticle}
+\bauthor{\bsnm{Northcutt}, \binits{C.G.}},
+\bauthor{\bsnm{Jiang}, \binits{L.}},
+\bauthor{\bsnm{Chuang}, \binits{I.L.}}:
+\batitle{Confident learning: estimating uncertainty in dataset labels}.
+\bjtitle{Journal of Artificial Intelligence Research}
+\bvolume{70},
+\bfpage{1373}--\blpage{1411}
+(\byear{2021})
+\end{barticle}
+\endbibitem
+
+%%% 24
+\bibitem[\protect\citeauthoryear{Liu et~al.}{2025}]{liu2025transition}
+\begin{botherref}
+\oauthor{\bsnm{Liu}, \binits{H.}},
+\oauthor{\bsnm{Tao}, \binits{Z.}},
+\oauthor{\bsnm{Zhang}, \binits{N.}},
+\oauthor{\bsnm{Liu}, \binits{S.}}:
+Best transition matrix estimation or best label noise robustness classifier?
+  two possible methods to enhance the performance of t-revision.
+arXiv preprint arXiv:2501.01402
+(2025)
+\end{botherref}
+\endbibitem
+
+%%% 25
+\bibitem[\protect\citeauthoryear{Cheng et~al.}{2021}]{cheng2021instance}
+\begin{bchapter}
+\bauthor{\bsnm{Cheng}, \binits{J.}},
+\bauthor{\bsnm{Liu}, \binits{T.}},
+\bauthor{\bsnm{Ramamohanarao}, \binits{K.}},
+\bauthor{\bsnm{Tao}, \binits{D.}}:
+\bctitle{Learning with instance-dependent label noise: a sample sieve
+  approach}.
+In: \bbtitle{International Conference on Learning Representations (ICLR)}
+(\byear{2021})
+\end{bchapter}
+\endbibitem
+
+%%% 26
+\bibitem[\protect\citeauthoryear{Bergstra and
+  Bengio}{2012}]{bergstra2012random}
+\begin{barticle}
+\bauthor{\bsnm{Bergstra}, \binits{J.}},
+\bauthor{\bsnm{Bengio}, \binits{Y.}}:
+\batitle{Random search for hyper-parameter optimization}.
+\bjtitle{Journal of Machine Learning Research}
+\bvolume{13},
+\bfpage{281}--\blpage{305}
+(\byear{2012})
+\end{barticle}
+\endbibitem
+
+%%% 27
+\bibitem[\protect\citeauthoryear{Shwartz-Ziv and
+  Armon}{2022}]{shwartz2022tabular}
+\begin{barticle}
+\bauthor{\bsnm{Shwartz-Ziv}, \binits{R.}},
+\bauthor{\bsnm{Armon}, \binits{A.}}:
+\batitle{Tabular data: deep learning is not all you need}.
+\bjtitle{Information Fusion}
+\bvolume{81},
+\bfpage{84}--\blpage{90}
+(\byear{2022})
+\end{barticle}
+\endbibitem
+
+%%% 28
+\bibitem[\protect\citeauthoryear{Grinsztajn et~al.}{2022}]{grinsztajn2022why}
+\begin{bchapter}
+\bauthor{\bsnm{Grinsztajn}, \binits{L.}},
+\bauthor{\bsnm{Oyallon}, \binits{E.}},
+\bauthor{\bsnm{Varoquaux}, \binits{G.}}:
+\bctitle{Why do tree-based models still outperform deep learning on typical
+  tabular data?}
+In: \bbtitle{Advances in Neural Information Processing Systems: Datasets and
+  Benchmarks Track},
+vol. \bseriesno{35}
+(\byear{2022})
+\end{bchapter}
+\endbibitem
+
+%%% 29
+\bibitem[\protect\citeauthoryear{Breiman}{2001}]{breiman2001random}
+\begin{barticle}
+\bauthor{\bsnm{Breiman}, \binits{L.}}:
+\batitle{Random forests}.
+\bjtitle{Machine Learning}
+\bvolume{45}(\bissue{1}),
+\bfpage{5}--\blpage{32}
+(\byear{2001})
+\end{barticle}
+\endbibitem
+
+%%% 30
+\bibitem[\protect\citeauthoryear{Vanschoren}{2019}]{vanschoren2018metalearning}
+\begin{bchapter}
+\bauthor{\bsnm{Vanschoren}, \binits{J.}}:
+\bctitle{Meta-learning}.
+In: \beditor{\bsnm{Hutter}, \binits{F.}},
+\beditor{\bsnm{Kotthoff}, \binits{L.}},
+\beditor{\bsnm{Vanschoren}, \binits{J.}} (eds.)
+\bbtitle{Automated Machine Learning: Methods, Systems, Challenges},
+pp. \bfpage{35}--\blpage{61}.
+\bpublisher{Springer},
+\blocation{Cham}
+(\byear{2019}).
+\doiurl{10.1007/978-3-030-05318-5_2}
+\end{bchapter}
+\endbibitem
+
+%%% 31
+\bibitem[\protect\citeauthoryear{Nosek et~al.}{2018}]{nosek2018preregistration}
+\begin{barticle}
+\bauthor{\bsnm{Nosek}, \binits{B.A.}},
+\bauthor{\bsnm{Ebersole}, \binits{C.R.}},
+\bauthor{\bsnm{DeHaven}, \binits{A.C.}},
+\bauthor{\bsnm{Mellor}, \binits{D.T.}}:
+\batitle{The preregistration revolution}.
+\bjtitle{Proceedings of the National Academy of Sciences}
+\bvolume{115}(\bissue{11}),
+\bfpage{2600}--\blpage{2606}
+(\byear{2018})
+\end{barticle}
+\endbibitem
+
+%%% 32
+\bibitem[\protect\citeauthoryear{Chambers and
+  Tzavella}{2022}]{chambers2022past}
+\begin{barticle}
+\bauthor{\bsnm{Chambers}, \binits{C.D.}},
+\bauthor{\bsnm{Tzavella}, \binits{L.}}:
+\batitle{The past, present and future of registered reports}.
+\bjtitle{Nature Human Behaviour}
+\bvolume{6}(\bissue{1}),
+\bfpage{29}--\blpage{42}
+(\byear{2022})
+\end{barticle}
+\endbibitem
+
+%%% 33
+\bibitem[\protect\citeauthoryear{Efron}{1987}]{efron1987better}
+\begin{barticle}
+\bauthor{\bsnm{Efron}, \binits{B.}}:
+\batitle{Better bootstrap confidence intervals}.
+\bjtitle{Journal of the American Statistical Association}
+\bvolume{82}(\bissue{397}),
+\bfpage{171}--\blpage{185}
+(\byear{1987})
+\end{barticle}
+\endbibitem
+
+%%% 34
+\bibitem[\protect\citeauthoryear{Efron and
+  Tibshirani}{1993}]{efron1993introduction}
+\begin{bbook}
+\bauthor{\bsnm{Efron}, \binits{B.}},
+\bauthor{\bsnm{Tibshirani}, \binits{R.J.}}:
+\bbtitle{An Introduction to the Bootstrap}.
+\bpublisher{Chapman \& Hall},
+\blocation{New York}
+(\byear{1993})
+\end{bbook}
+\endbibitem
+
+%%% 35
+\bibitem[\protect\citeauthoryear{Cliff}{1993}]{cliff1993dominance}
+\begin{barticle}
+\bauthor{\bsnm{Cliff}, \binits{N.}}:
+\batitle{Dominance statistics: ordinal analyses to answer ordinal questions}.
+\bjtitle{Psychological Bulletin}
+\bvolume{114}(\bissue{3}),
+\bfpage{494}--\blpage{509}
+(\byear{1993})
+\end{barticle}
+\endbibitem
+
+%%% 36
+\bibitem[\protect\citeauthoryear{Holm}{1979}]{holm1979simple}
+\begin{barticle}
+\bauthor{\bsnm{Holm}, \binits{S.}}:
+\batitle{A simple sequentially rejective multiple test procedure}.
+\bjtitle{Scandinavian Journal of Statistics}
+\bvolume{6}(\bissue{2}),
+\bfpage{65}--\blpage{70}
+(\byear{1979})
+\end{barticle}
+\endbibitem
+
+%%% 37
+\bibitem[\protect\citeauthoryear{Lakens et~al.}{2018}]{lakens2018equivalence}
+\begin{barticle}
+\bauthor{\bsnm{Lakens}, \binits{D.}},
+\bauthor{\bsnm{Scheel}, \binits{A.M.}},
+\bauthor{\bsnm{Isager}, \binits{P.M.}}:
+\batitle{Equivalence testing for psychological research: a tutorial}.
+\bjtitle{Advances in Methods and Practices in Psychological Science}
+\bvolume{1}(\bissue{2}),
+\bfpage{259}--\blpage{269}
+(\byear{2018})
+\end{barticle}
+\endbibitem
+
+%%% 38
+\bibitem[\protect\citeauthoryear{Vanschoren
+  et~al.}{2014}]{vanschoren2014openml}
+\begin{barticle}
+\bauthor{\bsnm{Vanschoren}, \binits{J.}},
+\bauthor{\bsnm{Rijn}, \binits{J.N.}},
+\bauthor{\bsnm{Bischl}, \binits{B.}},
+\bauthor{\bsnm{Torgo}, \binits{L.}}:
+\batitle{Openml: networked science in machine learning}.
+\bjtitle{ACM SIGKDD Explorations Newsletter}
+\bvolume{15}(\bissue{2}),
+\bfpage{49}--\blpage{60}
+(\byear{2014})
+\end{barticle}
+\endbibitem
+
+%%% 39
+\bibitem[\protect\citeauthoryear{Pedregosa et~al.}{2011}]{pedregosa2011scikit}
+\begin{barticle}
+\bauthor{\bsnm{Pedregosa}, \binits{F.}},
+\bauthor{\bsnm{Varoquaux}, \binits{G.}},
+\bauthor{\bsnm{Gramfort}, \binits{A.}},
+\bauthor{\bsnm{Michel}, \binits{V.}},
+\bauthor{\bsnm{Thirion}, \binits{B.}},
+\bauthor{\bsnm{Grisel}, \binits{O.}},
+\bauthor{\bsnm{Blondel}, \binits{M.}},
+\bauthor{\bsnm{Prettenhofer}, \binits{P.}},
+\bauthor{\bsnm{Weiss}, \binits{R.}},
+\bauthor{\bsnm{Dubourg}, \binits{V.}},
+\bauthor{\bsnm{Vanderplas}, \binits{J.}},
+\bauthor{\bsnm{Passos}, \binits{A.}},
+\bauthor{\bsnm{Cournapeau}, \binits{D.}},
+\bauthor{\bsnm{Brucher}, \binits{M.}},
+\bauthor{\bsnm{Perrot}, \binits{M.}},
+\bauthor{\bsnm{Duchesnay}, \binits{{\'E}.}}:
+\batitle{Scikit-learn: machine learning in python}.
+\bjtitle{Journal of Machine Learning Research}
+\bvolume{12},
+\bfpage{2825}--\blpage{2830}
+(\byear{2011})
+\end{barticle}
+\endbibitem
+
+%%% 40
+\bibitem[\protect\citeauthoryear{Ke et~al.}{2017}]{ke2017lightgbm}
+\begin{bchapter}
+\bauthor{\bsnm{Ke}, \binits{G.}},
+\bauthor{\bsnm{Meng}, \binits{Q.}},
+\bauthor{\bsnm{Finley}, \binits{T.}},
+\bauthor{\bsnm{Wang}, \binits{T.}},
+\bauthor{\bsnm{Chen}, \binits{W.}},
+\bauthor{\bsnm{Ma}, \binits{W.}},
+\bauthor{\bsnm{Ye}, \binits{Q.}},
+\bauthor{\bsnm{Liu}, \binits{T.-Y.}}:
+\bctitle{Lightgbm: a highly efficient gradient boosting decision tree}.
+In: \bbtitle{Advances in Neural Information Processing Systems},
+vol. \bseriesno{30},
+pp. \bfpage{3146}--\blpage{3154}
+(\byear{2017})
+\end{bchapter}
+\endbibitem
+
+%%% 41
+\bibitem[\protect\citeauthoryear{Guo et~al.}{2017}]{guo2017calibration}
+\begin{bchapter}
+\bauthor{\bsnm{Guo}, \binits{C.}},
+\bauthor{\bsnm{Pleiss}, \binits{G.}},
+\bauthor{\bsnm{Sun}, \binits{Y.}},
+\bauthor{\bsnm{Weinberger}, \binits{K.Q.}}:
+\bctitle{On calibration of modern neural networks}.
+In: \bbtitle{Proceedings of the 34th International Conference on Machine
+  Learning (ICML)},
+pp. \bfpage{1321}--\blpage{1330}
+(\byear{2017})
+\end{bchapter}
+\endbibitem
+
+%%% 42
+\bibitem[\protect\citeauthoryear{Chen and Guestrin}{2016}]{chen2016xgboost}
+\begin{bchapter}
+\bauthor{\bsnm{Chen}, \binits{T.}},
+\bauthor{\bsnm{Guestrin}, \binits{C.}}:
+\bctitle{Xgboost: a scalable tree boosting system}.
+In: \bbtitle{Proceedings of the 22nd ACM SIGKDD International Conference on
+  Knowledge Discovery and Data Mining},
+pp. \bfpage{785}--\blpage{794}
+(\byear{2016})
+\end{bchapter}
+\endbibitem
+
+\end{thebibliography}

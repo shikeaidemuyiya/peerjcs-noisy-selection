@@ -1,0 +1,700 @@
+\PassOptionsToPackage{hypertexnames=false}{hyperref}
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{array}
+\usepackage[title]{appendix}
+\usepackage{url}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\newcommand{\epsstar}{\varepsilon^{*}}
+\newcommand{\Regret}{\mathrm{Regret}}
+\newcommand{\MisSel}{\mathrm{MisSel}}
+
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{3}
+\setcounter{totalnumber}{6}
+
+\begin{document}
+
+\title[Noisy Labels in Model Selection]{When Labels Are Noisy in Model Selection: A Pre-Specified Audit of Tabular Cross-Validation and Noise-Correction Rules}
+
+\author*[1]{\fnm{Peng} \sur{Wei}}\email{weipeng@hrbiit.edu.cn}
+
+\author[1]{\fnm{Hao} \sur{Jiang}}\email{jianghao@hrbiit.edu.cn}
+
+\author[1]{\fnm{Jiaqi} \sur{Li}}\email{lijiaqihxc@163.com}
+
+\author[1]{\fnm{Yunjie} \sur{Gao}}\email{hxcgaoyunjie@163.com}
+
+\author[1]{\fnm{Shiqi} \sur{Huang}}\email{chuyunmu1124@163.com}
+
+\author[1]{\fnm{He} \sur{Wang}}\email{wh059872@163.com}
+
+\affil*[1]{\orgname{Harbin Institute of Information Technology (HIIT)}, \orgaddress{\city{Harbin}, \postcode{150025}, \country{China}}}
+
+\abstract{Model selection for tabular machine learning relies on validation labels or cross-validation folds, implicitly assuming clean labels. In many datasets, however, the same annotation process that corrupts training labels also corrupts the pooled data used for fitting and validation. We report a pre-specified, publicly time-stamped audit of model selection when label noise is injected into the pooled training--validation pool of 20 public tabular datasets, with a 39-configuration pool of six model families, 12 noise scenarios (clean N0; symmetric N1; class-asymmetric N2; instance-dependent N3 and noisy-generator N3b), and 10 seeds (2,400 realizations, 732,000 fits). Co-primary endpoints were clean-test selection regret (P1) and mis-selection above a pilot-calibrated tolerance $\epsstar=0.01$ (P2). Under high noise in N2/N3, accuracy-based cross-validation (S3) increased regret by 0.0200 (BCa 95\% CI 0.0138--0.0321) and mis-selection by 34.1 percentage points (CI 24.6--43.0), exceeding symmetric N1 at equal noise (regret $+0.0146$; mis-selection $+22.6$ pp), with the pooled contrast driven mainly by instance-dependent N3. EM transition-matrix correction (S9) did not improve on S3: it changed 19.0\% of selections, and 63.4\% of those changes increased regret. Oracle true-matrix correction (S8) helped mainly under class-conditional N2 (changed-case win share 70.0\%) and not under N3, whereas confident-learning pruning (S13b) was severely harmful. A small separate clean reference set (S12) reduced regret only under strong instance-dependent noise and worsened it in the other eight scenarios. Results pertain to joint corruption of training and validation labels; validation-only noise is left to future work.}
+
+\keywords{Label noise, Model selection, Noisy validation, Tabular learning, Transition matrix estimation, Reproducibility}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Supervised model selection is the step that turns a set of candidate pipelines into a deployed predictor. In tabular learning, the dominant practice is to rank candidate configurations by validation accuracy, either on a held-out validation split or by $K$-fold cross-validation (CV), and to select the empirical winner \cite{hastie2009elements,cawley2010over,varma2006bias,bischl2023hyperparameter}. The ranking signal is only as trustworthy as the labels it is computed against. A large literature on noisy labels shows that label errors in training data can be memorized by flexible learners and degrade generalisation \cite{angluin1988learning,frenay2014classification,natarajan2013learning,patrini2017making}. A related line of work shows that accuracy itself can be a fragile metric under label noise \cite{chen2021robustness} and that early stopping, hyperparameter optimisation and confidence-based selection can be distorted when validation labels are noisy \cite{toner2024noisy,herde2025crowdhpo,wen2021ensemble,yang2026progressive,yuan2026early}. Here we audit the joint corruption of the data used for fitting and selection: noise is injected into the pooled training--validation pool, and models are trained, ranked and refitted on that pool. Our estimand is therefore the effect of label corruption in both fitting and validation data, not validation-only corruption.
+
+This distinction matters in practice. Several public tabular datasets---including the ones used here---contain label noise from human annotation, aggregation or measurement; when a practitioner randomly splits such a dataset, clean labels are usually unavailable for validation as well. The noise can bias the selection criterion toward over-confident or memorising configurations, distort early stopping and invalidate ranking-based model choice. Classical treatments of validation and CV focus on variance and selection bias under clean labels \cite{kohavi1995study,varma2006bias,cawley2010over,dietterich1998approximate,demsar2006statistical}; noise-robust learning focuses mostly on the training objective or sample selection for training \cite{natarajan2013learning,patrini2017making,han2018coteaching,li2020dividemix,liu2020early,song2022learning}. The intersection---model selection under noisy labels in tabular learners, with a rigorous multi-dataset evaluation and an assessment of correction methods---remains only partially mapped. Transition-matrix estimators and confident-learning tools are natural candidates for repair, yet their behaviour when plugged into the selection loop has not been audited at this scale across realistic noise mechanisms.
+
+We therefore conducted a pre-specified, publicly time-stamped audit of model selection under label noise in tabular classification. The protocol is self-archived and time-stamped before any confirmatory noise realization was generated, any confirmatory model fitted or any selection output produced; it is not a journal-reviewed Stage~1 Registered Report. The design fixes the datasets, splitting scheme, noise mechanisms, candidate pool, selection rules, endpoints, tolerance $\epsstar$, equivalence margins, multiplicity families, sample size and compute budget (Sect.~\ref{sec:repro}). The audit targets five questions. (i)~How much does label noise in the pooled training--validation data degrade selection quality, and how does the answer depend on the noise mechanism (symmetric, class-asymmetric, instance-dependent, and noisy-generator instance-dependent)? (ii)~Does accuracy versus negative log-likelihood selection moderate the damage? (iii)~Can noise-correction methods recover reliable selection: correction with the true transition matrix (oracle), an EM-estimated matrix, a cross-fitted matrix, or confident-learning pruning? (iv)~Do robust summary statistics (median CV accuracy) mitigate the damage relative to the mean? (v)~What mechanisms explain the observed failures, as measured by transition-matrix error, negative corrected losses, memoriser selection, model-family shifts, and decision-switch patterns?
+
+Our contributions are:
+\begin{enumerate}
+\item A pre-specified, fully reproducible failure map of model selection under pooled label noise, covering 20 datasets, 12 noise scenarios, 10 seeds, 39 configurations and 2,400 realizations (732,000 fits) under a pre-declared compute budget.
+\item Confirmatory evidence that class-asymmetric and instance-dependent noise substantially degrade accuracy-based CV selection relative to clean data, that symmetric noise is equivalent to clean data for regret but not for mis-selection, and that the pooled N2/N3 versus N1 contrast is driven mainly by N3.
+\item A negative result for off-the-shelf correction: EM transition-matrix correction does not improve on S3 and its selection changes are mostly harmful; oracle true-matrix correction helps mainly under class-conditional N2 and not under instance-dependent N3; confident-learning pruning is severely harmful. We quantify both mis-selection probability and conditional regret among mis-selected cases.
+\item A mechanistic and theoretical account---global transition-matrix correction is matched to class-conditional noise but misspecified under instance-dependent noise; transition-matrix estimates are biased; corrected losses are heavy-tailed; pruning selects memorisers and reduces CV-label informativeness---together with exploratory boundary analyses by noise mechanism and number of classes $K$.
+\item Open materials: cryptographic hashes of datasets and generated splits, deterministic split/noise seed rules, exact code, full per-realization results and a complete deviation log.
+\end{enumerate}
+
+\section{Related Work}\label{sec:related}
+
+\subsection{Learning with noisy labels}
+Label noise has been studied since the late 1980s \cite{angluin1988learning}, with mature surveys covering its mechanisms, estimation and mitigation \cite{frenay2014classification,song2022learning}. The canonical noise models distinguish random (symmetric) noise, class-dependent (asymmetric) noise, and instance-dependent noise. For symmetric and class-conditional noise, loss correction via an estimated transition matrix $T_{ij}=P(\tilde{y}=j\mid y=i)$ is a standard approach: forward or backward correction reweights the loss by $T^{-1}$ \cite{natarajan2013learning,patrini2017making,liu2015classification}. Because $T$ is rarely known, estimators range from anchor-point methods to expectation-maximisation (EM) using model predictions \cite{patrini2017making,northcutt2021confident,liu2025transition}. Instance-dependent noise is harder: the global transition matrix is generally misspecified, and recent work models the flip probability as a function of the instance or uses sample-selection/sieve estimators \cite{cheng2021instance}. Sample-selection methods such as co-teaching \cite{han2018coteaching}, DivideMix \cite{li2020dividemix} and early-learning regularisation \cite{liu2020early} exploit the observation that networks fit clean patterns first. Confident learning \cite{northcutt2021confident} estimates label issues from out-of-fold predicted probabilities and prunes or reweights flagged labels; its reference implementation is cleanlab. Recent studies also examine how accuracy behaves as a metric under label noise \cite{chen2021robustness}, noisy early stopping \cite{toner2024noisy,yuan2026early}, hyperparameter optimisation with crowd labels \cite{herde2025crowdhpo}, and cross-validation selection for noisy labels \cite{wen2021ensemble,yang2026progressive}. Most of this literature still concerns \emph{training} labels or neural architectures. We ask what happens when the same noisy labels are used to \emph{select} among tabular candidate models and whether transition-matrix or confident-learning corrections help when inserted into the selection step.
+
+\subsection{Validation-based model selection and its reliability}
+Cross-validation and holdout validation are the workhorses of model selection in tabular learning \cite{hastie2009elements,bergstra2012random,bischl2023hyperparameter}. Classical analyses quantify variance, selection bias, and over-fitting to the validation set under clean labels \cite{kohavi1995study,varma2006bias,cawley2010over}, and propose statistical tests for comparing learners across datasets \cite{dietterich1998approximate,demsar2006statistical}. On tabular data, tree ensembles and gradient boosting remain strong baselines and often outperform deep networks \cite{shwartz2022tabular,grinsztajn2022why}; consequently, practitioners typically compare a moderate grid of boosted trees, random forests \cite{breiman2001random}, nearest neighbours, linear and neural models using CV accuracy. Meta-learning and automated machine learning rely even more directly on validation performance across many datasets \cite{vanschoren2018metalearning,bischl2023hyperparameter}. Work on noisy validation data and noisy hyperparameter selection exists but is scattered across early stopping, crowd learning, robust CV variants and neuroscience/signal applications \cite{toner2024noisy,herde2025crowdhpo,wen2021ensemble,yang2026progressive,yuan2026early}. To map the gap, we ran a pre-specialisation scoping search of four open sources (OpenAlex, Europe PMC, arXiv and Crossref; 1,521 unique records screened; institutional Scopus/WoS access was unavailable, a limitation logged in the protocol). Keyword counts for validation-side terms were small (``noisy validation'' 24 hits, ``corrupted validation'' 4 hits). We do not claim that no related study exists; rather, we found no study that jointly varies noise mechanism, selection criterion, model family and correction rule over a multi-dataset tabular benchmark with pre-specified confirmatory hypotheses and dataset-level multiplicity control.
+
+\subsection{Preregistration, equivalence testing and reproducibility}
+Preregistration separates hypothesis generation from confirmatory testing \cite{nosek2018preregistration}, and Registered Reports go further by reviewing the protocol before data collection \cite{chambers2022past}. Our protocol is best described as a \emph{publicly time-stamped, self-archived pre-specified protocol}; it was frozen and archived before any confirmatory noise realization or model fitting, but it was not accepted as a journal-reviewed Stage~1 Registered Report. The study is reported as a standard research article with the complete timeline disclosed (Sect.~\ref{sec:timeline}). One design feature strengthens the non-HARKing interpretation: in the pilot, S9 showed no advantage over S3, EM estimated $\hat\eta\approx0.093$ on clean data, and confident learning performed poorly; the directional hypotheses H3a (S9 beats S3) and H3b (S8 beats S3) were nevertheless retained unchanged in the frozen protocol. We use Wilcoxon signed-rank tests, bias-corrected and accelerated (BCa) bootstrap intervals \cite{efron1987better,efron1993introduction}, Cliff's dominance effect size \cite{cliff1993dominance}, Holm step-down correction within hypothesis families \cite{holm1979simple}, and two one-sided tests (TOST) for equivalence \cite{lakens2018equivalence}. All analysis code, hashes, splits and raw results are released.
+
+\section{Experimental Design and Analysis Plan}\label{sec:methods}
+
+The design is summarised in Table~\ref{tab:design} and described below. All design parameters were frozen before any confirmatory noise realization was generated or any confirmatory model fitted. Raw OpenML datasets existed before the freeze (they are public inputs); no confirmatory noise realizations, model fits, selection outputs or analysis results existed at freeze time.
+
+\begin{table}[!htbp]
+\centering
+\caption{Frozen design parameters of the confirmatory audit.}\label{tab:design}
+\footnotesize
+\begin{tabular}{@{}L{0.24\textwidth}L{0.70\textwidth}@{}}
+\toprule
+Component & Frozen choice \\
+\midrule
+Datasets & 20 tabular classification datasets (10 binary, 10 multiclass), OpenML IDs fixed \\
+Splits & 10\% generator / 50\% noisy training / 15\% noisy validation / 20\% clean test / 5\% clean reference validation \\
+Noise scenarios & N0; N1 $\eta\in\{0.1,0.2,0.3\}$ symmetric; N2 asymmetric; N3 instance-dependent (clean generator); N3b instance-dependent (noisy generator, $\eta\in\{0.2,0.3\}$) \\
+Replication & 10 seeds per (dataset, scenario): $20\times 12\times 10 = 2{,}400$ realizations \\
+Candidate pool & 39 configurations: HGB (12), XGBoost (6), RF (8), kNN (5), LR (4), MLP (4) \\
+Fits & 305 per realization; 732,000 in total \\
+Selection rules & S1--S13b (15 rules, Table~\ref{tab:selectors}) plus pool oracle \\
+Co-primary endpoints & P1 regret on clean test; P2 $\MisSel=\mathbb{1}[\Regret>\epsstar]$, $\epsstar=0.01$ \\
+Confirmatory tests & 19 tests in four Holm families: H1 (6), H2 (3), H3 (6), H4 (4) \\
+Primary inference & Paired dataset-level Wilcoxon signed-rank; BCa 95\% CI (10,000 resamples); paired sign counts and dominance; Holm within family \\
+Equivalence margins & $\Delta_{\mathrm{eq}}^{\mathrm{regret}}=0.0113$, $\Delta_{\mathrm{eq}}^{\mathrm{mis}}=0.100$ \\
+SME & P1: 0.010 accuracy; P2: 10 percentage points \\
+Compute budget & $B_{\max}=750$ CPU-hours; final observed usage below budget (Sect.~\ref{sec:compute}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Protocol timeline and archival status}\label{sec:timeline}
+Table~\ref{tab:timeline} records the key dates. The frozen protocol (v4) was archived at Zenodo on 21 December 2026 (DOI \url{https://doi.org/10.5281/zenodo.25481372}, GitHub tag \texttt{v1.0.0-stage1}, commit \texttt{9432ecf}). After deciding to publish as a standard research article rather than pursuing a Registered Report Stage~1 submission, we committed the confirmatory runner locally on 23 December 2026 (\texttt{a363a45}) and started the run at 08:06 the same day. The run was interrupted once and resumed from 1,306 completed realization checkpoints on 25 December 2026; all 2,400 realizations completed by 23:58 the same day.
+
+\begin{table}[!htbp]
+\centering
+\caption{Protocol, archival and execution timeline (all times local, UTC+8).}\label{tab:timeline}
+\footnotesize
+\begin{tabular}{@{}L{0.20\textwidth}L{0.74\textwidth}@{}}
+\toprule
+Date / time & Event and artefact \\
+\midrule
+2026-12-21 & Pilot (32 realizations) completed; protocol v4 frozen; Zenodo v1.0.0-stage1 archived (DOI 10.5281/zenodo.25481372); GitHub tag \texttt{v1.0.0-stage1} at commit \texttt{9432ecf}. \\
+2026-12-23 & Decision to submit as a standard Research Article; confirmatory runner committed locally (\texttt{a363a45}, 07:37). \\
+2026-12-23 08:06 & First confirmatory run started (all 200 confirmatory split files materialised and hashed at this point). \\
+2026-12-25 11:26 & Run resumed from 1,306 completed checkpoints. \\
+2026-12-25 23:58 & Confirmatory run completed: 2,400/2,400 realizations, 0 errors, final cumulative process CPU time 265.88 CPU-hours (budget 750). \\
+2026-12-28 & Analysis, supportive models, exploratory mechanism tables and manuscript (IJMLC submission). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Datasets}\label{sec:data}
+We selected 20 public tabular classification datasets from OpenML \cite{vanschoren2014openml} satisfying pre-declared inclusion criteria: sample size $n\in[500,10{,}000]$; raw feature count $d\le 60$; one-hot encoded dimension $d_{\mathrm{oh}}\le 60$; no missing values; $K=2$ or $K\in[3,10]$; maximum categorical cardinality $\le 20$; minimum class count $\ge 5$. To ensure reasonable coverage, 10 binary and 10 multiclass datasets were included (Table~\ref{tab:datasets}); datasets are listed in the order used throughout. During the pre-confirmatory verification, three candidates failed the hard dimensionality rules: credit-g (one-hot dimension 61) and kr-vs-kp (73) were replaced by binary backups steel-plates-fault and monks-problems-1, respectively; synthetic\_control (61 raw features, 600-level identifier column) was excluded, and page-blocks was recorded as the fourth multiclass backup but was not needed because all ten multiclass primaries passed verification. Eucalyptus was rejected as a backup because of 448 missing values. The final binary table therefore contains steel-plates-fault, which is natively binary on OpenML (ID 1504, version 1; class counts 1,268/673), and monks-problems-1 (ID 333, 278/278); no further binarisation was applied. These substitutions changed dataset identities only, not hypotheses, endpoints or analysis rules. OpenML identifiers and versions, preprocessing scripts, class counts, frozen splits and SHA-256 hashes are recorded in the public archive; raw parquet files remain available from OpenML under each dataset's respective terms and are not redistributed. Categorical features were one-hot encoded with unseen-category handling; numeric features were handled by each pipeline (trees natively; kNN, logistic regression and MLP with standardisation fitted inside each training fold).
+
+\begin{table}[!htbp]
+\centering
+\caption{Confirmatory datasets (OpenML identifiers, versions and dimensions after preprocessing). $d$ is the raw feature count; $d_{\mathrm{oh}}$ the one-hot dimension; $n_{\min}$ the smallest class count.}\label{tab:datasets}
+\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Dataset & OpenML ID & v & $n$ & $d$ & $d_{\mathrm{oh}}$ & $K$ & $n_{\min}$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Panel A: binary classification ($K=2$)}}\\
+diabetes & 37 & 1 & 768 & 8 & 8 & 2 & 268\\
+phoneme & 1489 & 1 & 5404 & 5 & 5 & 2 & 1586\\
+spambase & 44 & 1 & 4601 & 57 & 57 & 2 & 1813\\
+wilt & 40983 & 2 & 4839 & 5 & 5 & 2 & 261\\
+churn & 40701 & 1 & 5000 & 20 & 33 & 2 & 707\\
+qsar-biodeg & 1494 & 1 & 1055 & 41 & 41 & 2 & 356\\
+banknote-authentication & 1462 & 1 & 1372 & 4 & 4 & 2 & 610\\
+tic-tac-toe & 50 & 1 & 958 & 9 & 27 & 2 & 332\\
+steel-plates-fault & 1504 & 1 & 1941 & 33 & 33 & 2 & 673\\
+monks-problems-1 & 333 & 1 & 556 & 6 & 17 & 2 & 278\\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Panel B: multiclass classification ($K\ge 3$)}}\\
+vehicle & 54 & 1 & 846 & 18 & 18 & 4 & 199\\
+segment & 36 & 1 & 2310 & 19 & 19 & 7 & 330\\
+satimage & 182 & 1 & 6430 & 36 & 36 & 6 & 625\\
+cmc & 23 & 1 & 1473 & 9 & 24 & 3 & 333\\
+mfeat-morphological & 18 & 1 & 2000 & 6 & 6 & 10 & 200\\
+car & 21 & 1 & 1728 & 6 & 21 & 4 & 65\\
+balance-scale & 11 & 1 & 625 & 4 & 4 & 3 & 49\\
+yeast & 181 & 1 & 1484 & 8 & 8 & 10 & 5\\
+led7 & 40678 & 1 & 3200 & 7 & 14 & 10 & 270\\
+wall-robot-navigation & 1497 & 1 & 5456 & 24 & 24 & 4 & 328\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Splits and noise mechanisms}\label{sec:noise}
+For each (dataset, seed), indices were stratifiedly partitioned once into five disjoint parts: a generator set (10\%), noisy training (50\%), noisy validation (15\%), clean test (20\%), and a clean reference-validation set (5\%) used only by the ideal reference selector S12. The pooled noisy set (training plus validation, 65\% of the data) is the data a practitioner would actually have for fitting and model selection; all noise is injected into this pooled set. The clean test set is used only for final evaluation. The partitioning rule and CRC32-derived random seeds were frozen per (dataset, seed) before model fitting. Split indices and noise masks are generated deterministically from those frozen seeds: the 200 confirmatory split files were materialised at run start on 2026-12-23 08:06 and hashed in the archive, while per-sample noise masks are generated on the fly during each realization rather than stored as separate files. Thus the freeze covers the protocol, dataset hashes, split/noise seed derivation rules and analysis plan, not pre-materialised masks.
+
+Let $\eta\in\{0.1,0.2,0.3\}$ be the nominal noise rate. The scenarios are:
+\begin{itemize}
+\item \textbf{N0 (clean)}: no flip in training, validation or generation.
+\item \textbf{N1 (symmetric)}: each pooled label flips with probability $\eta$ to a uniformly drawn other class.
+\item \textbf{N2 (class-asymmetric)}: for binary datasets, pooled class-0 labels flip to class 1 with probability $\eta$ (class 1 never flips); for multiclass datasets, pooled class $c$ labels flip to $(c+1)\bmod K$ with probability $\eta$.
+\item \textbf{N3 (instance-dependent, clean generator)}: a fixed HistGradientBoosting reference model \cite{pedregosa2011scikit,ke2017lightgbm} with learning rate 0.1, 31 leaves, 200 iterations, minimum leaf size 20 and no early stopping is fitted on the clean generator set. For each pooled instance $x$ with observed label $y$, define $a(x)=1-p_{\mathrm{ref}}(y\mid x)$. Flip probabilities $p(x)=\min(1,\eta\,a(x)/\bar a)$ are rescaled iteratively until their mean equals $\eta$; flipped labels are drawn uniformly from the other classes.
+\item \textbf{N3b (instance-dependent, noisy generator)}: as N3 but the generator itself is trained on labels corrupted with symmetric noise at rate $\eta$; evaluated only for $\eta\in\{0.2,0.3\}$ and treated as exploratory (E7), not in confirmatory H1/H3 subsets.
+\end{itemize}
+The reference generator is used only to create noise; it is invisible to learners and selectors. Each (dataset, seed, scenario) noise realization uses a deterministic CRC32-derived seed. All 12 scenarios were run for all 20 datasets and 10 seeds (2,400 realizations). Two noise summaries are distinguished throughout: the \emph{realised pooled flip rate} is the fraction of pooled samples whose observed label differs from the clean label; the \emph{macro class flip rate} of a transition matrix $T$ is $(1/K)\sum_i (1-T_{ii})$. They differ whenever class priors or per-instance flip probabilities are unequal (e.g., N2 and N3).
+
+\subsection{Configuration pool}\label{sec:pool}
+The frozen candidate pool $\mathcal{C}^*$ contains 39 configurations across six families, chosen to represent common tabular model-selection grids:
+\begin{itemize}
+\item \textbf{HistGradientBoosting (HGB, 12)}: learning rate $\{0.05,0.1\}\times$ max leaves $\{15,31,63\}\times$ max iterations $\{100,300\}$.
+\item \textbf{XGBoost (6)}: max depth $\{2,4,6\}\times$ n estimators $\{100,300\}$ (learning rate 0.1, subsample 0.8, hist tree method, one thread).
+\item \textbf{Random forest (8)}: max depth $\{\text{none},10\}\times$ min samples per leaf $\{1,5\}\times$ max features $\{\text{sqrt},0.5\}$ (200 trees, one thread).
+\item \textbf{k-nearest neighbours (5)}: $k\in\{1,3,5,15,31\}$.
+\item \textbf{Logistic regression (4)}: $C\in\{0.01,0.1,1,10\}$, maximum 2,000 iterations.
+\item \textbf{MLP (4)}: hidden layer $\{(64,),(64,32)\}\times$ L2 penalty $\alpha\in\{10^{-3},10^{-1}\}$, Adam, 100 iterations, no early stopping.
+\end{itemize}
+All random states were fixed; thread counts were set to one for reproducibility and fair CPU accounting. A pre-declared pruning ladder (37, 33, 28, 24 configurations) was not activated: the budget projection supported the full pool (Sect.~\ref{sec:compute}).
+
+\subsection{Selection rules}\label{sec:selectors}
+Table~\ref{tab:selectors} lists the 15 selection rules. All noise is in the pooled 65\% training--validation set. Unless noted, each selector chooses a configuration index among the 39 candidates; clean-test error for that index is read from the corresponding pooled-65\% refit, and the pool oracle is the minimum clean-test error among these 39 pooled refits. Thus regret for every rule (including S1 and S12) is computed on the same 39 refit models; the only exception is S11, which is trained and refitted separately with early stopping. Because candidates are trained on noisy training folds and scored on noisy validation folds, the audit targets selection under joint training-plus-validation corruption rather than validation-only noise. The primary comparator is S3, accuracy-based 5-fold CV on the pooled noisy labels, i.e., the default practice. Holdout rules S1 (accuracy) and S2 (NLL) mimic a train/validation split; compared with S3, S1 also differs in training size (50\% vs approximately 52\% of pooled data per CV fold), validation size and fold averaging, so S1--S3 differences are not attributable to noise alone. S4 uses the median of the five fold accuracies. S5 uses CV negative log-likelihood (NLL); S6 trims the best and worst fold NLLs and averages the middle three. S7 is a within-family one-standard-error rule with a frozen complexity order. S8 is an oracle reference that uses the realised transition matrix $T$ of the pooled data to correct out-of-fold 0-1 losses: $\ell_{\mathrm{corr}}(c)=\frac{1}{n}\sum_i \sum_k (T^{-1})_{\tilde y_i,k}\mathbb{1}[f_c(x_i)\neq k]$. S9 is the main proposed correction: it estimates $\hat T$ by constrained EM from out-of-fold predicted probabilities of the fixed HGB reference configuration and the noisy labels (diagonal $\ge 0.5$, multi-start $\eta_0\in\{0.1,0.2,0.3\}$, maximum 500 iterations, tolerance $10^{-7}$, highest likelihood), and then picks the configuration with minimum $\hat T$-corrected out-of-fold risk; if EM fails to converge or $\mathrm{cond}(\hat T)>10^4$, it falls back to S10. S9b cross-fits the whole estimation: for each outer CV fold, $\hat T^{(-f)}$ is estimated on the other four folds using a 4-fold inner out-of-fold pass of the reference configuration, fold $f$ is scored with $\hat T^{(-f)}$, and scores are averaged over five folds. S10 uses symmetric transition matrices with a single noise level estimated by grid MLE on $[0,0.45]$ (step 0.0025) and then applies the same corrected-risk ranking; it also serves as the S9 fallback. S11 searches only the six XGBoost configurations with early stopping on the noisy validation set (patience 20), selects the best validation accuracy and refits on the pooled data with the early-stopped iteration count. S12 selects on the 5\% clean reference-validation set and is an ideal reference, not a confirmatory rule; it requires additional clean labels and still refits the selected configuration on the noisy pooled data. S13a ablates S9 by using the EM-estimated class-wise noise fraction $\hat\eta_k=1-\hat T_{kk}$ to prune the least confident fraction of each noisy class and then selects by out-of-fold accuracy on the retained subset. S13b is the external confident-learning baseline: cleanlab 2.9.0 \texttt{find\_label\_issues} (confident joint, default settings) is applied to the same reference out-of-fold probabilities and noisy labels; flagged labels are removed and the 39 configurations are re-ranked by their existing out-of-fold accuracy on the retained subset. Neither S13a nor S13b retrains candidate models, and the two rules use different deletion masks. The pool oracle is the minimum clean-test error among the 39 pooled refits; regret of any selected configuration is measured against it.
+
+\begin{table}[!htbp]
+\centering
+\caption{Selection rules applied to the same out-of-fold predictions (for S9/S9b/S13a/S13b) or holdout/CV scores.}\label{tab:selectors}
+\footnotesize
+\begin{tabular}{@{}lL{0.80\textwidth}@{}}
+\toprule
+ID & Rule (summary) \\
+\midrule
+S1 & Holdout accuracy on noisy validation \\
+S2 & Holdout negative log-likelihood on noisy validation \\
+S3 & Highest mean 5-fold CV accuracy on pooled noisy labels (primary comparator) \\
+S4 & Highest median 5-fold CV accuracy \\
+S5 & Lowest mean 5-fold CV negative log-likelihood (NLL) \\
+S6 & Lowest mean of the middle three of five fold NLLs \\
+S7 & Within-family 1-SE rule: family-best mean CV accuracy within one SE, simplest by frozen complexity; best family champion by CV accuracy \\
+S8 & Oracle transition-matrix correction using realised $T$: minimum $T^{-1}$-corrected out-of-fold 0-1 risk \\
+S9 & Constrained EM estimate $\hat T$ from reference HGB out-of-fold probabilities; minimum $\hat T^{-1}$-corrected risk; fallback S10 \\
+S9b & Cross-fitted S9: outer-fold cross-fitted $\hat T^{(-f)}$ via inner 4-fold reference pass; average corrected risk over five folds \\
+S10 & Symmetric $T$: single $\hat\eta$ grid MLE on $[0,0.45]$ (step 0.0025), then S9-style corrected risk; S9 fallback \\
+S11 & XGBoost only (6 configurations) with early stopping on noisy validation (patience 20), best validation accuracy, refit on pooled data \\
+S12 & Separate 5\% clean reference-validation set (ideal reference; needs extra clean labels; refit still on noisy pooled data) \\
+S13a & EM-prune ablation: within each noisy class remove bottom $\hat\eta_k$ fraction by out-of-fold confidence; OOF accuracy on retained subset (no refit) \\
+S13b & CL-Select: cleanlab 2.9.0 confident joint prunes flagged labels; OOF accuracy on retained subset (external baseline; no refit) \\
+Pool oracle & Minimum clean-test error among 39 pooled refits (regret $=0$ anchor) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Endpoints and tolerance}\label{sec:endpoints}
+For a selected configuration $f_{\mathrm{sel}}$ and clean-test 0-1 risk $R_{\mathrm{test}}$, the co-primary endpoints are
+\begin{align}
+P1:\quad & \Regret_{0-1} = R_{\mathrm{test}}(f_{\mathrm{sel}}) - \min_{c\in\mathcal{C}^*} R_{\mathrm{test}}(f_c),\\
+P2:\quad & \MisSel = \mathbb{1}[\Regret_{0-1} > \epsstar], \qquad \epsstar = 0.01.
+\end{align}
+The tolerance $\epsstar$ was set from the pilot using a two-part rule: (a)~the average fraction of pool configurations within $\epsstar$ of the best clean test error, $\mathrm{NearTie}(\epsstar)$, is at least 0.15 (about six near-tied configurations in the 39-configuration pool); and (b)~$\epsstar$ is at most $0.5\times Q_{75}\{\Regret:\Regret>0\}$ on pilot N2 realizations. Taking the smallest grid value in $\{0.005,0.01,0.02,0.03\}$ satisfying both; if none does, fall back to the largest grid value satisfying (b), or the smallest satisfying (a) if (b) is unattainable. On the pilot, NearTie$(0.01)=0.147$, $Q_{75}=0.0300$, so $0.5\,Q_{75}=0.0150$; no grid value satisfied both criteria, and the fallback selected $\epsstar=0.01$ (the largest value satisfying (b), closest to (a)). The 0.15 threshold was not changed. Full-grid sensitivity over all four values is reported descriptively in Appendix~\ref{app:grid}. Because $\epsstar$ is applied to test errors with $n_{\mathrm{test}}\in[110,1286]$, the one-sample test-error unit is 0.08--0.91 accuracy points and 13 of 20 datasets have $0.01\,n_{\mathrm{test}}$ between 1 and 5 samples; MisSel is therefore a discretised indicator at small $n_{\mathrm{test}}$. Also, the pool oracle is the minimum of 39 noisy refits evaluated on the same test set, so it is optimistically biased (winner's curse); because the same oracle is subtracted for every selector, this bias largely cancels in paired selector contrasts but raises absolute regret levels. Key secondary outcomes were AUROC regret (macro one-vs-rest for multiclass), clean NLL regret, ECE regret (10 equal-width bins \cite{guo2017calibration}), Kendall's $\tau_b$ between each selector's ranking score and clean-test error, and mechanism readouts: mean maximum predicted probability of the selected configuration, memoriser share (selected configuration's gap between noisy-training accuracy and clean-test accuracy in the top quartile of the pool), family shares, and diagnostics of the S9 transition-matrix estimator: macro class flip rate of true $T$ (mean of $1-T_{ii}$ across classes), estimated macro flip rate $\hat\eta$, diagonal MAE, maximum absolute error and relative Frobenius error of $\hat T$, NegRate (share of negative sample-level corrected losses for the S9-selected configuration using $\hat T$), and VIR (variance ratio of corrected to raw losses for $\hat T$; reported as median and IQR because its mean is dominated by a few extreme realizations). Realised pooled flip rate is reported separately from macro class flip rate to avoid conflating class-prior-weighted flips with macro-level flips; Fig.~\ref{fig:diag}a and Table~\ref{tab:em} use the macro class flip rate of true $T$ on the x-axis, and the full-grid and scenario diagnostics are in the archive.
+
+\subsection{Confirmatory hypotheses and multiplicity}\label{sec:hypotheses}
+The 19 confirmatory tests were grouped into four families, each Holm-adjusted at $\alpha=0.05$ (families were not adjusted across; Table~\ref{tab:hypotheses}). All tests use the dataset as the independent unit: for each contrast, the relevant scenarios/seeds are averaged within each dataset to give $N=20$ paired dataset-level values.
+\begin{itemize}
+\item \textbf{H1 (6 tests, noise harm)}: H1a: under high-noise N2/N3 ($\eta\in\{0.2,0.3\}$), S3 regret and MisSel exceed N0 (one-sided Wilcoxon); H1b: under high-noise N1, S3 is equivalent to N0 (TOST with frozen $\Delta_{\mathrm{eq}}$); H1c: at equal $\eta\ge0.2$, S3 under N2/N3 exceeds N1 (one-sided).
+\item \textbf{H2 (3 tests, criterion moderation)}: the accuracy-based criterion S3 and NLL-based criterion S5 differ in their noise response; the confirmatory interaction is $(S5-S3)_{\text{high N2/N3}}-(S5-S3)_{N0}$, tested two-sided by Wilcoxon on P1, P2, and the mechanism readout mean maximum probability.
+\item \textbf{H3 (6 tests, correction)}: under high-noise N2/N3, S9 (H3a), S8 (H3b), and S13b (H3d) beat S3 on P1 and P2 (one-sided, lower regret/mis-selection better).
+\item \textbf{H4 (4 tests, median vs mean)}: H4a: under high-noise N1, S4 is non-inferior to S3 (TOST); H4b: under high-noise N2/N3, S4 differs from S3 (two-sided; direction not pre-specified).
+\end{itemize}
+Exploratory analyses (not in confirmatory families) included dose-response curves, secondary endpoints, boundary analyses by dataset size and $K$, transition-matrix quality, cross-fitted versus in-sample estimation (E5: S9 vs S9b), three-way comparisons among S9/S13a/S13b (E6), N3 versus N3b consistency (E7), and an n-pool tercile analysis (E3). One pre-declared optional exploratory analysis, E4b (using logistic regression or random forest instead of HGB as the transition-matrix reference estimator), was not run; it is explicitly disclosed as not performed. No exploratory comparison is assigned a new confirmatory $p$-value; effect sizes and bootstrap intervals are descriptive.
+
+\begin{table}[!htbp]
+\centering
+\caption{Confirmatory hypothesis families and frozen test counts.}\label{tab:hypotheses}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{0.85cm}L{0.36\textwidth}L{0.235\textwidth}L{0.185\textwidth}L{0.55cm}@{}}
+\toprule
+Family & Hypothesis (contrast) & Subset & Outcome & Tests \\
+\midrule
+H1 (6) & H1a: S3 high-noise vs N0 ($>0$); H1b: S3 high-N1 vs N0 (TOST); H1c: S3 N2/N3 vs N1 ($>0$) & N2/N3 or N1 at $\eta\in\{0.2,0.3\}$ & P1, P2 & $2+2+2$\\
+H2 (3) & $(S5-S3)_{\text{high}}-(S5-S3)_{N0}$ interaction (two-sided) & N2/N3 at $\eta\in\{0.2,0.3\}$ & P1, P2, mean max prob & 3\\
+H3 (6) & S9 (H3a), S8 (H3b), S13b (H3d) vs S3 ($<0$) & N2/N3 at $\eta\in\{0.2,0.3\}$ & P1, P2 & $3\times2$\\
+H4 (4) & H4a: S4 vs S3 (TOST); H4b: S4 vs S3 (two-sided) & N1 high (H4a); N2/N3 high (H4b) & P1, P2 & $2+2$\\
+\midrule
+\multicolumn{5}{@{}L{0.96\textwidth}}{Frozen margins: $\Delta^{\mathrm{regret}}_{\mathrm{eq}}=0.0113$; $\Delta^{\mathrm{mis}}_{\mathrm{eq}}=0.100$; $\epsstar=0.01$.}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Pilot calibration and power}\label{sec:pilot}
+A pilot on four non-confirmatory datasets (wdbc, kc1, mfeat-zernike, texture; OpenML 1510, 1067, 22, 40499) $\times$ four scenarios (N0, N1 $\eta=0.2$, N2 $\eta=0.2$, N3b $\eta=0.2$) $\times$ two seeds = 32 realizations, each 305 fits (9,760 fits), was run before the freeze. EM converged in all 32 pilot realizations with no fallback, and cleanlab's main implementation was used in all 32. Notably, the pilot already showed that S9 had no advantage over S3, that EM estimated $\hat\eta\approx0.093$ on clean N0 data, and that confident learning performed poorly; H3a and H3b were nevertheless retained as directional hypotheses with no change to the frozen test plan. The pilot produced $\epsstar=0.01$ as described, equivalence margins $\Delta_{\mathrm{eq}}^{\mathrm{regret}}=0.0113$ ($0.5\times$ pilot SD $0.0226$ of paired S3 N1$-$N0 differences, clipped to $[0.005,0.02]$) and $\Delta_{\mathrm{eq}}^{\mathrm{mis}}=0.100$ ($0.5\times$ pilot SD $0.3146$ hits the upper clip $0.10$). Full power results for all 19 tests (2,000 draws, Wilcoxon with Holm at $N=20$ and $N=28$), together with the observed confirmatory dataset-level SDs, are given in Appendix~\ref{app:power} (Table~\ref{tab:power}). At $N=20$, power was high for the P1 tests of H1a, H2, H3a, H3b and H4a, but low for many P2 tests and for H1b\_P1 (0.05), H1c\_P1 (0.37), H3d\_P1 (0.28) and H4b\_P1 (0.15); H1b\_P2, H4a\_P2 and H3a\_P2 had power 0.00, the latter because the pilot SD was zero (S9 and S3 chose the same configuration in all eight pilot N2 realizations), a pilot artefact rather than unit power. Observed confirmatory SDs differed substantially from pilot SDs in both directions (e.g., H1a\_P1 0.0198 vs 0.0062; H1b\_P1 0.0081 vs 0.0226; H4b\_P1 0.0050 vs 0.0296), confirming that power calibration from four datasets was uncertain. As pre-declared, the smallest effects of interest (0.010 for P1 and 10 percentage points for P2) are therefore not claimed to be detectable with 90\% power; results for low-power tests are reported estimation-first with intervals and effect sizes and are not interpreted as evidence of no effect when non-significant. Power was not re-estimated after the pilot freeze, and no sample-size extension was possible beyond the 20 valid datasets (28 with backups).
+
+\subsection{Statistical analysis plan}\label{sec:sap}
+Primary inference was dataset-level and pairing-aware. For each contrast we averaged the pre-declared subset of scenarios and seeds within each dataset, yielding $N=20$ paired values. We used Wilcoxon signed-rank tests (one-sided or two-sided per Table~\ref{tab:hypotheses}; TOST statistic = the larger of the two one-sided $p$-values), BCa bootstrap 95\% confidence intervals for the mean difference (10,000 resamples of datasets, fixed seed 20261223) \cite{efron1987better,efron1993introduction}, and paired sign counts (number of datasets with positive, zero and negative differences) plus paired dominance (fraction positive minus fraction negative). Cliff's $\delta$ with bootstrap CI \cite{cliff1993dominance} is a descriptive dominance effect size and was not paired; because it is easy to misread as a paired effect size, it is kept in the repository and not shown in the main confirmatory table. Holm step-down adjustment was applied within each hypothesis family \cite{holm1979simple}. As a sensitivity analysis for every non-TOST contrast we report a wild cluster bootstrap-$t$ $p$-value at the dataset level (Rademacher weights, 999 draws, null imposed by centring); note that this is a cluster-level sandwich-based sensitivity check, not a re-run of the signed-rank test, and small $p$-value differences are expected. For TOST rows we report the t-based 90\% confidence interval (19 degrees of freedom) in addition to the BCa interval and the proportion of datasets within the frozen equivalence margin $\Delta_{\mathrm{eq}}$. Missing or numerically failed realizations would be recorded as NA and aggregated over available realizations; in the event none failed (Sect.~\ref{sec:results}).
+
+Supportive linear mixed models (LMMs) were specified with nested random intercepts $(1|\text{dataset})+(1|\text{dataset:scenario})+(1|\text{dataset:scenario:seed})$, fixed effects mirroring Table~\ref{tab:hypotheses}, likelihood-ratio tests and heteroscedastic selector residuals. A pre-declared fallback forbids re-tuning or re-specifying failed models: if a model fails to converge, is singular, hits a variance boundary, or yields anomalous standard errors, it is reported descriptively with a failure note, dataset-level tests remain the sole confirmatory basis, and wild cluster bootstrap sensitivity is reported. Two-part reporting separates (i)~a logistic model for MisSel with cluster-robust standard errors (clustered by dataset) from (ii)~a conditional regret model among $\MisSel=1$ realizations, estimated as the dataset-level conditional mean difference with a 10,000-resample bootstrap CI; the two parts were not merged into a single $p$-value narrative.
+
+\subsection{Implementation and compute budget}\label{sec:compute}
+Each realization required exactly $7\times 39+32=305$ model fits: 39 holdout fits on noisy training data, 195 CV fits (39 configurations $\times$ 5 folds) on the pooled noisy set, 39 pooled refits for test evaluation and the pool oracle, 5 out-of-fold fits of the fixed reference estimator for EM, 20 inner fits for S9b ($5\times4$), 6 XGBoost early-stopping fits for S11 and 1 S11 refit. Across 2,400 realizations this is 732,000 fits. The initial compute budget was $B_{\max}=750$ CPU-hours; it was selected from the pilot-empirical projection (723.7 CPU-hours for all 2,400 realizations at the full 39-configuration pool), with a risk upper bound of 3,316 CPU-hours under a worst-case synthetic dataset ($n=10{,}000,d_{\mathrm{oh}}=60,K=5$). Runs were executed with 8 worker processes pinned to logical cores 8--15 at below-normal priority, with per-realization checkpoints and resumability. Cumulative process CPU time was monitored after 240 (10\%) and 600 (25\%) realizations and extrapolated to 2,400; the observed projections were 201.8 and 233.8 CPU-hours. Final accounting distinguishes three quantities: cumulative process CPU time (the budget metric) was 265.88 CPU-hours for the completed run, far below $B_{\max}=750$; the sum of individual model-fit wall-clock durations was 254.78 hours; and the sum of per-realization wall-clock elapsed times was 290.88 hours under shared machine load. Because workers ran partly concurrently and universal overheads are not included in per-fit durations, these wall-clock sums are not additive CPU hours and should not be compared directly with the budget. The run completed in two sessions: 1,306 realizations were read from checkpoints on resume (25 December 2026, 11:26) and 1,094 were computed fresh, summing to 2,400. All realizations completed with zero errors, zero missing cells, EM convergence in 2,400/2,400 cases with no S9 fallback, and cleanlab as the S13b backend in 2,400/2,400 cases. Software: Python 3.12, NumPy 2.5.4, pandas 3.1.1, SciPy 1.18.1, scikit-learn 1.9.1 \cite{pedregosa2011scikit}, XGBoost 3.4.1 \cite{chen2016xgboost}, statsmodels 0.15.0, cleanlab 2.9.0 \cite{northcutt2021confident}, joblib 1.6.0. Relative to the frozen stage-1 tag \texttt{v1.0.0-stage1}, \texttt{code/noise.py} and \texttt{code/sel\_rules.py} have zero diff; \texttt{config.py} only adds the confirmatory scenario/seed constants and sets the budget to 750 CPU-hours, \texttt{run\_one.py} only makes processor count and output paths environment-overridable, and the uncommitted changes in \texttt{run\_confirmatory.py} only deduplicate the budget-monitor resume node without altering experimental computation.
+
+\section{Results}\label{sec:results}
+
+\subsection{Confirmatory hypothesis tests}\label{sec:conf}
+All 19 confirmatory tests were computed on the 20 dataset-level paired values; Table~\ref{tab:confirmatory} and Fig.~\ref{fig:forest} summarise the results. Wild cluster bootstrap sensitivity agreed with the primary conclusions throughout ($p_{\mathrm{wild}}\le0.003$ for every Holm-significant contrast; $p_{\mathrm{wild}}\ge0.072$ for every non-significant contrast with a wild bootstrap $p$-value).
+
+\textbf{H1 (noise harm).} Under high-noise N2/N3, S3 regret exceeded clean N0 by $+0.0200$ (BCa 95\% CI $[0.0138,0.0321]$, Cliff's $\delta=0.810$, adjusted $p=0.00027$), and MisSel exceeded N0 by $+0.341$ (CI $[0.246,0.430]$, $\delta=0.715$, adjusted $p=0.00035$). At equal noise rate, N2/N3 also exceeded N1: regret $+0.0146$ (CI $[0.0079,0.0268]$, $\delta=0.570$, adjusted $p=0.0015$) and MisSel $+0.226$ (CI $[0.141,0.308]$, $\delta=0.460$, adjusted $p=0.0012$). For symmetric N1, the regret increase relative to N0 was $+0.0054$ (CI $[0.0026,0.0100]$), inside the equivalence margin $0.0113$: TOST was significant after Holm (adjusted $p=0.015$) with 85\% of datasets within the margin. Mis-selection under N1 increased by $+0.115$ (CI $[0.0375,0.1975]$); the TOST for MisSel was not significant (adjusted $p=0.463$; 55\% of datasets within $\pm0.100$) and is inconclusive rather than evidence of equivalence, consistent with the low pre-specified power.
+
+\textbf{H2 (criterion moderation).} None of the three interaction tests was significant after Holm adjustment: P1 interaction $-0.00255$ (BCa CI $[-0.00567,0.00080]$, adjusted $p=0.238$), P2 interaction $-0.0075$ (CI $[-0.1025,0.0625]$, adjusted $p=1$), and the mechanism readout on mean maximum probability $+0.0017$ (CI $[-0.0074,0.0122]$, adjusted $p=1$). Thus the data do not support a moderation effect of the accuracy versus NLL criterion on the noise response in our pool, nor a notable confidence-flattening mechanism.
+
+\textbf{H3 (correction methods).} None of the three correction rules beat S3 confirmatorily. S9 performed almost identically to S3 on average (mean regret difference $+0.0006$, CI $[-0.00035,0.00275]$, adjusted $p=1$; MisSel $+0.0163$, CI $[-0.0075,0.0425]$, adjusted $p=1$). This average masks harmful switches: S9 chose a different configuration from S3 in 456/2,400 realizations, and among those changes the mean regret difference was $+0.0054$ (bootstrap 95\% CI $[0.0008,0.0102]$) with a win share of only 36.6\% (Sect.~\ref{sec:switch}). The S9--S3 comparison was not an equivalence test and is not evidence that S9 is equivalent to S3. S8 (oracle true-matrix correction) had point estimates in the favourable direction---regret $-0.0041$ (CI $[-0.0175,0.00002]$, paired sign counts 5/0/15, unadjusted $p=0.013$) and MisSel $-0.0413$ (CI $[-0.1361,-0.0075]$, unadjusted $p=0.046$)---but did not survive Holm adjustment (adjusted $p=0.075$ and $0.229$). Exploratory decomposition shows that this overall point estimate mixes a clear N2 benefit with no reliable N3 benefit (Sect.~\ref{sec:ccn}). S13b (cleanlab pruning) was substantially worse than S3, with regret $+0.0411$ (CI $[0.0308,0.0554]$) and MisSel $+0.331$ (CI $[0.270,0.381]$, 20/0/0 datasets worse); because the pre-specified test was one-sided in the opposite direction (S13b$<$S3), the one-sided $p$-value is 1 and the hypothesis is not supported, while the descriptive evidence shows a large degradation.
+
+\textbf{H4 (median vs mean CV accuracy).} Under N1, S4 was equivalent to S3 on regret (difference $+0.0032$, CI $[0.0002,0.0060]$, TOST adjusted $p=0.00068$, 85\% within margin), while the MisSel TOST was inconclusive ($+0.095$, CI $[0.035,0.155]$, adjusted $p=0.322$, 50\% within margin). Under high-noise N2/N3, S4 differed from S3: regret $+0.0037$ (CI $[0.0017,0.0061]$, adjusted $p=0.0064$) and MisSel $+0.071$ (CI $[0.044,0.103]$, adjusted $p=0.0021$), with the median rule slightly worse; per the pre-specified two-sided test we report a difference only.
+
+\begin{table}[!htbp]
+\centering
+\caption{Confirmatory tests (dataset-level pairs, $N=20$; Holm within each family at $\alpha=0.05$). Mean difference is condition A minus B; positive means higher regret/MisSel for A. Intervals are BCa 95\% CIs from 10,000 resamples, except TOST rows, which show the t-based 90\% CI (19 df); the proportion of datasets within the frozen equivalence margin was 0.85 for H1b\_P1 and H4a\_P1 and 0.55/0.50 for H1b\_P2/H4a\_P2. Sign counts are the number of datasets with positive/zero/negative paired differences. $p$ is the raw Wilcoxon or TOST $p$-value; $p_{\mathrm{wild}}$ is the wild cluster bootstrap sensitivity (dash for TOST rows). Symbols after test name: $^\ast$Holm-significant rejection; $^\dagger$TOST equivalence established; $^\ddagger$one-sided test in the direction S13b$<$S3 gave $p=1$ (opposite direction, descriptive degradation). Unmarked tests are not significant after Holm. Cliff's $\delta$ is descriptive, unpaired, and reported in the archive.}\label{tab:confirmatory}
+\scriptsize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular}{@{}L{1.25cm}L{1.85cm}L{1.15cm}L{2.30cm}L{0.85cm}L{1.45cm}L{0.95cm}L{1.35cm}@{}}
+\toprule
+Test & Contrast & Mean diff & CI$^{\S}$ & $+/0/-$ & $p$ & $p_{\mathrm{wild}}$ & $p_{\mathrm{Holm}}$ \\
+\midrule
+H1a\_P1$^\ast$ & S3 N2/N3$-$N0 & $+0.0200$ & $[0.0138,0.0321]$ & 20/0/0 & $4.4{\times}10^{-5}$ & 0.001 & $0.00027$\\
+H1a\_P2$^\ast$ & S3 N2/N3$-$N0 & $+0.3413$ & $[0.2463,0.4300]$ & 19/0/1 & $6.9{\times}10^{-5}$ & 0.001 & $0.00035$\\
+H1b\_P1$^\dagger$ & S3 N1$-$N0 (TOST) & $+0.0054$ & $[0.0023,0.0085]$ & 16/0/4 & $0.00762$ & -- & $0.0152$\\
+H1b\_P2 & S3 N1$-$N0 (TOST) & $+0.1150$ & $[0.0416,0.1884]$ & 14/2/4 & $0.4628$ & -- & $0.4628$\\
+H1c\_P1$^\ast$ & S3 N2/N3$-$N1 & $+0.0146$ & $[0.0079,0.0268]$ & 17/0/3 & $5.1{\times}10^{-4}$ & 0.001 & $0.0015$\\
+H1c\_P2$^\ast$ & S3 N2/N3$-$N1 & $+0.2263$ & $[0.1413,0.3075]$ & 16/1/3 & $2.9{\times}10^{-4}$ & 0.002 & $0.0012$\\
+H2\_P1 & S5$-$S3 interaction & $-0.0026$ & $[-0.0057,0.0008]$ & 7/0/13 & $0.0793$ & 0.142 & $0.238$\\
+H2\_P2 & S5$-$S3 interaction & $-0.0075$ & $[-0.1025,0.0625]$ & 11/2/7 & $0.913$ & 0.870 & $1.000$\\
+H2\_mech & interaction max prob & $+0.0017$ & $[-0.0074,0.0122]$ & 7/0/13 & $0.970$ & 0.774 & $1.000$\\
+H3a\_P1 & S9$-$S3 & $+0.0006$ & $[-0.0004,0.0028]$ & 10/1/9 & $0.626$ & 0.768 & $1.000$\\
+H3a\_P2 & S9$-$S3 & $+0.0163$ & $[-0.0075,0.0425]$ & 9/6/5 & $0.878$ & 0.884 & $1.000$\\
+H3b\_P1 & S8$-$S3 & $-0.0041$ & $[-0.0175,0.0000]$ & 5/0/15 & $0.0126$ & 0.142 & $0.075$\\
+H3b\_P2 & S8$-$S3 & $-0.0413$ & $[-0.1361,-0.0075]$ & 4/8/8 & $0.0457$ & 0.072 & $0.229$\\
+H3d\_P1$^\ddagger$ & S13b$-$S3 & $+0.0411$ & $[0.0308,0.0554]$ & 20/0/0 & $1.000$ & 1.000 & $1.000$\\
+H3d\_P2$^\ddagger$ & S13b$-$S3 & $+0.3313$ & $[0.2700,0.3813]$ & 20/0/0 & $1.000$ & 1.000 & $1.000$\\
+H4a\_P1$^\dagger$ & S4$-$S3, N1 (TOST) & $+0.0032$ & $[0.0006,0.0058]$ & 16/0/4 & $1.7{\times}10^{-4}$ & -- & $0.00068$\\
+H4a\_P2 & S4$-$S3, N1 (TOST) & $+0.0950$ & $[0.0400,0.1500]$ & 15/2/3 & $0.322$ & -- & $0.322$\\
+H4b\_P1$^\ast$ & S4$-$S3, N2/N3 & $+0.0037$ & $[0.0017,0.0061]$ & 16/0/4 & $0.00319$ & 0.003 & $0.0064$\\
+H4b\_P2$^\ast$ & S4$-$S3, N2/N3 & $+0.0713$ & $[0.0438,0.1025]$ & 17/1/2 & $7.1{\times}10^{-4}$ & 0.001 & $0.0021$\\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\noindent\parbox{0.96\linewidth}{\scriptsize $^{\S}$BCa 95\% CI for non-TOST rows; t-based 90\% CI for TOST rows. Mean differences for H2 are interaction contrasts; positive sign counts refer to the contrast as defined in the column.}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig1_forest.pdf}
+\caption{Forest plots of the paired dataset-level contrasts (mean difference and BCa 95\% CI; numerical values in Table~\ref{tab:confirmatory}). Filled red: Holm-significant rejection; open blue circle: TOST equivalence established (H1b\_P1 and H4a\_P1); filled grey: not significant. Negative values indicate lower regret or mis-selection of the first-named rule relative to the comparator (for H2, the interaction contrast S5$-$S3).}\label{fig:forest}
+\end{figure}
+
+\subsection{Performance map across noise scenarios}\label{sec:descriptive}
+Fig.~\ref{fig:eta} shows the dose-response of S3 across noise types and rates, and Fig.~\ref{fig:heatmap} and Table~\ref{tab:mainresults} summarise the scenario-by-selector landscape for the major rules.
+
+Clean-test regret of S3 rises from 0.0072 at N0 to 0.0089/0.0109/0.0146 for N2 at $\eta=0.1/0.2/0.3$, to 0.0174/0.0321/0.0514 for N3 at $\eta=0.1/0.2/0.3$, and to 0.0305/0.0591 for N3b ($\eta=0.2/0.3$). The corresponding MisSel rate at $\epsstar=0.01$ rises from 0.23 at N0 to 0.41 at N2 $\eta=0.3$, 0.81 at N3 $\eta=0.3$, and 0.77 at N3b $\eta=0.3$; under N1 the increase is milder (0.36 at $\eta=0.3$). Instance-dependent noise is thus roughly three times as damaging as symmetric noise at the same rate in terms of regret, and class-asymmetric noise is intermediate. The pool oracle error also increases under noise (from 0.109 at N0 to 0.205 at N3 $\eta=0.3$), so noisy labels affect both training and selection; yet the excess regret of the selected model over the oracle grows fourfold.
+
+Across selectors (Fig.~\ref{fig:heatmap}, Table~\ref{tab:mainresults}), S3 remains among the better practical rules in clean and symmetric conditions. Under high-noise N2 and N3, S8 (oracle $T$) and S5 (NLL) are modestly better than S3 on regret in several scenarios (e.g., N3 $\eta=0.3$: S8 0.0405, S5 0.0468 vs S3 0.0514), but the confirmatory interaction and overall S8 comparisons do not survive multiplicity control (Sect.~\ref{sec:conf}); the mechanism-resolved pattern is analysed in Sect.~\ref{sec:mechanism}. S9 tracks S3 closely on average, while its variants S9b and S10 behave similarly (Sect.~\ref{sec:s12}). S13a (EM pruning) and S13b (cleanlab) degrade sharply with noise, reaching regret 0.0729 and 0.0805 at N3 $\eta=0.3$, with MisSel 0.95 and 0.97, respectively. S11 (early stopping on noisy validation) is the worst rule overall, even at N0 (regret 0.0242); because S11 searches only six XGBoost configurations and refits with early-stopped iterations, its poor absolute performance should not be attributed to noisy early stopping alone. S12 (selection on a separate 5\% clean reference set) shows a crossover: its mean regret is below S3 under strong instance-dependent noise (0.0186--0.0204 vs 0.0321--0.0514 at N3 $\eta=0.2$--$0.3$) but worse than S3 in eight of the twelve scenarios, including clean N0 and all N1/N2 settings (Sect.~\ref{sec:s12}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig2_eta_curves.pdf}
+\caption{Dose-response of the default rule S3 (CV accuracy) across noise mechanisms; dotted grey lines show S12 (separate 5\% clean reference set). (a) mean clean-test regret (P1); (b) mis-selection rate at $\epsstar=0.01$ (P2). The dashed line is the clean N0 baseline of S3. Nominal $\eta$ is on the x-axis; realised macro flip rates differ by mechanism (Table~\ref{tab:em}).}\label{fig:eta}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig3_heatmap_delta.pdf}
+\caption{Scenario-by-selector performance map shown as difference from the default S3 (200 realizations per scenario; zero row is white). (a) regret difference; (b) MisSel difference at $\epsstar=0.01$. Blue = better than S3, red = worse than S3. Columns group clean N0, symmetric N1, asymmetric N2, instance-dependent N3 and noisy-generator N3b; white vertical rules separate blocks. Absolute-value heatmaps are in Appendix~\ref{app:fulltables} (Fig.~\ref{fig:heatmap_abs}).}\label{fig:heatmap}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Descriptive results by scenario for selected rules; each cell is mean regret / MisSel rate at $\epsstar=0.01$ (200 realizations per scenario).}\label{tab:mainresults}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Scenario & S3 & S4 & S5 & S8 & S9 & S13b & S12\\
+\midrule
+N0 & .0072/.23 & .0100/.28 & .0080/.27 & .0072/.22 & .0092/.26 & .0198/.38 & .0149/.43\\
+N1 $\eta=.1$ & .0083/.26 & .0118/.37 & .0111/.36 & .0085/.27 & .0098/.28 & .0321/.62 & .0188/.51\\
+N1 $\eta=.2$ & .0104/.32 & .0132/.39 & .0116/.37 & .0101/.32 & .0110/.32 & .0653/.86 & .0203/.52\\
+N1 $\eta=.3$ & .0149/.36 & .0185/.48 & .0171/.55 & .0152/.37 & .0175/.42 & .1190/.90 & .0235/.56\\
+N2 $\eta=.1$ & .0089/.32 & .0102/.33 & .0108/.34 & .0090/.34 & .0095/.33 & .0296/.56 & .0171/.53\\
+N2 $\eta=.2$ & .0109/.34 & .0135/.41 & .0125/.43 & .0092/.28 & .0107/.33 & .0475/.80 & .0213/.54\\
+N2 $\eta=.3$ & .0146/.41 & .0197/.53 & .0127/.41 & .0129/.36 & .0142/.42 & .0883/.87 & .0229/.51\\
+N3 $\eta=.1$ & .0174/.57 & .0195/.63 & .0184/.58 & .0169/.55 & .0173/.56 & .0356/.75 & .0196/.56\\
+N3 $\eta=.2$ & .0321/.72 & .0362/.76 & .0298/.76 & .0300/.71 & .0332/.74 & .0572/.95 & .0186/.51\\
+N3 $\eta=.3$ & .0514/.81 & .0542/.85 & .0468/.82 & .0405/.73 & .0534/.83 & .0805/.97 & .0204/.60\\
+N3b $\eta=.2$ & .0305/.69 & .0346/.70 & .0304/.69 & .0320/.70 & .0336/.71 & .0713/.98 & .0221/.51\\
+N3b $\eta=.3$ & .0591/.77 & .0634/.78 & .0513/.76 & .0597/.77 & .0588/.77 & .1081/.95 & .0225/.54\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Secondary outcomes are consistent with the main picture. Under N3 $\eta=0.3$, mean NLL regret was 0.2007 for S3 vs 0.0961 for S5 and 0.2256 for S8; AUROC regret showed a similar pattern (0.0532 for S3 vs 0.0427 for S8), while ECE regret increased for all rules with noise (S3: 0.0231 at N0 to 0.0860 at N3 $\eta=0.3$). Kendall's $\tau_b$ between selector scores and clean-test error fell drastically under N3 and N3b for all rules: for S3, $\tau_b$ dropped from 0.617 at N0 to 0.164 at N3 $\eta=0.3$ and 0.291 at N3b $\eta=0.3$; for S13b it became negative ($-0.159$ at N3 $\eta=0.3$), showing that pruning re-ranked configurations in a way that was anti-correlated with clean-test error. Full secondary-outcome tables are provided in the online repository.
+
+\subsection{Two-part analysis of mis-selection}\label{sec:twopart}
+Table~\ref{tab:twopart} and Fig.~\ref{fig:twopart} separate the probability of mis-selection from its magnitude. In the logistic part (cluster-robust GLM, clustered by dataset), high-noise N2/N3 increased the odds of MisSel for S3 by a factor of 4.50 (95\% CI $[2.57,7.88]$, $p=1.5\times10^{-7}$) relative to N0; N1 high noise gave OR 1.77 ($[1.14,2.76]$, $p=0.011$), and N2/N3 versus N1 gave OR 2.53 ($[1.71,3.75]$, $p=3.2\times10^{-6}$). The interaction term for NLL versus accuracy criterion was not significant (OR 0.92, $[0.59,1.42]$, $p=0.69$), consistent with H2. For selector contrasts, S13b had dramatically higher odds of mis-selection than S3 (OR 6.71, $[4.01,11.23]$, $p=4.7\times10^{-13}$), S4 had higher odds under N1 (OR 1.50, $[1.13,1.99]$) and high N2/N3 (OR 1.35, $[1.20,1.52]$), while S9 (OR 1.07, $[0.96,1.19]$) and S8 (OR 0.85, $[0.68,1.06]$) did not differ significantly from S3.
+
+In the conditional regret part (among $\MisSel=1$ realizations), mis-selected cases under high-noise N2/N3 had a mean regret 0.0140 larger than mis-selected clean N0 cases (bootstrap 95\% CI $[0.0094,0.0193]$, based on the 11 datasets where both arms had mis-selected cases), and the N2/N3 versus N1 conditional difference was $+0.0205$ ($[0.0070,0.0375]$). S13b mis-selections were also more severe ($+0.0291$, CI $[0.0165,0.0428]$). Conditional differences for S9 ($-0.0003$, CI $[-0.0035,0.0022]$) and S8 ($0.0000$, $[-0.0034,0.0030]$) were negligible. Descriptively, both parts deteriorate with noise for every selector: for S3 the MisSel rate rises from 0.23 at N0 to 0.81 at N3 $\eta=0.3$, and the conditional mean regret among mis-selected cases rises from 0.0249 to 0.0631; for S13b the corresponding values are 0.38/0.0478 at N0 and 0.97/0.0828 at N3 $\eta=0.3$.
+
+\begin{table}[!htbp]
+\centering
+\caption{Two-part reporting for MisSel. Logistic models use cluster-robust standard errors (clustered by dataset); conditional regret is the dataset-level mean difference among $\MisSel=1$ realizations with a 10,000-resample bootstrap 95\% CI. Arms A and B are the two conditions of each contrast; the last column gives mis-selected counts $n_A/n_B$.}\label{tab:twopart}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}L{1.95cm}L{1.8cm}L{1.65cm}L{3.95cm}L{1.25cm}@{}}
+\toprule
+Contrast (A vs B) & OR [95\% CI] & $p$ & Cond.\ regret diff [95\% CI] & $n_A/n_B$ \\
+\midrule
+H1a: high N2/N3 vs N0 & 4.50 [2.57, 7.88] & $1.5{\times}10^{-7}$ & +0.0140 [.0094,.0193] & 453/45\\
+H1b: high N1 vs N0 & 1.77 [1.14, 2.76] & $0.011$ & +0.0076 [.0047,.0109] & 136/45\\
+H1c: N2/N3 vs N1 & 2.53 [1.71, 3.75] & $3.2{\times}10^{-6}$ & +0.0205 [.0070,.0375] & 453/136\\
+H2: interaction & 0.92 [0.59, 1.42] & $0.693$ & $-0.0047$ [-.0104,.0015] & --\\
+H3a: S9 vs S3 & 1.07 [0.96, 1.19] & $0.217$ & $-0.0003$ [-.0035,.0022] & 466/453\\
+H3b: S8 vs S3 & 0.85 [0.68, 1.06] & $0.139$ & +0.0000 [-.0034,.0030] & 420/453\\
+H3d: S13b vs S3 & 6.71 [4.01, 11.23] & $4.7{\times}10^{-13}$ & +0.0291 [.0165,.0428] & 718/453\\
+H4a: S4 vs S3 (N1) & 1.50 [1.13, 1.99] & $0.0056$ & +0.0034 [.0011,.0056] & 174/136\\
+H4b: S4 vs S3 (N2/N3) & 1.35 [1.20, 1.52] & $9.5{\times}10^{-7}$ & +0.0012 [-.0016,.0041] & 510/453\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig4_two_part.pdf}
+\caption{Two-part analysis of mis-selection. (a) Odds ratios (log scale) for MisSel from cluster-robust logistic models; (b) conditional mean regret difference among mis-selected cases with bootstrap 95\% CIs. Parts are reported separately; red marks nominal 95\% intervals excluding the null (no multiplicity adjustment; descriptive supportive analysis).}\label{fig:twopart}
+\end{figure}
+
+\subsection{Mechanisms and diagnostics}\label{sec:mechanism}
+
+\subsubsection{Transition-matrix and ranking diagnostics}
+Fig.~\ref{fig:diag} and Table~\ref{tab:em} summarise the diagnostic analyses that help explain the null results for correction. EM converged in every realization, yet $\hat T$ was systematically biased. At N0, the estimated macro noise level was $\hat\eta=0.105$ when true $\eta=0$; under N1, $\hat\eta$ was 0.196, 0.287 and 0.374 for true macro rates 0.099, 0.199 and 0.300; under N2, 0.174, 0.237 and 0.292 for true macro rates 0.074, 0.149 and 0.225; under N3 the bias reversed at high noise (estimated 0.162, 0.189 and 0.212 for true macro rates 0.143, 0.264 and 0.374). Table~\ref{tab:em} separates the nominal rate, the realised pooled flip rate and the macro class flip rate: N2 has lower realised/macro flip rates than N1 because only one direction flips, whereas N3 has higher macro than realised flip rates because hard instances flip more often. Diagonal MAE ranged from 0.091 to 0.204, maximum absolute error from 0.158 to 0.329 and relative Frobenius error from 0.154 to 0.408. Corrected losses were frequently negative (NegRate 0.615--0.834 for the S9-selected configuration using $\hat T$), and the variance ratio VIR$(\hat T)$, a diagnostic of S9's $\hat T$ correction rather than of S8's true-$T$ correction, was strongly right-skewed: at N0 its mean was 253.0 but its median was 1.24 (IQR 1.07--3.33); medians across noise scenarios were 1.44--7.52 (Table~\ref{tab:em}). We therefore report medians and IQRs rather than means. In short, plug-in $\hat T$ is too inaccurate for inverse correction to re-rank configurations reliably; this is consistent with S9 failing to improve on S3. However, the oracle S8 is heterogeneous across mechanisms: it uses the true global $T$, which is the correctly specified correction under class-conditional noise N1/N2 but is misspecified under instance-dependent noise N3/N3b (Sect.~\ref{sec:ccn}).
+
+Kendall's $\tau_b$ between noisy CV accuracy and clean-test error collapsed under high N3 (S3: 0.617 at N0 to 0.164 at N3 $\eta=0.3$), showing that validation labels became a poor proxy for generalisation. S5 (NLL) was slightly more rank-reliable than S3 under N3 $\eta=0.3$ ($\tau_b=0.302$ vs 0.164), consistent with its lower descriptive regret, though the pre-specified interaction test was not significant. The family composition of selected models shifted strongly with noise: at N0, S3 selected HGB in 79/200 and MLP in 46/200 cases; at N2 $\eta=0.3$, RF (89/200) and LR (51/200) dominated, while S5 favoured XGBoost under noise (112/200 at N3 $\eta=0.3$ vs 72/200 for S3). S13b selected memoriser configurations much more frequently (0.41--0.75 across scenarios) than S3, S5 or S9 (0.00--0.21; Fig.~\ref{fig:diag}c), and its $\tau_b$ became negative under high noise ($-0.159$ at N3 $\eta=0.3$).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig5_diagnostics.pdf}
+\caption{Diagnostics of noise correction and selection mechanisms. (a) Macro class flip rate of the true $T$ versus the estimated macro rate $\hat\eta$ (filled circles) and the symmetric estimator $\hat\eta_{\mathrm{sym}}$ (open triangles), coloured by noise mechanism (grey = N0); the diagonal is $y=x$. (b) Diagonal MAE of $\hat T$ and NegRate$(\hat T)$ for the S9-selected configuration. (c) Share of selected configurations in the top quartile of the generalisation gap (memorisers). (d) Model-family composition of selected configurations for accuracy (S3) and NLL (S5) at N0 and high noise. In (b)--(d), x-axis labels denote scenarios: N0; 1.x/2.x/3.x = N1/N2/N3 at nominal $\eta=0.x$; b.x = N3b.}\label{fig:diag}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Noise-scale, transition-matrix, corrected-risk and pruning diagnostics by scenario (means over 200 realizations except VIR median [IQR]). Nominal $\eta$ is the design rate; realised pooled flip rate is the sample fraction of flipped pooled labels; true macro flip rate is $(1/K)\sum_i(1-T_{ii})$; $\hat\eta$ is the EM-estimated macro rate. NegRate and VIR concern the S9 estimator $\hat T$ only (not S8). Retained columns give the mean fraction of pooled validation samples kept by S13a and S13b.}\label{tab:em}
+\scriptsize
+\setlength{\tabcolsep}{1.8pt}
+\begin{tabular}{@{}lrrrrrrlrr@{}}
+\toprule
+Scenario & Nom.\ $\eta$ & Realised & True macro & $\hat\eta$ & diag & NegRate & VIR med.\ [IQR] & S13a & S13b \\
+ & & flip & flip $T$ & & MAE & ($\hat T$,S9) & ($\hat T$,S9) & ret. & ret. \\
+\midrule
+N0 & 0.0 & 0.000 & 0.000 & 0.105 & 0.105 & 0.773 & 1.24 [1.07, 3.33] & 0.904 & 0.889\\
+N1 $\eta=0.1$ & 0.1 & 0.100 & 0.099 & 0.196 & 0.104 & 0.792 & 1.65 [1.50, 4.13] & 0.818 & 0.785\\
+N1 $\eta=0.2$ & 0.2 & 0.199 & 0.199 & 0.286 & 0.102 & 0.704 & 3.21 [2.33, 8.70] & 0.729 & 0.686\\
+N1 $\eta=0.3$ & 0.3 & 0.301 & 0.300 & 0.374 & 0.091 & 0.615 & 7.52 [4.44, 15.62] & 0.636 & 0.589\\
+N2 $\eta=0.1$ & 0.1 & 0.082 & 0.074 & 0.174 & 0.108 & 0.807 & 1.50 [1.27, 3.40] & 0.835 & 0.804\\
+N2 $\eta=0.2$ & 0.2 & 0.165 & 0.149 & 0.237 & 0.119 & 0.734 & 1.97 [1.63, 5.77] & 0.774 & 0.726\\
+N2 $\eta=0.3$ & 0.3 & 0.247 & 0.225 & 0.292 & 0.121 & 0.664 & 3.22 [2.04, 6.84] & 0.719 & 0.652\\
+N3 $\eta=0.1$ & 0.1 & 0.099 & 0.143 & 0.162 & 0.119 & 0.834 & 1.44 [1.27, 2.66] & 0.864 & 0.841\\
+N3 $\eta=0.2$ & 0.2 & 0.200 & 0.264 & 0.189 & 0.152 & 0.792 & 1.75 [1.29, 2.86] & 0.837 & 0.807\\
+N3 $\eta=0.3$ & 0.3 & 0.300 & 0.374 & 0.212 & 0.204 & 0.753 & 2.03 [1.34, 3.40] & 0.813 & 0.775\\
+N3b $\eta=0.2$ & 0.2 & 0.200 & 0.234 & 0.221 & 0.110 & 0.746 & 2.08 [1.63, 3.27] & 0.797 & 0.755\\
+N3b $\eta=0.3$ & 0.3 & 0.300 & 0.330 & 0.273 & 0.123 & 0.675 & 3.14 [1.93, 5.05] & 0.742 & 0.686\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Switch-decision analysis}\label{sec:switch}
+Because S9 and S3 selected the same configuration in 81.0\% of realizations, their small average difference is better understood through the 456 cases where S9 changed the selection (Table~\ref{tab:switch}). Among changed selections, S9's regret difference relative to S3 was $+0.0054$ (cluster bootstrap 95\% CI $[0.0008,0.0102]$), median $+0.0022$, and S9 won only 36.6\% (CI 29--45\%). Thus 63.4\% of EM correction's switches were harmful. S10 changed only 5.0\% of selections (120 cases) and was neutral on them ($-0.0007$, CI $[-0.0066,0.0055]$). S8 changed 421 selections overall; its changed-case gain was concentrated in N2 high noise (70 changes, mean $-0.0099$, CI $[-0.0153,-0.0056]$, win share 70.0\%) rather than N3 high noise (142 changes, mean $-0.0181$, CI $[-0.0543,0.0102]$, win share 49.3\%). S5 changed most selections (1,821; 75.9\%) and was slightly beneficial among changed cases under N3 high noise ($-0.0045$, CI $[-0.0083,-0.0004]$, win share 58.1\%). These analyses are post-hoc exploratory descriptions of frozen outputs; no new $p$-values are attached.
+
+\begin{table}[!htbp]
+\centering
+\caption{Switch-decision analysis: each rule versus S3 on the selected configuration. ``Changed'' counts realizations where the two rules selected different configurations; mean, median and win share refer to the regret difference (rule minus S3) among changed realizations only, with dataset-cluster bootstrap 95\% CIs. Equal-configuration percentage and changed counts use all 200 realizations per scenario (2,400 overall; 400 in high-noise subsets).}\label{tab:switch}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}L{1.55cm}L{1.55cm}rrL{2.45cm}rrL{1.6cm}@{}}
+\toprule
+Rule vs S3 & Subset & Same (\%) & Changed & Mean diff [95\% CI] & Median & Win (\%) [CI] \\
+\midrule
+S9 & All scenarios & 81.0 & 456 & $+0.0054$ $[0.0008,0.0102]$ & $+0.0022$ & 36.6 [29, 45]\\
+S10 & All scenarios & 95.0 & 120 & $-0.0007$ $[-0.0066,0.0055]$ & $0.0000$ & 43.3 [32, 52]\\
+S8 & All scenarios & 82.5 & 421 & $-0.0069$ $[-0.0190,0.0029]$ & $0.0000$ & 47.3 [40, 54]\\
+S5 & All scenarios & 24.1 & 1,821 & $-0.0006$ $[-0.0031,0.0020]$ & $0.0000$ & 42.0 [37, 47]\\
+\midrule
+S8 & N2 high & 82.5 & 70 & $-0.0099$ $[-0.0153,-0.0056]$ & $-0.0051$ & 70.0 [62, 80]\\
+S8 & N3 high & 64.5 & 142 & $-0.0181$ $[-0.0543,0.0102]$ & $0.0000$ & 49.3 [34, 66]\\
+S5 & N2 high & 23.5 & 306 & $-0.0002$ $[-0.0038,0.0039]$ & $0.0000$ & 40.2 [31, 50]\\
+S5 & N3 high & 22.5 & 310 & $-0.0045$ $[-0.0083,-0.0004]$ & $-0.0041$ & 58.1 [50, 66]\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Class-conditional versus instance-dependent noise and $K$ layers}\label{sec:ccn}
+A global transition matrix is a correctly specified noise model for symmetric and class-conditional noise (N1/N2), where $T_{ij}=P(\tilde y=j\mid y=i)$ does not depend on $x$; inverse correction then yields an unbiased risk estimate in expectation under a non-singular $T$. Under instance-dependent noise (N3/N3b), the conditional flip matrix depends on $x$, so a single global $T$ cannot fully remove the contamination. Table~\ref{tab:layers} and the changed-case analysis support this distinction descriptively: S8's changed selections improved with 70.0\% win share under N2 high noise (and the N2-high dataset-level mean difference was $-0.00173$, CI $[-0.00269,-0.00090]$, win share 80\%), whereas under N3 high noise the changed-case win share was 49.3\% and the dataset-level interval included zero (mean $-0.00644$, CI $[-0.02176,0.00335]$, median $+0.00007$). N2 also produced much lower macro flip rates than N1 at the same nominal $\eta$ (0.225 vs 0.300 at $\eta=0.3$), yet S3's mean regret and MisSel were similar or slightly higher under N2 high noise than under N1 high noise (regret 0.0128 vs 0.0127; MisSel 0.370 vs 0.340), consistent with class-asymmetric flips being more harmful per flip than symmetric flips. The pooled H1c contrast is driven mainly by N3: N3 versus N1 high-noise differences were $+0.0291$ in regret and $+0.4225$ in MisSel, whereas N2 versus N1 differences were $+0.0001$ and $+0.0300$; this decomposition is descriptive and was not a pre-specified test. Finally, the pre-specified boundary analysis by $K$ shows that noise harm and correction gains were concentrated in the ten binary datasets: S3's high-noise excess regret was $+0.02895$ for $K=2$ versus $+0.01104$ for $K\ge3$; S8's N2-high gain was $-0.00247$ (win 100\%) for $K=2$ versus $-0.00098$ for $K\ge3$; S5's gain under N3 high was $-0.00529$ for $K=2$ versus $-0.00163$ for $K\ge3$; and S12's N3-high gain was $-0.04074$ for $K=2$ versus $-0.00365$ for $K\ge3$. These exploratory layers report effect sizes and bootstrap intervals only.
+
+\begin{table}[!htbp]
+\centering
+\caption{Exploratory mechanism and $K$ boundary layers: dataset-level paired mean difference versus S3 (negative = rule better), median, win share and bootstrap 95\% CI; no new $p$-values. N2/N3 high noise denotes $\eta\in\{0.2,0.3\}$.}\label{tab:layers}
+\scriptsize
+\setlength{\tabcolsep}{2.0pt}
+\begin{tabular}{@{}L{1.0cm}L{1.3cm}L{1.5cm}rL{3.05cm}L{1.35cm}r@{}}
+\toprule
+Rule & Subset & $K$ group & $n$ & Mean diff [95\% CI] & Median & Win (\%) \\
+\midrule
+S8 & N2 high & All & 20 & $-0.00173$ $[-0.00269,-0.00090]$ & $-0.00081$ & 80\\
+S8 & N2 high & $K=2$ & 10 & $-0.00247$ $[-0.00401,-0.00106]$ & $-0.00134$ & 100\\
+S8 & N2 high & $K\ge3$ & 10 & $-0.00098$ $[-0.00178,-0.00030]$ & $-0.00053$ & 60\\
+S8 & N3 high & All & 20 & $-0.00644$ $[-0.02176,0.00335]$ & $+0.00007$ & 45\\
+S8 & N3 high & $K=2$ & 10 & $-0.01632$ $[-0.04392,0.00043]$ & $-0.00052$ & 50\\
+S8 & N3 high & $K\ge3$ & 10 & $+0.00345$ $[-0.00035,0.00935]$ & $+0.00109$ & 40\\
+S5 & High noise & All & 20 & $-0.00179$ $[-0.00386,0.00075]$ & $-0.00193$ & 70\\
+S5 & High noise & $K=2$ & 10 & $-0.00405$ $[-0.00593,-0.00225]$ & $-0.00308$ & 90\\
+S5 & High noise & $K\ge3$ & 10 & $+0.00046$ $[-0.00287,0.00469]$ & $-0.00051$ & 50\\
+S5 & N3 high & All & 20 & $-0.00346$ $[-0.00636,-0.00027]$ & $-0.00362$ & 85\\
+S5 & N3 high & $K=2$ & 10 & $-0.00529$ $[-0.00723,-0.00341]$ & $-0.00445$ & 100\\
+S5 & N3 high & $K\ge3$ & 10 & $-0.00163$ $[-0.00699,0.00391]$ & $-0.00315$ & 70\\
+S12 & N3 high & All & 20 & $-0.02219$ $[-0.04243,-0.00620]$ & $-0.00901$ & 75\\
+S12 & N3 high & $K=2$ & 10 & $-0.04074$ $[-0.07477,-0.01332]$ & $-0.01423$ & 100\\
+S12 & N3 high & $K\ge3$ & 10 & $-0.00365$ $[-0.01455,0.00597]$ & $-0.00093$ & 50\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Pruning retention, S9 variants and the S12 crossover}\label{sec:s12}
+Table~\ref{tab:em} reports the retained fractions: S13a retained 0.904 and S13b retained 0.889 even at clean N0 (deleting about 9.6\% and 11.1\% of validation labels without noise), and retention fell to 0.636/0.589 at N1 $\eta=0.3$ and 0.719/0.652 at N2 $\eta=0.3$. S13a and S13b use different masks and both re-rank the 39 configurations on their retained subsets without retraining. In high N2/N3, the S13a/S13b mean regrets were 0.0615/0.0684 versus 0.0272 for S3 and 0.0279 for S9; S13a was slightly better than S13b (pairwise mean difference $-0.00685$, CI $[-0.01594,-0.00040]$, win 75\%), while S9 beat S13a by $-0.03366$ ($[-0.04161,-0.02565]$) and S13b by $-0.04050$ ($[-0.05263,-0.02966]$) (E6; Appendix~\ref{app:exptables}). Cross-fitting the transition-matrix estimation (S9b; E5) changed little: high-noise mean regret was 0.02774 for S9b versus 0.02724 for S3, 0.02786 for S9 and 0.02730 for S10 (MisSel 0.579, 0.566, 0.583 and 0.570, respectively). The n-pool tercile analysis (E3) showed no monotone trend in S3's high-noise excess regret (low 0.0256, mid 0.0100, high 0.0251). These exploratory summaries are detailed in Appendix~\ref{app:exptables} (Table~\ref{tab:exp}).
+
+The separate clean reference set S12 shows a crossover rather than uniform superiority (Table~\ref{tab:s12}). It reduced mean regret relative to S3 in only four of twelve scenarios---N3 and N3b at $\eta=0.2,0.3$ (mean paired differences $-0.0134$, $-0.0309$, $-0.0084$, $-0.0366$)---and worsened mean regret in the other eight, including clean N0 ($+0.0077$, CI $[0.0049,0.0107]$, win share 10\%), all N1 and N2 scenarios ($+0.0082$ to $+0.0105$), and N3 $\eta=0.1$ ($+0.0022$, CI includes zero). MisSel followed the same crossover: S12 increased MisSel by 0.105--0.250 in N0/N1/N2 while reducing it by 0.180--0.230 under N3/N3b at $\eta\ge0.2$. The 5\% clean reference set is tiny (mean sizes 28--321 across datasets; balance-scale has 30 samples with only 2 in its smallest class, car has 3, and yeast's smallest class has 0 samples in all ten seeds), which explains why its selection is noisy when validation noise is low. S12 also requires additional clean labels for a separately held-out set and still refits the selected configuration on the noisy pooled data; it does not remove noise from existing validation labels. The gain is strongest in binary datasets (Table~\ref{tab:layers}), where the small reference set still separates two classes, and much weaker for $K\ge3$.
+
+\begin{table}[!htbp]
+\centering
+\caption{S12 (separate 5\% clean reference set) versus S3 by scenario: dataset-level paired mean difference (S12 minus S3), bootstrap 95\% CI and percentage of datasets where S12 is better (lower). Negative differences favour S12.}\label{tab:s12}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}L{1.15cm}L{2.45cm}rL{2.45cm}r@{}}
+\toprule
+Scenario & Regret diff [95\% CI] & Win (\%) & MisSel diff [95\% CI] & Win (\%) \\
+\midrule
+N0 & $+0.0077$ $[0.0049,0.0107]$ & 10 & $+0.210$ $[0.125,0.300]$ & 5\\
+N1 $\eta=0.1$ & $+0.0105$ $[0.0061,0.0155]$ & 0 & $+0.250$ $[0.155,0.350]$ & 0\\
+N1 $\eta=0.2$ & $+0.0100$ $[0.0061,0.0142]$ & 0 & $+0.200$ $[0.110,0.300]$ & 5\\
+N1 $\eta=0.3$ & $+0.0086$ $[0.0036,0.0137]$ & 10 & $+0.195$ $[0.115,0.280]$ & 5\\
+N2 $\eta=0.1$ & $+0.0082$ $[0.0055,0.0111]$ & 5 & $+0.215$ $[0.120,0.320]$ & 10\\
+N2 $\eta=0.2$ & $+0.0104$ $[0.0076,0.0134]$ & 0 & $+0.205$ $[0.125,0.285]$ & 5\\
+N2 $\eta=0.3$ & $+0.0083$ $[0.0049,0.0123]$ & 10 & $+0.105$ $[0.030,0.185]$ & 15\\
+N3 $\eta=0.1$ & $+0.0022$ $[-0.0050,0.0091]$ & 40 & $-0.005$ $[-0.130,0.110]$ & 35\\
+N3 $\eta=0.2$ & $-0.0134$ $[-0.0297,-0.0006]$ & 70 & $-0.210$ $[-0.385,-0.035]$ & 65\\
+N3 $\eta=0.3$ & $-0.0309$ $[-0.0562,-0.0107]$ & 70 & $-0.200$ $[-0.365,-0.045]$ & 55\\
+N3b $\eta=0.2$ & $-0.0084$ $[-0.0235,0.0052]$ & 50 & $-0.180$ $[-0.335,-0.035]$ & 65\\
+N3b $\eta=0.3$ & $-0.0366$ $[-0.0634,-0.0123]$ & 65 & $-0.230$ $[-0.400,-0.070]$ & 65\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Supportive mixed models}\label{sec:lmm}
+LMMs were fitted at the realization level with the pre-declared structure and fixed effects (Sect.~\ref{sec:sap}). Only 3 of 19 models met the protocol's convergence and boundary requirements: the P2 proportion-type models for H1a, H1b and H1c, which reproduced the primary estimates closely---H1a\_P2 $+0.341$ (SE 0.081, Wald CI $[0.183,0.499]$, LRT $p=4.8\times10^{-5}$), H1b\_P2 $+0.115$ (SE 0.081, CI $[-0.043,0.273]$, LRT $p=0.158$), and H1c\_P2 $+0.226$ (SE 0.063, CI $[0.103,0.349]$, LRT $p=4.5\times10^{-4}$). Four continuous P1 models (H1a\_P1, H1b\_P1, H1c\_P1 and H3a\_P1) met variance-boundary warnings (H3a\_P1 additionally had anomalous variance-component standard errors); their point estimates matched the primary means ($+0.0200$, $+0.0054$, $+0.0146$ for H1a/b/c\_P1). The remaining 12 models---all selector-pair and interaction models for both endpoints (H2, H3 pair contrasts, H4)---raised a singular-matrix numerical error in statsmodels' MixedLM. These paired-selector fits have two rows per realization (selector A and B) with realization-level grouping and crossed dataset/dataset:scenario variance components; the random-effects design was rank-deficient/singular in statsmodels under this specification, so no numerical fit was obtained. This is an implementation/numerical failure of the paired-selector specification, not the earlier explanation that two observations cannot separate residual and intercept. Per the pre-declared fallback, models were not re-tuned or re-specified; the full status list is in Appendix~\ref{app:lmm}, dataset-level tests remain the sole confirmatory basis, and the wild cluster bootstrap sensitivity (Sect.~\ref{sec:conf}) supports the same conclusions. Two further implementation limits are logged: statsmodels' MixedLM cannot specify heteroscedastic selector residuals (homoscedastic residuals were used for the three successful models, reported descriptively only), and Satterthwaite degrees of freedom are unavailable, so normal-approximation Wald intervals are reported.
+
+\section{Discussion}\label{sec:discussion}
+
+\subsection{Principal findings}
+Our pre-specified audit provides a clear answer to the first question: label noise in the pooled training--validation data materially degrades model selection in tabular learning, and the damage depends strongly on the noise mechanism. High-noise N2/N3 increased clean-test regret of default CV accuracy selection by 0.0200 (BCa CI 0.0138--0.0321) and mis-selection above the 1\% tolerance by 34.1 percentage points; at the same nominal noise level, the pooled N2/N3 contrast exceeded N1 by 0.0146 in regret and 22.6 points in MisSel. Our descriptive decomposition shows that this pooled contrast is driven mainly by instance-dependent N3, not by N2: N2 versus N1 high-noise differences were only $+0.0001$ in regret and $+0.030$ in MisSel, whereas N3 versus N1 differences were $+0.0291$ and $+0.4225$. N2 still produced MisSel slightly above N1 despite a lower realised macro flip rate (0.225 vs 0.300 at $\eta=0.3$), consistent with class-asymmetric flips being more harmful per flip. Symmetric noise increased regret slightly and was equivalent to clean data within the pre-specified margin on P1, although the P2 equivalence test was inconclusive. These patterns are consistent with the structure of CV accuracy under noise: symmetric flips add roughly mean-zero distortion across classes, while asymmetric and instance-dependent flips systematically favour configurations whose decision boundaries align with corrupted labels. The pool oracle error itself rose under noise, but excess regret grew faster; nevertheless, because our design corrupts the pooled fitting-and-validation data, the comparison is not a pure test of validation-only noise.
+
+The correction question has a negative answer with an informative structure. EM correction (S9) performed almost identically to S3 on average, but its 456 selection changes were mostly harmful (win share 36.6\%, median regret change $+0.0022$). The oracle S8, which uses the true global transition matrix, had a small non-significant overall advantage after multiplicity control; the layering analysis explains why: S8's changed decisions improved under class-conditional N2 (win share 70.0\%) but not under instance-dependent N3 (49.3\%), because a global $T$ is correctly specified for N2 but misspecified for N3. Confident-learning pruning (S13b) was highly detrimental, more than doubling regret under high noise and raising mis-selection to 87--97\%. The two-part analysis shows this is not merely a power issue for rare events: noise increased both the odds of mis-selection (OR 4.50 for high N2/N3 vs N0) and conditional regret among mis-selected cases ($+0.0140$), and S13b differed on both components (OR 6.71 and $+0.0291$). The NLL criterion (S5) was modestly better than accuracy in several high-N3 scenarios, but the pre-specified interaction was not significant; median CV accuracy (S4) was equivalent to S3 for regret under symmetric N1 but slightly worse under high N2/N3.
+
+\subsection{Why did correction fail?}
+Three mechanisms explain the failure. First, global transition-matrix correction is theoretically mismatched to instance-dependent noise: under N3/N3b the flip probability depends on the instance, so no single $T$ removes contamination, which is why even oracle S8 helped under N2 but not N3. Second, transition-matrix estimates were strongly biased: EM reported about 10\% macro noise on clean data, over-estimated noise under symmetric and asymmetric noise, and under-estimated it at the highest instance-dependent noise level; diagonal MAE was 0.09--0.20 and relative Frobenius error up to 0.41. The reference model producing out-of-fold probabilities is itself trained on noisy labels and is not a Bayes classifier, so the EM fixed point absorbs model error into the noise matrix. Third, inverse-transition correction is a high-variance reweighting: corrected losses were negative for 61--83\% of samples, and VIR$(\hat T)$ was heavy-tailed (median 1.24 at N0, 1.44--7.52 under noise; means up to 253 at N0 driven by few extreme realizations). Such weights propagate estimation noise into the ranking of 39 configurations that often differ by less than one percentage point. In addition, the rank correlation between noisy CV scores and clean-test error collapsed under instance-dependent noise ($\tau_b$ 0.62 to 0.16 for S3), and both S13a and S13b pruned about 9.6\%/11.1\% of samples even on clean N0, further damaging ranking ($\tau_b=-0.16$ for S13b under N3 $\eta=0.3$) while selecting memorising configurations in 41--75\% of cases. Pruning likely removes the hardest, informative examples and leaves an easier validation subset on which flexible, high-gap configurations look deceptively good. This mechanism holds for our two pruning rules (which do not retrain candidates); whether pruning followed by retraining would recover performance was not tested here.
+
+\subsection{Implications for practice and research}
+For practitioners using tabular learners, the practical message is direct: do not rely on noisy CV or validation labels without assessing their quality. A separate small clean reference set (S12, 5\% of the data) is a conditional rather than universal remedy. It reduced mean regret relative to S3 only under strong instance-dependent noise (four N3/N3b scenarios at $\eta\ge0.2$, mean paired gains 0.008--0.037), but worsened mean regret in the other eight scenarios---including clean N0 and all N1/N2 settings---where its tiny evaluation sample (28--321 instances, with 0--3 examples in the smallest class for several datasets) produced higher mis-selection rates (e.g., 0.43 vs 0.23 at N0). S12 also requires additional clean labels for a separately held-out reference set and still refits the selected configuration on noisy pooled data; it does not clean existing noisy labels. When only noisy labels exist, accuracy-based CV (S3) or NLL (S5) is preferable to confident-learning pruning or early stopping on noisy validation in our pool; avoid rules that aggressively delete samples based on noisy out-of-fold confidence; and be cautious with median-based aggregation under asymmetric/instance-dependent noise. For meta-learning and AutoML systems that aggregate validation scores across datasets \cite{vanschoren2018metalearning,bischl2023hyperparameter}, benchmark organizers should separate clean validation labels from noisy training labels, because leaderboards built on noisy validation/test labels may reward the wrong model families. Methodologically, improving transition-matrix estimation or using noise-robust selection criteria that do not invert an estimated global matrix is more promising than grafting training-time noise corrections onto selection; combining a separate clean reference set with noise-robust learners, or separating validation-only from training noise, are natural next steps.
+
+\subsection{Limitations}
+Several limitations must be acknowledged. First, our estimand is \emph{joint} corruption of the pooled training--validation data: candidates are fitted on noisy training folds, ranked on noisy validation folds and refitted on the pooled noisy data. Separating pure validation-label noise (clean training labels, noisy validation labels) requires a different design and is left to future work. Second, the audit covers 20 datasets satisfying strict size and dimensionality criteria, so results may not transfer to very large, very high-dimensional, image, text or deep-tabular settings; the candidate pool is a 39-configuration grid of standard tabular learners and other pools could shift absolute regret. Third, noise was generated synthetically with three mechanisms and a specific instance-dependent generator; real annotation errors may follow more complex patterns. Fourth, the pilot calibration used only four datasets at one noise level, and observed confirmatory SDs differed substantially from pilot SDs; pre-specified power was below 0.90 for many tests (e.g., H1b\_P1 0.05, H3d\_P1 0.28), so non-significant results are not interpreted as evidence of no effect. Fifth, $\epsstar=0.01$ is discretised on small test sets ($n_{\mathrm{test}}=110$--$1286$; one sample equals 0.08--0.91 percentage points, and 13/20 datasets have 1\% within 1--5 samples), and the pool oracle is the minimum of 39 noisy refits on the test set, which is optimistically biased; paired contrasts largely absorb this common bias, but absolute regret levels should be read with discretisation and winner's curse in mind. Sixth, the protocol was a publicly time-stamped self-archived pre-specified protocol, not a journal-reviewed Stage~1 Registered Report, and the confirmatory experiment was executed after the switch to a standard Research Article (Table~\ref{tab:timeline}). Seventh, LMMs failed numerically for 16/19 models under the strict pre-declared structure, E4b (alternative transition-matrix reference estimators) was not run, and heteroscedastic selector residuals and Satterthwaite degrees of freedom were unavailable; we therefore rely on dataset-level tests and wild cluster bootstrap sensitivity. Exploratory mechanism layers (switch decisions, CCN/IDN, $K$ strata, S12 crossover) are descriptive and not confirmatory.
+
+\section{Conclusion}\label{sec:conclusion}
+This pre-specified audit shows that label noise in the pooled training--validation data is not a benign nuisance for tabular model selection. Under class-asymmetric and instance-dependent noise, default CV accuracy selection incurs substantial regret and mis-selects in a large fraction of cases; the pooled N2/N3 versus N1 contrast is driven mainly by instance-dependent N3, while symmetric noise is comparatively mild on regret but its equivalence for mis-selection remains uncertain. Off-the-shelf noise-correction rules do not solve the problem: EM transition-matrix correction is on average no better than S3 and its selection switches are mostly harmful; oracle correction helps mainly under class-conditional N2 and not under instance-dependent N3; confident-learning pruning is markedly harmful. Diagnostics point to misspecification of a global transition matrix under instance-dependent noise, biased transition-matrix estimates, heavy-tailed corrected-loss weights and degraded score reliability. A small separate clean reference set can help under strong instance-dependent noise but is a conditional remedy that worsens performance in clean and class-conditional settings. We release protocols, hashes, deterministic split/noise rules, code and per-realization results to support replication and the development of selection procedures that explicitly account for label quality in both fitting and validation data.
+
+\backmatter
+
+\bmhead{Acknowledgements}
+The authors thank the maintainers of OpenML, scikit-learn, XGBoost and cleanlab for open data and software infrastructure.
+
+\bmhead{Declarations}\label{sec:decl}
+
+\noindent\textbf{Funding} No funding was received for this work.
+
+\noindent\textbf{Competing interests} The authors declare no competing interests.
+
+\noindent\textbf{Ethics approval} Not applicable. This study used only publicly available benchmark datasets from OpenML; no human participants or animals were involved.
+
+\noindent\textbf{Consent to participate / for publication} Not applicable for the same reasons.
+
+\noindent\textbf{Data availability}\label{sec:repro}
+All datasets are publicly available from OpenML under the identifiers and versions listed in Table~\ref{tab:datasets}; raw parquet files remain under their respective OpenML dataset terms and are not redistributed. Preprocessing scripts, frozen split files, SHA-256 hashes, the frozen protocol (v4; Zenodo DOI \url{https://doi.org/10.5281/zenodo.25481372}, version v1.0.0-stage1 archived 21 December 2026), full per-realization results (2,400 realizations, 732,000 fits; \texttt{results/confirmatory\_realizations.jsonl}) and deviation log are available at GitHub (\url{https://github.com/shikeaidemuyiya/peerjcs-noisy-selection}) and archived in the Zenodo record under the concept DOI \url{https://doi.org/10.5281/zenodo.25481371} (the frozen protocol version DOI remains 10.5281/zenodo.25481372; the confirmatory release carries its own version DOI under the concept DOI). The protocol and analysis plan were frozen and time-stamped before any confirmatory noise realization or model fitting; the experiment was subsequently executed and the study submitted as a standard research article, not through a journal-reviewed Registered Report track. Deviations are documented in Appendix~\ref{app:deviations}.
+
+\noindent\textbf{Code availability}
+Analysis code (\texttt{code/run\_confirmatory.py}, \texttt{sel\_rules.py}, \texttt{noise.py}, \texttt{run\_one.py}, \texttt{analyze\_confirmatory.py}, \texttt{analyze\_confirmatory\_supportive.py}, \texttt{exploratory\_mechanism.py}, \texttt{make\_figures.py}), frozen split/noise seed rules, exploratory mechanism outputs (\texttt{results/exploratory\_mechanism.json}) and manuscript source are available in the same GitHub repository and Zenodo archive. Relative to the stage-1 tag, \texttt{noise.py} and \texttt{sel\_rules.py} are unchanged; the remaining edits only add confirmatory configuration, environment-overridable paths and budget-monitor resume de-duplication (Sect.~\ref{sec:compute}).
+
+\noindent\textbf{Author contributions} All authors contributed to the study conception and design. Peng Wei: conceptualization, methodology, software, formal analysis, writing -- original draft, supervision, project administration. Hao Jiang: conceptualization, methodology, validation, supervision. Jiaqi Li: investigation, data curation, formal analysis. Yunjie Gao: software, investigation, visualization. Shiqi Huang: investigation, validation, resources. He Wang: investigation, data curation, visualization. All authors reviewed and approved the final manuscript. Peng Wei is the corresponding author (ORCID: 0009-0007-7094-6466).
+
+\noindent\textbf{Use of AI tools} AI-based tools were used to assist with code drafting and debugging, literature-search scripting, figure generation, and language editing. All data reported in this article are real experimental results; AI tools are not authors, and all authors reviewed, verified and take full responsibility for the content.
+
+\bibliography{references}
+
+\begin{appendices}
+
+\section{Dataset, split and hash details}\label{app:data}
+Table~\ref{tab:datasets} lists the 20 confirmatory datasets. OpenML identifiers and versions were fixed at freeze time; preprocessing scripts, frozen split files, class counts, dataset SHA-256 hashes and split hashes are stored in the public archive. The initial candidate list lost credit-g and kr-vs-kp to the one-hot dimension cap; they were replaced before confirmatory analysis by the first two binary backups, steel-plates-fault (OpenML 1504, natively binary with 1,268/673 instances) and monks-problems-1 (OpenML 333, 278/278). Synthetic\_control was excluded and page-blocks was recorded as the fourth multiclass backup but not used, because all ten multiclass primaries passed verification; eucalyptus was rejected as a backup for missing values. Eight backups (pc1, ilpd, Australian, twonorm, wine-quality-red, wine-quality-white, analcatdata\_dmft, page-blocks) were frozen in priority order; steel-plates-fault and monks-problems-1 entered the final 20 as binary replacements, and the remaining backups were not needed. These substitutions changed dataset identities only and were made before any confirmatory noise generation or model fitting. The splitting rule and CRC32 noisy seeds were frozen; the 200 confirmatory split files were materialised on 2026-12-23 08:06 at run start, and per-sample noise masks are generated deterministically on the fly rather than stored.
+
+\section{Full configuration grid}\label{app:pool}
+The 39 configurations were: HGB with learning rate $\{0.05,0.1\}$, max leaves $\{15,31,63\}$, max iterations $\{100,300\}$ (12); XGBoost with max depth $\{2,4,6\}$, n estimators $\{100,300\}$, learning rate 0.1, subsample 0.8 (6); random forest with max depth $\{\text{none},10\}$, min samples per leaf $\{1,5\}$, max features $\{\text{sqrt},0.5\}$, 200 trees (8); kNN with $k\in\{1,3,5,15,31\}$ (5); logistic regression with $C\in\{0.01,0.1,1,10\}$ (4); MLP with hidden layers $\{(64,),(64,32)\}$ and $\alpha\in\{10^{-3},10^{-1}\}$ (4). The frozen HGB reference configuration used for noise generation, EM and S9b was learning rate 0.1, 31 leaves, 200 iterations, minimum leaf size 20, early stopping off. Exact parameter dictionaries are in \texttt{code/config.py} in the repository.
+
+\section{Pilot power and observed SDs}\label{app:power}
+Table~\ref{tab:power} reports the complete pilot power simulation (2,000 draws per $N$; Wilcoxon with Holm; smallest effects of interest 0.010 for P1 and 10 percentage points for P2) and the observed confirmatory dataset-level SDs for all 19 tests.
+
+\begin{table}[!htbp]
+\centering
+\caption{Pilot-calibrated power (Holm, $N=20$ and $N=28$) and observed confirmatory SD for all 19 tests. $^\ast$Pilot SD = 0 for H3a\_P2 is a pilot artefact: S9 and S3 selected the same configuration in all eight pilot N2 realizations; this does not imply unit power. Observed SDs come from the 20 dataset-level paired differences in the confirmatory analysis.}\label{tab:power}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Test & Pilot SD & Power $N=20$ & Power $N=28$ & Observed SD \\
+\midrule
+H1a\_P1 & 0.0062 & 1.00 & 1.00 & 0.0198\\
+H1a\_P2 & 0.2500 & 0.24 & 0.40 & 0.2143\\
+H1b\_P1 & 0.0226 & 0.05 & 0.21 & 0.0081\\
+H1b\_P2 & 0.6292 & 0.00 & 0.00 & 0.1899\\
+H1c\_P1 & 0.0202 & 0.37 & 0.57 & 0.0207\\
+H1c\_P2 & 0.4082 & 0.09 & 0.15 & 0.1951\\
+H2\_P1 & 0.0074 & 1.00 & 1.00 & 0.0075\\
+H2\_P2 & 0.2887 & 0.21 & 0.35 & 0.1894\\
+H2\_mech & 0.0309 & 0.29 & 0.45 & 0.0229\\
+H3a\_P1 & 0.0006 & 1.00 & 1.00 & 0.0032\\
+H3a\_P2 & 0.0000$^\ast$ & 1.00$^\ast$ & 1.00$^\ast$ & 0.0586\\
+H3b\_P1 & 0.0059 & 1.00 & 1.00 & 0.0158\\
+H3b\_P2 & 0.2500 & 0.35 & 0.51 & 0.1257\\
+H3d\_P1 & 0.0279 & 0.28 & 0.44 & 0.0280\\
+H3d\_P2 & 0.2500 & 0.33 & 0.51 & 0.1285\\
+H4a\_P1 & 0.0095 & 0.99 & 1.00 & 0.0067\\
+H4a\_P2 & 0.4082 & 0.00 & 0.00 & 0.1423\\
+H4b\_P1 & 0.0296 & 0.15 & 0.24 & 0.0050\\
+H4b\_P2 & 0.2500 & 0.19 & 0.33 & 0.0685\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Tolerance-grid sensitivity}\label{app:grid}
+Table~\ref{tab:grid} reports descriptive MisSel rates over the frozen tolerance grid for S3 and selected comparators; complete grids for all 15 rules and 12 scenarios are in \texttt{results/confirmatory\_analysis.json} (\texttt{table\_mis\_grid}).
+
+\begin{table}[!htbp]
+\centering
+\caption{Descriptive MisSel rates across the frozen tolerance grid $\{0.005,0.01,0.02,0.03\}$ at selected scenarios. $\epsstar=0.01$ was the confirmatory tolerance; other rows are sensitivity only.}\label{tab:grid}
+\small
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+$\epsstar$ & S3 N0 & S3 N1 .3 & S3 N2 .3 & S3 N3 .3 & S8 N3 .3 & S9 N3 .3 & S12 N3 .3 & S13b N3 .3 \\
+\midrule
+0.005 & 0.350 & 0.545 & 0.520 & 0.860 & 0.780 & 0.860 & 0.690 & 0.990\\
+0.010 & 0.225 & 0.360 & 0.405 & 0.805 & 0.735 & 0.835 & 0.605 & 0.970\\
+0.020 & 0.120 & 0.230 & 0.270 & 0.705 & 0.620 & 0.740 & 0.355 & 0.905\\
+0.030 & 0.065 & 0.155 & 0.180 & 0.600 & 0.500 & 0.635 & 0.220 & 0.875\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Exploratory E3, E5 and E6 summaries}\label{app:exptables}
+Table~\ref{tab:exp} reports the pre-declared exploratory summaries not in the main text. Panel A gives high-N2/N3 means; Panel B gives pairwise dataset-level differences (with bootstrap CIs and win shares); Panel C gives S3 high-noise excess regret by n-pool tercile (E3). No new $p$-values are attached.
+
+\begin{table}[!htbp]
+\centering
+\caption{Exploratory E5/E6 summaries (high N2/N3) and E3 n-pool terciles. Panel A: mean regret and MisSel; Panel B: mean paired difference A$-$B (negative = A better), bootstrap 95\% CI, median and win share; Panel C: S3 high-noise excess regret over N0 by n-pool tercile.}\label{tab:exp}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textit{Panel A: high-N2/N3 means (E5/E6)}}\\
+Rule & S3 & S9 & S9b & S10 & S13a & S13b\\
+\midrule
+Mean regret & 0.02724 & 0.02786 & 0.02774 & 0.02730 & 0.06152 & 0.06836\\
+MisSel & 0.566 & 0.583 & 0.579 & 0.570 & 0.870 & 0.897\\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Panel B: pairwise differences among pruning/correction rules (E6)}}\\
+Contrast & Mean diff & 95\% CI & Median & Win (\%) & & \\
+\midrule
+S13a$-$S13b & $-0.00685$ & $[-0.01594,-0.00040]$ & $-0.00429$ & 75 & & \\
+S9$-$S13a & $-0.03366$ & $[-0.04161,-0.02565]$ & $-0.03148$ & 95 & & \\
+S9$-$S13b & $-0.04050$ & $[-0.05263,-0.02966]$ & $-0.03390$ & 100 & & \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Panel C: S3 high-noise excess regret by n-pool tercile (E3)}}\\
+Tercile & $n$ & Mean excess & 95\% CI & Median & & \\
+\midrule
+Low & 7 & $+0.02557$ & $[0.01311,0.04463]$ & $+0.01611$ & & \\
+Mid & 7 & $+0.01004$ & $[0.00575,0.01430]$ & $+0.00925$ & & \\
+High & 6 & $+0.02510$ & $[0.01170,0.04288]$ & $+0.01851$ & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Supportive LMM status}\label{app:lmm}
+Of the 19 pre-declared LMMs, 3 were numerically admissible (H1a\_P2, H1b\_P2, H1c\_P2), 4 hit variance-boundary warnings or anomalous variance-component standard errors (H1a\_P1, H1b\_P1, H1c\_P1, H3a\_P1), and 12 raised a singular-matrix numerical error: H2\_P1, H2\_P2, H2\_mech, H3a\_P2, H3b\_P1, H3b\_P2, H3d\_P1, H3d\_P2, H4a\_P1, H4a\_P2, H4b\_P1 and H4b\_P2. The 12 failures are all paired-selector or interaction models with realization-level grouping and crossed dataset/dataset:scenario variance components, whose random-effects design was singular in statsmodels; they are reported descriptively without re-specification, and dataset-level tests remain the sole confirmatory basis. Full model outputs and failure notes are in \texttt{results/confirmatory\_supportive.json} and its summary file.
+
+\section{Deviations from the frozen analysis plan}\label{app:deviations}
+\begin{enumerate}
+\item \emph{Article type, timeline and materialisation.} The protocol was prepared for a Registered Report Stage 1 submission and archived at Zenodo (DOI 10.5281/zenodo.25481372, 21 December 2026) before any confirmatory noise realization or model fitting; the authors subsequently decided on 23 December 2026 to publish as a standard research article and executed the confirmatory experiment after that decision. The 200 confirmatory split files were materialised at run start (23 December 2026, 08:06); noise masks are generated deterministically from frozen seeds rather than pre-stored.
+\item \emph{LMM fallback.} Only 3 of 19 supportive LMMs converged without boundary or singular-matrix problems; 4 were boundary models and 12 paired-selector/interaction models raised singular-matrix numerical errors. Models were not re-tuned or re-specified and are reported descriptively with failure notes.
+\item \emph{LMM implementation limits.} Heteroscedastic selector residuals were not specifiable in statsmodels' MixedLM, and Satterthwaite degrees of freedom were unavailable; homoscedastic residuals and normal-approximation Wald CIs were used for the three successful models.
+\item \emph{Two-part conditional model.} For the conditional regret component we used the protocol-permitted dataset-level conditional mean difference with bootstrap CI; rank or median regression was not additionally fitted.
+\item \emph{Effect sizes and wild bootstrap.} Main tables report paired sign counts and paired dominance; Cliff's $\delta$ (unpaired dominance) is retained as a descriptive effect size in the archive. Wild cluster bootstrap $p$-values are reported as a sensitivity analysis alongside signed-rank tests; for TOST rows they are not applicable.
+\item \emph{Resumed execution and compute accounting.} The confirmatory run was resumed from 1,306 completed checkpoints and computed 1,094 realizations fresh (total 2,400); no analysis values were altered. Final cumulative process CPU time was 265.88 CPU-hours against $B_{\max}=750$ CPU-hours; fit wall-clock sums (254.78 h) and per-realization wall-clock sums (290.88 h) are reported separately and are not CPU-hour totals.
+\item \emph{Not performed.} Optional exploratory E4b (alternative reference estimators for $\hat T$), validation-only noise experiments, and clean-then-retrain baselines were not run; they are disclosed as not performed and not claimed as evidence.
+\item \emph{Pilot design and power provenance.} Pilot SDs came from four datasets at one noise level; observed confirmatory SDs differed materially, and power estimates were not re-estimated after freeze.
+\end{enumerate}
+
+\section{Full descriptive tables and absolute heatmaps}\label{app:fulltables}
+Fig.~\ref{fig:heatmap_abs} gives the absolute-value version of the scenario-by-selector heatmaps (Fig.~\ref{fig:heatmap} shows differences from S3). Complete scenario-by-selector tables for mean regret, MisSel over the full $\epsstar$ grid, NLL/ECE/AUROC regrets, Kendall's $\tau_b$, mean maximum probability, family shares, memoriser shares and per-dataset values for all 19 contrasts are in \texttt{results/confirmatory\_analysis.json} and \texttt{results/confirmatory\_analysis\_summary.txt}; exploratory mechanism outputs are in \texttt{results/exploratory\_mechanism.json} and \texttt{results/exploratory\_mechanism\_summary.txt}; the two-part and LMM outputs are in \texttt{results/confirmatory\_supportive.json} and its summary file.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/figA1_heatmap_absolute.pdf}
+\caption{Absolute-value scenario-by-selector performance maps (200 realizations per scenario). (a) Mean clean-test regret; (b) Mis-selection rate at $\epsstar=0.01$. Columns group N0, N1, N2, N3 and N3b; white rules separate blocks. Fig.~\ref{fig:heatmap} shows the corresponding differences from S3.}\label{fig:heatmap_abs}
+\end{figure}
+
+\end{appendices}
+
+\end{document}

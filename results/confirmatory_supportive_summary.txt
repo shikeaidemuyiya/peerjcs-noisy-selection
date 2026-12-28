@@ -1,0 +1,59 @@
+n_rows=2400; supportive analyses only (dataset-level tests remain confirmatory)
+
+=== Supportive LMM (realisation level; ML; LRT; Wald 95% CI) ===
+H1a_P1   status=failed_boundary_warning                n= 1000 est=+0.02000 se=0.00722 CI=[+0.00584,+0.03415] LRT=7.382 p=0.006589
+H1b_P1   status=failed_boundary_warning                n=  600 est=+0.00541 se=0.00321 CI=[-0.00088,+0.01171] LRT=2.777 p=0.09565
+H1c_P1   status=failed_boundary_warning                n= 1200 est=+0.01458 se=0.00528 CI=[+0.00424,+0.02492] LRT=7.405 p=0.006503
+H3a_P1   status=failed_boundary_warning_anomalous_se   n= 1600 est=+0.00062 se=0.00041 CI=[-0.00019,+0.00142] LRT=nan p=None
+H3b_P1   status=failed_error                           n= 1600 note=EXC: LinAlgError: Singular matrix
+H3d_P1   status=failed_error                           n= 1600 note=EXC: LinAlgError: Singular matrix
+H4a_P1   status=failed_error                           n=  800 note=EXC: LinAlgError: Singular matrix
+H4b_P1   status=failed_error                           n= 1600 note=EXC: LinAlgError: Singular matrix
+H1a_P2   status=ok                                     n= 1000 est=+0.34125 se=0.08053 CI=[+0.18341,+0.49909] LRT=16.515 p=4.828e-05
+H1b_P2   status=ok                                     n=  600 est=+0.11500 se=0.08073 CI=[-0.04322,+0.27322] LRT=1.996 p=0.1577
+H1c_P2   status=ok                                     n= 1200 est=+0.22625 se=0.06284 CI=[+0.10309,+0.34941] LRT=12.311 p=0.0004503
+H3a_P2   status=failed_error                           n= 1600 note=EXC: LinAlgError: Singular matrix
+H3b_P2   status=failed_error                           n= 1600 note=EXC: LinAlgError: Singular matrix
+H3d_P2   status=failed_error                           n= 1600 note=EXC: LinAlgError: Singular matrix
+H4a_P2   status=failed_error                           n=  800 note=EXC: LinAlgError: Singular matrix
+H4b_P2   status=failed_error                           n= 1600 note=EXC: LinAlgError: Singular matrix
+H2_P1    status=failed_error                           n= 2000 note=EXC: LinAlgError: Singular matrix
+H2_P2    status=failed_error                           n= 2000 note=EXC: LinAlgError: Singular matrix
+H2_mech  status=failed_error                           n= 2000 note=EXC: LinAlgError: Singular matrix
+
+LMM status: ok=3 failed=16 (['H1a_P1', 'H1b_P1', 'H1c_P1', 'H3a_P1', 'H3b_P1', 'H3d_P1', 'H4a_P1', 'H4b_P1', 'H3a_P2', 'H3b_P2', 'H3d_P2', 'H4a_P2', 'H4b_P2', 'H2_P1', 'H2_P2', 'H2_mech'])
+Structural notes (logged as deviations): (i) heteroscedastic selector residuals cannot be specified in statsmodels MixedLM (homoscedastic residual used); (ii) Satterthwaite df not implemented for MixedLM -> normal-approximation CI reported; (iii) per protocol fallback, failed/boundary/singular models were not re-tuned or re-specified and are descriptive only; dataset-level Wilcoxon + BCa + wild cluster bootstrap remain the sole confirmatory basis.
+
+=== Two-part reporting for MisSel (P2 contrasts) ===
+H1a_P2   logistic: OR=4.497 CI=[2.565,7.884] coef=+1.503 se=0.287 p=1.545e-07 n=1000
+          conditional regret (MisSel=1): n_ds=11 meanA=0.0346 meanB=0.0206 diff=+0.0140 CI=[+0.0094,+0.0193] median_diff=+0.0124 n_mis_A=453 n_mis_B=45
+H1b_P2   logistic: OR=1.774 CI=[1.143,2.756] coef=+0.573 se=0.225 p=0.01066 n=600
+          conditional regret (MisSel=1): n_ds=11 meanA=0.0282 meanB=0.0206 diff=+0.0076 CI=[+0.0047,+0.0109] median_diff=+0.0066 n_mis_A=136 n_mis_B=45
+H1c_P2   logistic: OR=2.534 CI=[1.714,3.748] coef=+0.930 se=0.200 p=3.187e-06 n=1200
+          conditional regret (MisSel=1): n_ds=18 meanA=0.0457 meanB=0.0252 diff=+0.0205 CI=[+0.0070,+0.0375] median_diff=+0.0085 n_mis_A=453 n_mis_B=136
+H2_P2    logistic: OR=0.916 CI=[0.593,1.415] coef=-0.088 se=0.222 p=0.6927 n=2000
+          conditional regret (MisSel=1): n_ds=11 meanA=-0.0044 meanB=0.0003 diff=-0.0047 CI=[-0.0104,+0.0015] median_diff=-0.0083
+H3a_P2   logistic: OR=1.069 CI=[0.962,1.188] coef=+0.066 se=0.054 p=0.2172 n=1600
+          conditional regret (MisSel=1): n_ds=20 meanA=0.0446 meanB=0.0449 diff=-0.0003 CI=[-0.0035,+0.0022] median_diff=+0.0003 n_mis_A=466 n_mis_B=453
+H3b_P2   logistic: OR=0.847 CI=[0.679,1.056] coef=-0.166 se=0.113 p=0.1394 n=1600
+          conditional regret (MisSel=1): n_ds=19 meanA=0.0404 meanB=0.0404 diff=+0.0000 CI=[-0.0034,+0.0030] median_diff=-0.0006 n_mis_A=420 n_mis_B=453
+H3d_P2   logistic: OR=6.707 CI=[4.005,11.233] coef=+1.903 se=0.263 p=4.713e-13 n=1600
+          conditional regret (MisSel=1): n_ds=20 meanA=0.0740 meanB=0.0449 diff=+0.0291 CI=[+0.0165,+0.0428] median_diff=+0.0281 n_mis_A=718 n_mis_B=453
+H4a_P2   logistic: OR=1.495 CI=[1.125,1.985] coef=+0.402 se=0.145 p=0.005551 n=800
+          conditional regret (MisSel=1): n_ds=18 meanA=0.0285 meanB=0.0252 diff=+0.0034 CI=[+0.0011,+0.0056] median_diff=+0.0026 n_mis_A=174 n_mis_B=136
+H4b_P2   logistic: OR=1.347 CI=[1.196,1.518] coef=+0.298 se=0.061 p=9.459e-07 n=1600
+          conditional regret (MisSel=1): n_ds=20 meanA=0.0461 meanB=0.0449 diff=+0.0012 CI=[-0.0016,+0.0041] median_diff=+0.0002 n_mis_A=510 n_mis_B=453
+
+=== Overall two-part descriptive: MisSel rate | conditional mean/median regret among MisSel=1 ===
+N0       S3:0.23|0.0249 S4:0.28|0.0300 S5:0.27|0.0223 S8:0.22|0.0247 S9:0.26|0.0296 S13b:0.38|0.0478
+N1_0.1   S3:0.26|0.0267 S4:0.37|0.0280 S5:0.36|0.0265 S8:0.27|0.0261 S9:0.28|0.0292 S13b:0.62|0.0501
+N1_0.2   S3:0.32|0.0280 S4:0.39|0.0305 S5:0.37|0.0267 S8:0.32|0.0275 S9:0.32|0.0303 S13b:0.86|0.0753
+N1_0.3   S3:0.36|0.0368 S4:0.48|0.0353 S5:0.55|0.0289 S8:0.37|0.0363 S9:0.42|0.0375 S13b:0.90|0.1318
+N2_0.1   S3:0.32|0.0230 S4:0.33|0.0253 S5:0.34|0.0261 S8:0.34|0.0226 S9:0.33|0.0238 S13b:0.56|0.0501
+N2_0.2   S3:0.34|0.0290 S4:0.41|0.0298 S5:0.43|0.0255 S8:0.28|0.0270 S9:0.33|0.0285 S13b:0.80|0.0592
+N2_0.3   S3:0.41|0.0330 S4:0.53|0.0351 S5:0.41|0.0280 S8:0.36|0.0318 S9:0.42|0.0307 S13b:0.87|0.1010
+N3_0.1   S3:0.57|0.0278 S4:0.63|0.0286 S5:0.58|0.0288 S8:0.55|0.0279 S9:0.56|0.0278 S13b:0.75|0.0460
+N3_0.2   S3:0.72|0.0433 S4:0.76|0.0466 S5:0.76|0.0385 S8:0.71|0.0409 S9:0.74|0.0435 S13b:0.95|0.0596
+N3_0.3   S3:0.81|0.0631 S4:0.85|0.0628 S5:0.82|0.0561 S8:0.73|0.0545 S9:0.83|0.0636 S13b:0.97|0.0828
+N3b_0.2  S3:0.69|0.0431 S4:0.70|0.0479 S5:0.69|0.0430 S8:0.70|0.0446 S9:0.71|0.0463 S13b:0.98|0.0724
+N3b_0.3  S3:0.77|0.0757 S4:0.78|0.0806 S5:0.76|0.0664 S8:0.77|0.0770 S9:0.77|0.0759 S13b:0.95|0.1129

@@ -1,0 +1,16 @@
+{
+ "time": "2026-12-25 23:58:13",
+ "total_tasks": 2400,
+ "completed_this_run": 3706,
+ "fresh_this_run": 1094,
+ "aggregated": 2400,
+ "errors": 0,
+ "paused": false,
+ "pause_info": null,
+ "monitor_nodes_done": [
+  240,
+  600
+ ],
+ "cum_cpu_h": 265.88174470934604,
+ "elapsed_min": 751.7948820590973
+}

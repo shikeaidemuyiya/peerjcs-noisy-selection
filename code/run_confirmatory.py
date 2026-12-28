@@ -150,7 +150,13 @@ def execute(tasks, check_dir, proc_dir, out_jsonl, monitor_json, status_json, lo
     fresh_done = 0
     errors = []
     monitors = []
-    monitor_done = set()
+    if os.path.exists(monitor_json):
+        try:
+            with open(monitor_json, encoding="utf-8") as f:
+                monitors = json.load(f)
+        except Exception:
+            monitors = []
+    monitor_done = {int(m.get("node")) for m in monitors if isinstance(m, dict) and "node" in m}
     paused = False
     pause_info = None
     t_all = time.time()
@@ -184,10 +190,10 @@ def execute(tasks, check_dir, proc_dir, out_jsonl, monitor_json, status_json, lo
                         json.dump(rec, f, ensure_ascii=False, indent=1)
                     log("BUDGET PAUSE: pending tasks cancelled; report to user for decision.", log_path)
 
-    # note: cached tasks are already reflected in cum_cpu/done; check monitor at start if any thresholds passed
+    # note: cached tasks are already reflected in cum_cpu; check unrecorded monitor nodes at start
+    # (do NOT pre-set `done`: cached tasks are replayed as futures below and counted there exactly once)
     if len(cached_on_disk) >= min(MONITOR_NODES):
-        done = len(cached_on_disk)
-        check_monitor(done)
+        check_monitor(len(cached_on_disk))
 
     with ProcessPoolExecutor(max_workers=n_workers, initializer=init_worker) as ex:
         futs = {} if paused else {ex.submit(run_task, t): t for t in tasks}
