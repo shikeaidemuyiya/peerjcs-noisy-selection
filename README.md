@@ -14,7 +14,7 @@ Pre-specified, publicly time-stamped audit of model selection under label noise 
 - **Supportive analysis**: `code/analyze_confirmatory_supportive.py` -> LMMs (3 admissible, 4 boundary, 12 singular-matrix numerical failures reported under the pre-declared fallback) and two-part MisSel/conditional-regret models.
 - **Exploratory mechanism re-summaries (zero new training)**: `code/exploratory_mechanism.py` -> switch-decision analysis (S9 changed 19.0% of selections; 63.4% of those changes harmful), class-conditional vs instance-dependent noise layers, S9b/S13a/S13b/pruning retention, S12 crossover, epsilon-grid and test discretisation.
 - **Manuscript**: `paper/main.tex` + `paper/main.pdf` (38 pages incl. appendices; LaTeX source with `sn-jnl.cls`, `sn-mathphys-num.bst`; `paper/IJMLC_submission_source.zip`).
-- **Archival note**: the frozen protocol is v1.0.0-stage1 (DOI `10.5281/zenodo.25481372`). Confirmatory code, results and manuscript are in this repository and archived under the Zenodo concept DOI `10.5281/zenodo.25481371` (confirmatory release `v2.0.0-confirmatory`; version DOI listed on the Zenodo record).
+- **Archival note**: the frozen protocol is v1.0.0-stage1 (DOI `10.5281/zenodo.25481372`, archived 2026-12-21). Confirmatory code, results and manuscript are in this repository and archived at Zenodo DOI `10.5281/zenodo.25709229` (version `v2.0.0-confirmatory`, archived 2026-12-28; concept DOI `10.5281/zenodo.25481371`; GitHub release `v2.0.0-confirmatory`).
 
 ## Layout
 
